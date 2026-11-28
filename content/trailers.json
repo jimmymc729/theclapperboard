@@ -1,5 +1,41 @@
 [
   {
+    "id": 1300968,
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "release_date": "2026-11-20",
+    "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+    "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+    "theatrical": true,
+    "trailer_published": "2026-11-27T22:00:05.000Z",
+    "videos": [
+      {
+        "key": "Dr060OLTodE",
+        "name": "Official Fan Edit Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-09T13:01:31.000Z"
+      },
+      {
+        "key": "lYXtL5TreOE",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-09-16T13:00:01.000Z"
+      },
+      {
+        "key": "fS35YSjopjE",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-04-13T13:00:02.000Z"
+      },
+      {
+        "key": "rsfufMhGluQ",
+        "name": "The wait is over.",
+        "type": "Teaser",
+        "published_at": "2026-11-27T22:00:05.000Z"
+      }
+    ]
+  },
+  {
     "id": 1562642,
     "title": "Ghost Soldier",
     "release_date": "2026-11-11",
@@ -69,7 +105,7 @@
     "id": 1452168,
     "title": "Behemoth!",
     "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/tlP9FKIJV4goEKH5160Hz8Gc32i.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
     "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
     "theatrical": true,
@@ -278,42 +314,6 @@
         "name": "Official Trailer",
         "type": "Trailer",
         "published_at": "2026-11-23T14:00:15.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1300968,
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "release_date": "2026-11-20",
-    "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-    "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-    "theatrical": true,
-    "trailer_published": "2026-11-22T17:00:21.000Z",
-    "videos": [
-      {
-        "key": "Dr060OLTodE",
-        "name": "Official Fan Edit Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-09T13:01:31.000Z"
-      },
-      {
-        "key": "lYXtL5TreOE",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-09-16T13:00:01.000Z"
-      },
-      {
-        "key": "fS35YSjopjE",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-04-13T13:00:02.000Z"
-      },
-      {
-        "key": "DBOaOb4CNcc",
-        "name": "No time to wait.",
-        "type": "Teaser",
-        "published_at": "2026-11-22T17:00:21.000Z"
       }
     ]
   },
@@ -975,7 +975,7 @@
     "id": 1209723,
     "title": "Yeh Prem Mol Liya",
     "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/dtI3xTdEPmBiIPXLDgDxNKHCkDV.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/f2XKJttm518cZMeUmOlC3cCZf0E.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/kd4EaL8CuXNFDUcSVBEhWmOP6tr.jpg",
     "overview": "A heartfelt romantic family drama about two best friends whose close bond slowly turns into love. But one lie creates misunderstandings and conflicts, putting their relationship and family bonds to the test. The story explores love, sacrifice, understanding and the importance of family.",
     "theatrical": false,
@@ -1264,7 +1264,7 @@
     "title": "Wicker",
     "release_date": "2026-10-23",
     "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
     "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
     "theatrical": true,
     "trailer_published": "2026-11-05T12:42:10.000Z",
@@ -1328,24 +1328,6 @@
         "name": "Teaser Trailer",
         "type": "Trailer",
         "published_at": "2026-06-16T16:01:06.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1716604,
-    "title": "A Proud Family Wizmas",
-    "release_date": "2026-11-14",
-    "poster": "https://image.tmdb.org/t/p/w500/11wLgcyi1712tk891oqT1SblmAY.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/a8syGZWwgV4ofi70OtvoIGsNjFz.jpg",
-    "overview": "When Penny Proud\u2019s rant about Wizmas and the commercialization of Christmas causes Santa to quit on Christmas eve, Penny finds herself guilted into putting on the red suit and replacing him. And in the process of delivering Yuletide cheer with the help of Santa\u2019s irreverent elves, she discovers that indeed the Christmas spirit is still alive.",
-    "theatrical": false,
-    "trailer_published": "2026-11-04T18:33:43.000Z",
-    "videos": [
-      {
-        "key": "8NRj-jl7n_E",
-        "name": "Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-04T18:33:43.000Z"
       }
     ]
   },
@@ -1418,6 +1400,24 @@
         "name": "NOW IN PRODUCTION!",
         "type": "Teaser",
         "published_at": "2024-06-06T14:30:02.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1820666,
+    "title": "Labas Pasok",
+    "release_date": "2026-11-13",
+    "poster": "https://image.tmdb.org/t/p/w500/tDgmwqDEr8ogzXkAqP9zEKUyQUL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9cGjpVWJoLWZLEta3ZruUyOvQ2.jpg",
+    "overview": "Get ready for another sultry movie starring VMX icon Jenn Rosa, as she portrays a bored housewife who secretly satisfies her sexual desires with a thief she catches inside her mansion. As their illicit encounters intensify, dark revelations begin to unfold.",
+    "theatrical": false,
+    "trailer_published": "2026-11-04T11:23:26.000Z",
+    "videos": [
+      {
+        "key": "1oNyZsrX55U",
+        "name": "LABAS PASOK | JENN ROSA, LEA BERNABE",
+        "type": "Trailer",
+        "published_at": "2026-11-04T11:23:26.000Z"
       }
     ]
   },
@@ -1666,7 +1666,7 @@
     "title": "Never Surrender",
     "release_date": "2026-11-12",
     "poster": "https://image.tmdb.org/t/p/w500/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/bjt53Hjqwl9VrtJkDv39GwmE1QN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
     "overview": "When a deadly gang descends on his remote home, a guilt-ridden veteran and the estranged grandchildren he barely knows must unite to survive.",
     "theatrical": false,
     "trailer_published": "2026-10-29T03:00:00.000Z",
@@ -1856,6 +1856,24 @@
         "name": "Official Trailer [Subtitled]",
         "type": "Trailer",
         "published_at": "2026-10-27T10:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1496785,
+    "title": "Aadarsha Kutumbam House No: 47 - AK47",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
+    "overview": "A tight-knit family faces an unexpected crisis that threatens their bond, forcing them to re-evaluate their values and fight to stay united.",
+    "theatrical": false,
+    "trailer_published": "2026-10-26T10:35:04.000Z",
+    "videos": [
+      {
+        "key": "Eih78UP3dag",
+        "name": "Aadarsha Kutumbam - #AK47 - Official Trailer | Venkatesh, Srinidhi Shetty | Trivikram | Thaman S",
+        "type": "Trailer",
+        "published_at": "2026-10-26T10:35:04.000Z"
       }
     ]
   },
@@ -2620,7 +2638,7 @@
     "title": "The Cat in the Hat",
     "release_date": "2026-11-06",
     "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
     "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "theatrical": true,
     "trailer_published": "2026-10-01T16:00:22.000Z",
@@ -2648,6 +2666,24 @@
         "name": "Official Trailer",
         "type": "Trailer",
         "published_at": "2025-07-01T16:00:29.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1797381,
+    "title": "Dutdot",
+    "release_date": "2026-10-16",
+    "poster": "https://image.tmdb.org/t/p/w500/82lWo1MHYGG0mSyBvpBRQCop70n.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/zmmt5RtXUXWCVZ1UAy6C9xVDVSx.jpg",
+    "overview": "What do you do when you turn 18? In this titillating film about a young woman\u2019s growth into adulthood, VMX A-lister Aliya Raymundo stars as Mira, a timid college girl who experiences many firsts after turning 18 \u2013 first tattoo, first sex, and first love.",
+    "theatrical": false,
+    "trailer_published": "2026-10-01T10:11:30.000Z",
+    "videos": [
+      {
+        "key": "v6feiF3iEZA",
+        "name": "'DUTDOT' Official Trailer | Starring VMX Crush ALIYA RAYMUNDO",
+        "type": "Trailer",
+        "published_at": "2026-10-01T10:11:30.000Z"
       }
     ]
   },
@@ -2745,7 +2781,7 @@
     "id": 1421903,
     "title": "Werwulf",
     "release_date": "2026-12-25",
-    "poster": "https://image.tmdb.org/t/p/w500/whdGCRa5giUYXPJy7wzUvxllM6i.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/jRG1yzGvN0OC0Umon2mzLrFRVll.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
     "overview": "A harrowing tale of devotion, damnation and the devil within.",
     "theatrical": true,
@@ -2769,7 +2805,7 @@
     "id": 1765072,
     "title": "You Can See Everything",
     "release_date": "2026-10-16",
-    "poster": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
     "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
     "theatrical": true,
@@ -3060,24 +3096,6 @@
     ]
   },
   {
-    "id": 1431738,
-    "title": "Anbil Avan",
-    "release_date": "2026-10-02",
-    "poster": "https://image.tmdb.org/t/p/w500/4sMOtNG5oMNfBOc3WwWYzEJ3tnw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/uHSlzN0WbaNMgmmgkpQlod9hWje.jpg",
-    "overview": "A married couple attempts to start a good life together, but unexpected trouble traps them in an unsettling situation that forces them to fight back for their survival.",
-    "theatrical": true,
-    "trailer_published": "2026-09-17T16:08:21.000Z",
-    "videos": [
-      {
-        "key": "h5UFAz7LsSo",
-        "name": "Anbil Avan - Trailer | Ashok Selvan | Preity Mukhundhan | Govind Vasantha | R. Kaarthikeyan",
-        "type": "Trailer",
-        "published_at": "2026-09-17T16:08:21.000Z"
-      }
-    ]
-  },
-  {
     "id": 1437511,
     "title": "How to Rob a Bank",
     "release_date": "2026-11-13",
@@ -3213,7 +3231,7 @@
     "id": 1269325,
     "title": "Drishyam: The Conclusion",
     "release_date": "2026-10-02",
-    "poster": "https://image.tmdb.org/t/p/w500/67FsF2kpgEZ1T5Qos4adgqm9dLf.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
     "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
     "theatrical": true,
@@ -3278,24 +3296,6 @@
         "name": "Official Trailer",
         "type": "Trailer",
         "published_at": "2026-08-28T16:13:18.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1458857,
-    "title": "Doing Life",
-    "release_date": "2026-10-02",
-    "poster": "https://image.tmdb.org/t/p/w500/5nZVjsCk5tWyyhLGt5U2TxsR85w.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/nDScZ6YR2nfNCeK5bmJ1ujb355b.jpg",
-    "overview": "A single mother and an incarcerated man forge an unlikely bond through heartfelt letters, unlocking a door to redemption, hope and love against all odds.",
-    "theatrical": false,
-    "trailer_published": "2026-08-31T14:00:00.000Z",
-    "videos": [
-      {
-        "key": "zrOtmDQawas",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-08-31T14:00:00.000Z"
       }
     ]
   },
@@ -3671,7 +3671,7 @@
     "release_date": "2027-03-26",
     "poster": "https://image.tmdb.org/t/p/w500/gEGDDG6QMDFZ1sV32CGxvzaVPnv.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/gLjZC1YGcujC82DF5subtEXWg7F.jpg",
-    "overview": "Godzilla and Kong return in an all-new adventure as Earth's greatest titans face an unthinkable threat from beyond the stars. When an Apex cosmic predator sets its sights on Earth, only the combined might of monsters and humanity can avert total extinction.",
+    "overview": "Godzilla and Kong are back, bigger than ever. When a mysterious cosmic threat crashes on Earth, nature is turned on itself and catastrophic Titan activity breaks out all over the world. Kong is infected and turned into a foe, while Godzilla is faced with his deadliest opponent to date. Now people and the Titans must join forces to prevent a global disaster.",
     "theatrical": true,
     "trailer_published": "2025-05-09T16:00:12.000Z",
     "videos": [
