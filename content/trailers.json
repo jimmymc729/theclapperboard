@@ -1,5 +1,77 @@
 [
   {
+    "id": 1452168,
+    "title": "Behemoth!",
+    "release_date": "2026-12-04",
+    "poster": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+    "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+    "theatrical": true,
+    "trailer_published": "2026-11-28T18:30:34.000Z",
+    "videos": [
+      {
+        "key": "I6tMFYT9s7E",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-28T13:00:22.000Z"
+      },
+      {
+        "key": "FB0Vg_zjv1o",
+        "name": "\"Life\"",
+        "type": "Teaser",
+        "published_at": "2026-11-28T18:30:34.000Z"
+      },
+      {
+        "key": "zPeDylHG7k4",
+        "name": "\"Prodigy\"",
+        "type": "Teaser",
+        "published_at": "2026-11-25T17:01:40.000Z"
+      },
+      {
+        "key": "2N5kgL4Ay8c",
+        "name": "Make A Choice",
+        "type": "Teaser",
+        "published_at": "2026-11-23T18:00:49.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1170608,
+    "title": "Dune: Part Three",
+    "release_date": "2026-12-18",
+    "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+    "theatrical": true,
+    "trailer_published": "2026-11-28T18:00:03.000Z",
+    "videos": [
+      {
+        "key": "uJqaGLmZpGo",
+        "name": "Final Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-27T16:00:34.000Z"
+      },
+      {
+        "key": "NdvqHc56lE0",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-07-08T17:59:03.000Z"
+      },
+      {
+        "key": "3_9vCamtuPY",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-03-17T16:19:02.000Z"
+      },
+      {
+        "key": "XMBvFWv6tEY",
+        "name": "Face to face.",
+        "type": "Teaser",
+        "published_at": "2026-11-28T18:00:03.000Z"
+      }
+    ]
+  },
+  {
     "id": 1300968,
     "title": "The Hunger Games: Sunrise on the Reaping",
     "release_date": "2026-11-20",
@@ -40,7 +112,7 @@
     "title": "Ghost Soldier",
     "release_date": "2026-11-11",
     "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ggqvhSdAASrseKuMlzk51sbvbE8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/hXcaOKFULsr7bawjAZJirYafMPb.jpg",
     "overview": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors\u2019 land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
     "theatrical": true,
     "trailer_published": "2026-11-27T10:30:34.000Z",
@@ -98,78 +170,6 @@
         "name": "The Great British Bake Off",
         "type": "Teaser",
         "published_at": "2026-11-24T19:00:14.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1452168,
-    "title": "Behemoth!",
-    "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-    "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-    "theatrical": true,
-    "trailer_published": "2026-11-25T17:01:40.000Z",
-    "videos": [
-      {
-        "key": "I6tMFYT9s7E",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-28T13:00:22.000Z"
-      },
-      {
-        "key": "zPeDylHG7k4",
-        "name": "\"Prodigy\"",
-        "type": "Teaser",
-        "published_at": "2026-11-25T17:01:40.000Z"
-      },
-      {
-        "key": "2N5kgL4Ay8c",
-        "name": "Make A Choice",
-        "type": "Teaser",
-        "published_at": "2026-11-23T18:00:49.000Z"
-      },
-      {
-        "key": "9QsvGXsHing",
-        "name": "A Life in Pieces",
-        "type": "Teaser",
-        "published_at": "2026-11-19T19:03:16.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1170608,
-    "title": "Dune: Part Three",
-    "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
-    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-    "theatrical": true,
-    "trailer_published": "2026-11-24T22:36:48.000Z",
-    "videos": [
-      {
-        "key": "uJqaGLmZpGo",
-        "name": "Final Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-27T16:00:34.000Z"
-      },
-      {
-        "key": "NdvqHc56lE0",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-07-08T17:59:03.000Z"
-      },
-      {
-        "key": "3_9vCamtuPY",
-        "name": "Official Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-03-17T16:19:02.000Z"
-      },
-      {
-        "key": "LW4spUIxgBk",
-        "name": "\"Family\"",
-        "type": "Teaser",
-        "published_at": "2026-11-24T22:36:48.000Z"
       }
     ]
   },
@@ -1265,7 +1265,7 @@
     "release_date": "2026-10-23",
     "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-    "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+    "overview": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threatens the village's social order.",
     "theatrical": true,
     "trailer_published": "2026-11-05T12:42:10.000Z",
     "videos": [
@@ -1594,7 +1594,7 @@
     "title": "The Hunchback, Soul of Paris",
     "release_date": "2026-11-27",
     "poster": "https://image.tmdb.org/t/p/w500/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/fILFJb7okqkNdzAataH4CxywwZX.jpg",
     "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
     "theatrical": false,
     "trailer_published": "2026-10-30T16:00:04.000Z",
@@ -1878,6 +1878,24 @@
     ]
   },
   {
+    "id": 1573791,
+    "title": "Echoes from the Midnight Mansion",
+    "release_date": "2026-11-24",
+    "poster": "https://image.tmdb.org/t/p/w500/wjahP6JHZWnhkkagO74s99Ue2MR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9mZpwHQ7Tx3yZ1qPWgmGjq5EsrC.jpg",
+    "overview": "A writer finds six bone-chilling tapes in an abandoned mansion that unleash horror, pushing the boundaries of suspense, mystery and fear to the extreme.",
+    "theatrical": false,
+    "trailer_published": "2026-10-25T15:27:09.000Z",
+    "videos": [
+      {
+        "key": "GQwlCxU1N8g",
+        "name": "Echoes from the Midnight Mansion (2026) Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-25T15:27:09.000Z"
+      }
+    ]
+  },
+  {
     "id": 1266643,
     "title": "Day Drinker",
     "release_date": "2027-03-26",
@@ -1942,7 +1960,7 @@
     "title": "Street Fighter",
     "release_date": "2026-10-16",
     "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/zDE9hd1SG9695YncbZGjSf7Z9Jk.jpg",
     "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
     "theatrical": true,
     "trailer_published": "2026-10-22T16:11:49.000Z",
@@ -2285,13 +2303,13 @@
     "release_date": "2026-11-27",
     "poster": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-    "overview": "The story of Mariaje and Nicasio, the mother and grandfather of one of the children who died in a gas explosion in a town in the Basque Country in October 1980. On a journey marked by unexpected emotions, Mariaje and Nicasio search for - and find - their own unique way to overcome their loss.",
+    "overview": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial.",
     "theatrical": false,
     "trailer_published": "2026-10-13T10:00:00.000Z",
     "videos": [
       {
         "key": "vsXs3Km6UDw",
-        "name": "The Child | Official Trailer | Netflix",
+        "name": "Official Trailer [Subtitled]",
         "type": "Trailer",
         "published_at": "2026-10-13T10:00:00.000Z"
       }
@@ -3300,6 +3318,24 @@
     ]
   },
   {
+    "id": 1458857,
+    "title": "Doing Life",
+    "release_date": "2026-10-02",
+    "poster": "https://image.tmdb.org/t/p/w500/5nZVjsCk5tWyyhLGt5U2TxsR85w.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/nDScZ6YR2nfNCeK5bmJ1ujb355b.jpg",
+    "overview": "A single mother and an incarcerated man forge an unlikely bond through heartfelt letters, unlocking a door to redemption, hope and love against all odds.",
+    "theatrical": false,
+    "trailer_published": "2026-08-31T14:00:00.000Z",
+    "videos": [
+      {
+        "key": "zrOtmDQawas",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-08-31T14:00:00.000Z"
+      }
+    ]
+  },
+  {
     "id": 1736095,
     "title": "Days of Thunder 2",
     "release_date": "2028-06-02",
@@ -3390,24 +3426,6 @@
     ]
   },
   {
-    "id": 1573791,
-    "title": "Echoes from the Midnight Mansion",
-    "release_date": "2026-11-24",
-    "poster": "https://image.tmdb.org/t/p/w500/kG2haZZXWSzECu6b4CODwY4Yd85.jpg",
-    "backdrop": "",
-    "overview": "A writer finds six bone-chilling tapes in an abandoned mansion that unleash horror, pushing the boundaries of suspense, mystery and fear to the extreme.",
-    "theatrical": false,
-    "trailer_published": "2026-08-15T12:29:54.000Z",
-    "videos": [
-      {
-        "key": "XMPE6kQz92k",
-        "name": "ECHOES FROM THE MIDNIGHT MANSION (2027) Official Trailer | Found Footage Horror Anthology",
-        "type": "Trailer",
-        "published_at": "2026-08-15T12:29:54.000Z"
-      }
-    ]
-  },
-  {
     "id": 1647603,
     "title": "Ghost Market",
     "release_date": "2028-03-10",
@@ -3422,30 +3440,6 @@
         "name": "Ghost Market, arriving in Spring 2028!",
         "type": "Teaser",
         "published_at": "2026-08-15T03:04:26.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1556321,
-    "title": "Death Whisperer: Saming the Werebeast",
-    "release_date": "2026-09-29",
-    "poster": "https://image.tmdb.org/t/p/w500/lN4YqCIVjDMvlUbmcEO5d060WoL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ssg1qGCCRQEkwBNWHItDppBRQE2.jpg",
-    "overview": "Follows the search for a missing military officer in the jungle of Khao Khwang, where legend says man-eating tiger spirit Saming takes human form in 1960s Thailand.",
-    "theatrical": false,
-    "trailer_published": "2026-08-13T09:00:10.000Z",
-    "videos": [
-      {
-        "key": "BP2_TUBOS6U",
-        "name": "[OFFICIAL TEASER] \u201cDeath Whisperer: The Tiger of Khao Khwang\u201d",
-        "type": "Teaser",
-        "published_at": "2026-08-13T09:00:10.000Z"
-      },
-      {
-        "key": "M_e4IfKbmGo",
-        "name": "\u0e18\u0e35\u0e48\u0e2b\u0e22\u0e14: \u0e2a\u0e21\u0e34\u0e07\u0e40\u0e02\u0e32\u0e02\u0e27\u0e32\u0e07 | OFFICIAL FIRST LOOK",
-        "type": "Teaser",
-        "published_at": "2026-07-29T10:00:36.000Z"
       }
     ]
   },
