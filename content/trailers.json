@@ -148,7 +148,7 @@
     "title": "The Hunger Games: Sunrise on the Reaping",
     "release_date": "2026-11-20",
     "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
     "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
     "theatrical": true,
     "trailer_published": "2026-11-27T22:00:05.000Z",
@@ -762,6 +762,24 @@
     ]
   },
   {
+    "id": 1817736,
+    "title": "Dasher",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
+    "overview": "Dasher is a 2026 Disney Jr. holiday special that tells the origin story of Santa's reindeer, focusing on a brave little doe named Dasher who escapes a traveling circus, helps Santa's sleigh, and eventually joins his team of reindeer.",
+    "theatrical": false,
+    "trailer_published": "2026-11-17T22:05:51.000Z",
+    "videos": [
+      {
+        "key": "duuHU_5hJkw",
+        "name": "Dasher - Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-17T22:05:51.000Z"
+      }
+    ]
+  },
+  {
     "id": 1340208,
     "title": "Kar\u014dshi",
     "release_date": "2027-02-05",
@@ -1026,24 +1044,6 @@
     ]
   },
   {
-    "id": 1823449,
-    "title": "The Tupac Tapes With Angie Martinez",
-    "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/ghCn5txwdeanIaSJFAhYy8BQ39d.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/dRJreZdJIennsJQiPqRGrilahD4.jpg",
-    "overview": "After almost 30 years, Angie Martinez is releasing her interview with Tupac that took place 3 months before his death.",
-    "theatrical": false,
-    "trailer_published": "2026-11-11T15:30:00.000Z",
-    "videos": [
-      {
-        "key": "LO3UrX1LIPE",
-        "name": "The Tupac Tapes With Angie Martinez | Official Trailer | Netflix",
-        "type": "Trailer",
-        "published_at": "2026-11-11T15:30:00.000Z"
-      }
-    ]
-  },
-  {
     "id": 1611767,
     "title": "Clashing Through the Snow",
     "release_date": "2026-11-23",
@@ -1143,7 +1143,7 @@
     "id": 1643567,
     "title": "Ghosts: The Possession of Button House",
     "release_date": "2026-10-23",
-    "poster": "https://image.tmdb.org/t/p/w500/vdRbC8masrQDyhFHLOGECEMllPV.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
     "overview": "It's a matter of life and death for Alison, Mike, Mia and the Ghosts.",
     "theatrical": false,
@@ -1653,7 +1653,7 @@
     "id": 1480665,
     "title": "The Hunchback, Soul of Paris",
     "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
     "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
     "theatrical": false,
@@ -1873,7 +1873,7 @@
   },
   {
     "id": 1496785,
-    "title": "Aadarsha Kutumbam House No: 47 - AK47",
+    "title": "Aadarsha Kutumbam House No: 47",
     "release_date": "2026-11-27",
     "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
@@ -2126,42 +2126,6 @@
         "name": "Official Trailer [Subtitled]",
         "type": "Trailer",
         "published_at": "2026-10-19T13:00:31.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1283515,
-    "title": "Verity",
-    "release_date": "2026-10-02",
-    "poster": "https://image.tmdb.org/t/p/w500/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
-    "overview": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
-    "theatrical": true,
-    "trailer_published": "2026-10-17T12:00:29.000Z",
-    "videos": [
-      {
-        "key": "xdPMKhjMSFs",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-08-11T12:55:20.000Z"
-      },
-      {
-        "key": "8DrNVCBXTk0",
-        "name": "In Cinemas Now",
-        "type": "Teaser",
-        "published_at": "2026-10-17T12:00:29.000Z"
-      },
-      {
-        "key": "SWYKZjHK1bc",
-        "name": "we need to hear all the thoughts!",
-        "type": "Teaser",
-        "published_at": "2026-10-12T23:30:00.000Z"
-      },
-      {
-        "key": "IhZl_o_3dVM",
-        "name": "In Cinemas Now",
-        "type": "Teaser",
-        "published_at": "2026-10-08T08:00:29.000Z"
       }
     ]
   },
@@ -2510,6 +2474,42 @@
         "name": "\u0e15\u0e31\u0e27\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e41\u0e23\u0e01\u0e20\u0e32\u0e1e\u0e22\u0e19\u0e15\u0e23\u0e4c \u2018\u0e04\u0e38\u0e13\u0e22\u0e32\u0e22\u0e27\u0e23\u0e19\u0e32\u0e0f\u2019 | INHERIT Official Teaser",
         "type": "Teaser",
         "published_at": "2026-08-05T10:00:04.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1241478,
+    "title": "Jimmy",
+    "release_date": "2026-11-06",
+    "poster": "https://image.tmdb.org/t/p/w500/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/2q3oieEIadF90wOtm9WGX5vrqUR.jpg",
+    "overview": "A look into the life of American actor James Stewart, whose inspiring tale of valor, purpose and faith will win over everyone.",
+    "theatrical": true,
+    "trailer_published": "2026-10-08T03:12:29.000Z",
+    "videos": [
+      {
+        "key": "4nrB_T3F53Y",
+        "name": "Final Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-08T03:12:29.000Z"
+      },
+      {
+        "key": "EURriesRel0",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-05-20T13:00:00.000Z"
+      },
+      {
+        "key": "56hqQ2_s2c4",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2025-12-17T14:07:18.000Z"
+      },
+      {
+        "key": "95lTzSbu1xQ",
+        "name": "Service Over Stardom",
+        "type": "Teaser",
+        "published_at": "2026-07-01T13:13:08.000Z"
       }
     ]
   },
