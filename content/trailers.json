@@ -1,5 +1,35 @@
 [
   {
+    "id": 1492198,
+    "title": "Artificial",
+    "release_date": "2026-12-25",
+    "poster": "https://image.tmdb.org/t/p/w500/tD4JOGcI5SSBKSFo4coObYwRlxE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+    "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+    "theatrical": true,
+    "trailer_published": "2026-11-30T17:00:39.000Z",
+    "videos": [
+      {
+        "key": "kHU6xA3l_Fw",
+        "name": "What could possibly go wrong?",
+        "type": "Trailer",
+        "published_at": "2026-11-30T17:00:39.000Z"
+      },
+      {
+        "key": "ufeJbTNq-BI",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-18T17:00:10.000Z"
+      },
+      {
+        "key": "rDZplZFnbOk",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-08T15:00:25.000Z"
+      }
+    ]
+  },
+  {
     "id": 1170608,
     "title": "Dune: Part Three",
     "release_date": "2026-12-18",
@@ -184,7 +214,7 @@
     "title": "Ghost Soldier",
     "release_date": "2026-11-11",
     "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/hXcaOKFULsr7bawjAZJirYafMPb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
     "overview": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors\u2019 land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
     "theatrical": true,
     "trailer_published": "2026-11-27T10:30:34.000Z",
@@ -272,6 +302,54 @@
         "name": "Official Teaser",
         "type": "Trailer",
         "published_at": "2026-06-09T16:00:21.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1741419,
+    "title": "WWE Survivor Series: WarGames 2026",
+    "release_date": "2026-11-28",
+    "poster": "https://image.tmdb.org/t/p/w500/bd0RIvxejjzn3aaromB6MXNDmVP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/gr4teF7IqC2HWuoEzo8OtdDIaW5.jpg",
+    "overview": "The 2026 Survivor Series: WarGames was a professional wrestling premium live event produced by WWE. It was the 40th annual Survivor Series event, and the fifth annual branded as \"WarGames\", and took place during Thanksgiving weekend on Saturday, November 28, 2026, at Daikin Park in Houston, Texas. It was the second Survivor Series to be held in Houston, after 2017. The event also celebrated the 30th anniversary of Dwayne \"The Rock\" Johnson's debut at the 1996 Survivor Series.",
+    "theatrical": false,
+    "trailer_published": "2026-11-24T14:15:30.000Z",
+    "videos": [
+      {
+        "key": "STZjstREHHU",
+        "name": "BREAKING: Survivor Series set for Daikin Park in Houston on Saturday, Nov. 28",
+        "type": "Trailer",
+        "published_at": "2026-07-13T15:00:25.000Z"
+      },
+      {
+        "key": "gskIIlQ2ipE",
+        "name": "Survivor Series: WarGames Cold Open | Narrated by The Undertaker",
+        "type": "Teaser",
+        "published_at": "2026-11-24T14:15:30.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1473784,
+    "title": "Bunker",
+    "release_date": "2026-12-11",
+    "poster": "https://image.tmdb.org/t/p/w500/fF2R0jc9h73cgd59KRWzWQnBN8J.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/6wGVsj5R33KSSCiZpQy6akylJ0y.jpg",
+    "overview": "When an architect accepts a morally ambiguous project \u2014 building a survivalist bunker for a tech billionaire \u2014 his wife of 17 years begins to question their relationship.",
+    "theatrical": true,
+    "trailer_published": "2026-11-24T11:00:13.000Z",
+    "videos": [
+      {
+        "key": "6Z-78xNh2KI",
+        "name": "UK Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-24T11:00:13.000Z"
+      },
+      {
+        "key": "fdkwGvMB5zQ",
+        "name": "Official US Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-21T20:08:41.000Z"
       }
     ]
   },
@@ -458,7 +536,7 @@
   {
     "id": 1458249,
     "title": "Unbearable Christmas",
-    "release_date": "2026-11-20",
+    "release_date": "2026-11-18",
     "poster": "https://image.tmdb.org/t/p/w500/8GFwwkwj4X7a5ejPlsRGuWSZ6PU.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/l5F9srTwYesGHzhPdBZDrktWYk1.jpg",
     "overview": "Out-of-work weatherman Troy Tipton has one Christmas mission: retrieve the beloved teddy bear he pawned for holiday cash. With wife Becca, mother-in-law Dawn, and the kids in tow, Troy hits the road from Ohio to Florida in his old news van. But the family road trip gets even wilder when they discover the cherished bear is actually a priceless Teddy Roosevelt antique worth millions.",
@@ -684,6 +762,24 @@
     ]
   },
   {
+    "id": 1084728,
+    "title": "Asterix: The Kingdom of Nubia",
+    "release_date": "2026-11-22",
+    "poster": "https://image.tmdb.org/t/p/w500/mxDsm7jKW1G7LNTtvp1C0ID9gN5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+    "overview": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
+    "theatrical": false,
+    "trailer_published": "2026-11-18T20:15:13.000Z",
+    "videos": [
+      {
+        "key": "JaRX_L9nlaQ",
+        "name": "ASTERIX: THE KINGDOM OF NUBIA - Official Trailer (2027) 4K",
+        "type": "Trailer",
+        "published_at": "2026-11-18T20:15:13.000Z"
+      }
+    ]
+  },
+  {
     "id": 1461490,
     "title": "Hershey",
     "release_date": "2026-11-25",
@@ -716,48 +812,6 @@
         "name": "Two weeks until the love story behind one of America\u2019s most iconic names hits the big screen.",
         "type": "Teaser",
         "published_at": "2026-11-11T23:00:34.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1492198,
-    "title": "Artificial",
-    "release_date": "2026-12-25",
-    "poster": "https://image.tmdb.org/t/p/w500/tD4JOGcI5SSBKSFo4coObYwRlxE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-    "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
-    "theatrical": true,
-    "trailer_published": "2026-11-18T17:00:10.000Z",
-    "videos": [
-      {
-        "key": "ufeJbTNq-BI",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-18T17:00:10.000Z"
-      },
-      {
-        "key": "rDZplZFnbOk",
-        "name": "Official Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-08T15:00:25.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1593350,
-    "title": "Haiku",
-    "release_date": "2026-10-23",
-    "poster": "https://image.tmdb.org/t/p/w500/7kdhwEauV07gbHXdlBtVp6AhqZk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/40bzHa8LA48yUbXeh6TACnUcOu3.jpg",
-    "overview": "A charismatic young man uses poetry to navigate the complex maze of modern romance to protect his fragile relationship. Later, he must overcome deep generational divides to keep his love alive.",
-    "theatrical": false,
-    "trailer_published": "2026-11-18T12:30:00.000Z",
-    "videos": [
-      {
-        "key": "gjyunMGD5rA",
-        "name": "Haiku | Official Trailer | Aegan, Sridevi Apalla, Femina George | Netflix India",
-        "type": "Trailer",
-        "published_at": "2026-11-18T12:30:00.000Z"
       }
     ]
   },
@@ -842,6 +896,24 @@
         "name": "Official Teaser",
         "type": "Teaser",
         "published_at": "2026-09-08T16:00:36.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1827764,
+    "title": "Family Guy The Peter Clause",
+    "release_date": "2026-11-30",
+    "poster": "https://image.tmdb.org/t/p/w500/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/6ZhlCVHSIWBC0KPXbaGtaDor8Ar.jpg",
+    "overview": "Peter and his friends compete to become Quahog's official town Santa. When Peter loses the competition, he decides to create a memorable spectacle instead of accepting it maturely.",
+    "theatrical": false,
+    "trailer_published": "2026-11-16T18:30:33.000Z",
+    "videos": [
+      {
+        "key": "9TAym-ORnZ8",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-16T18:30:33.000Z"
       }
     ]
   },
@@ -940,7 +1012,7 @@
     "title": "Ray Gunn",
     "release_date": "2026-12-04",
     "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
     "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
     "theatrical": true,
     "trailer_published": "2026-11-12T14:30:02.000Z",
@@ -980,30 +1052,6 @@
         "name": "Official Trailer",
         "type": "Trailer",
         "published_at": "2026-07-28T13:00:12.000Z"
-      }
-    ]
-  },
-  {
-    "id": 615121,
-    "title": "The Thomas Crown Affair",
-    "release_date": "2027-03-05",
-    "poster": "https://image.tmdb.org/t/p/w500/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/4IwoYgyFdBCELwCr9VmEH1u0wwF.jpg",
-    "overview": "A debonair, adventuresome man believes he has pulled off the perfect multi-million dollar heist, only to match wits with an insurance investigator who will do anything to get her man.",
-    "theatrical": true,
-    "trailer_published": "2026-11-12T12:59:56.000Z",
-    "videos": [
-      {
-        "key": "A643rogutGM",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-12T12:59:56.000Z"
-      },
-      {
-        "key": "gnm4HgIAVmU",
-        "name": "Official Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-07-29T13:00:02.000Z"
       }
     ]
   },
@@ -1089,7 +1137,7 @@
     "id": 1440769,
     "title": "The Beekeeper 2",
     "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/kY4QnQsyjAKltT18raxf5YOGsH0.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/tKTCTuG63KFQD82M5fvQbfO4fra.jpg",
     "overview": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
     "theatrical": true,
@@ -1136,6 +1184,24 @@
         "name": "Official New Trailer",
         "type": "Trailer",
         "published_at": "2026-11-09T16:00:33.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1723884,
+    "title": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/eChQaIEzlGBOfOtbsrFTeZmWqp1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/at3ipqB0F1ES2viO6sdH97RO9Kq.jpg",
+    "overview": "When Plankton takes over the North Pole, SpongeBob, Mr. Krabs, and a group of misfits team up to save Christmas.",
+    "theatrical": false,
+    "trailer_published": "2026-11-06T17:35:14.000Z",
+    "videos": [
+      {
+        "key": "Vq5tZUUwATI",
+        "name": "Merry Christmas, Mr. Plankton Promo - November 27, 2026 (Nickelodeon U.S.)",
+        "type": "Trailer",
+        "published_at": "2026-11-06T17:35:14.000Z"
       }
     ]
   },
@@ -1668,24 +1734,6 @@
     ]
   },
   {
-    "id": 1791730,
-    "title": "Primetime Preacher$",
-    "release_date": "2026-11-14",
-    "poster": "https://image.tmdb.org/t/p/w500/pnMVyfJevpBCpElzKglYb8pD3hf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/kWuGqljCzwqRm36qDXU85Yh6VhM.jpg",
-    "overview": "Chronicles the 1980s golden age of Christian broadcasting, detailing how three of America's most prominent televangelists shifted evangelical Christianity into a massive political force.",
-    "theatrical": false,
-    "trailer_published": "2026-10-29T14:00:00.000Z",
-    "videos": [
-      {
-        "key": "bkttnVxwp70",
-        "name": "Primetime Preacher$ | Official Trailer | Netflix",
-        "type": "Trailer",
-        "published_at": "2026-10-29T14:00:00.000Z"
-      }
-    ]
-  },
-  {
     "id": 1811599,
     "title": "Tyson Fury",
     "release_date": "2026-11-27",
@@ -1854,26 +1902,8 @@
     ]
   },
   {
-    "id": 1515692,
-    "title": "Baththa",
-    "release_date": "2026-10-01",
-    "poster": "https://image.tmdb.org/t/p/w500/7wHBYs8HHmTGe4nXLpMEAoDSK2o.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
-    "overview": "In 1986 Madras, a timid eight-year-old boy accidentally traps a feared gangster inside a deserted school toilet. As the gangster is forced to confront hunger, loneliness and his own vulnerability, an unlikely bond begins to grow between the two.",
-    "theatrical": true,
-    "trailer_published": "2026-10-27T10:30:00.000Z",
-    "videos": [
-      {
-        "key": "SQp3Li13tw0",
-        "name": "Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-10-27T10:30:00.000Z"
-      }
-    ]
-  },
-  {
     "id": 1496785,
-    "title": "Aadarsha Kutumbam House No: 47",
+    "title": "Aadarsha Kutumbam House No 47",
     "release_date": "2026-11-27",
     "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
@@ -1972,7 +2002,7 @@
     "title": "Street Fighter",
     "release_date": "2026-10-16",
     "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/zDE9hd1SG9695YncbZGjSf7Z9Jk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
     "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
     "theatrical": true,
     "trailer_published": "2026-10-22T16:11:49.000Z",
@@ -2070,11 +2100,29 @@
     ]
   },
   {
+    "id": 1810946,
+    "title": "Threesome",
+    "release_date": "2026-10-30",
+    "poster": "https://image.tmdb.org/t/p/w500/wpQ1Nr2G8deAdBp6JZ0Onc2qUIL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/mrJIxrsEsdcthSP3TwAzodhesIy.jpg",
+    "overview": "In this steamy road trip film, sexiness comes in threes. VMX A-listers Angel Castro, Shiena Yu, and Rhian Rivera are three women who go on a trip together to use sex in exacting the most hurtful revenge they can on the one guy who played all of them.",
+    "theatrical": false,
+    "trailer_published": "2026-10-20T11:00:15.000Z",
+    "videos": [
+      {
+        "key": "kPafEbtZGfA",
+        "name": "THREESOME | WORLD PREMIERE THIS OCTOBER 30 ONLY ON VMX",
+        "type": "Trailer",
+        "published_at": "2026-10-20T11:00:15.000Z"
+      }
+    ]
+  },
+  {
     "id": 1606527,
     "title": "418",
     "release_date": "2026-10-23",
-    "poster": "https://image.tmdb.org/t/p/w500/1UUwomcPXFMLW3JT9JNFjQAGkKk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/nJjd0EHP5VPWTdGsere75SaSY4j.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/oaZFZQtqQFQOdSoaZanDeNQZc25.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7frUB3WI7VgaYvHIRnJTfhB2FzX.jpg",
     "overview": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
     "theatrical": true,
     "trailer_published": "2026-10-20T03:58:26.000Z",
@@ -2478,42 +2526,6 @@
     ]
   },
   {
-    "id": 1241478,
-    "title": "Jimmy",
-    "release_date": "2026-11-06",
-    "poster": "https://image.tmdb.org/t/p/w500/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/2q3oieEIadF90wOtm9WGX5vrqUR.jpg",
-    "overview": "A look into the life of American actor James Stewart, whose inspiring tale of valor, purpose and faith will win over everyone.",
-    "theatrical": true,
-    "trailer_published": "2026-10-08T03:12:29.000Z",
-    "videos": [
-      {
-        "key": "4nrB_T3F53Y",
-        "name": "Final Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-08T03:12:29.000Z"
-      },
-      {
-        "key": "EURriesRel0",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-05-20T13:00:00.000Z"
-      },
-      {
-        "key": "56hqQ2_s2c4",
-        "name": "Official Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2025-12-17T14:07:18.000Z"
-      },
-      {
-        "key": "95lTzSbu1xQ",
-        "name": "Service Over Stardom",
-        "type": "Teaser",
-        "published_at": "2026-07-01T13:13:08.000Z"
-      }
-    ]
-  },
-  {
     "id": 1599230,
     "title": "Elsinore",
     "release_date": "2026-11-20",
@@ -2700,42 +2712,6 @@
     ]
   },
   {
-    "id": 1244523,
-    "title": "Beware Boi\u00fana",
-    "release_date": "2026-10-02",
-    "poster": "https://image.tmdb.org/t/p/w500/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9nU0FKNefmhbgi2xXlvZchZsqwm.jpg",
-    "overview": "A medical mission deep in the Amazon becomes a desperate fight for survival when a colossal ancient predator awakens, turning the jungle into a deadly battleground where nature decides who lives and dies.",
-    "theatrical": true,
-    "trailer_published": "2026-09-29T17:32:56.000Z",
-    "videos": [
-      {
-        "key": "MQKqgFVU4dQ",
-        "name": "Final Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-23T16:00:13.000Z"
-      },
-      {
-        "key": "4fn4UcgzRhg",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-08-13T14:05:01.000Z"
-      },
-      {
-        "key": "2IYeFilBlxc",
-        "name": "\u201cCarnival ride of terror.\u201d",
-        "type": "Teaser",
-        "published_at": "2026-09-29T17:32:56.000Z"
-      },
-      {
-        "key": "WInH_jXEG48",
-        "name": "Looking fear right in the snake eyes.",
-        "type": "Teaser",
-        "published_at": "2026-09-28T19:51:55.000Z"
-      }
-    ]
-  },
-  {
     "id": 1669915,
     "title": "Angel and the Badman",
     "release_date": "2026-10-09",
@@ -2864,24 +2840,6 @@
         "name": "Official Teaser",
         "type": "Teaser",
         "published_at": "2026-09-24T19:05:11.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1742441,
-    "title": "V/H/S/MIXTAPE",
-    "release_date": "2026-10-09",
-    "poster": "https://image.tmdb.org/t/p/w500/uS8yoiA6NfsuYeOTbVfpem8Ib9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/yIDZiYea2Bah1yLYz14jlC89WJ5.jpg",
-    "overview": "V/H/S/MIXTAPE cranks the volume on horror with a blood-soaked collection of cursed music videos, terrifying performances, and found footage. Press play. Pray it stops.",
-    "theatrical": true,
-    "trailer_published": "2026-09-24T15:00:26.000Z",
-    "videos": [
-      {
-        "key": "GrIouRKyPDw",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-24T15:00:26.000Z"
       }
     ]
   },
@@ -3246,24 +3204,6 @@
     ]
   },
   {
-    "id": 1269325,
-    "title": "Drishyam: The Conclusion",
-    "release_date": "2026-10-02",
-    "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
-    "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
-    "theatrical": true,
-    "trailer_published": "2026-09-09T07:43:50.000Z",
-    "videos": [
-      {
-        "key": "MFQFxsDWbA8",
-        "name": "Official Trailer [ENG SUB]",
-        "type": "Trailer",
-        "published_at": "2026-09-09T07:43:50.000Z"
-      }
-    ]
-  },
-  {
     "id": 1408207,
     "title": "Zero A.D.: The Birth of Christ",
     "release_date": "2026-12-11",
@@ -3510,6 +3450,30 @@
     ]
   },
   {
+    "id": 1594516,
+    "title": "Holiday Ever After: A Disney World Wish Come True",
+    "release_date": "2026-11-28",
+    "poster": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+    "overview": "After a bad blind date, Lindsey and Philip both end up at Walt Disney World Resort, where a Christmas wish takes them from never ever to ever after.",
+    "theatrical": false,
+    "trailer_published": "2026-07-02T17:05:56.000Z",
+    "videos": [
+      {
+        "key": "WZmH1-hTKM4",
+        "name": "This Countdown to Christmas",
+        "type": "Trailer",
+        "published_at": "2026-07-02T17:05:56.000Z"
+      },
+      {
+        "key": "atUrrfylupo",
+        "name": "Coming to Hallmark Channel in 2026",
+        "type": "Teaser",
+        "published_at": "2025-12-07T03:34:37.000Z"
+      }
+    ]
+  },
+  {
     "id": 421892,
     "title": "Shrek 5",
     "release_date": "2027-06-30",
@@ -3638,6 +3602,24 @@
         "name": "THE RESURRECTION OF THE CHRIST Parts One and Two - coming to theaters Spring 2027.",
         "type": "Teaser",
         "published_at": "2025-08-05T21:02:26.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1505644,
+    "title": "ENE Repeat",
+    "release_date": "2026-11-19",
+    "poster": "https://image.tmdb.org/t/p/w500/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
+    "overview": "Vivek and his gang of friends embark on an attempt to create an ambitious survival film.",
+    "theatrical": true,
+    "trailer_published": "2025-06-29T05:37:01.000Z",
+    "videos": [
+      {
+        "key": "l0FcBZJLY9I",
+        "name": "Motion Poster",
+        "type": "Teaser",
+        "published_at": "2025-06-29T05:37:01.000Z"
       }
     ]
   },
