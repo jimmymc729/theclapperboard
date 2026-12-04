@@ -1,5 +1,131 @@
 [
   {
+    "id": 1003596,
+    "title": "Avengers: Doomsday",
+    "release_date": "2026-12-18",
+    "poster": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+    "theatrical": true,
+    "trailer_published": "2026-12-03T17:34:52.000Z",
+    "videos": [
+      {
+        "key": "Wb8Tq_HD4E8",
+        "name": "Final Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-23T14:00:01.000Z"
+      },
+      {
+        "key": "X1aFkAkFASk",
+        "name": "Special Look",
+        "type": "Trailer",
+        "published_at": "2026-08-15T04:06:21.000Z"
+      },
+      {
+        "key": "irVNGjRFZGk",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-07-20T13:00:20.000Z"
+      },
+      {
+        "key": "lWPGdDcWFX4",
+        "name": "Living on stolen time.",
+        "type": "Teaser",
+        "published_at": "2026-12-03T17:34:52.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1260649,
+    "title": "Jumanji: Open World",
+    "release_date": "2026-12-25",
+    "poster": "https://image.tmdb.org/t/p/w500/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+    "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its chaos into our world.",
+    "theatrical": true,
+    "trailer_published": "2026-12-03T14:03:02.000Z",
+    "videos": [
+      {
+        "key": "nIw1O3zvOfE",
+        "name": "New Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-28T13:00:39.000Z"
+      },
+      {
+        "key": "zhApeaHMvfs",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-07-29T00:59:43.000Z"
+      },
+      {
+        "key": "Lj-gKCospkA",
+        "name": "Jumanji is calling for one last game",
+        "type": "Teaser",
+        "published_at": "2026-12-03T14:03:02.000Z"
+      },
+      {
+        "key": "_97o_Wl0Oes",
+        "name": "It's time to make your move!",
+        "type": "Teaser",
+        "published_at": "2026-11-30T10:30:21.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1402181,
+    "title": "Scene",
+    "release_date": "2026-11-05",
+    "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
+    "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+    "theatrical": true,
+    "trailer_published": "2026-12-03T12:30:00.000Z",
+    "videos": [
+      {
+        "key": "tHnPb2CCKNg",
+        "name": "Scene | Hindi Trailer | Suriya, Nazriya Nazim, Naslen | Netflix India",
+        "type": "Trailer",
+        "published_at": "2026-12-03T12:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1300926,
+    "title": "The Angry Birds Movie 3",
+    "release_date": "2026-12-23",
+    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
+    "theatrical": true,
+    "trailer_published": "2026-12-03T12:02:26.000Z",
+    "videos": [
+      {
+        "key": "FjYzudbOzlY",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-11-04T13:59:35.000Z"
+      },
+      {
+        "key": "a9DB_aUMzME",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-29T13:00:01.000Z"
+      },
+      {
+        "key": "i9EbLzWBuZI",
+        "name": "A mission to save their home",
+        "type": "Teaser",
+        "published_at": "2026-12-03T12:02:26.000Z"
+      },
+      {
+        "key": "dsj8kGqhXd0",
+        "name": "Embarrassing Dad",
+        "type": "Teaser",
+        "published_at": "2026-12-02T14:39:32.000Z"
+      }
+    ]
+  },
+  {
     "id": 1400336,
     "title": "Focker In-Law",
     "release_date": "2026-11-25",
@@ -126,102 +252,6 @@
     ]
   },
   {
-    "id": 1300926,
-    "title": "The Angry Birds Movie 3",
-    "release_date": "2026-12-23",
-    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
-    "theatrical": true,
-    "trailer_published": "2026-12-02T14:39:32.000Z",
-    "videos": [
-      {
-        "key": "FjYzudbOzlY",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-11-04T13:59:35.000Z"
-      },
-      {
-        "key": "a9DB_aUMzME",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-06-29T13:00:01.000Z"
-      },
-      {
-        "key": "dsj8kGqhXd0",
-        "name": "Embarrassing Dad",
-        "type": "Teaser",
-        "published_at": "2026-12-02T14:39:32.000Z"
-      },
-      {
-        "key": "C8TCYdGPJsY",
-        "name": "Things Are Heating Up",
-        "type": "Teaser",
-        "published_at": "2026-12-02T12:16:14.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1547905,
-    "title": "The Night Driver",
-    "release_date": "2026-10-06",
-    "poster": "https://image.tmdb.org/t/p/w500/56zHwAljfyon2gQk2q1Ha3p8LsT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/cKlniV5CSZ5K25PSbyL6RStYGzH.jpg",
-    "overview": "Traveling salesman is desperate to return home after surviving a run-in with a psychotic killer, only to be stalked relentlessly by him across the country and framed for several murders along the way. Kirk plays Max, a struggling single Mom bartender with a dark past who has a brief encounter with the salesman which changes her life forever.",
-    "theatrical": false,
-    "trailer_published": "2026-12-02T11:33:54.000Z",
-    "videos": [
-      {
-        "key": "pmlpw7ZCg10",
-        "name": "The Night Driver | Official Trailer (2026)",
-        "type": "Trailer",
-        "published_at": "2026-10-16T09:43:13.000Z"
-      },
-      {
-        "key": "JilTM6y2apw",
-        "name": "The Night Driver | Official Trailer | Horror Brains",
-        "type": "Trailer",
-        "published_at": "2026-12-02T11:33:54.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1003596,
-    "title": "Avengers: Doomsday",
-    "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "theatrical": true,
-    "trailer_published": "2026-12-01T20:43:38.000Z",
-    "videos": [
-      {
-        "key": "Wb8Tq_HD4E8",
-        "name": "Final Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-23T14:00:01.000Z"
-      },
-      {
-        "key": "X1aFkAkFASk",
-        "name": "Special Look",
-        "type": "Trailer",
-        "published_at": "2026-08-15T04:06:21.000Z"
-      },
-      {
-        "key": "irVNGjRFZGk",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-07-20T13:00:20.000Z"
-      },
-      {
-        "key": "UBNeaOIScZY",
-        "name": "Only Doom in the Building",
-        "type": "Teaser",
-        "published_at": "2026-12-01T20:43:38.000Z"
-      }
-    ]
-  },
-  {
     "id": 953295,
     "title": "Voltron",
     "release_date": "2027-05-05",
@@ -244,7 +274,7 @@
     "title": "The Take",
     "release_date": "2027-01-15",
     "poster": "https://image.tmdb.org/t/p/w500/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/1AE43XqJ6Mn3nggeH8uteB2bcFv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9kBIW4o8xE137IE6XbLdnxXlgTn.jpg",
     "overview": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
     "theatrical": true,
     "trailer_published": "2026-12-01T14:00:00.000Z",
@@ -297,7 +327,7 @@
     "id": 1078446,
     "title": "Violent Night 2",
     "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
     "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he\u2019ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
     "theatrical": true,
@@ -384,42 +414,6 @@
     ]
   },
   {
-    "id": 1260649,
-    "title": "Jumanji: Open World",
-    "release_date": "2026-12-25",
-    "poster": "https://image.tmdb.org/t/p/w500/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
-    "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its chaos into our world.",
-    "theatrical": true,
-    "trailer_published": "2026-11-30T10:30:21.000Z",
-    "videos": [
-      {
-        "key": "nIw1O3zvOfE",
-        "name": "New Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-28T13:00:39.000Z"
-      },
-      {
-        "key": "zhApeaHMvfs",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-07-29T00:59:43.000Z"
-      },
-      {
-        "key": "_97o_Wl0Oes",
-        "name": "It's time to make your move!",
-        "type": "Teaser",
-        "published_at": "2026-11-30T10:30:21.000Z"
-      },
-      {
-        "key": "SYXrfuWhjO0",
-        "name": "loyal story likers make the world go round.",
-        "type": "Teaser",
-        "published_at": "2026-11-16T05:30:26.000Z"
-      }
-    ]
-  },
-  {
     "id": 656908,
     "title": "Ramayana: Rise of a Legend",
     "release_date": "2026-11-05",
@@ -460,7 +454,7 @@
     "title": "The Hunger Games: Sunrise on the Reaping",
     "release_date": "2026-11-20",
     "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
     "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
     "theatrical": true,
     "trailer_published": "2026-11-27T22:00:05.000Z",
@@ -648,6 +642,30 @@
     ]
   },
   {
+    "id": 1370191,
+    "title": "Tender Loving Care",
+    "release_date": "2026-12-11",
+    "poster": "https://image.tmdb.org/t/p/w500/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
+    "overview": "Amy, a government child protection worker, moves back with her upbeat best friend Rosie, a social services officer facing daily anger and resentment. Amy's aging parents worry about her happiness while dealing with their own crisis.",
+    "theatrical": true,
+    "trailer_published": "2026-11-23T20:15:09.000Z",
+    "videos": [
+      {
+        "key": "t-yPlxz2i3Y",
+        "name": "Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-11-23T20:15:09.000Z"
+      },
+      {
+        "key": "-CDgxJgiQY4",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-05T12:59:33.000Z"
+      }
+    ]
+  },
+  {
     "id": 1372443,
     "title": "Mr. Irrelevant",
     "release_date": "2026-12-25",
@@ -693,7 +711,7 @@
     "id": 1567605,
     "title": "Ebenezer",
     "release_date": "2026-11-13",
-    "poster": "https://image.tmdb.org/t/p/w500/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
     "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
     "theatrical": true,
@@ -722,42 +740,6 @@
         "name": "BAH HUMBUG!",
         "type": "Teaser",
         "published_at": "2026-11-22T01:00:00.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1829270,
-    "title": "Chiara Ferragni: Front Facing",
-    "release_date": "2026-11-23",
-    "poster": "https://image.tmdb.org/t/p/w500/5IXa5EEvPgwwbkw3E84ZdkuGUWs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ynyXGFFQsUjDSIPHzba1g0zGgcM.jpg",
-    "overview": "Influencer Chiara Ferragni opens up for the first time on the charity scandal that rocked her career and sparked the end of her high-profile marriage.",
-    "theatrical": false,
-    "trailer_published": "2026-11-21T16:00:00.000Z",
-    "videos": [
-      {
-        "key": "j51cSe8IoxU",
-        "name": "Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-11-21T16:00:00.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1828828,
-    "title": "On the Last Day of Christmas",
-    "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/1IfozMOp09BtUVLhEQ5wpaU6iig.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/kUZnShj8I8wJW3KA6fBqBKNo8fO.jpg",
-    "overview": "Christmas Eve becomes a night of terror when demonic beings invade an apartment building and begin hunting everyone inside. Trapped with her teenage son Curtis, Sadie must battle alongside a group of survivors as their home is transformed into a nightmare. But as the night grows bloodier, they discover these creatures haven\u2019t come by chance. They\u2019re searching for something in particular and they\u2019ll slaughter everyone in the building to find it.",
-    "theatrical": false,
-    "trailer_published": "2026-11-21T09:53:33.000Z",
-    "videos": [
-      {
-        "key": "n5JqwXezjJA",
-        "name": "On the Last Day of Christmas | Official Trailer | Horror Brains",
-        "type": "Trailer",
-        "published_at": "2026-11-21T09:53:33.000Z"
       }
     ]
   },
@@ -868,7 +850,7 @@
     "title": "Ice Age: Boiling Point",
     "release_date": "2027-02-05",
     "poster": "https://image.tmdb.org/t/p/w500/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/hCWnrLwmws76h6DvZfaBr897hrj.jpg",
     "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat \u2013 this time joined by Baby Scrat and the enormous Jurassic Scrat \u2013 and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
     "theatrical": true,
     "trailer_published": "2026-11-19T17:15:28.000Z",
@@ -960,6 +942,48 @@
     ]
   },
   {
+    "id": 458896,
+    "title": "The Nightingale",
+    "release_date": "2027-03-19",
+    "poster": "https://image.tmdb.org/t/p/w500/b6CN8AAjev9ud7z9DXCKk0ipAsm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/q7MGYSDVZ0WB1Z1Cx5X8jtUbwza.jpg",
+    "overview": "Two sisters are forced to embark on separate courageous, dangerous paths in a fight for survival and freedom during World War II.",
+    "theatrical": true,
+    "trailer_published": "2026-11-19T14:17:16.000Z",
+    "videos": [
+      {
+        "key": "gNHr2-JjKRM",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-19T14:17:16.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1616675,
+    "title": "Secrets",
+    "release_date": "2026-12-03",
+    "poster": "https://image.tmdb.org/t/p/w500/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
+    "overview": "A single mother\u2019s carefully rebuilt life with her daughter is threatened when her dark, violent past resurfaces, forcing her to confront old wounds and hidden truths that could unravel everything she has fought for.",
+    "theatrical": false,
+    "trailer_published": "2026-11-19T03:00:00.000Z",
+    "videos": [
+      {
+        "key": "sp3iPAOs0UQ",
+        "name": "Secrets | Official Trailer | Netflix",
+        "type": "Trailer",
+        "published_at": "2026-11-19T03:00:00.000Z"
+      },
+      {
+        "key": "xJFOob4qLm0",
+        "name": "Secrets | Teaser Resmi | Netflix",
+        "type": "Teaser",
+        "published_at": "2026-10-23T10:00:00.000Z"
+      }
+    ]
+  },
+  {
     "id": 1084728,
     "title": "Asterix: The Kingdom of Nubia",
     "release_date": "2026-11-22",
@@ -1037,7 +1061,7 @@
     "release_date": "2027-02-05",
     "poster": "https://image.tmdb.org/t/p/w500/xOwetUoCyca3yYlqZ5rlElgXiTV.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/9BV0sX13uzERMgamOFslyFD5Dqk.jpg",
-    "overview": "In a near-future Manhattan corporate loyalty and cultural tradition have reshaped everyday life. When a mysterious outsider infiltrates a powerful company after a worker's death, he exposes the violent system hidden beneath its polished surface.",
+    "overview": "In a near-future Manhattan, corporate loyalty and cultural tradition have reshaped everyday life. When a mysterious outsider infiltrates a powerful company after a worker's death, he exposes the violent system hidden beneath its polished surface.",
     "theatrical": true,
     "trailer_published": "2026-11-17T17:00:38.000Z",
     "videos": [
@@ -1068,6 +1092,36 @@
     ]
   },
   {
+    "id": 1425859,
+    "title": "Remain",
+    "release_date": "2027-02-05",
+    "poster": "https://image.tmdb.org/t/p/w500/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/v7kL3an4ornAOWOxZucZilfTDbR.jpg",
+    "overview": "When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
+    "theatrical": true,
+    "trailer_published": "2026-11-16T23:00:05.000Z",
+    "videos": [
+      {
+        "key": "Fso81Ypg9T4",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-16T20:00:07.000Z"
+      },
+      {
+        "key": "V7f0cMdPdCQ",
+        "name": "Close enough to touch.",
+        "type": "Teaser",
+        "published_at": "2026-11-16T23:00:05.000Z"
+      },
+      {
+        "key": "h969bLwxgKc",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-09-08T16:00:36.000Z"
+      }
+    ]
+  },
+  {
     "id": 1827764,
     "title": "Family Guy The Peter Clause",
     "release_date": "2026-11-30",
@@ -1091,7 +1145,7 @@
     "release_date": "2026-11-26",
     "poster": "https://image.tmdb.org/t/p/w500/2iWR5FvZtEElfHsAbCe0RO4NViW.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/3xuYPJ9y8lYc7W0J5x5Np1rCrmM.jpg",
-    "overview": "A car rental company owner accidentally witnesses a murder, making him and his family targets of a ruthless gang.",
+    "overview": "Prasert, the owner of a corrupted rental car business, is chased by top gunmen from all over the country, due to his involvement in the murder of the Eastern governor. With young gunman Dong as his close friend, they have to use their wit in order to survive all the bullets and explosions and search for way out.",
     "theatrical": false,
     "trailer_published": "2026-11-16T04:11:40.000Z",
     "videos": [
@@ -1112,6 +1166,42 @@
         "name": "\u0e1b\u0e23\u0e30\u0e40\u0e2a\u0e23\u0e34\u0e10 - Teaser Trailer",
         "type": "Teaser",
         "published_at": "2026-10-01T10:00:05.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1198746,
+    "title": "Above the Below",
+    "release_date": "2026-12-04",
+    "poster": "https://image.tmdb.org/t/p/w500/ytUoQYt0m7vbpnNqMrDJ7Prp0Aj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/iQyfEtvOlBYH4jGVDsdkVdTK8sN.jpg",
+    "overview": "Three astronauts survive a violently destructive re-entry, only to discover their landing capsule is sinking into the uncharted depths of the ocean. Completely cut off from the world, they must battle both the sea and their isolation to survive.",
+    "theatrical": true,
+    "trailer_published": "2026-11-12T19:30:24.000Z",
+    "videos": [
+      {
+        "key": "uO4wsV7HEUY",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-20T16:00:03.000Z"
+      },
+      {
+        "key": "eORV0V34vyk",
+        "name": "Prepare to be breathless.",
+        "type": "Teaser",
+        "published_at": "2026-11-12T19:30:24.000Z"
+      },
+      {
+        "key": "EVU7iCsBEJ0",
+        "name": "No breath is deep enough for this.",
+        "type": "Teaser",
+        "published_at": "2026-11-10T18:00:35.000Z"
+      },
+      {
+        "key": "ysHfWzpvgSc",
+        "name": "Could you survive?",
+        "type": "Teaser",
+        "published_at": "2026-11-04T19:00:04.000Z"
       }
     ]
   },
@@ -1184,6 +1274,30 @@
         "name": "Official Trailer",
         "type": "Trailer",
         "published_at": "2026-07-28T13:00:12.000Z"
+      }
+    ]
+  },
+  {
+    "id": 615121,
+    "title": "The Thomas Crown Affair",
+    "release_date": "2027-03-05",
+    "poster": "https://image.tmdb.org/t/p/w500/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4IwoYgyFdBCELwCr9VmEH1u0wwF.jpg",
+    "overview": "A debonair, adventuresome man believes he has pulled off the perfect multi-million dollar heist, only to match wits with an insurance investigator who will do anything to get her man.",
+    "theatrical": true,
+    "trailer_published": "2026-11-12T12:59:56.000Z",
+    "videos": [
+      {
+        "key": "A643rogutGM",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-12T12:59:56.000Z"
+      },
+      {
+        "key": "gnm4HgIAVmU",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-07-29T13:00:02.000Z"
       }
     ]
   },
@@ -1266,6 +1380,36 @@
     ]
   },
   {
+    "id": 1532610,
+    "title": "Ink",
+    "release_date": "2026-12-11",
+    "poster": "https://image.tmdb.org/t/p/w500/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+    "overview": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+    "theatrical": true,
+    "trailer_published": "2026-11-10T14:00:06.000Z",
+    "videos": [
+      {
+        "key": "-IK_cCkRqfU",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-10T14:00:06.000Z"
+      },
+      {
+        "key": "eokBqEFiVHs",
+        "name": "Official Netflix Teaser",
+        "type": "Trailer",
+        "published_at": "2026-09-02T13:30:00.000Z"
+      },
+      {
+        "key": "_LE1L4Huyys",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-02T13:00:31.000Z"
+      }
+    ]
+  },
+  {
     "id": 1440769,
     "title": "The Beekeeper 2",
     "release_date": "2027-01-15",
@@ -1292,30 +1436,6 @@
         "name": "It's heating up.",
         "type": "Teaser",
         "published_at": "2026-11-04T14:00:36.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1629109,
-    "title": "Unholy Night",
-    "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/wEWBAW30FvUsVhbbAyXQwAy3nwP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/n32q6TVuhIBacyCOGwfGULOKG95.jpg",
-    "overview": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
-    "theatrical": true,
-    "trailer_published": "2026-11-10T10:19:08.000Z",
-    "videos": [
-      {
-        "key": "NK6jh04qNyY",
-        "name": "Teaser",
-        "type": "Teaser",
-        "published_at": "2026-07-02T15:36:03.000Z"
-      },
-      {
-        "key": "KoaW6VfYa6k",
-        "name": "Unholy Night | Official Trailer | Horror Brains",
-        "type": "Trailer",
-        "published_at": "2026-11-10T10:19:08.000Z"
       }
     ]
   },
@@ -1467,9 +1587,9 @@
     "id": 1379537,
     "title": "The Gallerist",
     "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/mEi0c3wUrjnekhv02RM1kEAC3Qc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
-    "overview": "Set against the glittering excess of Art Basel Miami, a desperate gallery owner conspires to pass off an accidental corpse as the centerpiece of her debut show.",
+    "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+    "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
     "theatrical": true,
     "trailer_published": "2026-11-05T16:00:15.000Z",
     "videos": [
@@ -1566,7 +1686,7 @@
     "poster": "https://image.tmdb.org/t/p/w500/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
     "overview": "With the stress of the holidays fast approaching, the Heffley family\u2014to Greg's dismay\u2014makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
-    "theatrical": true,
+    "theatrical": false,
     "trailer_published": "2026-11-04T17:05:16.000Z",
     "videos": [
       {
@@ -1690,8 +1810,8 @@
     "title": "The Man with the Bag",
     "release_date": "2026-12-02",
     "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-    "overview": "After Santa's magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
+    "backdrop": "https://image.tmdb.org/t/p/w780/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
+    "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
     "theatrical": false,
     "trailer_published": "2026-11-02T13:59:59.000Z",
     "videos": [
@@ -1768,7 +1888,7 @@
     "title": "The Hunchback, Soul of Paris",
     "release_date": "2026-11-27",
     "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/fILFJb7okqkNdzAataH4CxywwZX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
     "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
     "theatrical": false,
     "trailer_published": "2026-10-30T16:00:04.000Z",
@@ -1850,6 +1970,30 @@
         "name": "Official Trailer [Subtitled]",
         "type": "Trailer",
         "published_at": "2026-10-29T03:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1268053,
+    "title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
+    "release_date": "2027-01-21",
+    "poster": "https://image.tmdb.org/t/p/w500/lLoL2xtH0STFTIBvmN0PGaQILyg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/yrNKsGYEcV9asLjtUcllSXvVzAJ.jpg",
+    "overview": "Fifteen years after Pooh, Tigger, and Rabbit are captured and turned into attractions for the sinister Woozles Circus, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother\u2019s disappearance to the circus, Momo and her best friend Billie take jobs inside the bizarre traveling show to uncover the truth.  Behind the bright lights and carnival magic, they discover a nightmare: the circus hides monstrous half-human creatures, violent secrets, and a trail of missing victims. As Pooh and the others struggle under cruel captivity, their bloodthirsty instincts begin to resurface, turning the carnival into a slaughterhouse.  Trapped inside a deadly world of twisted fairy tales and brutal horrors, Momo must unravel the connection between her mother and the circus before she and Billie become the next victims of the Woozles\u2019 terrifying show.",
+    "theatrical": true,
+    "trailer_published": "2026-10-28T20:33:29.000Z",
+    "videos": [
+      {
+        "key": "swcW56xOU3o",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-28T20:33:29.000Z"
+      },
+      {
+        "key": "RZmT7JiCO-s",
+        "name": "Winnie-the-Pooh: Blood and Honey 3 - Exclusive Red Band Trailer (2027) Josephine Blazier",
+        "type": "Trailer",
+        "published_at": "2026-10-28T20:00:09.000Z"
       }
     ]
   },
@@ -1958,6 +2102,24 @@
         "name": "Official Trailer",
         "type": "Trailer",
         "published_at": "2026-10-27T12:59:55.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1591961,
+    "title": "My Crazy Feminist Girlfriend",
+    "release_date": "2026-12-03",
+    "poster": "https://image.tmdb.org/t/p/w500/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+    "overview": "A first love comes back into your life after seven years, but this time, she\u2019s a fiercely committed feminist who is unwavering in her beliefs. What follows is a clash of romance and principles, where neither 'love' nor 'rights' is up for compromise.",
+    "theatrical": false,
+    "trailer_published": "2026-10-26T23:00:00.000Z",
+    "videos": [
+      {
+        "key": "kDRfF7H4B7Q",
+        "name": "My Crazy Feminist Girlfriend | Official Trailer | Netflix",
+        "type": "Trailer",
+        "published_at": "2026-10-26T23:00:00.000Z"
       }
     ]
   },
@@ -2124,24 +2286,6 @@
     ]
   },
   {
-    "id": 1780005,
-    "title": "Surviving Hurricane Otis",
-    "release_date": "2026-10-23",
-    "poster": "https://image.tmdb.org/t/p/w500/chZa8Jd9kSDj11bekGjwwotFPEw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/cpNMIRCrDl0sxDL1tHBzfWi0UZC.jpg",
-    "overview": "Two estranged brothers struggle to survive Hurricane Otis in Acapulco, where their bond and courage turn adversity into hope.",
-    "theatrical": false,
-    "trailer_published": "2026-10-20T15:35:06.000Z",
-    "videos": [
-      {
-        "key": "qC0HZLUXRXw",
-        "name": "Surviving Hurricane Otis \u2013 Official Trailer | Netflix",
-        "type": "Trailer",
-        "published_at": "2026-10-20T15:35:06.000Z"
-      }
-    ]
-  },
-  {
     "id": 1568060,
     "title": "Perfect Liars",
     "release_date": "2026-11-20",
@@ -2174,60 +2318,6 @@
         "name": "THREESOME | WORLD PREMIERE THIS OCTOBER 30 ONLY ON VMX",
         "type": "Trailer",
         "published_at": "2026-10-20T11:00:15.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1316347,
-    "title": "Takluk 2: Op Daulat",
-    "release_date": "2026-11-26",
-    "poster": "https://image.tmdb.org/t/p/w500/7EYkEhzyrKfMW00gBlzf78ovqjJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/xpryEFQtsFBJ4fEqSR28HBy5NJ3.jpg",
-    "overview": "An operation that shook the nation starting on February 11, 2013. At that time, Sulu terrorists infiltrated Kampung Tanduo in Lahad Datu, Sabah. By the end of \"Op Daulat\", 56 terrorists and six civilians were reported killed. The conflict also saw 12 national heroes fall in battle after sacrificing their lives to defend the nation's sovereignty.",
-    "theatrical": false,
-    "trailer_published": "2026-10-20T04:00:09.000Z",
-    "videos": [
-      {
-        "key": "Yxgv7C0Vth4",
-        "name": "TAKLUK 2: OP DAULAT (OFFICIAL TRAILER) DI PAWAGAM 26 NOVEMBER 2026",
-        "type": "Trailer",
-        "published_at": "2026-10-20T03:20:19.000Z"
-      },
-      {
-        "key": "NHbwWHAU5Cc",
-        "name": "TAKLUK 2: OP DAULAT (TEASER TRAILER 2) DI PAWAGAM 26 NOVEMBER 2026",
-        "type": "Teaser",
-        "published_at": "2026-10-20T04:00:09.000Z"
-      },
-      {
-        "key": "57KhYz7krTc",
-        "name": "Takluk 2: Op Daulat | Teaser Trailer | Akan Datang Di Pawagam GSC mulai 26 November 2026",
-        "type": "Teaser",
-        "published_at": "2026-09-16T16:00:48.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1606527,
-    "title": "418",
-    "release_date": "2026-10-23",
-    "poster": "https://image.tmdb.org/t/p/w500/oaZFZQtqQFQOdSoaZanDeNQZc25.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/7frUB3WI7VgaYvHIRnJTfhB2FzX.jpg",
-    "overview": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
-    "theatrical": true,
-    "trailer_published": "2026-10-20T03:58:26.000Z",
-    "videos": [
-      {
-        "key": "eyIkfBMr-mI",
-        "name": "#418 - The Nightmare Begins (Hindi) | Prashanth Neel Presents | Kirtan | In Cinemas Oct 23rd",
-        "type": "Trailer",
-        "published_at": "2026-10-20T03:58:26.000Z"
-      },
-      {
-        "key": "aM5LJaqFgwA",
-        "name": "The Nightmare Begins [ENG SUB]",
-        "type": "Trailer",
-        "published_at": "2026-10-19T15:22:21.000Z"
       }
     ]
   },
@@ -2286,6 +2376,24 @@
     ]
   },
   {
+    "id": 1547905,
+    "title": "The Night Driver",
+    "release_date": "2026-10-06",
+    "poster": "https://image.tmdb.org/t/p/w500/56zHwAljfyon2gQk2q1Ha3p8LsT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/cKlniV5CSZ5K25PSbyL6RStYGzH.jpg",
+    "overview": "Traveling salesman is desperate to return home after surviving a run-in with a psychotic killer, only to be stalked relentlessly by him across the country and framed for several murders along the way. Kirk plays Max, a struggling single Mom bartender with a dark past who has a brief encounter with the salesman which changes her life forever.",
+    "theatrical": false,
+    "trailer_published": "2026-10-16T09:43:13.000Z",
+    "videos": [
+      {
+        "key": "pmlpw7ZCg10",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-16T09:43:13.000Z"
+      }
+    ]
+  },
+  {
     "id": 1122220,
     "title": "Blair Witch Project",
     "release_date": "2027-09-24",
@@ -2313,9 +2421,9 @@
     "id": 1588626,
     "title": "In a Holidaze",
     "release_date": "2026-12-02",
-    "poster": "https://image.tmdb.org/t/p/w500/umvhsREOf98f4T6F1MIa6XlSJz6.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-    "overview": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family\u2019s cabin until she discovers what truly makes her happy.",
+    "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
     "theatrical": false,
     "trailer_published": "2026-10-15T14:00:00.000Z",
     "videos": [
@@ -2562,6 +2670,24 @@
     ]
   },
   {
+    "id": 1297467,
+    "title": "The Exorcist: Martyrs",
+    "release_date": "2027-03-12",
+    "poster": "https://image.tmdb.org/t/p/w500/nituVk6sSSyOk1Q3SWjs5DmefVU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/zdc2FBYjzHhkF1aFzHEjMPw1Ctj.jpg",
+    "overview": "Thirteen years ago, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him.",
+    "theatrical": true,
+    "trailer_published": "2026-10-09T22:31:45.000Z",
+    "videos": [
+      {
+        "key": "iIEYfH-jg1Y",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-09T22:31:45.000Z"
+      }
+    ]
+  },
+  {
     "id": 1389379,
     "title": "Ranabaali",
     "release_date": "2026-10-16",
@@ -2576,24 +2702,6 @@
         "name": "Ranabaali Official Trailer (Telugu) | Vijay Deverakonda | Rashmika | Rahul Sankrityan | Ajay-Atul",
         "type": "Trailer",
         "published_at": "2026-10-08T17:51:49.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1657630,
-    "title": "The Awakening",
-    "release_date": "2026-11-10",
-    "poster": "https://image.tmdb.org/t/p/w500/AhP971WogMHbF5iKJPKi6e6oaya.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/4pYKqctQvvdyhuGjiK4szH9jEv9.jpg",
-    "overview": "An elite military unit on a mission in the South American jungle encounters a deadly supernatural force revealing an ancient presence that continues to claim anyone who dares enter its domain.",
-    "theatrical": false,
-    "trailer_published": "2026-10-08T15:01:38.000Z",
-    "videos": [
-      {
-        "key": "hj6Cer6bJUI",
-        "name": "Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-10-08T15:01:38.000Z"
       }
     ]
   },
@@ -3018,30 +3126,6 @@
     ]
   },
   {
-    "id": 1096228,
-    "title": "Musk",
-    "release_date": "2026-10-09",
-    "poster": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg",
-    "overview": "An incisive look behind the legend of Elon Musk, the world's most heralded \"inventor-entrepreneur\" who has enormous influence on the world in which we all live.",
-    "theatrical": true,
-    "trailer_published": "2026-09-23T20:35:04.000Z",
-    "videos": [
-      {
-        "key": "eY_8SyndC10",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-23T20:35:04.000Z"
-      },
-      {
-        "key": "oYwso9mF-fA",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-09-07T21:00:11.000Z"
-      }
-    ]
-  },
-  {
     "id": 1561726,
     "title": "Masterplan",
     "release_date": "2026-10-16",
@@ -3086,30 +3170,6 @@
         "name": "Official Teaser Trailer",
         "type": "Teaser",
         "published_at": "2026-09-02T16:00:34.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1561336,
-    "title": "2 Valid IDs",
-    "release_date": "2026-10-21",
-    "poster": "https://image.tmdb.org/t/p/w500/czzvlkANCVTtJKzl01a2yZ4ooBE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/6qX6bRpcAsAMQ68iDBRQlDFWJyy.jpg",
-    "overview": "A poor farmer, unable to claim a remittance because she lacks the required two valid IDs, finds herself in a situation that challenges her character, beliefs, and morality.",
-    "theatrical": false,
-    "trailer_published": "2026-09-19T04:00:04.000Z",
-    "videos": [
-      {
-        "key": "TbJXOHeBfWw",
-        "name": "2 Valid IDs (2026) Official Trailer #2 - Pokwang, Merryl Soriano, Joey Marquez | Theatrical Release",
-        "type": "Trailer",
-        "published_at": "2026-09-19T04:00:04.000Z"
-      },
-      {
-        "key": "VxuGPUkWOPs",
-        "name": "Cinemalaya 22: 2 VALID IDs | Trailer",
-        "type": "Trailer",
-        "published_at": "2026-07-14T17:02:45.000Z"
       }
     ]
   },
@@ -3381,7 +3441,7 @@
     "id": 1585239,
     "title": "Club Kid",
     "release_date": "2026-11-06",
-    "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/qqkYZHi7dQDSqY2WkJQ4tDhIWTf.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
     "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
     "theatrical": true,
@@ -3476,24 +3536,6 @@
         "name": "Official Trailer",
         "type": "Trailer",
         "published_at": "2026-07-15T17:00:06.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1045968,
-    "title": "The Fox",
-    "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/unIaSB9LZ0r3iZ2jBAQ2Qi5mFIp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/24fTCT6aavjyWC2RwzISUNMF2XL.jpg",
-    "overview": "An affable foxhunter encounters a talking Fox who offers him an opportunity to transform his fianc\u00e9e into the perfect woman.",
-    "theatrical": true,
-    "trailer_published": "2026-07-09T22:00:13.000Z",
-    "videos": [
-      {
-        "key": "_XEZHlWlZ_o",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-07-09T22:00:13.000Z"
       }
     ]
   },
@@ -3650,24 +3692,6 @@
         "name": "THE RESURRECTION OF THE CHRIST Parts One and Two - coming to theaters Spring 2027.",
         "type": "Teaser",
         "published_at": "2025-08-05T21:02:26.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1505644,
-    "title": "ENE Repeat",
-    "release_date": "2026-11-19",
-    "poster": "https://image.tmdb.org/t/p/w500/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
-    "overview": "Vivek and his gang of friends embark on an attempt to create an ambitious survival film.",
-    "theatrical": true,
-    "trailer_published": "2025-06-29T05:37:01.000Z",
-    "videos": [
-      {
-        "key": "l0FcBZJLY9I",
-        "name": "Motion Poster",
-        "type": "Teaser",
-        "published_at": "2025-06-29T05:37:01.000Z"
       }
     ]
   },
