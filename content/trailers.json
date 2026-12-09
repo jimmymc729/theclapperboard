@@ -1,17 +1,89 @@
 [
   {
+    "id": 891621,
+    "title": "Wild Horse Nine",
+    "release_date": "2026-11-06",
+    "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+    "overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone\u2019s trip to this remote paradise sideways.",
+    "theatrical": true,
+    "trailer_published": "2026-12-08T22:01:49.000Z",
+    "videos": [
+      {
+        "key": "kqxuamKxRTo",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-23T13:00:09.000Z"
+      },
+      {
+        "key": "Haw_sznA5aQ",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-03-19T13:00:19.000Z"
+      },
+      {
+        "key": "cKIPdQe2d6c",
+        "name": "\"Greater Good\" - For Your Consideration",
+        "type": "Teaser",
+        "published_at": "2026-12-08T22:01:49.000Z"
+      },
+      {
+        "key": "eQyyaqcRltI",
+        "name": "5 Golden Globe Nominations",
+        "type": "Teaser",
+        "published_at": "2026-12-08T02:46:53.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1452168,
+    "title": "Behemoth!",
+    "release_date": "2026-12-04",
+    "poster": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+    "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+    "theatrical": true,
+    "trailer_published": "2026-12-08T20:02:25.000Z",
+    "videos": [
+      {
+        "key": "I6tMFYT9s7E",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-28T13:00:22.000Z"
+      },
+      {
+        "key": "kYD_z2fbn1k",
+        "name": "\"Mysterious\"",
+        "type": "Teaser",
+        "published_at": "2026-12-08T20:02:25.000Z"
+      },
+      {
+        "key": "jhW9Si7glAQ",
+        "name": "Motion",
+        "type": "Teaser",
+        "published_at": "2026-12-04T17:00:43.000Z"
+      },
+      {
+        "key": "DNyEL8WoxsY",
+        "name": "\"Single\"",
+        "type": "Teaser",
+        "published_at": "2026-12-03T20:30:58.000Z"
+      }
+    ]
+  },
+  {
     "id": 1378760,
     "title": "Painter",
     "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/c8re2L7NYK8ndrzM3ImTxJSX6PO.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/l9bdGXAu3DYvGoFPV7jcgyu5Z78.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/waxNRahsgtEgwHlyEKlMlQgNUaU.jpg",
-    "overview": "A young woman, trained from a young age, must employ every skill in her arsenal to rescue her father after he is kidnapped.",
+    "overview": "Painter, a young woman raised in the unforgiving hills of Appalachia, was molded by her adoptive father Henry into a survivor\u2014tough, cunning, and relentless. When he's kidnapped, she's pulled into a high-stakes world of international espionage, where the clock is ticking and saving him will take every ruthless skill she has ever learned.",
     "theatrical": true,
     "trailer_published": "2026-12-08T17:00:09.000Z",
     "videos": [
       {
         "key": "Dp2OqbNz9yQ",
-        "name": "Trailer",
+        "name": "Official Trailer",
         "type": "Trailer",
         "published_at": "2026-12-08T17:00:09.000Z"
       }
@@ -21,9 +93,9 @@
     "id": 1288438,
     "title": "Godzilla x Kong: Supernova",
     "release_date": "2027-03-26",
-    "poster": "https://image.tmdb.org/t/p/w500/vlnziaIsWbmNuEYNiDE4UOkYOPG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/lJQKUXnPKuazjxj4L4jgwW5JYWh.jpg",
-    "overview": "When crystalline meteors crash on earth, Kong is infected by an extra-terrestrial virus causing him to act maliciously towards other titans. After being relieved of this infection & receiving a new technological enhancement, Kong once again joins forces with Godzilla to face a threat from beyond the stars.",
+    "poster": "https://image.tmdb.org/t/p/w500/7joh6rMXkO3R1JylkOKBw263d5y.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/tX8Gsxo27CenSqrbFiIBp9UyI64.jpg",
+    "overview": "When crystalline meteors crash to Earth, rookie Monarch employee Jesse discovers they are the first sign of a far more dangerous cosmic threat. Alliances both human and Titan are tested as she convinces her superiors, including Titan veterinarian Trapper, to join forces with Godzilla and Kong against an impending global cataclysm. But when Kong is infected by an enemy hellbent on destroying Godzilla, Earth stands on the brink of annihilation.",
     "theatrical": true,
     "trailer_published": "2026-12-08T16:59:10.000Z",
     "videos": [
@@ -87,8 +159,8 @@
     "id": 1401586,
     "title": "Sonic the Hedgehog 4",
     "release_date": "2027-03-19",
-    "poster": "https://image.tmdb.org/t/p/w500/9xe6dzWfRKAUzlpTDj6C0rNRhU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/fEUIUSw3YWjhaSwmlTKLpH4nWld.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/6YdRrbMRRiyEFYM4Nq6J6nYOGlA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/wEp6fYvlzI8sSrZFyFQu3g71gM8.jpg",
     "overview": "The fourth installment in the Sonic the Hedgehog film franchise. Plot TBA.",
     "theatrical": true,
     "trailer_published": "2026-12-08T14:00:01.000Z",
@@ -176,42 +248,6 @@
         "name": "In Theaters December 18",
         "type": "Teaser",
         "published_at": "2026-12-08T02:57:18.000Z"
-      }
-    ]
-  },
-  {
-    "id": 891621,
-    "title": "Wild Horse Nine",
-    "release_date": "2026-11-06",
-    "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
-    "overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone\u2019s trip to this remote paradise sideways.",
-    "theatrical": true,
-    "trailer_published": "2026-12-08T02:46:53.000Z",
-    "videos": [
-      {
-        "key": "kqxuamKxRTo",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-23T13:00:09.000Z"
-      },
-      {
-        "key": "Haw_sznA5aQ",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-03-19T13:00:19.000Z"
-      },
-      {
-        "key": "eQyyaqcRltI",
-        "name": "5 Golden Globe Nominations",
-        "type": "Teaser",
-        "published_at": "2026-12-08T02:46:53.000Z"
-      },
-      {
-        "key": "pFpGU2wxmvM",
-        "name": "Girl Punch",
-        "type": "Teaser",
-        "published_at": "2026-11-20T00:00:08.000Z"
       }
     ]
   },
@@ -328,7 +364,7 @@
     "title": "Spider-Man: Beyond the Spider-Verse",
     "release_date": "2027-06-18",
     "poster": "https://image.tmdb.org/t/p/w500/p5vmsLS98qZXWzsHt18O1nDFWxQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/6yZgfrPJGhXEHD2jH7hzmRt9KpQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7tT2w75p69nll5PvALpWFCYx5dU.jpg",
     "overview": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
     "theatrical": true,
     "trailer_published": "2026-12-07T08:01:15.000Z",
@@ -467,7 +503,7 @@
     "release_date": "2027-04-09",
     "poster": "https://image.tmdb.org/t/p/w500/lDUakE6o8tIjWfuu7QkqGGZNBi4.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/6a0iDH5kuGyY6LtpFdotiWzChnf.jpg",
-    "overview": "The world population is being threatened by a mysterious masked cyberterrorist who demands to have the system cleansed from being used by the people who never seem to help the helpless.",
+    "overview": "Investigators and the FBI race to stop a horse-masked cyberterrorist who threatens the world population, ordering the system to be purged of elites who refuse to help the vulnerable.",
     "theatrical": true,
     "trailer_published": "2026-12-04T20:20:36.000Z",
     "videos": [
@@ -530,42 +566,6 @@
         "name": "heading to the cinema this weekend? Julian would like a moment of your time.",
         "type": "Teaser",
         "published_at": "2026-11-06T14:03:15.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1452168,
-    "title": "Behemoth!",
-    "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-    "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-    "theatrical": true,
-    "trailer_published": "2026-12-04T17:00:43.000Z",
-    "videos": [
-      {
-        "key": "I6tMFYT9s7E",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-28T13:00:22.000Z"
-      },
-      {
-        "key": "jhW9Si7glAQ",
-        "name": "Motion",
-        "type": "Teaser",
-        "published_at": "2026-12-04T17:00:43.000Z"
-      },
-      {
-        "key": "DNyEL8WoxsY",
-        "name": "\"Single\"",
-        "type": "Teaser",
-        "published_at": "2026-12-03T20:30:58.000Z"
-      },
-      {
-        "key": "2dUGnlLoSeU",
-        "name": "Your God Is Sleeping",
-        "type": "Teaser",
-        "published_at": "2026-12-02T23:35:28.000Z"
       }
     ]
   },
@@ -640,7 +640,7 @@
     "title": "River",
     "release_date": "2027-01-15",
     "poster": "https://image.tmdb.org/t/p/w500/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/oQyaR5wnm2SpCniS5owtA9YLayq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/d73IzKzDY2AFl5GnYWH6FMw71aR.jpg",
     "overview": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
     "theatrical": true,
     "trailer_published": "2026-12-03T16:00:40.000Z",
@@ -837,7 +837,7 @@
     "id": 1417668,
     "title": "Star Wars: Starfighter",
     "release_date": "2027-05-28",
-    "poster": "https://image.tmdb.org/t/p/w500/5g0M0C4NNEp91KYadXEaMpot8nR.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/2LJy4MIFK658ix4mWHYwBAS6aKv.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/oVjiUAsIQ4WZ9W6p7ElnXneoho3.jpg",
     "overview": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
     "theatrical": true,
@@ -1436,6 +1436,36 @@
         "name": "Dasher - Trailer",
         "type": "Trailer",
         "published_at": "2026-11-17T22:05:51.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1425859,
+    "title": "Remain",
+    "release_date": "2027-02-05",
+    "poster": "https://image.tmdb.org/t/p/w500/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/v7kL3an4ornAOWOxZucZilfTDbR.jpg",
+    "overview": "When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
+    "theatrical": true,
+    "trailer_published": "2026-11-16T23:00:05.000Z",
+    "videos": [
+      {
+        "key": "Fso81Ypg9T4",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-16T20:00:07.000Z"
+      },
+      {
+        "key": "V7f0cMdPdCQ",
+        "name": "Close enough to touch.",
+        "type": "Teaser",
+        "published_at": "2026-11-16T23:00:05.000Z"
+      },
+      {
+        "key": "h969bLwxgKc",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-09-08T16:00:36.000Z"
       }
     ]
   },
@@ -2044,7 +2074,7 @@
     "title": "Diary of a Wimpy Kid Christmas: The Getaway",
     "release_date": "2026-12-04",
     "poster": "https://image.tmdb.org/t/p/w500/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg",
     "overview": "With the stress of the holidays fast approaching, the Heffley family\u2014to Greg's dismay\u2014makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
     "theatrical": false,
     "trailer_published": "2026-11-04T17:05:16.000Z",
@@ -2158,7 +2188,7 @@
     "title": "Clayface",
     "release_date": "2026-10-23",
     "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
     "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self\u2026 but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
     "theatrical": true,
     "trailer_published": "2026-10-31T16:30:02.000Z",
@@ -2452,7 +2482,7 @@
     "title": "Street Fighter",
     "release_date": "2026-10-16",
     "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
     "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
     "theatrical": true,
     "trailer_published": "2026-10-22T16:11:49.000Z",
@@ -2528,6 +2558,30 @@
         "name": "Official Trailer [Subtitled]",
         "type": "Trailer",
         "published_at": "2026-10-20T14:00:12.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1442761,
+    "title": "Slayground",
+    "release_date": "2027-01-29",
+    "poster": "https://image.tmdb.org/t/p/w500/tWeXlQQAQ9GQkZsOW8qxVv6Ki4M.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/lE9pX6hPaiwsKgomIHn4gFU150o.jpg",
+    "overview": "Scare-actor \"Metal Mike\" Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers with no memory of how they got there. As a state-wide manhunt closes in, he races to uncover the truth \u2014 even if the trail leads straight back to himself.",
+    "theatrical": true,
+    "trailer_published": "2026-10-20T13:00:34.000Z",
+    "videos": [
+      {
+        "key": "XsReYk7AqPg",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-10-20T13:00:34.000Z"
+      },
+      {
+        "key": "vQX4nA17MZE",
+        "name": "Official Promo",
+        "type": "Teaser",
+        "published_at": "2026-09-21T13:00:25.000Z"
       }
     ]
   },
@@ -2898,36 +2952,6 @@
     ]
   },
   {
-    "id": 1507696,
-    "title": "Apocalypse Z: New World",
-    "release_date": "2026-10-30",
-    "poster": "https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
-    "overview": "The Canary Islands have become Europe\u2019s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
-    "theatrical": false,
-    "trailer_published": "2026-10-08T13:52:55.000Z",
-    "videos": [
-      {
-        "key": "BIEzwpyawtw",
-        "name": "Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-10-08T13:52:55.000Z"
-      },
-      {
-        "key": "ZOSw6sx43fA",
-        "name": "Apocalypse Z: The Beginning of the End (2024) | English",
-        "type": "Trailer",
-        "published_at": "2024-10-16T02:00:21.000Z"
-      },
-      {
-        "key": "_SGPFqySL6c",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-09-21T10:50:05.000Z"
-      }
-    ]
-  },
-  {
     "id": 1480276,
     "title": "Inherit",
     "release_date": "2026-11-19",
@@ -2990,36 +3014,6 @@
         "name": "Official Trailer",
         "type": "Trailer",
         "published_at": "2026-10-06T13:00:00.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1236045,
-    "title": "Animals",
-    "release_date": "2026-10-09",
-    "poster": "https://image.tmdb.org/t/p/w500/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5yzM78Tp8nYwSCQtyRcmnHmCn5C.jpg",
-    "overview": "When the son of an L.A. mayoral candidate is kidnapped, he and his wife have a few hours to come up with the ransom payment. With most of their money spent on his political campaign, they have to get their hands dirty and expose a side of their lives they never intended to see the light of day.",
-    "theatrical": true,
-    "trailer_published": "2026-10-05T14:00:00.000Z",
-    "videos": [
-      {
-        "key": "ZkN2M4ODdys",
-        "name": "Official Trailer #2",
-        "type": "Trailer",
-        "published_at": "2026-10-05T14:00:00.000Z"
-      },
-      {
-        "key": "mlBfQJ8oxB0",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-15T12:00:01.000Z"
-      },
-      {
-        "key": "TdSRAb-GSu0",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-08-12T13:00:04.000Z"
       }
     ]
   },
@@ -3252,30 +3246,6 @@
     ]
   },
   {
-    "id": 1096228,
-    "title": "Musk",
-    "release_date": "2026-10-09",
-    "poster": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg",
-    "overview": "An incisive look behind the legend of Elon Musk, the world's most heralded \"inventor-entrepreneur\" who has enormous influence on the world in which we all live.",
-    "theatrical": true,
-    "trailer_published": "2026-09-23T20:35:04.000Z",
-    "videos": [
-      {
-        "key": "eY_8SyndC10",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-23T20:35:04.000Z"
-      },
-      {
-        "key": "oYwso9mF-fA",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-09-07T21:00:11.000Z"
-      }
-    ]
-  },
-  {
     "id": 1561726,
     "title": "Masterplan",
     "release_date": "2026-10-16",
@@ -3324,6 +3294,24 @@
     ]
   },
   {
+    "id": 1154730,
+    "title": "La Gradiva",
+    "release_date": "2026-12-18",
+    "poster": "https://image.tmdb.org/t/p/w500/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/kt8bR6HCWto7MRzLy1J67OVeOpy.jpg",
+    "overview": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
+    "theatrical": true,
+    "trailer_published": "2026-09-18T23:08:33.000Z",
+    "videos": [
+      {
+        "key": "5yY6V9MbEoE",
+        "name": "Official Trailer [Subtitled]",
+        "type": "Trailer",
+        "published_at": "2026-09-18T23:08:33.000Z"
+      }
+    ]
+  },
+  {
     "id": 1437511,
     "title": "How to Rob a Bank",
     "release_date": "2026-11-13",
@@ -3356,24 +3344,6 @@
         "name": "Official Trailer",
         "type": "Trailer",
         "published_at": "2026-06-02T13:00:02.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1288069,
-    "title": "Tenzing",
-    "release_date": "2026-10-09",
-    "poster": "https://image.tmdb.org/t/p/w500/eI0QW02PYqhnmIvLRdn9vrfVVP7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg",
-    "overview": "A determined man embarks on a high-stakes quest\u2014and defies seemingly impossible odds\u2014to fulfill his dream of being the first to reach the summit of Mount Everest.",
-    "theatrical": true,
-    "trailer_published": "2026-09-16T14:59:49.000Z",
-    "videos": [
-      {
-        "key": "KkYCY5YR12U",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-16T14:59:49.000Z"
       }
     ]
   },
@@ -3422,6 +3392,24 @@
         "name": "Official Teaser Trailer",
         "type": "Teaser",
         "published_at": "2026-08-03T21:00:20.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1287520,
+    "title": "November 1963",
+    "release_date": "2026-12-04",
+    "poster": "https://image.tmdb.org/t/p/w500/aJdGySccVwjH0F4QMbNziOnIukZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/mFg8dG2mDA4MIHJ0Leu2FZvMCGJ.jpg",
+    "overview": "Prior to the election of John F. Kennedy in 1960, his father Joe Kennedy asked for a favor from mob boss Sam Giancana and the Chicago Outfit to ensure a win for the younger Kennedy. However, during the presidency, the national organized crime syndicate came under heavy fire from Attorney General Bobby Kennedy. The mob answered this perceived betrayal with the ultimate revenge: the assassination of the 35th President of the United States on November 22, 1963. The events are depicted through the perspective of Sam Giancana's brother, Pepe, who was present during the critical planning stages, detailing the intricate circumstances and the mob's direct involvement in setting up the assassination.",
+    "theatrical": true,
+    "trailer_published": "2026-09-10T17:04:56.000Z",
+    "videos": [
+      {
+        "key": "8N9e-skJ3hw",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-10T17:04:56.000Z"
       }
     ]
   },
@@ -3725,7 +3713,7 @@
     "release_date": "2026-12-04",
     "poster": "https://image.tmdb.org/t/p/w500/ifKH8CBPkJpu891rCx15ZRxK1fP.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
-    "overview": "When a prominent banker dies, his wife inherits the powerful golden share, granting her control over key decisions within the family business empire. Five years later, the widow is found murdered, shot twice in the head, while collecting her Porsche from the dealership run by her son-in-law.  The crime exposes deep-rooted rivalries within the company\u2019s leadership, a family divided into two opposing camps, and one unanswered question: Who killed the banker\u2019s wife?",
+    "overview": "The crime scene is a car wash \u2014 that belongs to her own family. When a wealthy Spanish widow turns up dead, the suspects are all in her inner circle.",
     "theatrical": false,
     "trailer_published": "2025-05-19T08:00:00.000Z",
     "videos": [
