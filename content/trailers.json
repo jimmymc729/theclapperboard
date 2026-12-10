@@ -1,5 +1,101 @@
 [
   {
+    "id": 1241478,
+    "title": "Jimmy",
+    "release_date": "2026-11-06",
+    "poster": "https://image.tmdb.org/t/p/w500/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/2q3oieEIadF90wOtm9WGX5vrqUR.jpg",
+    "overview": "A look into the life of American actor James Stewart, whose inspiring tale of valor, purpose and faith will win over everyone.",
+    "theatrical": true,
+    "trailer_published": "2026-12-09T14:44:05.000Z",
+    "videos": [
+      {
+        "key": "az5VqCnDuu4",
+        "name": "Before It's a Wonderful Life | Christmas Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-09T14:44:05.000Z"
+      },
+      {
+        "key": "4nrB_T3F53Y",
+        "name": "Final Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-08T03:12:29.000Z"
+      },
+      {
+        "key": "EURriesRel0",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-05-20T13:00:00.000Z"
+      },
+      {
+        "key": "56hqQ2_s2c4",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2025-12-17T14:07:18.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1442761,
+    "title": "Slayground",
+    "release_date": "2027-01-29",
+    "poster": "https://image.tmdb.org/t/p/w500/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/lE9pX6hPaiwsKgomIHn4gFU150o.jpg",
+    "overview": "Scare-actor \"Metal Mike\" Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers with no memory of how they got there. As a state-wide manhunt closes in, he races to uncover the truth \u2014 even if the trail leads straight back to himself.",
+    "theatrical": true,
+    "trailer_published": "2026-12-09T13:45:14.000Z",
+    "videos": [
+      {
+        "key": "J1rximt1bEQ",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-09T13:45:14.000Z"
+      },
+      {
+        "key": "XsReYk7AqPg",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-10-20T13:00:34.000Z"
+      },
+      {
+        "key": "vQX4nA17MZE",
+        "name": "Official Promo",
+        "type": "Teaser",
+        "published_at": "2026-09-21T13:00:25.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1401586,
+    "title": "Sonic the Hedgehog 4",
+    "release_date": "2027-03-19",
+    "poster": "https://image.tmdb.org/t/p/w500/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/hG48hKhyWiTCCgrJqf1YMre2k6j.jpg",
+    "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
+    "theatrical": true,
+    "trailer_published": "2026-12-09T13:03:57.000Z",
+    "videos": [
+      {
+        "key": "lbnbHkpQRPw",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-09T13:03:57.000Z"
+      },
+      {
+        "key": "nhTSJebefIs",
+        "name": "Trailer Tomorrow",
+        "type": "Teaser",
+        "published_at": "2026-12-08T14:00:01.000Z"
+      },
+      {
+        "key": "YShjCIA9aXk",
+        "name": "Title Reveal",
+        "type": "Teaser",
+        "published_at": "2026-03-19T13:00:23.000Z"
+      }
+    ]
+  },
+  {
     "id": 891621,
     "title": "Wild Horse Nine",
     "release_date": "2026-11-06",
@@ -72,6 +168,36 @@
     ]
   },
   {
+    "id": 1372443,
+    "title": "Mr. Irrelevant",
+    "release_date": "2026-12-25",
+    "poster": "https://image.tmdb.org/t/p/w500/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/xhQsgJwT9vSLsqNWQCqKEgx6A1G.jpg",
+    "overview": "The last player selected in the 1983 NFL draft by the New York Giants, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells, his newfound love, and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.",
+    "theatrical": true,
+    "trailer_published": "2026-12-08T17:31:16.000Z",
+    "videos": [
+      {
+        "key": "5DddMUVQ5xQ",
+        "name": "New Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-23T17:00:14.000Z"
+      },
+      {
+        "key": "cwVE1qf6Ixs",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-13T15:00:05.000Z"
+      },
+      {
+        "key": "spBmRZwautw",
+        "name": "Tickets on sale now for the most inspiring movie of the year.",
+        "type": "Teaser",
+        "published_at": "2026-12-08T17:31:16.000Z"
+      }
+    ]
+  },
+  {
     "id": 1378760,
     "title": "Painter",
     "release_date": "2027-01-15",
@@ -93,8 +219,8 @@
     "id": 1288438,
     "title": "Godzilla x Kong: Supernova",
     "release_date": "2027-03-26",
-    "poster": "https://image.tmdb.org/t/p/w500/7joh6rMXkO3R1JylkOKBw263d5y.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/tX8Gsxo27CenSqrbFiIBp9UyI64.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/te3tfcwTadbDU3sCo72fBbOgbtH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/8BPQq2qic7qpbZTIm5ZGYR7bBfy.jpg",
     "overview": "When crystalline meteors crash to Earth, rookie Monarch employee Jesse discovers they are the first sign of a far more dangerous cosmic threat. Alliances both human and Titan are tested as she convinces her superiors, including Titan veterinarian Trapper, to join forces with Godzilla and Kong against an impending global cataclysm. But when Kong is infected by an enemy hellbent on destroying Godzilla, Earth stands on the brink of annihilation.",
     "theatrical": true,
     "trailer_published": "2026-12-08T16:59:10.000Z",
@@ -152,30 +278,6 @@
         "name": "On two sides of the same fight.",
         "type": "Teaser",
         "published_at": "2026-12-08T15:00:07.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1401586,
-    "title": "Sonic the Hedgehog 4",
-    "release_date": "2027-03-19",
-    "poster": "https://image.tmdb.org/t/p/w500/6YdRrbMRRiyEFYM4Nq6J6nYOGlA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/wEp6fYvlzI8sSrZFyFQu3g71gM8.jpg",
-    "overview": "The fourth installment in the Sonic the Hedgehog film franchise. Plot TBA.",
-    "theatrical": true,
-    "trailer_published": "2026-12-08T14:00:01.000Z",
-    "videos": [
-      {
-        "key": "nhTSJebefIs",
-        "name": "Trailer Tomorrow",
-        "type": "Teaser",
-        "published_at": "2026-12-08T14:00:01.000Z"
-      },
-      {
-        "key": "YShjCIA9aXk",
-        "name": "Title Reveal",
-        "type": "Teaser",
-        "published_at": "2026-03-19T13:00:23.000Z"
       }
     ]
   },
@@ -837,8 +939,8 @@
     "id": 1417668,
     "title": "Star Wars: Starfighter",
     "release_date": "2027-05-28",
-    "poster": "https://image.tmdb.org/t/p/w500/2LJy4MIFK658ix4mWHYwBAS6aKv.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/oVjiUAsIQ4WZ9W6p7ElnXneoho3.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/5g0M0C4NNEp91KYadXEaMpot8nR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/96JyuB6RInlm6IadPShO7k1wiPp.jpg",
     "overview": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
     "theatrical": true,
     "trailer_published": "2026-11-30T21:00:38.000Z",
@@ -1142,30 +1244,6 @@
         "name": "Official Teaser",
         "type": "Trailer",
         "published_at": "2026-06-09T16:00:21.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1372443,
-    "title": "Mr. Irrelevant",
-    "release_date": "2026-12-25",
-    "poster": "https://image.tmdb.org/t/p/w500/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/xhQsgJwT9vSLsqNWQCqKEgx6A1G.jpg",
-    "overview": "The last player selected in the 1983 NFL draft by the New York Giants, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells, his newfound love, and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.",
-    "theatrical": true,
-    "trailer_published": "2026-11-23T17:00:14.000Z",
-    "videos": [
-      {
-        "key": "5DddMUVQ5xQ",
-        "name": "New Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-23T17:00:14.000Z"
-      },
-      {
-        "key": "cwVE1qf6Ixs",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-13T15:00:05.000Z"
       }
     ]
   },
@@ -1860,36 +1938,6 @@
     ]
   },
   {
-    "id": 1578488,
-    "title": "Merry Christmas Aubrey Flint",
-    "release_date": "2026-11-06",
-    "poster": "https://image.tmdb.org/t/p/w500/taVz0AaGDTKIZ8GWYvbsLW5ueWW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/y1qwFKNJhdlsknjpTI3Eob8yLvd.jpg",
-    "overview": "An amateur production of A Christmas Carol at a retirement home is reluctantly directed by a reclusive man on community service.",
-    "theatrical": true,
-    "trailer_published": "2026-11-06T09:04:46.000Z",
-    "videos": [
-      {
-        "key": "7gVGPuCA_gE",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-01T14:00:10.000Z"
-      },
-      {
-        "key": "-tL0mVrzBvU",
-        "name": "In Cinemas Now",
-        "type": "Teaser",
-        "published_at": "2026-11-06T09:04:46.000Z"
-      },
-      {
-        "key": "b_hzu0mOMvc",
-        "name": "Only In Cinemas Nov 6",
-        "type": "Teaser",
-        "published_at": "2026-10-28T09:52:54.000Z"
-      }
-    ]
-  },
-  {
     "id": 1337187,
     "title": "The Designer",
     "release_date": "2026-12-04",
@@ -2188,7 +2236,7 @@
     "title": "Clayface",
     "release_date": "2026-10-23",
     "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
     "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self\u2026 but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
     "theatrical": true,
     "trailer_published": "2026-10-31T16:30:02.000Z",
@@ -2558,30 +2606,6 @@
         "name": "Official Trailer [Subtitled]",
         "type": "Trailer",
         "published_at": "2026-10-20T14:00:12.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1442761,
-    "title": "Slayground",
-    "release_date": "2027-01-29",
-    "poster": "https://image.tmdb.org/t/p/w500/tWeXlQQAQ9GQkZsOW8qxVv6Ki4M.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/lE9pX6hPaiwsKgomIHn4gFU150o.jpg",
-    "overview": "Scare-actor \"Metal Mike\" Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers with no memory of how they got there. As a state-wide manhunt closes in, he races to uncover the truth \u2014 even if the trail leads straight back to himself.",
-    "theatrical": true,
-    "trailer_published": "2026-10-20T13:00:34.000Z",
-    "videos": [
-      {
-        "key": "XsReYk7AqPg",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-10-20T13:00:34.000Z"
-      },
-      {
-        "key": "vQX4nA17MZE",
-        "name": "Official Promo",
-        "type": "Teaser",
-        "published_at": "2026-09-21T13:00:25.000Z"
       }
     ]
   },
@@ -3022,7 +3046,7 @@
     "title": "The Cat in the Hat",
     "release_date": "2026-11-06",
     "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/tqaEZxmZyzvN0bPXHRKmJHxXVVe.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
     "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "theatrical": true,
     "trailer_published": "2026-10-01T16:00:22.000Z",
@@ -3294,24 +3318,6 @@
     ]
   },
   {
-    "id": 1154730,
-    "title": "La Gradiva",
-    "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/kt8bR6HCWto7MRzLy1J67OVeOpy.jpg",
-    "overview": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
-    "theatrical": true,
-    "trailer_published": "2026-09-18T23:08:33.000Z",
-    "videos": [
-      {
-        "key": "5yY6V9MbEoE",
-        "name": "Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-09-18T23:08:33.000Z"
-      }
-    ]
-  },
-  {
     "id": 1437511,
     "title": "How to Rob a Bank",
     "release_date": "2026-11-13",
@@ -3344,6 +3350,24 @@
         "name": "Official Trailer",
         "type": "Trailer",
         "published_at": "2026-06-02T13:00:02.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1771194,
+    "title": "Hook: Never, Never Ending",
+    "release_date": "2026-11-17",
+    "poster": "https://image.tmdb.org/t/p/w500/gMMEE199snarnjwBGtTow5jMUG7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/kucifJyQOd0v0NwHSmNZjX9i65x.jpg",
+    "overview": "Straight from the set of HOOK, this hour-long documentary features never before seen behind the scenes footage.  Relive the adventure of creating this beloved film that has become a cult classic with extraordinary access to access to Steven Spielberg, Robin Williams, Dustin Hoffman, Julia Roberts, and the crew through interviews and footage captured during production, as well as Steven Spielberg\u2019s home movies.  Experience the triumph and trials of making HOOK in a thrilling and nostalgic time capsule that audiences will treasure.",
+    "theatrical": false,
+    "trailer_published": "2026-09-14T23:39:54.000Z",
+    "videos": [
+      {
+        "key": "9e9V9VV-0B8",
+        "name": "Go Behind the Scenes of HOOK",
+        "type": "Trailer",
+        "published_at": "2026-09-14T23:39:54.000Z"
       }
     ]
   },
@@ -3483,7 +3507,7 @@
     "id": 1496696,
     "title": "Breeder",
     "release_date": "2026-10-28",
-    "poster": "https://image.tmdb.org/t/p/w500/1ru0fNB2dy6cjVXwGnzd8jgMQEn.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
     "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there\u2019s a catch.",
     "theatrical": true,
@@ -3711,7 +3735,7 @@
     "id": 1824685,
     "title": "Who Killed the Banker's Widow?",
     "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/ifKH8CBPkJpu891rCx15ZRxK1fP.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/9n7qh21FnsS2mO7dIIHK61Q6vxy.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
     "overview": "The crime scene is a car wash \u2014 that belongs to her own family. When a wealthy Spanish widow turns up dead, the suspects are all in her inner circle.",
     "theatrical": false,
