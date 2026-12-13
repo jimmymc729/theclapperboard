@@ -1,5 +1,77 @@
 [
   {
+    "id": 1170608,
+    "title": "Dune: Part Three",
+    "release_date": "2026-12-15",
+    "poster": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+    "theatrical": true,
+    "trailer_published": "2026-12-12T15:57:28.000Z",
+    "videos": [
+      {
+        "key": "uJqaGLmZpGo",
+        "name": "Final Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-27T16:00:34.000Z"
+      },
+      {
+        "key": "NdvqHc56lE0",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-07-08T17:59:03.000Z"
+      },
+      {
+        "key": "3_9vCamtuPY",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-03-17T16:19:02.000Z"
+      },
+      {
+        "key": "vlByFhfoiQ0",
+        "name": "Fight for the future.",
+        "type": "Teaser",
+        "published_at": "2026-12-12T15:57:28.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1300926,
+    "title": "The Angry Birds Movie 3",
+    "release_date": "2026-12-06",
+    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
+    "theatrical": true,
+    "trailer_published": "2026-12-12T10:00:12.000Z",
+    "videos": [
+      {
+        "key": "FjYzudbOzlY",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-11-04T13:59:35.000Z"
+      },
+      {
+        "key": "a9DB_aUMzME",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-29T13:00:01.000Z"
+      },
+      {
+        "key": "wySZu0wR_Ak",
+        "name": "TV Spot: \u201cWhat\u2019s your Coffee Order?\u201d",
+        "type": "Teaser",
+        "published_at": "2026-12-12T10:00:12.000Z"
+      },
+      {
+        "key": "fjL059Hih1k",
+        "name": "TV Spot: \"Poker Night\"",
+        "type": "Teaser",
+        "published_at": "2026-12-11T22:00:25.000Z"
+      }
+    ]
+  },
+  {
     "id": 891621,
     "title": "Wild Horse Nine",
     "release_date": "2026-11-06",
@@ -36,83 +108,11 @@
     ]
   },
   {
-    "id": 1300926,
-    "title": "The Angry Birds Movie 3",
-    "release_date": "2026-12-23",
-    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
-    "theatrical": true,
-    "trailer_published": "2026-12-11T22:00:25.000Z",
-    "videos": [
-      {
-        "key": "FjYzudbOzlY",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-11-04T13:59:35.000Z"
-      },
-      {
-        "key": "a9DB_aUMzME",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-06-29T13:00:01.000Z"
-      },
-      {
-        "key": "fjL059Hih1k",
-        "name": "TV Spot: \"Poker Night\"",
-        "type": "Teaser",
-        "published_at": "2026-12-11T22:00:25.000Z"
-      },
-      {
-        "key": "i4ho3OhWlb0",
-        "name": "Gather the flock and get the hottest tickets in town.",
-        "type": "Teaser",
-        "published_at": "2026-12-11T05:04:30.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1170608,
-    "title": "Dune: Part Three",
-    "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-    "theatrical": true,
-    "trailer_published": "2026-12-11T21:13:13.000Z",
-    "videos": [
-      {
-        "key": "uJqaGLmZpGo",
-        "name": "Final Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-27T16:00:34.000Z"
-      },
-      {
-        "key": "NdvqHc56lE0",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-07-08T17:59:03.000Z"
-      },
-      {
-        "key": "3_9vCamtuPY",
-        "name": "Official Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-03-17T16:19:02.000Z"
-      },
-      {
-        "key": "xgM7azP8Zgc",
-        "name": "The future is calling.",
-        "type": "Teaser",
-        "published_at": "2026-12-11T21:13:13.000Z"
-      }
-    ]
-  },
-  {
     "id": 1003596,
     "title": "Avengers: Doomsday",
     "release_date": "2026-12-18",
     "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "theatrical": true,
     "trailer_published": "2026-12-11T17:51:28.000Z",
@@ -230,6 +230,30 @@
         "name": "Official Trailer",
         "type": "Trailer",
         "published_at": "2026-12-10T16:02:15.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1842604,
+    "title": "the eternal sunshine diaries: the making of the tour",
+    "release_date": "2026-12-11",
+    "poster": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/dXNzlEIGQ4jDHm9AvHXs546Hi9J.jpg",
+    "overview": "The documentary follows Ariana Grande during the 30 days before the opening of her sold-out tour, capturing the intense preparations as she and her team work to bring the ambitious production to life. Alongside the tour preparations, Ariana is completing her eighth studio album, offering an intimate glimpse into her creative process during an important chapter of her career.",
+    "theatrical": false,
+    "trailer_published": "2026-12-10T16:00:31.000Z",
+    "videos": [
+      {
+        "key": "ba7ANPKU2ro",
+        "name": "the eternal sunshine diaries: the making of the tour | teaser",
+        "type": "Teaser",
+        "published_at": "2026-12-10T16:00:31.000Z"
+      },
+      {
+        "key": "IUJJ1FEQFE8",
+        "name": "the eternal sunshine tour: A Two-Part Event | Official Trailer | Peacock Original",
+        "type": "Trailer",
+        "published_at": "2026-12-01T16:00:09.000Z"
       }
     ]
   },
@@ -380,7 +404,7 @@
   {
     "id": 1401586,
     "title": "Sonic the Hedgehog 4",
-    "release_date": "2027-03-19",
+    "release_date": "2027-03-15",
     "poster": "https://image.tmdb.org/t/p/w500/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
     "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
@@ -549,7 +573,7 @@
     "id": 1866031,
     "title": "Sing: Holiday Dance-Off",
     "release_date": "2026-12-09",
-    "poster": "https://image.tmdb.org/t/p/w500/tYT9PKHmEgnjkDTFxAOJRHTsKap.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/5tjugOHNlHX3JHew207GG044nsJ.jpg",
     "overview": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
     "theatrical": false,
@@ -622,7 +646,7 @@
     "title": "The Beekeeper 2",
     "release_date": "2027-01-15",
     "poster": "https://image.tmdb.org/t/p/w500/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/tKTCTuG63KFQD82M5fvQbfO4fra.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
     "overview": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
     "theatrical": true,
     "trailer_published": "2026-12-07T11:29:20.000Z",
@@ -1002,6 +1026,54 @@
     ]
   },
   {
+    "id": 1287520,
+    "title": "November 1963",
+    "release_date": "2026-12-04",
+    "poster": "https://image.tmdb.org/t/p/w500/aJdGySccVwjH0F4QMbNziOnIukZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/mFg8dG2mDA4MIHJ0Leu2FZvMCGJ.jpg",
+    "overview": "Prior to the election of John F. Kennedy in 1960, his father Joe Kennedy asked for a favor from mob boss Sam Giancana and the Chicago Outfit to ensure a win for the younger Kennedy. However, during the presidency, the national organized crime syndicate came under heavy fire from Attorney General Bobby Kennedy. The mob answered this perceived betrayal with the ultimate revenge: the assassination of the 35th President of the United States on November 22, 1963. The events are depicted through the perspective of Sam Giancana's brother, Pepe, who was present during the critical planning stages, detailing the intricate circumstances and the mob's direct involvement in setting up the assassination.",
+    "theatrical": true,
+    "trailer_published": "2026-12-01T17:41:52.000Z",
+    "videos": [
+      {
+        "key": "WCAR-SGbR24",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-15T20:06:31.000Z"
+      },
+      {
+        "key": "A4E4mek37_o",
+        "name": "The Mob",
+        "type": "Teaser",
+        "published_at": "2026-12-01T17:41:52.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1841136,
+    "title": "the eternal sunshine tour",
+    "release_date": "2026-12-12",
+    "poster": "https://image.tmdb.org/t/p/w500/o3tdDiS2Fkvs0Ci54ZZph2e5vNt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
+    "overview": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
+    "theatrical": false,
+    "trailer_published": "2026-12-01T16:00:09.000Z",
+    "videos": [
+      {
+        "key": "IUJJ1FEQFE8",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-01T16:00:09.000Z"
+      },
+      {
+        "key": "nFUhwL7bpaw",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-11-23T16:07:45.000Z"
+      }
+    ]
+  },
+  {
     "id": 701244,
     "title": "The Take",
     "release_date": "2027-01-15",
@@ -1023,7 +1095,7 @@
     "id": 1623160,
     "title": "Proxies",
     "release_date": "2026-12-11",
-    "poster": "https://image.tmdb.org/t/p/w500/fRgomFlxYExJnCfjBmsXNoQyf6q.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
     "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
     "theatrical": false,
@@ -1125,7 +1197,7 @@
     "id": 656908,
     "title": "Ramayana: Rise of a Legend",
     "release_date": "2026-11-05",
-    "poster": "https://image.tmdb.org/t/p/w500/cIVqxRhzCIJPTAE2RhH9rumvYKi.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
     "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
     "theatrical": true,
@@ -1186,7 +1258,7 @@
     "title": "Ghost Soldier",
     "release_date": "2026-11-11",
     "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/hXcaOKFULsr7bawjAZJirYafMPb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
     "overview": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors\u2019 land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
     "theatrical": true,
     "trailer_published": "2026-11-27T10:30:34.000Z",
@@ -1368,6 +1440,24 @@
     ]
   },
   {
+    "id": 1450342,
+    "title": "Bhogi",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/uxHWjikvXrrIKwovfOBE3W3dPFY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4osberDmqjznGiwm6jjaw9AXejw.jpg",
+    "overview": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
+    "theatrical": true,
+    "trailer_published": "2026-11-22T15:14:14.000Z",
+    "videos": [
+      {
+        "key": "dWOYaZ2gb9I",
+        "name": "Official Trailer [ENG SUB]",
+        "type": "Trailer",
+        "published_at": "2026-11-22T15:14:14.000Z"
+      }
+    ]
+  },
+  {
     "id": 1299329,
     "title": "Josephine",
     "release_date": "2026-11-20",
@@ -1436,7 +1526,7 @@
   {
     "id": 1384758,
     "title": "Ice Age: Boiling Point",
-    "release_date": "2027-02-05",
+    "release_date": "2027-01-28",
     "poster": "https://image.tmdb.org/t/p/w500/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
     "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat \u2013 this time joined by Baby Scrat and the enormous Jurassic Scrat \u2013 and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
@@ -1475,7 +1565,7 @@
     "release_date": "2026-11-06",
     "poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-    "overview": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky\u2014he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
+    "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
     "theatrical": true,
     "trailer_published": "2026-11-19T17:00:23.000Z",
     "videos": [
@@ -1502,24 +1592,6 @@
         "name": "Rocky\u2019s Legacy narrated by Tom Brady",
         "type": "Teaser",
         "published_at": "2026-11-19T17:00:23.000Z"
-      }
-    ]
-  },
-  {
-    "id": 458896,
-    "title": "The Nightingale",
-    "release_date": "2027-03-19",
-    "poster": "https://image.tmdb.org/t/p/w500/b6CN8AAjev9ud7z9DXCKk0ipAsm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/q7MGYSDVZ0WB1Z1Cx5X8jtUbwza.jpg",
-    "overview": "Two sisters are forced to embark on separate courageous, dangerous paths in a fight for survival and freedom during World War II.",
-    "theatrical": true,
-    "trailer_published": "2026-11-19T14:17:16.000Z",
-    "videos": [
-      {
-        "key": "gNHr2-JjKRM",
-        "name": "Official Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-19T14:17:16.000Z"
       }
     ]
   },
@@ -1628,6 +1700,24 @@
         "name": "\u0e1b\u0e23\u0e30\u0e40\u0e2a\u0e23\u0e34\u0e10 - Teaser Trailer",
         "type": "Teaser",
         "published_at": "2026-10-01T10:00:05.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1440539,
+    "title": "Itllu Arjuna",
+    "release_date": "2026-11-12",
+    "poster": "https://image.tmdb.org/t/p/w500/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/w2wlWZwPeQFGpSlkOv7RPFjNFPg.jpg",
+    "overview": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past \u2014 until an unexpected encounter draws him into a massive criminal plot.",
+    "theatrical": true,
+    "trailer_published": "2026-11-13T08:29:34.000Z",
+    "videos": [
+      {
+        "key": "ODlW6PdzAYE",
+        "name": "Itllu Arjuna Official Trailer | Aniesh, Anaswara Rajan, Thaman S",
+        "type": "Trailer",
+        "published_at": "2026-11-13T08:29:34.000Z"
       }
     ]
   },
@@ -1779,7 +1869,7 @@
     "id": 1625106,
     "title": "Permafrost",
     "release_date": "2026-12-10",
-    "poster": "https://image.tmdb.org/t/p/w500/c71BpBKqHB8eu3aUG2R48SSGYQq.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
     "overview": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
     "theatrical": false,
@@ -2346,30 +2436,6 @@
     ]
   },
   {
-    "id": 1518204,
-    "title": "Allen",
-    "release_date": "2026-11-12",
-    "poster": "https://image.tmdb.org/t/p/w500/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/51fGmBW7WjyJouP9TjIcxRpCUNk.jpg",
-    "overview": "20 years after his encounter with an alien, Petey never moved on. Now his old friend has returned, and the reason why is complicated \u2014 and unexpected.",
-    "theatrical": false,
-    "trailer_published": "2026-10-27T19:00:00.000Z",
-    "videos": [
-      {
-        "key": "P8G5Y25W3eA",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-27T19:00:00.000Z"
-      },
-      {
-        "key": "ptDdR2BMmsA",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-10-14T19:30:00.000Z"
-      }
-    ]
-  },
-  {
     "id": 1458300,
     "title": "The Mosquito Bowl",
     "release_date": "2026-10-30",
@@ -2514,42 +2580,6 @@
     ]
   },
   {
-    "id": 1153576,
-    "title": "Street Fighter",
-    "release_date": "2026-10-16",
-    "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
-    "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-    "theatrical": true,
-    "trailer_published": "2026-10-22T16:11:49.000Z",
-    "videos": [
-      {
-        "key": "U6sbm1OaJb8",
-        "name": "New Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-01T16:00:13.000Z"
-      },
-      {
-        "key": "Xt4X4FvXk2A",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-04-16T13:00:08.000Z"
-      },
-      {
-        "key": "YoC737pGAE8",
-        "name": "Popcorn Meter",
-        "type": "Teaser",
-        "published_at": "2026-10-22T16:11:49.000Z"
-      },
-      {
-        "key": "up9ZdzN9dLQ",
-        "name": "These reviews are getting to our head!",
-        "type": "Teaser",
-        "published_at": "2026-10-22T09:00:32.000Z"
-      }
-    ]
-  },
-  {
     "id": 1437981,
     "title": "Coward",
     "release_date": "2026-12-25",
@@ -2648,54 +2678,6 @@
         "name": "Official Trailer [Subtitled]",
         "type": "Trailer",
         "published_at": "2026-10-19T13:00:31.000Z"
-      }
-    ]
-  },
-  {
-    "id": 718833,
-    "title": "Bokshi",
-    "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/iHYu4aCDIjnt6aa5WmKZvmDPJvh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/x7WIdVKmWpablnx6TJcrUprosAK.jpg",
-    "overview": "Anahita, traumatised by the brutal disappearance of her mother, finds comfort in Shalini, her history teacher. On an unconventional school excursion to a mysterious prehistoric site, she confronts her terrifying destiny.",
-    "theatrical": false,
-    "trailer_published": "2026-10-18T13:03:10.000Z",
-    "videos": [
-      {
-        "key": "_WKwVQnoutg",
-        "name": "Bokshi - Official Trailer | In Cinemas 4 December, 2026 | The Witches Are Coming",
-        "type": "Trailer",
-        "published_at": "2026-10-18T13:03:10.000Z"
-      },
-      {
-        "key": "AU4hlB0ZdOE",
-        "name": "Bokshi - Official Trailer - In Cinemas 9 October, 2026",
-        "type": "Trailer",
-        "published_at": "2026-08-23T20:14:42.000Z"
-      },
-      {
-        "key": "2nKLfpXRuEM",
-        "name": "Bokshi \u2013 Official Teaser",
-        "type": "Teaser",
-        "published_at": "2024-12-22T05:36:58.000Z"
-      }
-    ]
-  },
-  {
-    "id": 1559980,
-    "title": "The Gospel of Christmas",
-    "release_date": "2026-11-11",
-    "poster": "https://image.tmdb.org/t/p/w500/ihbN6lNDXKe6w9xE6IBFMVF2Rkr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg",
-    "overview": "A struggling pastor moves his family to a troubled New York neighborhood, where they must save a neglected church from foreclosure before Christmas.",
-    "theatrical": false,
-    "trailer_published": "2026-10-16T14:00:00.000Z",
-    "videos": [
-      {
-        "key": "lXh2rNl2wdQ",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-16T14:00:00.000Z"
       }
     ]
   },
@@ -2844,24 +2826,6 @@
     ]
   },
   {
-    "id": 1793132,
-    "title": "Repo! This Movie: The Anatomy of a Cult",
-    "release_date": "2026-10-13",
-    "poster": "https://image.tmdb.org/t/p/w500/uHyaEQRk6N9MiC0y0gj8rpHyZrb.jpg",
-    "backdrop": "",
-    "overview": "Featuring insights from director Darren Lynn Bousman and cast members, a look at how the dark, cybergoth rock opera Repo! The Genetic Opera \u2013 originating from a modest theatrical stage play \u2013 blended industrial goth aesthetics, high-camp operatic numbers, and comic-book gore into an enduring midnight-movie cult classic. The feature-length documentary highlights the grassroots fan movement, shadowcasts, and interactive community gatherings, ala The Rocky Horror Picture Show.",
-    "theatrical": false,
-    "trailer_published": "2026-10-13T12:04:04.000Z",
-    "videos": [
-      {
-        "key": "SaFfp7tdp5w",
-        "name": "REPO! THIS MOVIE: The Anatomy of a Cult (Official Trailer)",
-        "type": "Trailer",
-        "published_at": "2026-10-13T12:04:04.000Z"
-      }
-    ]
-  },
-  {
     "id": 1506401,
     "title": "The Child",
     "release_date": "2026-11-27",
@@ -2948,6 +2912,24 @@
         "name": "Scorpion - Official Trailer",
         "type": "Trailer",
         "published_at": "2026-10-11T03:25:16.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1297467,
+    "title": "The Exorcist: Martyrs",
+    "release_date": "2027-03-12",
+    "poster": "https://image.tmdb.org/t/p/w500/nituVk6sSSyOk1Q3SWjs5DmefVU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/zdc2FBYjzHhkF1aFzHEjMPw1Ctj.jpg",
+    "overview": "Thirteen years ago, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him.",
+    "theatrical": true,
+    "trailer_published": "2026-10-09T22:31:45.000Z",
+    "videos": [
+      {
+        "key": "iIEYfH-jg1Y",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-09T22:31:45.000Z"
       }
     ]
   },
@@ -3050,7 +3032,7 @@
   {
     "id": 1630464,
     "title": "Clarissa",
-    "release_date": "2026-12-11",
+    "release_date": "2026-12-18",
     "poster": "https://image.tmdb.org/t/p/w500/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg",
     "overview": "Across a single day in Lagos, Clarissa prepares to host a high society party at her home, as her complicated past begins to consume her, in the form of now-distant friends and loves from her youth. Simultaneously, Septimus, a young soldier, is haunted by his own memories of the horrors he has witnessed and endured. As perspectives traverse past and present, across the bourgeois and those too easily forgotten by society, a delicate portrait of contemporary Nigeria emerges.",
@@ -3087,7 +3069,7 @@
     "id": 1765072,
     "title": "You Can See Everything",
     "release_date": "2026-10-16",
-    "poster": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/vzAa3LYFQv3swpc2N0LSk2qIteh.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
     "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
     "theatrical": true,
@@ -3267,7 +3249,7 @@
     "id": 1389765,
     "title": "Batman: Knightfall Part 2: Knightquest",
     "release_date": "2026-12-15",
-    "poster": "https://image.tmdb.org/t/p/w500/nIc9dGVJAYtG3zMoHz8pWHmFC8B.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/fCzWH8gImd5oAmT5d89fPw66IsA.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
     "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
     "theatrical": true,
