@@ -1,9 +1,63 @@
 [
   {
+    "id": 1090869,
+    "title": "The Lord of the Rings: The Hunt for Gollum",
+    "release_date": "2027-12-17",
+    "poster": "https://image.tmdb.org/t/p/w500/xXZdyOcQtCmivHyAY5OOdxDoWAs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/aCubFc5ddEzeUVSjkwDAyAfzYnd.jpg",
+    "overview": "Set between The Hobbit and The Lord of the Rings trilogies, Strider and Gandalf search for the corrupted Hobbit Gollum to learn more information about Bilbo Baggins' ring.",
+    "theatrical": true,
+    "trailer_published": "2026-12-14T17:00:32.000Z",
+    "videos": [
+      {
+        "key": "xzusELQ8lJU",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-14T17:00:32.000Z"
+      }
+    ]
+  },
+  {
+    "id": 1300926,
+    "title": "The Angry Birds Movie 3",
+    "release_date": "2026-12-23",
+    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
+    "theatrical": true,
+    "trailer_published": "2026-12-13T20:15:05.000Z",
+    "videos": [
+      {
+        "key": "FjYzudbOzlY",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-11-04T13:59:35.000Z"
+      },
+      {
+        "key": "a9DB_aUMzME",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-29T13:00:01.000Z"
+      },
+      {
+        "key": "hL_AKDDbTO0",
+        "name": "The Whole Flock",
+        "type": "Teaser",
+        "published_at": "2026-12-13T20:15:05.000Z"
+      },
+      {
+        "key": "x5LpZ6GKMuI",
+        "name": "uh-oh",
+        "type": "Teaser",
+        "published_at": "2026-12-12T22:31:41.000Z"
+      }
+    ]
+  },
+  {
     "id": 1170608,
     "title": "Dune: Part Three",
-    "release_date": "2026-12-15",
-    "poster": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+    "release_date": "2026-12-18",
+    "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
     "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
     "theatrical": true,
@@ -72,42 +126,6 @@
     ]
   },
   {
-    "id": 1300926,
-    "title": "The Angry Birds Movie 3",
-    "release_date": "2026-12-23",
-    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
-    "theatrical": true,
-    "trailer_published": "2026-12-12T10:00:12.000Z",
-    "videos": [
-      {
-        "key": "FjYzudbOzlY",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-11-04T13:59:35.000Z"
-      },
-      {
-        "key": "a9DB_aUMzME",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-06-29T13:00:01.000Z"
-      },
-      {
-        "key": "wySZu0wR_Ak",
-        "name": "TV Spot: \u201cWhat\u2019s your Coffee Order?\u201d",
-        "type": "Teaser",
-        "published_at": "2026-12-12T10:00:12.000Z"
-      },
-      {
-        "key": "fjL059Hih1k",
-        "name": "TV Spot: \"Poker Night\"",
-        "type": "Teaser",
-        "published_at": "2026-12-11T22:00:25.000Z"
-      }
-    ]
-  },
-  {
     "id": 891621,
     "title": "Wild Horse Nine",
     "release_date": "2026-11-06",
@@ -147,8 +165,8 @@
     "id": 1003596,
     "title": "Avengers: Doomsday",
     "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "theatrical": true,
     "trailer_published": "2026-12-11T17:51:28.000Z",
@@ -290,7 +308,7 @@
   {
     "id": 1458319,
     "title": "How to Train Your Dragon 2",
-    "release_date": "2027-06-11",
+    "release_date": "2027-05-21",
     "poster": "https://image.tmdb.org/t/p/w500/cCWu39xB8P5SFRCaCxgkzmxy9jE.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/aEk9boVHUed1tnewX2LL2TRXI01.jpg",
     "overview": "Two years after Hiccup, Toothless, Astrid, and their friends united Vikings and dragons, harmony reigns on the island of Berk. Chief Stoick the Vast is now beginning to prepare Hiccup to lead, even if Hiccup himself isn\u2019t quite sure about that plan. He would much rather be traveling the wider world with Toothless, helping to resolve human-dragon conflicts beyond Berk, and that goal will lead him to a life-changing discovery. However, a new threat is brewing. A vengeful warlord, who harbors a simmering rage toward Hiccup\u2019s family, is building an army powerful enough to destroy the peace that Hiccup and his friends fought to create. Now, all of Berk must bring together everything they know about dragons and justice to protect the people, and dragons, they most love.",
@@ -364,7 +382,7 @@
     "title": "King",
     "release_date": "2026-12-24",
     "poster": "https://image.tmdb.org/t/p/w500/Aq5J3pzesN7WJLIzEkWD2b4FqV9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/mjiDUz5idO9LrJC40JphKmSqjfF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/tInyP783MTHruydmJMSo7mfag1U.jpg",
     "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
     "theatrical": true,
     "trailer_published": "2026-12-10T02:25:23.000Z",
@@ -388,7 +406,7 @@
     "title": "Puzzling",
     "release_date": "2026-12-09",
     "poster": "https://image.tmdb.org/t/p/w500/cYIAw0BTVDUIebwfATETL9GMasC.jpg",
-    "backdrop": "",
+    "backdrop": "https://image.tmdb.org/t/p/w780/zDPXfnRzpSjgQEYdTsDhrpGwrVm.jpg",
     "overview": "Where do all of those missing pieces go.",
     "theatrical": true,
     "trailer_published": "2026-12-09T17:00:12.000Z",
@@ -478,7 +496,7 @@
     "title": "Sonic the Hedgehog 4",
     "release_date": "2027-03-15",
     "poster": "https://image.tmdb.org/t/p/w500/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/3BLIPBmB2sOozlFN5rBBgXSvZ3P.jpg",
     "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
     "theatrical": true,
     "trailer_published": "2026-12-09T13:03:57.000Z",
@@ -556,7 +574,7 @@
     "title": "Painter",
     "release_date": "2027-01-15",
     "poster": "https://image.tmdb.org/t/p/w500/l9bdGXAu3DYvGoFPV7jcgyu5Z78.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/waxNRahsgtEgwHlyEKlMlQgNUaU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/lDQi9h8IAJSQs590D6FCaMs4ZjS.jpg",
     "overview": "Painter, a young woman raised in the unforgiving hills of Appalachia, was molded by her adoptive father Henry into a survivor\u2014tough, cunning, and relentless. When he's kidnapped, she's pulled into a high-stakes world of international espionage, where the clock is ticking and saving him will take every ruthless skill she has ever learned.",
     "theatrical": true,
     "trailer_published": "2026-12-08T17:00:09.000Z",
@@ -753,7 +771,7 @@
     "id": 911916,
     "title": "Spider-Man: Beyond the Spider-Verse",
     "release_date": "2027-06-18",
-    "poster": "https://image.tmdb.org/t/p/w500/p5vmsLS98qZXWzsHt18O1nDFWxQ.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/jsMslDmt9Epo7Psq1JQph6Wukm3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/7tT2w75p69nll5PvALpWFCYx5dU.jpg",
     "overview": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
     "theatrical": true,
@@ -1115,7 +1133,7 @@
     "release_date": "2026-12-04",
     "poster": "https://image.tmdb.org/t/p/w500/aJdGySccVwjH0F4QMbNziOnIukZ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/mFg8dG2mDA4MIHJ0Leu2FZvMCGJ.jpg",
-    "overview": "Prior to the election of John F. Kennedy in 1960, his father Joe Kennedy asked for a favor from mob boss Sam Giancana and the Chicago Outfit to ensure a win for the younger Kennedy. However, during the presidency, the national organized crime syndicate came under heavy fire from Attorney General Bobby Kennedy. The mob answered this perceived betrayal with the ultimate revenge: the assassination of the 35th President of the United States on November 22, 1963. The events are depicted through the perspective of Sam Giancana's brother, Pepe, who was present during the critical planning stages, detailing the intricate circumstances and the mob's direct involvement in setting up the assassination.",
+    "overview": "Through the eyes of mob boss Sam Giancana's brother, Pepe, an alleged conspiracy unfolds linking the Kennedy family's ties to organized crime with the assassination of President John F. Kennedy.",
     "theatrical": true,
     "trailer_published": "2026-12-01T17:41:52.000Z",
     "videos": [
@@ -1154,24 +1172,6 @@
         "name": "Official Teaser",
         "type": "Teaser",
         "published_at": "2026-11-23T16:07:45.000Z"
-      }
-    ]
-  },
-  {
-    "id": 701244,
-    "title": "The Take",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9kBIW4o8xE137IE6XbLdnxXlgTn.jpg",
-    "overview": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
-    "theatrical": true,
-    "trailer_published": "2026-12-01T14:00:00.000Z",
-    "videos": [
-      {
-        "key": "XR0zx5NUu-I",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-12-01T14:00:00.000Z"
       }
     ]
   },
@@ -1232,7 +1232,7 @@
   {
     "id": 1492198,
     "title": "Artificial",
-    "release_date": "2026-12-25",
+    "release_date": "2026-12-15",
     "poster": "https://image.tmdb.org/t/p/w500/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
     "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
@@ -1470,30 +1470,6 @@
     ]
   },
   {
-    "id": 1473784,
-    "title": "Bunker",
-    "release_date": "2026-12-11",
-    "poster": "https://image.tmdb.org/t/p/w500/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/6wGVsj5R33KSSCiZpQy6akylJ0y.jpg",
-    "overview": "When an architect accepts a morally ambiguous project \u2014 building a survivalist bunker for a tech billionaire \u2014 his wife of 17 years begins to question their relationship.",
-    "theatrical": true,
-    "trailer_published": "2026-11-24T11:00:13.000Z",
-    "videos": [
-      {
-        "key": "6Z-78xNh2KI",
-        "name": "UK Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-24T11:00:13.000Z"
-      },
-      {
-        "key": "fdkwGvMB5zQ",
-        "name": "Official US Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-21T20:08:41.000Z"
-      }
-    ]
-  },
-  {
     "id": 1517333,
     "title": "K-POP: The Debut",
     "release_date": "2027-02-26",
@@ -1564,8 +1540,8 @@
     "title": "Wildwood",
     "release_date": "2026-10-23",
     "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9nj4hBccBXBIrUpW7HHvrsownz2.jpg",
-    "overview": "After her baby brother is abducted by a murder of crows, a headstrong teenager and her unlikely companion must risk everything by entering a darkly magical forest teeming with talking animals, bandits, and powerful forces to bring him home.",
+    "backdrop": "https://image.tmdb.org/t/p/w780/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+    "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
     "theatrical": true,
     "trailer_published": "2026-11-19T18:00:05.000Z",
     "videos": [
@@ -1894,7 +1870,7 @@
     "title": "Ray Gunn",
     "release_date": "2026-12-04",
     "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
     "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
     "theatrical": true,
     "trailer_published": "2026-11-12T14:30:02.000Z",
@@ -1959,7 +1935,7 @@
     "id": 1625106,
     "title": "Permafrost",
     "release_date": "2026-12-10",
-    "poster": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/7ZDnX56F1UcXxNJCwbM9o45zkaa.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
     "overview": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
     "theatrical": false,
@@ -2133,7 +2109,7 @@
     "id": 1457866,
     "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
     "release_date": "2026-11-25",
-    "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
     "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
     "theatrical": true,
@@ -2235,7 +2211,7 @@
     "id": 1515392,
     "title": "Bad Day",
     "release_date": "2026-12-11",
-    "poster": "https://image.tmdb.org/t/p/w500/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
     "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
     "theatrical": false,
@@ -2490,6 +2466,42 @@
     ]
   },
   {
+    "id": 1553200,
+    "title": "Rascal Does Not Dream of a Dear Friend",
+    "release_date": "2027-02-21",
+    "poster": "https://image.tmdb.org/t/p/w500/r9dM8DnN4odN4eV1D92Tc5SS4Ic.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/iR3R7012MUISPSejxeGFEXHfhDE.jpg",
+    "overview": "Faced with the truth about Miori and Touko Kirishima, Sakuta must make a choice.",
+    "theatrical": true,
+    "trailer_published": "2026-10-29T16:00:01.000Z",
+    "videos": [
+      {
+        "key": "7zwJY5D4UQ8",
+        "name": "Main Trailer [Subtitled]",
+        "type": "Trailer",
+        "published_at": "2026-10-29T16:00:01.000Z"
+      },
+      {
+        "key": "sFmnbdPwbrQ",
+        "name": "Official Trailer 2 [Subtitled]",
+        "type": "Trailer",
+        "published_at": "2026-06-25T17:00:38.000Z"
+      },
+      {
+        "key": "hIneMTqP_Gc",
+        "name": "Official Trailer [Subtitled]",
+        "type": "Trailer",
+        "published_at": "2026-03-30T19:00:00.000Z"
+      },
+      {
+        "key": "tUyJc46lHCE",
+        "name": "Teaser Trailer [Subtitled]",
+        "type": "Teaser",
+        "published_at": "2025-10-01T15:01:44.000Z"
+      }
+    ]
+  },
+  {
     "id": 1616687,
     "title": "Never Surrender",
     "release_date": "2026-11-12",
@@ -2566,7 +2578,7 @@
     "title": "Way of the Warrior Kid",
     "release_date": "2026-11-24",
     "poster": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/tF878APStScPbRUuse1VT3x7FgX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/hKw8dqVdqNRIuBJUAjUkyaWEnvs.jpg",
     "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
     "theatrical": false,
     "trailer_published": "2026-10-27T12:59:55.000Z",
@@ -3036,20 +3048,20 @@
     ]
   },
   {
-    "id": 1389379,
-    "title": "Ranabaali",
-    "release_date": "2026-10-16",
-    "poster": "https://image.tmdb.org/t/p/w500/cXaCyYYbafVyMrs8rwKmxezBYPJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/xpImgnsxuqb3VOp0QRtXTS5uBRi.jpg",
-    "overview": "Set in 19th-century British India, a fierce leader rises from a drought-stricken land to fight colonial oppression and atrocities.",
+    "id": 1297467,
+    "title": "The Exorcist: Martyrs",
+    "release_date": "2027-03-12",
+    "poster": "https://image.tmdb.org/t/p/w500/nituVk6sSSyOk1Q3SWjs5DmefVU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/zdc2FBYjzHhkF1aFzHEjMPw1Ctj.jpg",
+    "overview": "Thirteen years ago, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him.",
     "theatrical": true,
-    "trailer_published": "2026-10-08T17:51:49.000Z",
+    "trailer_published": "2026-10-09T22:31:45.000Z",
     "videos": [
       {
-        "key": "4AejYUbJiDs",
-        "name": "Ranabaali Official Trailer (Telugu) | Vijay Deverakonda | Rashmika | Rahul Sankrityan | Ajay-Atul",
+        "key": "iIEYfH-jg1Y",
+        "name": "Official Trailer",
         "type": "Trailer",
-        "published_at": "2026-10-08T17:51:49.000Z"
+        "published_at": "2026-10-09T22:31:45.000Z"
       }
     ]
   },
@@ -3268,7 +3280,7 @@
     "title": "Gremlins 3",
     "release_date": "2028-10-06",
     "poster": "https://image.tmdb.org/t/p/w500/i23drDYlMobxkRLRstynrfVkPqL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/38IJRb3HJFBhe0e6z8dXkhOGcJj.jpg",
+    "backdrop": "",
     "overview": "The third installment in the franchise. Plot TBA.",
     "theatrical": true,
     "trailer_published": "2026-09-24T00:14:03.000Z",
@@ -3312,7 +3324,7 @@
     "poster": "https://image.tmdb.org/t/p/w500/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
     "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
-    "theatrical": true,
+    "theatrical": false,
     "trailer_published": "2026-09-19T21:30:14.000Z",
     "videos": [
       {
@@ -3436,7 +3448,7 @@
     "title": "Zero A.D.: The Birth of Christ",
     "release_date": "2026-12-11",
     "poster": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
     "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
     "theatrical": true,
     "trailer_published": "2026-09-08T15:00:01.000Z",
@@ -3520,7 +3532,7 @@
     "title": "Club Kid",
     "release_date": "2026-11-06",
     "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/megaft44gjiiDm7KD074VsjXY4Q.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
     "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
     "theatrical": true,
     "trailer_published": "2026-08-19T12:07:41.000Z",
