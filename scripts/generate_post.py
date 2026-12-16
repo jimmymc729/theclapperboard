@@ -1245,7 +1245,7 @@ def quality_problems(draft: dict, category: str, flickle: bool = False) -> list:
     problems = []
     texts = [("title", draft.get("title", "")), ("dek", draft.get("dek", ""))]
     items = draft.get("items") or []
-    is_list = bool(items) and not any("emoji" in i or "quote" in i for i in items)
+    is_list = bool(items) and not any("emoji" in i or "quote" in i or "pick" in i for i in items)
     for n, it in enumerate(items, 1):
         texts.append((f"item {n} heading", it.get("heading", "")))
         texts.append((f"item {n} text", it.get("text", "")))
@@ -1277,6 +1277,8 @@ def quality_problems(draft: dict, category: str, flickle: bool = False) -> list:
             nums = len(re.findall(r"\d[\d,.]*%?", it.get("text") or ""))
             if nums > 8:
                 problems.append(f"item {n} has {nums} numbers: keep only the one or two that carry the point")
+    if is_special_game(draft):
+        return problems + special_game_problems(draft)
     sources = draft.get("sources") or []
     if not draft.get("quiz"):
         good = [x for x in sources if not any(d in (x.get("url") or "") for d in AGGREGATOR_DOMAINS)]
@@ -1284,6 +1286,113 @@ def quality_problems(draft: dict, category: str, flickle: bool = False) -> list:
         if len(good) < need:
             problems.append(f"needs at least {need} non-aggregator sources (has {len(good)})")
     return problems
+
+
+def tmdb_movie_art(title: str, year: int = None) -> dict:
+    """Poster and best backdrop for one movie: {"poster", "backdrop"} (full
+    URLs, either may be ""). Used by the poster, year, this-or-that and
+    odd-one-out game formats, which need no vision pick."""
+    poster_path, backdrops = tmdb_backdrop_candidates(title, year)
+    return {
+        "poster": TMDB_POSTER_IMG + poster_path if poster_path else "",
+        "backdrop": TMDB_BACKDROP_IMG + backdrops[0] if backdrops else "",
+    }
+
+
+def _title_year(t: str):
+    import re
+    m = re.match(r"^(.*?)\s*\((\d{4})\)\s*$", t or "")
+    return (m.group(1), int(m.group(2))) if m else (t, None)
+
+
+def is_special_game(draft: dict) -> bool:
+    return "poster_guess" in draft or "year_guess" in draft or any("pick" in i for i in draft.get("items") or [])
+
+
+def build_special_game(slug: str, draft: dict):
+    """The four game formats that need no item/lookup machinery. Draft
+    shapes (movie titles always "Name (YYYY)"):
+
+    poster_guess: {"title","dek","poster_guess":{"intro","movies":["Jaws (1975)", ...]}}
+    year_guess:   {"title","dek","year_guess":{"intro","movies":["Jaws (1975)", ...]}}
+    this or that / odd one out:
+      {"title","dek","intro","items":[{"number":1,"pick":"versus"|"odd",
+        "question":"Which came out first?","options":["A (1984)","B (1985)"],
+        "answer":"A (1984)","reveal_text":"..."}]}
+      versus = exactly 2 options, odd = exactly 4.
+    """
+    now = datetime.now(timezone.utc)
+    base = {"slug": slug, "title": draft["title"], "dek": draft.get("dek", ""), "category": "Games",
+            "date": now.strftime("%Y-%m-%d"), "generated_at": now.isoformat()}
+    for key in ("poster_guess", "year_guess"):
+        if key in draft:
+            movies = []
+            for t in draft[key]["movies"]:
+                name, year = _title_year(t)
+                art = tmdb_movie_art(name, year)
+                if not art["poster"]:
+                    print(f"  no poster for {t}, skipping it")
+                    continue
+                m = {"title": name}
+                if key == "poster_guess":
+                    m["poster"] = art["poster"]
+                else:
+                    m["year"], m["image"] = year, art["poster"]
+                movies.append(m)
+            if len(movies) < 5:
+                print("  fewer than 5 posters found, skipping post")
+                return None
+            img = "poster" if key == "poster_guess" else "image"
+            return {**base, "cover_image": movies[0][img],
+                    key: {"intro": draft[key].get("intro", ""), "movies": movies},
+                    "sources": draft.get("sources", []), "related": []}
+    items = []
+    for it in draft["items"]:
+        name, year = _title_year(it["answer"])
+        art = tmdb_movie_art(name, year)
+        # Years are only in the draft so the checks can test them: they
+        # would give the answer away on a this-or-that button.
+        clean = {k: it[k] for k in ("number", "pick", "question", "reveal_text") if k in it}
+        clean["answer"] = name
+        clean["options"] = [{"title": _title_year(o)[0]} for o in it["options"]]
+        if art["backdrop"] or art["poster"]:
+            clean["reveal_image"] = art["backdrop"] or art["poster"]
+        items.append(clean)
+    cover = next((i["reveal_image"] for i in items if i.get("reveal_image")), "")
+    return {**base, "cover_image": cover, "intro": draft.get("intro", ""), "items": items,
+            "sources": draft.get("sources", []), "related": []}
+
+
+def special_game_problems(draft: dict) -> list:
+    """Shape checks for build_special_game drafts."""
+    import re
+    probs = []
+    ty = re.compile(r"^.+ \(\d{4}\)$")
+    for key in ("poster_guess", "year_guess"):
+        if key in draft:
+            mv = draft[key].get("movies") or []
+            if not 5 <= len(mv) <= 10:
+                probs.append(f"{key} needs 5-10 movies (has {len(mv)})")
+            probs += [f"{key}: '{t}' must look like 'Title (YYYY)'" for t in mv if not ty.match(t)]
+            return probs
+    for it in draft.get("items") or []:
+        n, opts = it.get("number"), it.get("options") or []
+        want = 2 if it.get("pick") == "versus" else 4
+        if len(opts) != want:
+            probs.append(f"item {n}: {it.get('pick')} needs {want} options")
+        if it.get("answer") not in opts:
+            probs.append(f"item {n}: answer is not one of the options")
+        probs += [f"item {n}: '{o}' must look like 'Title (YYYY)'" for o in opts if not ty.match(o)]
+        if it.get("pick") == "versus" and len(opts) == 2 and all(ty.match(o) for o in opts):
+            if opts[0][-5:-1] == opts[1][-5:-1]:
+                probs.append(f"item {n}: both movies came out the same year")
+        txt = (it.get("question", "") + " " + it.get("reveal_text", ""))
+        for w in BANNED_WORDS:
+            if re.search(r"(?<![a-z])" + re.escape(w) + r"(?![a-z])", txt.lower()):
+                probs.append(f"item {n}: uses the word '{w}'")
+        if "—" in txt or "–" in txt:
+            probs.append(f"item {n}: contains an em/en dash")
+    return probs
 
 
 def from_draft_cli():
@@ -1333,7 +1442,10 @@ def from_draft_cli():
     if out_path.exists():
         sys.exit(f"{out_path.relative_to(REPO_ROOT)} already exists - pick a new slug.")
 
-    post = build_post(slug, args.category, draft, load_used_images(), args.opinion)
+    if is_special_game(draft):
+        post = build_special_game(slug, draft)
+    else:
+        post = build_post(slug, args.category, draft, load_used_images(), args.opinion)
     if post is None:
         sys.exit(f"Could not finish {slug} - see messages above.")
     if args.flickle_answer:
@@ -1355,7 +1467,9 @@ def from_draft_cli():
         post["series"] = args.series
     CONTENT_DIR.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(post, indent=2) + "\n")
-    n_desc = f"quiz, {len(post['quiz']['results'])} results" if post.get("quiz") else f"{len(post['items'])} items"
+    n_desc = (f"quiz, {len(post['quiz']['results'])} results" if post.get("quiz")
+              else f"{len(post['items'])} items" if post.get("items")
+              else f"{len((post.get('poster_guess') or post.get('year_guess'))['movies'])} movies")
     print(f"wrote {out_path.relative_to(REPO_ROOT)} ({n_desc})")
 
 
