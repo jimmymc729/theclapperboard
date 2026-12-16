@@ -122,6 +122,71 @@ def fetch_event_counts(client, event_name: str) -> dict:
     return counts
 
 
+GAMES_OUT_PATH = REPO_ROOT / "content" / "games_stats.json"
+POSTS_DIR = REPO_ROOT / "content" / "posts"
+
+
+def game_format(post: dict) -> str:
+    """Same format names script.js sends as game_format."""
+    if post.get("category") != "Games":
+        return ""
+    if post.get("quiz"):
+        return "quiz"
+    if post.get("poster_guess"):
+        return "poster"
+    if post.get("year_guess"):
+        return "year"
+    for it in post.get("items") or []:
+        if "pick" in it:
+            return it["pick"]
+        if "emoji" in it:
+            return "emoji"
+        if "quote" in it:
+            return "quote"
+    return ""
+
+
+def write_games_stats(views: dict, starts: dict, finishes: dict, shares: dict, nexts: dict):
+    """content/games_stats.json: how each game and each format is doing.
+    start_rate = starts / views (did the page make people want to play),
+    finish_rate = finishes / starts (did they stay to the end). The daily
+    writing task reads this to pick formats. game_start / game_finish only
+    exist from 2026-12-17, so early numbers are small."""
+    from datetime import date
+    games, formats = {}, {}
+    redirects_path = REPO_ROOT / "content" / "redirects.json"
+    retired = set(json.loads(redirects_path.read_text())) if redirects_path.exists() else set()
+    for f in sorted(POSTS_DIR.glob("*.json")):
+        if f.stem in retired:
+            continue
+        try:
+            post = json.loads(f.read_text())
+        except ValueError:
+            continue
+        fmt = game_format(post)
+        if not fmt:
+            continue
+        slug = post.get("slug", f.stem)
+        row = {"format": fmt, "title": post.get("title", ""), "views": views.get(slug, 0),
+               "starts": starts.get(slug, 0), "finishes": finishes.get(slug, 0),
+               "shares": shares.get(slug, 0), "next_clicks": nexts.get(slug, 0)}
+        row["start_rate"] = round(row["starts"] / row["views"], 3) if row["views"] else None
+        row["finish_rate"] = round(row["finishes"] / row["starts"], 3) if row["starts"] else None
+        games[slug] = row
+        agg = formats.setdefault(fmt, {"games": 0, "views": 0, "starts": 0, "finishes": 0, "shares": 0, "next_clicks": 0})
+        agg["games"] += 1
+        for k in ("views", "starts", "finishes", "shares", "next_clicks"):
+            agg[k] += row[k]
+    for agg in formats.values():
+        agg["start_rate"] = round(agg["starts"] / agg["views"], 3) if agg["views"] else None
+        agg["finish_rate"] = round(agg["finishes"] / agg["starts"], 3) if agg["starts"] else None
+    out = {"updated": date.today().isoformat(), "days": DATE_RANGE_DAYS,
+           "tracking_since": "2026-12-17", "formats": formats,
+           "games": dict(sorted(games.items(), key=lambda kv: -kv[1]["views"]))}
+    GAMES_OUT_PATH.write_text(json.dumps(out, indent=2) + "\n")
+    print(f"Wrote game stats for {len(games)} games to {GAMES_OUT_PATH}")
+
+
 def main():
     if not GA4_PROPERTY_ID or not GA4_SERVICE_ACCOUNT_JSON:
         print(
@@ -137,6 +202,9 @@ def main():
         views = fetch_pageviews(client)
         reactions = fetch_event_counts(client, "reaction_click")
         shares = fetch_event_counts(client, "share_click")
+        starts = fetch_event_counts(client, "game_start")
+        finishes = fetch_event_counts(client, "game_finish")
+        nexts = fetch_event_counts(client, "game_next_click")
     except Exception as e:
         # Best-effort, same philosophy as update_trailers.py: a GA4 hiccup
         # (rate limit, transient auth issue, etc.) should never break the
@@ -158,6 +226,7 @@ def main():
 
     OUT_PATH.write_text(json.dumps(scores, indent=2) + "\n")
     print(f"Wrote engagement data for {len(scores)} posts to {OUT_PATH}")
+    write_games_stats(views, starts, finishes, shares, nexts)
 
 
 if __name__ == "__main__":
