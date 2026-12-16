@@ -53,7 +53,8 @@ on:
     # people commonly pick either. Two evenly-spaced runs (every 12 hours)
     # still keeps content feeling current without paying for update cycles
     # the site doesn't need anymore.
-    - cron: "23 0,12 * * *"  # ~00:23, 12:23 UTC every day
+    - cron: "23 0,10,12 * * *"  # ~00:23, 10:23, 12:23 UTC. 10:23 refreshes the Flickle
+                                # hints page just as a new puzzle day starts (UTC+14).
 
 permissions:
   contents: write
@@ -82,6 +83,10 @@ jobs:
           GA4_SERVICE_ACCOUNT_JSON: ${{ secrets.GA4_SERVICE_ACCOUNT_JSON }}
         run: python scripts/fetch_engagement.py
 
+      - name: Work out Flickle hints and past answers
+        continue-on-error: true
+        run: python scripts/flickle_hints.py
+
       - name: Build static HTML
         run: python build_site.py
 
@@ -89,7 +94,7 @@ jobs:
         run: |
           git config user.name "clapperboard-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add content/posts/ content/trailers.json content/engagement.json docs/ scripts/post_ideas.txt
+          git add content/posts/ content/trailers.json content/engagement.json content/flickle_hints.json content/flickle_archive.json docs/ scripts/post_ideas.txt
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
