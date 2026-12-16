@@ -645,6 +645,27 @@ def trending_small_card(p, root: str, number: int) -> str:
 """
 
 
+def homepage_trailer_shelf(trailers: list) -> list:
+    """The homepage shelf is the first thing under the top stories, so it
+    should show films people have heard of. trailers.json is ordered by
+    newest trailer, which let tiny releases (concert films, festival
+    one-offs) crowd out the big ones. Keep the newest-first order but only
+    from the more popular half of the library, English-language first.
+    Older trailers.json files have no popularity field: fall back to the
+    plain order."""
+    if not any(t.get("popularity") for t in trailers):
+        return trailers[:HOMEPAGE_TRAILER_SHELF_COUNT]
+    scores = sorted((t.get("popularity") or 0 for t in trailers), reverse=True)
+    cutoff = scores[min(len(scores) - 1, len(scores) // 3)]  # top third
+    big = [t for t in trailers if (t.get("popularity") or 0) >= cutoff]
+    english = [t for t in big if t.get("original_language") in ("en", "")]
+    rest = [t for t in big if t not in english]
+    shelf = (english + rest)[:HOMEPAGE_TRAILER_SHELF_COUNT]
+    if len(shelf) < HOMEPAGE_TRAILER_SHELF_COUNT:
+        shelf += [t for t in trailers if t not in shelf][: HOMEPAGE_TRAILER_SHELF_COUNT - len(shelf)]
+    return shelf
+
+
 def render_home(posts, trailers: list, engagement: dict) -> str:
     root = ""
     # The top hero+small-card treatment is a fixed, prominent slot, not
@@ -693,7 +714,7 @@ def render_home(posts, trailers: list, engagement: dict) -> str:
 
     trailers_html = ""
     if trailers:
-        cards = "".join(trailer_card(t, root) for t in trailers[:HOMEPAGE_TRAILER_SHELF_COUNT])
+        cards = "".join(trailer_card(t, root) for t in homepage_trailer_shelf(trailers))
         trailers_html = f"""  <section class="trailer-shelf">
     <h2 class="section-heading">🎥 Latest Trailers</h2>
     <div class="trailer-scroll">
@@ -1306,11 +1327,34 @@ def post_schema(p) -> str:
 MIN_RELATED = 6  # "Keep Reading" always shows at least this many rich cards
 
 
+_STOP = set("""the and for with that this from what your you are was were have has had just they them their about into than then when who whom which while been being over after before every these those those there here more most some very really still even ever never only also like movie movies film films actor actors actress star stars guess name emoji line lines character characters quiz facts fact behind scenes things thing people iconic classic classics real wild insane secret secrets made make making time times almost actually deep down bet cant can't don't didn't you'll you've won't isn't""".split())
+
+ENGAGEMENT = {}  # set in main(); views per slug, used to break ties in related posts
+
+
+def _keywords(p) -> set:
+    words = re.findall(r"[a-z0-9']+", (p.get("title", "") + " " + p.get("dek", "")).lower())
+    return {w for w in words if len(w) > 3 and w not in _STOP}
+
+
+def _format(p) -> str:
+    if p.get("quiz"):
+        return "quiz"
+    items = p.get("items") or [{}]
+    if "emoji" in items[0]:
+        return "emoji"
+    if "quote" in items[0]:
+        return "quote"
+    return "list"
+
+
 def pick_related_posts(p, posts_by_slug: dict) -> list:
-    """The post's own hand-picked `related` list, topped up with other posts
-    (same category first) if it doesn't reach MIN_RELATED — this section is
-    one of the main things keeping a reader on the site, so it should never
-    render as just one or two sparse cards."""
+    """The post's own hand-picked `related` list, topped up to MIN_RELATED
+    with the posts that share the most with it: words in the title/dek
+    (names, franchises, directors), then category, then format. Ties go to
+    posts readers actually open (ENGAGEMENT views). Previously the top-up
+    was just the newest posts in the same category, so nearly every post
+    showed the same six cards."""
     chosen_slugs = [
         r["slug"] for r in p.get("related", [])
         if r.get("slug") in posts_by_slug and r["slug"] != p["slug"]
@@ -1318,10 +1362,21 @@ def pick_related_posts(p, posts_by_slug: dict) -> list:
 
     if len(chosen_slugs) < MIN_RELATED:
         already = set(chosen_slugs) | {p["slug"]}
-        candidates = [s for s in posts_by_slug if s not in already]
-        same_category = [s for s in candidates if posts_by_slug[s].get("category") == p.get("category")]
-        other = [s for s in candidates if s not in same_category]
-        chosen_slugs += (same_category + other)[: MIN_RELATED - len(chosen_slugs)]
+        mine, my_fmt = _keywords(p), _format(p)
+
+        def score(slug):
+            q = posts_by_slug[slug]
+            shared = len(mine & _keywords(q))
+            views = ENGAGEMENT.get(slug, {}).get("views", 0)
+            return (
+                shared * 3
+                + (2 if q.get("category") == p.get("category") else 0)
+                + (1 if _format(q) == my_fmt else 0),
+                views,
+            )
+
+        candidates = sorted((s for s in posts_by_slug if s not in already), key=score, reverse=True)
+        chosen_slugs += candidates[: MIN_RELATED - len(chosen_slugs)]
 
     return [posts_by_slug[s] for s in chosen_slugs[:MIN_RELATED]]
 
@@ -1440,10 +1495,10 @@ def render_post_page(p, posts_by_slug: dict) -> str:
     </div>
   </div>
 
-{top_cta}
-
 {progress_html}
-{"".join(items_html)}
+{"".join(items_html[:1])}
+{top_cta}
+{"".join(items_html[1:])}
 
 {complete_html}
 
@@ -1486,6 +1541,7 @@ def main():
     trailers = load_trailers()
     HAS_TRAILERS = bool(trailers)
     engagement = load_engagement()
+    ENGAGEMENT.update(engagement)
 
     if OUT_DIR.exists():
         shutil.rmtree(OUT_DIR)
@@ -1539,13 +1595,23 @@ def main():
 
     (OUT_DIR / ".nojekyll").write_text("")
 
+    # lastmod = when a page's content really changed. Listing pages change
+    # whenever a post is added, so they get the newest post's date; each post
+    # gets its own publish date. (Stamping every URL with today's date on
+    # every rebuild taught search engines to ignore lastmod entirely.)
     today = datetime.now().strftime("%Y-%m-%d")
-    urls = ["/", "/posts/"] + [f"/posts/{slug}/" for slug in CATEGORY_SLUGS.values()] + [f"/posts/{p['slug']}/" for p in posts]
+    newest = max((p.get("date", "") for p in posts), default=today) or today
+    dated = [("/", newest), ("/posts/", newest)]
+    for category, slug in CATEGORY_SLUGS.items():
+        cat_dates = [p.get("date", "") for p in posts if p.get("category") == category]
+        dated.append((f"/posts/{slug}/", max(cat_dates, default=newest) or newest))
+    dated += [(f"/posts/{p['slug']}/", p.get("date") or newest) for p in posts]
     if trailers:
-        urls.append("/trailers/")
-        urls += [f"/trailers/{slugify(t['title'])}/" for t in trailers]
+        # Trailer pages are refreshed from TMDB on every run.
+        dated.append(("/trailers/", today))
+        dated += [(f"/trailers/{slugify(t['title'])}/", today) for t in trailers]
     sitemap_entries = "\n".join(
-        f"  <url><loc>{SITE['url']}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls
+        f"  <url><loc>{SITE['url']}{u}</loc><lastmod>{d[:10]}</lastmod></url>" for u, d in dated
     )
     (OUT_DIR / "sitemap.xml").write_text(f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
