@@ -1212,6 +1212,32 @@ AGGREGATOR_DOMAINS = ["screenrant.com", "collider.com", "cbr.com", "looper.com",
                       "thegamer.com", "giantfreakinrobot.com"]
 
 
+def overused_game_answers(limit: int = 3) -> dict:
+    """Answers already used in `limit` or more published guessing games
+    (Jurassic Park was in 10), lowercased without the year, with counts.
+    New games should reach for something fresher."""
+    import re
+    from collections import Counter
+    c = Counter()
+    try:
+        retired = set(json.loads((CONTENT_DIR.parent / "redirects.json").read_text()))
+    except (OSError, json.JSONDecodeError):
+        retired = set()
+    for f in CONTENT_DIR.glob("*.json"):
+        if f.stem in retired:
+            continue
+        try:
+            d = json.loads(f.read_text())
+        except (json.JSONDecodeError, OSError):
+            continue
+        if d.get("category") != "Games":
+            continue
+        seen = {re.sub(r"\s*\(\d{4}\)\s*$", "", i.get("reveal_title") or "").strip().lower()
+                for i in d.get("items") or [] if "emoji" in i or "quote" in i}
+        c.update(a for a in seen if a)
+    return {a: n for a, n in c.items() if n >= limit}
+
+
 def quality_problems(draft: dict, category: str, flickle: bool = False) -> list:
     """The house standard, checked mechanically before a post is written.
     Returns a list of plain-English problems; empty means it passes."""
@@ -1232,6 +1258,13 @@ def quality_problems(draft: dict, category: str, flickle: bool = False) -> list:
                 problems.append(f"{where}: uses the word '{w}'")
     if len(draft.get("title", "")) > 90:
         problems.append("title is over 90 characters")
+    clue_items = [i for i in items if "emoji" in i or "quote" in i]
+    if clue_items:
+        used = overused_game_answers()
+        for n, it in enumerate(items, 1):
+            a = re.sub(r"\s*\(\d{4}\)\s*$", "", it.get("reveal_title") or "").strip().lower()
+            if a in used:
+                problems.append(f"item {n}: '{it.get('reveal_title')}' is already the answer in {used[a]} other games; pick a less-used movie")
     if is_list:
         if len(items) < (4 if flickle else 5) or len(items) > 10:
             problems.append(f"list posts need 5-10 items (has {len(items)})")
