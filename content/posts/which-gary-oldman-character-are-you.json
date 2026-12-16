@@ -1,19 +1,19 @@
 {
   "slug": "which-gary-oldman-character-are-you",
-  "title": "Which Gary Oldman Character Are You? (There Are, Um, A Lot Of Options)",
-  "dek": "One actor, eight completely unhinged range extremes \u2014 take this quiz and find out if your soul is more Sirius Black or more Zorg.",
+  "title": "Sirius Black or Zorg? Which Gary Oldman Character Are You?",
+  "dek": "Wizard, vampire, prime minister, spy. Oldman's range is ridiculous, and your answers will reveal which of his faces is really yours.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg",
   "date": "2026-07-15",
   "generated_at": "2026-07-15T16:59:24.804507+00:00",
   "quiz": {
-    "intro": "No wrong answers here \u2014 just answer like you actually would, not like you're trying to 'win' a villain result.",
+    "intro": "Answer like you actually would, not like you're angling for a villain result.",
     "questions": [
       {
         "question": "Someone cuts you off in traffic. What's your honest first instinct?",
         "answers": [
           {
-            "text": "Laugh it off \u2014 life's too short and too weird to be mad",
+            "text": "Laugh it off. Life's too short and too weird to be mad",
             "result": "sirius"
           },
           {
@@ -42,7 +42,7 @@
             "result": "gordon"
           },
           {
-            "text": "Hosting \u2014 expensive wine, a captive audience, a little menace",
+            "text": "Hosting: expensive wine, a captive audience, a little menace",
             "result": "zorg"
           },
           {
@@ -109,7 +109,7 @@
             "result": "verger"
           },
           {
-            "text": "Lead from the shadows, quietly, completely",
+            "text": "Lead from the shadows, completely",
             "result": "smiley"
           }
         ]
@@ -136,14 +136,14 @@
         ]
       },
       {
-        "question": "What's your love language, basically?",
+        "question": "What's your love language, in a word?",
         "answers": [
           {
-            "text": "Obsession \u2014 total, controlling, unsettling obsession",
+            "text": "Obsession. Total, controlling, unsettling obsession",
             "result": "verger"
           },
           {
-            "text": "Quiet, devastating devotion I'll never say out loud",
+            "text": "Silent, devastating devotion I'll never say out loud",
             "result": "smiley"
           },
           {
@@ -232,21 +232,21 @@
         "key": "dracula",
         "name": "Count Dracula",
         "subtitle": "Bram Stoker's Dracula (1992)",
-        "description": "You're intense, magnetic, and just a little too dramatic about love \u2014 in the best, most gothic possible way. People remember the room the second you leave it.",
+        "description": "You're intense, magnetic, and just a little too dramatic about love, in the best, most gothic way possible. People remember the room the second you leave it.",
         "image": "https://image.tmdb.org/t/p/w780/ttrXZrApBvgR6GlFlTwvinZs1XX.jpg"
       },
       {
         "key": "gordon",
         "name": "Commissioner Jim Gordon",
         "subtitle": "The Dark Knight (2008)",
-        "description": "You're the one person still doing things the right way, even when it's exhausting and nobody's watching. Quiet, weary heroism is your whole personality.",
+        "description": "You're the one person still doing things the right way, even when it's exhausting and nobody's watching. Weary, understated heroism is your whole personality.",
         "image": "https://image.tmdb.org/t/p/w780/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg"
       },
       {
         "key": "zorg",
         "name": "Jean-Baptiste Emanuel Zorg",
         "subtitle": "The Fifth Element (1997)",
-        "description": "You're charming, a little unhinged, and weirdly persuasive about terrible ideas. You'd talk your way into \u2014 and out of \u2014 absolutely anything.",
+        "description": "You're charming, a little unhinged, and weirdly persuasive about terrible ideas. You'd talk your way into (and out of) anything.",
         "image": "https://image.tmdb.org/t/p/w780/te8612S3Ln7pNNO1sSy8SQMx4y1.jpg"
       },
       {
@@ -267,14 +267,14 @@
         "key": "verger",
         "name": "Mason Verger",
         "subtitle": "Hannibal (2001)",
-        "description": "You do not forget, and you definitely do not forgive. Cross you once and you'll be plotting the comeback for years \u2014 quietly, patiently, and a little terrifyingly.",
+        "description": "You do not forget, and you definitely do not forgive. Cross you once and you'll be plotting the comeback for years: patiently, silently, and a little terrifyingly.",
         "image": "https://image.tmdb.org/t/p/w780/hJrqYs6A8UjfPNKmtClhOw2FUjt.jpg"
       },
       {
         "key": "smiley",
         "name": "George Smiley",
         "subtitle": "Tinker Tailor Soldier Spy (2011)",
-        "description": "You say almost nothing and notice absolutely everything. Your power isn't loud \u2014 it's the fact that you were three steps ahead the entire time.",
+        "description": "You say almost nothing and notice everything. Your power isn't loud. It's the fact that you were three steps ahead the entire time.",
         "image": "https://image.tmdb.org/t/p/w780/9KhFLLY5bKX99WWVmtteKrL3EaZ.jpg"
       }
     ]

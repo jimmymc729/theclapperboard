@@ -1,13 +1,13 @@
 {
   "slug": "which-sandra-bullock-character-are-you",
-  "title": "Which Sandra Bullock Character Would You Actually Be In A Crisis?",
-  "dek": "Eight roles, eight completely different survival instincts \u2014 answer honestly and find out if you're a Gracie, a Ryan, or a full-blown Malorie.",
+  "title": "Which Sandra Bullock Character Would You Be When It All Goes Wrong?",
+  "dek": "Runaway bus, drifting space station or a blindfolded river trip. Answer on instinct and find out if you're a Gracie, a Ryan or a full Malorie.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/2O5RtfHoMesQ2UTHjnVo1OdQzRl.jpg",
   "date": "2026-07-17",
   "generated_at": "2026-07-17T19:40:16.722005+00:00",
   "quiz": {
-    "intro": "No wrong answers here \u2014 just pick whatever your gut says first.",
+    "intro": "Pick whatever your gut says first. Second-guessing is for Margaret Tate's assistants.",
     "questions": [
       {
         "question": "The building alarm just went off. What's your first move?",
@@ -17,11 +17,11 @@
             "result": "gracie"
           },
           {
-            "text": "Adrenaline takes over \u2014 I'm acting before I've even finished processing what's happening.",
+            "text": "Adrenaline takes over. I'm acting before I've even finished processing what's happening.",
             "result": "annie"
           },
           {
-            "text": "I freeze for a beat, then quietly do the brave thing because nobody else is.",
+            "text": "I freeze for a beat, then do the brave thing because nobody else is.",
             "result": "lucy"
           },
           {
@@ -34,7 +34,7 @@
         "question": "What's your actual love language?",
         "answers": [
           {
-            "text": "Bonding with a total stranger under insane pressure and somehow it just... works.",
+            "text": "Bonding with a total stranger under ridiculous pressure and somehow it just... works.",
             "result": "annie"
           },
           {
@@ -42,7 +42,7 @@
             "result": "lucy"
           },
           {
-            "text": "Trust built in total silence \u2014 someone who has my back with zero need for words.",
+            "text": "Trust built in total silence: someone who has my back with zero need for words.",
             "result": "ryan"
           },
           {
@@ -55,11 +55,11 @@
         "question": "How would your coworkers describe your ambition?",
         "answers": [
           {
-            "text": "Quietly dreaming way bigger than my day job while I punch the clock.",
+            "text": "Secretly dreaming way bigger than my day job while I punch the clock.",
             "result": "lucy"
           },
           {
-            "text": "Driven to the point of tunnel vision \u2014 I need to finish what I started.",
+            "text": "Driven to the point of tunnel vision. I need to finish what I started.",
             "result": "ryan"
           },
           {
@@ -76,7 +76,7 @@
         "question": "Pick your ideal rainy Sunday.",
         "answers": [
           {
-            "text": "Total, blissful silence. No noise, no people, just quiet.",
+            "text": "Total, blissful silence. No noise, no people, just stillness.",
             "result": "ryan"
           },
           {
@@ -94,7 +94,7 @@
         ]
       },
       {
-        "question": "Your boss just gave you an insane, borderline unfair assignment. You...",
+        "question": "Your boss just gave you an outrageous, borderline unfair assignment. You...",
         "answers": [
           {
             "text": "Push back immediately and negotiate the terms on my own.",
@@ -105,7 +105,7 @@
             "result": "malorie"
           },
           {
-            "text": "Turn it into an opportunity and quietly recruit allies to help pull it off.",
+            "text": "Turn it into an opportunity and recruit allies on the side to help pull it off.",
             "result": "debbie"
           },
           {
@@ -147,7 +147,7 @@
             "result": "margaret"
           },
           {
-            "text": "Laugh it off \u2014 loudly, awkwardly, and completely unbothered.",
+            "text": "Laugh it off: loudly, awkwardly, and completely unbothered.",
             "result": "gracie"
           },
           {
@@ -189,7 +189,7 @@
             "result": "annie"
           },
           {
-            "text": "By quietly doing the brave, selfless thing without expecting credit.",
+            "text": "By doing the brave, selfless thing without expecting credit.",
             "result": "lucy"
           },
           {
@@ -225,28 +225,28 @@
         "key": "gracie",
         "name": "Gracie Hart",
         "subtitle": "Miss Congeniality (2000)",
-        "description": "You're the undercover overachiever \u2014 self-deprecating, a little clumsy, allergic to feminine expectations, but somehow always the one who ends up saving the day and winning everyone over anyway. You'd rather crack a joke than admit you're trying hard, but you're trying really hard.",
+        "description": "You're the undercover overachiever: self-deprecating, a little clumsy, allergic to feminine expectations, but somehow always the one who ends up saving the day and winning everyone over anyway. You'd rather crack a joke than admit you're trying hard, but you're trying really hard.",
         "image": "https://image.tmdb.org/t/p/w780/2O5RtfHoMesQ2UTHjnVo1OdQzRl.jpg"
       },
       {
         "key": "annie",
         "name": "Annie Porter",
         "subtitle": "Speed (1994)",
-        "description": "You're scared, you'll admit it, and you keep going anyway. You don't need to be fearless to be the one who holds it together when it matters \u2014 you just need to act like you know what you're doing until you actually do.",
+        "description": "You're scared, you'll admit it, and you keep going anyway. You don't need to be fearless to be the one who holds it together when it matters. You just need to act like you know what you're doing until you actually do.",
         "image": "https://image.tmdb.org/t/p/w780/mn9iXdPlhTYgYzO7dqJgyz3sKMY.jpg"
       },
       {
         "key": "lucy",
         "name": "Lucy Moderatz",
         "subtitle": "While You Were Sleeping (1995)",
-        "description": "You've built entire fantasy lives in your head about people you barely know, and honestly, it's kind of romantic. You're lonelier than you let on, but you're also the one who jumps onto the train tracks without a second thought when someone actually needs you.",
+        "description": "You've built entire fantasy lives in your head about people you barely know, and it's kind of romantic. You're lonelier than you let on, but you're also the one who jumps onto the train tracks without a second thought when someone actually needs you.",
         "image": "https://image.tmdb.org/t/p/w780/xoAozCoZOl0TbyYM5NB7bXCrBDc.jpg"
       },
       {
         "key": "ryan",
         "name": "Dr. Ryan Stone",
         "subtitle": "Gravity (2013)",
-        "description": "You cope by burying yourself in the work and building walls nobody can get through \u2014 until you're forced into total isolation and have to find the will to fight your way back. You're not fearless, you're just quietly, relentlessly determined.",
+        "description": "You cope by burying yourself in the work and building walls nobody can get through, until you're forced into total isolation and have to find the will to fight your way back. You're not fearless, you're just stubbornly, relentlessly determined.",
         "image": "https://image.tmdb.org/t/p/w780/npFPqZeHlEPOlLEpykP6kuSsi6v.jpg"
       },
       {
@@ -260,21 +260,21 @@
         "key": "malorie",
         "name": "Malorie",
         "subtitle": "Bird Box (2018)",
-        "description": "You're guarded to the point of being distant, pragmatic almost to a fault, and completely unwilling to let hope in until you absolutely have to. But underneath the cold exterior is someone capable of impossible sacrifice for the people in your care.",
+        "description": "You're guarded to the point of being distant, pragmatic almost to a fault, and completely unwilling to let hope in until you have no other choice. But underneath the cold exterior is someone capable of impossible sacrifice for the people in your care.",
         "image": "https://image.tmdb.org/t/p/w780/zzaFYbbn2jRhE1eAoqsS2LWR3EA.jpg"
       },
       {
         "key": "debbie",
         "name": "Debbie Ocean",
         "subtitle": "Ocean's 8 (2018)",
-        "description": "You're always three steps ahead, controlled almost to a fault, and quietly plotting something bigger than anyone around you realizes. Charm is a tool, trust is currency, and you never make a move without an exit plan.",
+        "description": "You're always three steps ahead, controlled almost to a fault, and secretly plotting something bigger than anyone around you realizes. Charm is a tool, trust is currency, and you never make a move without an exit plan.",
         "image": "https://image.tmdb.org/t/p/w780/zBIfBeStaDdDdhBrSx8InhgFUVa.jpg"
       },
       {
         "key": "margaret",
         "name": "Margaret Tate",
         "subtitle": "The Proposal (2009)",
-        "description": "You're brisk, a little terrifying, and allergic to appearing vulnerable in front of literally anyone \u2014 until circumstances force you into a fake relationship that thaws you out completely. Underneath the ice-queen exterior is someone who actually wants to be let in.",
+        "description": "You're brisk, a little terrifying, and allergic to appearing vulnerable in front of anyone at all, until circumstances force you into a fake relationship that thaws you out completely. Underneath the ice-queen exterior is someone who actually wants to be let in.",
         "image": "https://image.tmdb.org/t/p/w780/aDwADhChWZxaRfkcrUX9cCijFdu.jpg"
       }
     ]

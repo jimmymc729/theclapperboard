@@ -1,13 +1,13 @@
 {
   "slug": "which-robin-williams-character-are-you",
-  "title": "Which Robin Williams Character Are You? (One Answer Is Genuinely Unsettling)",
-  "dek": "Answer honestly and we'll match you to your true Robin Williams alter ego \u2014 Genie energy, Sy Parrish energy, or something in between.",
+  "title": "Which Robin Williams Character Are You? One Result Is Unsettling",
+  "dek": "Genie energy, Mrs. Doubtfire energy, or the guy from the photo counter. Answer straight and find your Robin Williams alter ego.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/nenJjvfe2Eq8uBMXFJnWj5mw4bi.jpg",
   "date": "2026-07-12",
   "generated_at": "2026-07-12T20:26:37.735146+00:00",
   "quiz": {
-    "intro": "No wrong answers \u2014 just go with your gut, even if the result creeps you out a little.",
+    "intro": "Go with your gut, even if the result creeps you out a little.",
     "questions": [
       {
         "question": "It's Friday night with zero plans. What's actually happening?",
@@ -25,7 +25,7 @@
             "result": "keating"
           },
           {
-            "text": "I'm sitting quietly with someone who needs to talk, not trying to fix them.",
+            "text": "I'm sitting with someone who needs to talk, not trying to fix them.",
             "result": "sean"
           }
         ]
@@ -46,13 +46,13 @@
             "result": "sean"
           },
           {
-            "text": "Promise I'll be there \u2014 and actually mean it this time.",
+            "text": "Promise I'll be there, and actually mean it this time.",
             "result": "peter"
           }
         ]
       },
       {
-        "question": "What's your biggest flaw, honestly?",
+        "question": "Be straight with us: what's your biggest flaw?",
         "answers": [
           {
             "text": "I push people toward freedom without weighing the cost.",
@@ -67,7 +67,7 @@
             "result": "peter"
           },
           {
-            "text": "I run from hard feelings by literally running somewhere else.",
+            "text": "I run from hard feelings by physically running somewhere else.",
             "result": "alan"
           }
         ]
@@ -97,7 +97,7 @@
         "question": "What's your dream weekend getaway?",
         "answers": [
           {
-            "text": "Literally anywhere but the office, kids in tow.",
+            "text": "Anywhere at all but the office, kids in tow.",
             "result": "peter"
           },
           {
@@ -109,7 +109,7 @@
             "result": "cronauer"
           },
           {
-            "text": "A quiet counter job, watching everyone else's lives go by.",
+            "text": "A dull counter job, watching everyone else's lives go by.",
             "result": "sy"
           }
         ]
@@ -143,7 +143,7 @@
             "result": "cronauer"
           },
           {
-            "text": "\"You're basically part of the family.\"",
+            "text": "\"You're practically part of the family.\"",
             "result": "sy"
           },
           {
@@ -181,7 +181,7 @@
         "question": "Someone you love is struggling. What's your instinct?",
         "answers": [
           {
-            "text": "Grant them a wish \u2014 solve it with a little magic.",
+            "text": "Grant them a wish and solve it with a little magic.",
             "result": "genie"
           },
           {
@@ -199,7 +199,7 @@
         ]
       },
       {
-        "question": "What's your love language, basically?",
+        "question": "What's your love language, in a nutshell?",
         "answers": [
           {
             "text": "Acts of service, whatever it takes, wig included.",
@@ -225,21 +225,21 @@
         "key": "genie",
         "name": "Genie",
         "subtitle": "Aladdin (1992)",
-        "description": "You're pure improvisational chaos wrapped in a big blue heart \u2014 always performing, always shape-shifting, but secretly just hoping someone will finally set you free. You'll do anything for the people you love, even if it means turning yourself into a thousand different bits along the way.",
+        "description": "You're pure improvisational chaos wrapped in a big blue heart: always performing, always shape-shifting, but secretly just hoping someone will finally set you free. You'll do anything for the people you love, even if it means turning yourself into a thousand different bits along the way.",
         "image": "https://image.tmdb.org/t/p/w780/nenJjvfe2Eq8uBMXFJnWj5mw4bi.jpg"
       },
       {
         "key": "doubtfire",
         "name": "Mrs. Doubtfire (Daniel Hillard)",
         "subtitle": "Mrs. Doubtfire (1993)",
-        "description": "You will go to absurd, wig-and-latex lengths to keep your family together \u2014 because to you, showing up matters more than how it looks. You're chaotic, a little dishonest in the details, but completely sincere in the mission.",
+        "description": "You will go to absurd, wig-and-latex lengths to keep your family together, because to you, showing up matters more than how it looks. You're chaotic, a little dishonest in the details, but completely sincere in the mission.",
         "image": "https://image.tmdb.org/t/p/w780/f9X91dUckoRzOZlw4XBUOfkN9FC.jpg"
       },
       {
         "key": "keating",
         "name": "John Keating",
         "subtitle": "Dead Poets Society (1989)",
-        "description": "You quote poetry like it's a dare and you genuinely believe words can change the world. You push everyone around you to seize the day, even when it costs you \u2014 because a life half-lived isn't a life you're willing to accept.",
+        "description": "You quote poetry like it's a dare and you genuinely believe words can change the world. You push everyone around you to seize the day, even when it costs you, because a life half-lived isn't a life you're willing to accept.",
         "image": "https://image.tmdb.org/t/p/w780/yYvBNN96Ym3wtPxGCFl7F888WwB.jpg"
       },
       {
@@ -253,28 +253,28 @@
         "key": "peter",
         "name": "Peter Banning / Peter Pan",
         "subtitle": "Hook (1991)",
-        "description": "You've let \"important\" work eat the time you meant to spend with the people who matter \u2014 but somewhere under the phone calls and the deadlines, you still remember how to fly. You just need reminding.",
+        "description": "You've let \"important\" work eat the time you meant to spend with the people who matter. But somewhere under the phone calls and the deadlines, you still remember how to fly. You just need reminding.",
         "image": "https://image.tmdb.org/t/p/w780/kochqqJCADGLyIeW4wWkAPgLo2O.jpg"
       },
       {
         "key": "alan",
         "name": "Alan Parrish",
         "subtitle": "Jumanji (1995)",
-        "description": "You've spent so long running from something that adventure basically became your personality. You're restless, a little haunted, but ready to charge headfirst into chaos the second it shows up.",
+        "description": "You've spent so long running from something that adventure turned into your personality. You're restless, a little haunted, but ready to charge headfirst into chaos the second it shows up.",
         "image": "https://image.tmdb.org/t/p/w780/gokuPFarJIZcAykUXP0yzBTLfeT.jpg"
       },
       {
         "key": "cronauer",
         "name": "Adrian Cronauer",
         "subtitle": "Good Morning, Vietnam (1987)",
-        "description": "You talk fast, joke faster, and use humor as both a weapon and a lifeline \u2014 for yourself and everyone listening. Authority figures find you exhausting; everyone else finds you exactly what they needed.",
+        "description": "You talk fast, joke faster, and use humor as both a weapon and a lifeline, for yourself and everyone listening. Authority figures find you exhausting; everyone else finds you exactly what they needed.",
         "image": "https://image.tmdb.org/t/p/w780/l04cyHUP6PCAozc2GMEHPguu7AN.jpg"
       },
       {
         "key": "sy",
         "name": "Sy Parrish",
         "subtitle": "One Hour Photo (2002)",
-        "description": "You notice everything, remember everything, and quietly attach yourself to the people around you \u2014 a little too closely. Robin Williams played Sy as an isolated man who develops an unhealthy fixation on a family whose photos he's processed for years, and honestly? If this is your result, maybe take a walk outside.",
+        "description": "You notice everything, remember everything, and attach yourself to the people around you a little too closely. Robin Williams played Sy as an isolated man who develops an unhealthy fixation on a family whose photos he's processed for years. If this is your result, maybe take a walk outside.",
         "image": "https://image.tmdb.org/t/p/w780/eqy2V70zTUvI6PyafHGZ8H0Rhbv.jpg"
       }
     ]

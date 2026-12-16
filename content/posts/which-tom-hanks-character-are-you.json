@@ -1,13 +1,13 @@
 {
   "slug": "which-tom-hanks-character-are-you",
-  "title": "Which Tom Hanks Character Would You Actually Be In A Crisis?",
-  "dek": "Would you fly the plane, quote a philosophy book on a raft, or just ask everyone to be your neighbor \u2014 take this quiz and find out.",
+  "title": "Which Tom Hanks Character Would You Be When Disaster Hits?",
+  "dek": "Would you land the plane on the Hudson, talk to a volleyball or ask everyone to be your neighbor? Answer straight and we'll tell you.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/tlEFuIlaxRPXIYVHXbOSAMCfWqk.jpg",
   "date": "2026-07-19",
   "generated_at": "2026-07-19T19:41:08.282138+00:00",
   "quiz": {
-    "intro": "No wrong answers here \u2014 just answer like the disaster/dilemma is actually happening to you right now.",
+    "intro": "Answer like the disaster (or dilemma) is happening to you right now.",
     "questions": [
       {
         "question": "The plane's engines just failed. What's your first move?",
@@ -42,7 +42,7 @@
             "result": "chuck"
           },
           {
-            "text": "Stay firm but calm \u2014 de-escalate before anyone gets hurt",
+            "text": "Stay firm but calm. De-escalate before anyone gets hurt",
             "result": "phillips"
           },
           {
@@ -122,7 +122,7 @@
             "result": "disney"
           },
           {
-            "text": "Doing a quiet, methodical hobby that requires total focus",
+            "text": "Doing a slow, methodical hobby that requires total focus",
             "result": "sully"
           },
           {
@@ -130,7 +130,7 @@
             "result": "rogers"
           },
           {
-            "text": "Running \u2014 just running, no particular reason",
+            "text": "Running. Just running, no particular reason",
             "result": "forrest"
           }
         ]
@@ -139,7 +139,7 @@
         "question": "How do you deal with being called a hero for something you didn't feel like a hero doing?",
         "answers": [
           {
-            "text": "I deflect it \u2014 I was just doing my job with my training",
+            "text": "I deflect it. I was just doing my job with my training",
             "result": "sully"
           },
           {
@@ -214,7 +214,7 @@
             "result": "phillips"
           },
           {
-            "text": "\"Look closer \u2014 the answer's probably hiding in plain sight.\"",
+            "text": "\"Look closer. The answer's probably hiding in plain sight.\"",
             "result": "langdon"
           }
         ]
@@ -225,7 +225,7 @@
         "key": "forrest",
         "name": "Forrest Gump",
         "subtitle": "Forrest Gump (1994)",
-        "description": "You're kind, loyal, and somehow always end up in the middle of history without trying \u2014 you just show up, do the next right thing, and let the chocolates fall where they may. People underestimate you constantly, and you keep proving them wrong by simply being decent.",
+        "description": "You're kind, loyal, and somehow always end up in the middle of history without trying. You just show up, do the next right thing, and let the chocolates fall where they may. People underestimate you constantly, and you keep proving them wrong by simply being decent.",
         "image": "https://image.tmdb.org/t/p/w780/tlEFuIlaxRPXIYVHXbOSAMCfWqk.jpg"
       },
       {
@@ -239,7 +239,7 @@
         "key": "chuck",
         "name": "Chuck Noland",
         "subtitle": "Cast Away (2000)",
-        "description": "You're resourceful, stubborn, and weirdly capable of finding meaning in total isolation \u2014 even if that meaning is a volleyball with a face drawn in blood. You'd rather figure it out alone than wait for rescue.",
+        "description": "You're resourceful, stubborn, and weirdly capable of finding meaning in total isolation, even if that meaning is a volleyball with a face drawn in blood. You'd rather figure it out alone than wait for rescue.",
         "image": "https://image.tmdb.org/t/p/w780/ioqaIhJSkwa9DGRHGtOOUTiGRs2.jpg"
       },
       {
@@ -253,7 +253,7 @@
         "key": "langdon",
         "name": "Robert Langdon",
         "subtitle": "The Da Vinci Code (2006)",
-        "description": "You're the one who overthinks everything \u2014 in a good way. You see patterns, symbols, and hidden meaning where everyone else sees a dead end, and you'd rather research your way out of a crisis than wing it.",
+        "description": "You're the one who overthinks everything, in a good way. You see patterns, symbols, and hidden meaning where everyone else sees a dead end, and you'd rather research your way out of a crisis than wing it.",
         "image": "https://image.tmdb.org/t/p/w780/rZawxR8v64OHJO9AV3j0urp7gBR.jpg"
       },
       {
@@ -267,14 +267,14 @@
         "key": "sully",
         "name": "Sully Sullenberger",
         "subtitle": "Sully (2016)",
-        "description": "You're calm, prepared, and quietly heroic \u2014 the kind of person who does the impossible thing in seconds and then spends way longer second-guessing yourself about it afterward. You'd rather deflect the credit and share it with your whole team.",
+        "description": "You're calm, prepared, and modestly heroic, the kind of person who does the impossible thing in seconds and then spends way longer second-guessing yourself about it afterward. You'd rather deflect the credit and share it with your whole team.",
         "image": "https://image.tmdb.org/t/p/w780/kdRU51Txy1sF2BxERcspOswYPwo.jpg"
       },
       {
         "key": "rogers",
         "name": "Mr. Rogers",
         "subtitle": "A Beautiful Day in the Neighborhood (2019)",
-        "description": "You're gentle, patient, and genuinely curious about other people's feelings, even when the world around you is moving too fast for that kind of kindness. You believe slowing down and really listening is its own kind of quiet superpower.",
+        "description": "You're gentle, patient, and genuinely curious about other people's feelings, even when the world around you is moving too fast for that kind of kindness. You believe slowing down and really listening is its own kind of understated superpower.",
         "image": "https://image.tmdb.org/t/p/w780/rdnqY5by1eKA1WkZCwNUIEg1our.jpg"
       }
     ]

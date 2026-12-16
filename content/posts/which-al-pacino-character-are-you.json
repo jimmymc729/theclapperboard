@@ -1,19 +1,19 @@
 {
   "slug": "which-al-pacino-character-are-you",
-  "title": "Which Al Pacino Character Are You, Deep Down?",
-  "dek": "Nine questions about ambition, temper, loyalty, and morality stand between you and your true Pacino alter ego \u2014 choose carefully, this is basically a legal deposition.",
+  "title": "Which Al Pacino Character Are You? Michael, Tony or Someone Louder?",
+  "dek": "Ambition, temper, loyalty and a little moral rot. Answer carefully, because this quiz cross-examines like a Devil's Advocate.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/41xIKcLiM5ryfz4C9sZFcBOJGsK.jpg",
   "date": "2026-07-18",
   "generated_at": "2026-07-18T13:58:24.486754+00:00",
   "quiz": {
-    "intro": "No wrong answers here \u2014 just answer like nobody's watching, then accept your fate.",
+    "intro": "Answer like nobody's watching. Then accept your fate like a Corleone.",
     "questions": [
       {
         "question": "Your boss just handed you way more responsibility than you asked for. What's your gut reaction?",
         "answers": [
           {
-            "text": "I didn't want this life, but fine \u2014 I'll run it my way now.",
+            "text": "I didn't want this life, but fine. I'll run it my way now.",
             "result": "michael"
           },
           {
@@ -46,7 +46,7 @@
             "result": "hanna"
           },
           {
-            "text": "I let them have it with both barrels \u2014 verbally, at least.",
+            "text": "I let them have it with both barrels. Verbally, at least.",
             "result": "slade"
           }
         ]
@@ -139,7 +139,7 @@
         "question": "What's your biggest weakness?",
         "answers": [
           {
-            "text": "I'll say literally anything to close a deal.",
+            "text": "I'll say anything at all to close a deal.",
             "result": "roma"
           },
           {
@@ -151,7 +151,7 @@
             "result": "michael"
           },
           {
-            "text": "I trust absolutely no one, including myself sometimes.",
+            "text": "I trust no one, including myself sometimes.",
             "result": "tony"
           }
         ]
@@ -193,7 +193,7 @@
             "result": "serpico"
           },
           {
-            "text": "\"Married to the job. Literally can't stop working.\"",
+            "text": "\"Married to the job. Physically can't stop working.\"",
             "result": "hanna"
           }
         ]
@@ -225,14 +225,14 @@
         "key": "michael",
         "name": "Michael Corleone",
         "subtitle": "The Godfather (1972)",
-        "description": "You're calm, calculating, and terrifyingly patient \u2014 the kind of person who says \"it's not personal\" right before it gets extremely personal. You'd burn your whole life down to protect your family, and honestly, you might already have.",
+        "description": "You're calm, calculating and terrifyingly patient, the kind of person who says \"it's not personal\" right before it gets extremely personal. You'd burn your whole life down to protect your family, and you might already have.",
         "image": "https://image.tmdb.org/t/p/w780/41xIKcLiM5ryfz4C9sZFcBOJGsK.jpg"
       },
       {
         "key": "tony",
         "name": "Tony Montana",
         "subtitle": "Scarface (1983)",
-        "description": "You want it all, and you want people to watch you get it. Subtlety was never your strong suit \u2014 you'd rather announce your ambition at full volume than let anyone doubt it for a second.",
+        "description": "You want it all, and you want people to watch you get it. Subtlety was never your strong suit: you'd rather announce your ambition at full volume than let anyone doubt it for a second.",
         "image": "https://image.tmdb.org/t/p/w780/cCvp5Sni75agCtyJkNOMapORUQV.jpg"
       },
       {
@@ -246,7 +246,7 @@
         "key": "hanna",
         "name": "Vincent Hanna",
         "subtitle": "Heat (1995)",
-        "description": "You're obsessive, restless, and married to your work in every sense that matters. You'd have coffee with your own worst enemy just to talk shop \u2014 and you kind of already have.",
+        "description": "You're obsessive, restless, and married to your work in every sense that matters. You'd have coffee with your own worst enemy just to talk shop, and you kind of already have.",
         "image": "https://image.tmdb.org/t/p/w780/uI22JkEMediWyiRqhllNqeeGtW0.jpg"
       },
       {
@@ -267,14 +267,14 @@
         "key": "roma",
         "name": "Ricky Roma",
         "subtitle": "Glengarry Glen Ross (1992)",
-        "description": "You could sell literally anything to literally anyone, and you take a strange pride in it. Ambition isn't a personality trait for you \u2014 it's basically the whole job description.",
+        "description": "You could sell anything to anyone, and you take a strange pride in it. Ambition isn't a personality trait for you. It's the whole job description.",
         "image": "https://image.tmdb.org/t/p/w780/zsSEQ5LX0FHAY7ehb4hUHeIqhlc.jpg"
       },
       {
         "key": "milton",
         "name": "John Milton",
         "subtitle": "The Devil's Advocate (1997)",
-        "description": "You're charming, patient, and always three steps ahead of everyone else's worst impulse. You don't have to twist anyone's arm \u2014 you just wait for people to talk themselves into it.",
+        "description": "You're charming, patient, and always three steps ahead of everyone else's worst impulse. You don't have to twist anyone's arm. You just wait for people to talk themselves into it.",
         "image": "https://image.tmdb.org/t/p/w780/2Y6Q7eYDXoolcHjYCAyJQlE2CVT.jpg"
       }
     ]

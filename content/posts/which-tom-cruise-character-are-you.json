@@ -1,19 +1,19 @@
 {
   "slug": "which-tom-cruise-character-are-you",
-  "title": "Which Tom Cruise Character Are You, Actually?",
-  "dek": "Eight roles, zero overlap in personality \u2014 answer honestly and find out if you're a mission-obsessed daredevil, a seduce-and-destroy disaster, or something far weirder.",
+  "title": "Ethan Hunt, Maverick or Les Grossman? Which Tom Cruise Are You?",
+  "dek": "Mission-obsessed daredevil, seduce-and-destroy disaster or a vampire with great hair. Answer on gut reaction, not what sounds cool.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/sra8XnL96OyLHENcglmZJg6HA8z.jpg",
   "date": "2026-07-14",
   "generated_at": "2026-07-14T01:06:33.670938+00:00",
   "quiz": {
-    "intro": "No wrong answers \u2014 just go with your gut reaction, not what you think sounds cool.",
+    "intro": "Go with your first reaction, not the one that sounds best in slow motion.",
     "questions": [
       {
         "question": "Something's going catastrophically wrong right now. What's your move?",
         "answers": [
           {
-            "text": "Make an insane, half-formed plan on the spot and trust it'll somehow work",
+            "text": "Make a reckless, half-formed plan on the spot and trust it'll somehow work",
             "result": "ethan"
           },
           {
@@ -63,7 +63,7 @@
             "result": "grossman"
           },
           {
-            "text": "Quietly mapping every exit in the room without anyone noticing",
+            "text": "Silently mapping every exit in the room without anyone noticing",
             "result": "vincent"
           },
           {
@@ -136,7 +136,7 @@
         ]
       },
       {
-        "question": "What's your worst flaw, honestly?",
+        "question": "What's your worst flaw? Be straight with us.",
         "answers": [
           {
             "text": "Vanity and a cruelty I don't fully apologize for",
@@ -147,7 +147,7 @@
             "result": "kovic"
           },
           {
-            "text": "Reckless self-sacrifice \u2014 I will not consider my own safety",
+            "text": "Reckless self-sacrifice. I will not consider my own safety",
             "result": "ethan"
           },
           {
@@ -172,7 +172,7 @@
             "result": "maverick"
           },
           {
-            "text": "A quiet acoustic ballad about finally growing up",
+            "text": "A soft acoustic ballad about finally growing up",
             "result": "jerry"
           }
         ]
@@ -214,7 +214,7 @@
             "result": "grossman"
           },
           {
-            "text": "Cool, efficient distance \u2014 love isn't really in my job description",
+            "text": "Cool, efficient distance. Love isn't really in my job description",
             "result": "vincent"
           }
         ]
@@ -225,14 +225,14 @@
         "key": "ethan",
         "name": "Ethan Hunt",
         "subtitle": "Mission: Impossible (1996)",
-        "description": "You are physically incapable of letting a mission fail, even if it means hanging off a plane or free-climbing a cliff face for no reason a normal person would accept. Loyalty runs so deep for you that you'll burn every rule in the book to protect your people. Rest is not in your vocabulary \u2014 the next impossible thing is already waiting.",
+        "description": "You are physically incapable of letting a mission fail, even if it means hanging off a plane or free-climbing a cliff face for no reason a normal person would accept. Loyalty runs so deep for you that you'll burn every rule in the book to protect your people. Rest is not in your vocabulary; the next impossible thing is already waiting.",
         "image": "https://image.tmdb.org/t/p/w780/sra8XnL96OyLHENcglmZJg6HA8z.jpg"
       },
       {
         "key": "maverick",
         "name": "Maverick",
         "subtitle": "Top Gun (1986)",
-        "description": "You're cocky, you know it, and honestly you've earned the right to be. You break rules constantly, fly too close to the edge, and somehow keep landing the plane anyway. Underneath the swagger there's a real vulnerability you rarely let anyone see \u2014 but when it counts, you show up.",
+        "description": "You're cocky, you know it, and you've earned the right to be. You break rules constantly, fly too close to the edge, and somehow keep landing the plane anyway. Underneath the swagger there's a real vulnerability you rarely let anyone see, but when it counts, you show up.",
         "image": "https://image.tmdb.org/t/p/w780/dBgxEkWe17R0AJDAvAhpeVELQx2.jpg"
       },
       {
@@ -246,42 +246,42 @@
         "key": "grossman",
         "name": "Les Grossman",
         "subtitle": "Tropic Thunder (2008)",
-        "description": "You are loud, unapologetic, and running the whole show whether anyone asked you to or not. Empathy is optional; the deal closing is not. And when the pressure's finally off, you will absolutely dance about it, alone, in an empty office, with zero shame.",
+        "description": "You are loud, unapologetic, and running the whole show whether anyone asked you to or not. Empathy is optional; the deal closing is not. And when the pressure's finally off, you will dance about it, alone, in an empty office, with zero shame.",
         "image": "https://image.tmdb.org/t/p/w780/aEIwUA2UpvfRWBM0U1Tuzi2oU9k.jpg"
       },
       {
         "key": "vincent",
         "name": "Vincent",
         "subtitle": "Collateral (2004)",
-        "description": "You're calm, meticulous, and impossible to read \u2014 a professional through and through, whatever the job actually is. People find you weirdly likable even though something about you clearly doesn't add up. You improvise, you adapt, and you never let anyone see you sweat.",
+        "description": "You're calm, meticulous, and impossible to read: a professional through and through, whatever the job actually is. People find you weirdly likable even though something about you clearly doesn't add up. You improvise, you adapt, and you never let anyone see you sweat.",
         "image": "https://image.tmdb.org/t/p/w780/55vfQqilh6KNCxym03v7cMMCTqs.jpg"
       },
       {
         "key": "frank",
         "name": "Frank T.J. Mackey",
         "subtitle": "Magnolia (1999)",
-        "description": "You perform total confidence for a room full of strangers, and it works \u2014 right up until someone asks you a real question about your past. Underneath the bravado is a person still hurting over something they've never actually dealt with. You control every room except the one inside your own head.",
+        "description": "You perform total confidence for a room full of strangers, and it works, right up until someone asks you a real question about your past. Underneath the bravado is a person still hurting over something they've never actually dealt with. You control every room except the one inside your own head.",
         "image": "https://image.tmdb.org/t/p/w780/b1pQi4anIPZl7CU3S4s3Cjw3KSY.jpg"
       },
       {
         "key": "lestat",
         "name": "Lestat",
         "subtitle": "Interview with the Vampire (1994)",
-        "description": "You are dramatic, vain, and completely magnetic \u2014 the kind of presence that makes an entire room reorganize itself around you. You crave connection so badly you'll do almost anything to keep the people you love close, even if your methods are, to put it mildly, questionable. Centuries in, you still haven't changed a thing about your look, because why would you.",
+        "description": "You are dramatic, vain, and completely magnetic, the kind of presence that makes an entire room reorganize itself around you. You crave connection so badly you'll do almost anything to keep the people you love close, even if your methods are, to put it mildly, questionable. Centuries in, you still haven't changed a thing about your look, because why would you.",
         "image": "https://image.tmdb.org/t/p/w780/leLqEL9ME1o2Ck47k2WubgOvaRh.jpg"
       },
       {
         "key": "kovic",
         "name": "Ron Kovic",
         "subtitle": "Born on the Fourth of July (1989)",
-        "description": "You started out believing completely in something, had that belief shattered, and turned the wreckage into a lifelong fight for people who've been failed the same way you were. Your anger isn't random \u2014 it's pointed directly at whatever system let you down. You carry real pain, but you refuse to let it go to waste.",
+        "description": "You started out believing completely in something, had that belief shattered, and turned the wreckage into a lifelong fight for people who've been failed the same way you were. Your anger isn't random. It's pointed directly at whatever system let you down. You carry real pain, but you refuse to let it go to waste.",
         "image": "https://image.tmdb.org/t/p/w780/3nx1jkMcWlcjmlDgEDFzW1Tykv0.jpg"
       }
     ]
   },
   "sources": [
     {
-      "title": "Frank T.J. Mackey (Magnolia \u2013 1999) | Character Assassin",
+      "title": "Frank T.J. Mackey (Magnolia – 1999) | Character Assassin",
       "url": "https://characterassassinationblog.wordpress.com/2015/10/29/frank-t-j-mackey-magnolia-1999/"
     },
     {

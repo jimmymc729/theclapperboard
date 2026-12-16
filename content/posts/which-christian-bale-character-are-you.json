@@ -1,19 +1,19 @@
 {
   "slug": "which-christian-bale-character-are-you",
-  "title": "Which Christian Bale Character Are You, Actually?",
-  "dek": "Batman, Bateman, or Burry \u2014 take this quiz and find out which unhinged Bale transformation matches your actual personality.",
+  "title": "Batman, Bateman or Burry? Which Christian Bale Character Are You?",
+  "dek": "Bale has shed and gained whole people for his roles. Answer straight and find out which of his transformations is hiding in you.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
   "date": "2026-07-15",
   "generated_at": "2026-07-15T15:53:58.010421+00:00",
   "quiz": {
-    "intro": "No wrong answers here \u2014 just answer like you actually would, not like you think you should.",
+    "intro": "Answer like you actually would, not like you think you should. Bateman is watching.",
     "questions": [
       {
         "question": "Your friend group needs someone to make a tough call under pressure. What's your move?",
         "answers": [
           {
-            "text": "I disappear into a cave (literally or figuratively) and handle it alone.",
+            "text": "I disappear into a cave (real or figurative) and handle it alone.",
             "result": "bruce"
           },
           {
@@ -55,7 +55,7 @@
         "question": "What's your relationship with rules?",
         "answers": [
           {
-            "text": "Honestly I've stopped being sure what's real, let alone what's a rule.",
+            "text": "Truthfully, I've stopped being sure what's real, let alone what's a rule.",
             "result": "trevor"
           },
           {
@@ -63,7 +63,7 @@
             "result": "dicky"
           },
           {
-            "text": "I quietly rewrite them when no one's paying attention.",
+            "text": "I rewrite them when no one's paying attention.",
             "result": "cheney"
           },
           {
@@ -147,7 +147,7 @@
             "result": "moses"
           },
           {
-            "text": "The one quietly holding the whole thing together behind the scenes.",
+            "text": "The one holding the whole thing together behind the scenes.",
             "result": "bruce"
           },
           {
@@ -204,14 +204,14 @@
         "key": "bruce",
         "name": "Bruce Wayne / Batman",
         "subtitle": "The Dark Knight (2008)",
-        "description": "You're driven by a code, not a badge \u2014 you'd rather operate alone in the shadows than compromise on what you actually believe is right. People find you a little intense, but they also know you'll show up when it counts.",
+        "description": "You're driven by a code, not a badge. You'd rather operate alone in the shadows than compromise on what you actually believe is right. People find you a little intense, but they also know you'll show up when it counts.",
         "image": "https://image.tmdb.org/t/p/w780/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg"
       },
       {
         "key": "bateman",
         "name": "Patrick Bateman",
         "subtitle": "American Psycho (2000)",
-        "description": "You're obsessed with the details other people don't even notice \u2014 the business card, the skincare routine, the reservation nobody else could get. Underneath the polish, though, you're a little unhinged, and you know it.",
+        "description": "You're obsessed with the details other people don't even notice: the business card, the skincare routine, the reservation nobody else could get. Underneath the polish, though, you're a little unhinged, and you know it.",
         "image": "https://image.tmdb.org/t/p/w780/5oaMV2q0qzxkIW2ukU3lldLu5q2.jpg"
       },
       {
@@ -232,7 +232,7 @@
         "key": "cheney",
         "name": "Dick Cheney",
         "subtitle": "Vice (2018)",
-        "description": "You're the quiet strategist who's already three moves ahead while everyone else is still catching up. You don't need the spotlight \u2014 you just need the outcome you already planned for.",
+        "description": "You're the strategist in the corner who's already three moves ahead while everyone else is still catching up. You don't need the spotlight. You just need the outcome you already planned for.",
         "image": "https://image.tmdb.org/t/p/w780/n49difnnZ8e0CZTvulnMRoURdQj.jpg"
       },
       {
@@ -246,7 +246,7 @@
         "key": "burry",
         "name": "Michael Burry",
         "subtitle": "The Big Short (2015)",
-        "description": "You'd rather be right than be liked, and honestly, you usually are right. You don't do small talk, you trust the data over the room's mood, and you're comfortable being the only person who sees what's coming.",
+        "description": "You'd rather be right than be liked, and you usually are right. You don't do small talk, you trust the data over the room's mood, and you're comfortable being the only person who sees what's coming.",
         "image": "https://image.tmdb.org/t/p/w780/u6UyFHkkpUGzZec88PYaaamya5E.jpg"
       },
       {

@@ -1,7 +1,7 @@
 {
   "slug": "rocky-franchise-emoji-game",
-  "title": "Guess The Rocky Movie From Just Three Emoji \u2014 No Bells, No Mercy",
-  "dek": "Six films, eighteen punches, one Italian Stallion \u2014 can you name every entry in the core Rocky saga from its emoji alone?",
+  "title": "Six Rocky Movies, Three Emoji Each. Go The Distance.",
+  "dek": "Turtles, meat lockers and one very large Russian. Can you name every entry in the core saga, or does Rocky V knock you out?",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/4bwsjrKcmIxHcKJlbxrqGkLVbvL.jpg",
   "date": "2026-07-15",
@@ -9,7 +9,7 @@
   "items": [
     {
       "number": 1,
-      "emoji": "\ud83e\udd4a\ud83d\udc22\ud83d\udecd\ufe0f",
+      "emoji": "🥊🐢🛍️",
       "reveal_title": "Rocky (1976)",
       "reveal_text": "Apollo Creed: \"Ain't gonna be no rematch.\" Rocky: \"Don't want one.\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/4bwsjrKcmIxHcKJlbxrqGkLVbvL.jpg",
@@ -17,7 +17,7 @@
     },
     {
       "number": 2,
-      "emoji": "\ud83c\udfc3\u200d\u2642\ufe0f\ud83c\udfdb\ufe0f\ud83c\udf7c",
+      "emoji": "🏃‍♂️🏛️🍼",
       "reveal_title": "Rocky II (1979)",
       "reveal_text": "Yo, Adrian! I did it!",
       "reveal_image": "https://image.tmdb.org/t/p/w780/5aZ2PDpNhjTdk77uSAIDzrpsAUr.jpg",
@@ -25,7 +25,7 @@
     },
     {
       "number": 3,
-      "emoji": "\ud83d\ude0e\ud83e\udd81\ud83e\udd3c",
+      "emoji": "😎🦁🤼",
       "reveal_title": "Rocky III (1982)",
       "reveal_text": "I'm the baddest man in the world.",
       "reveal_image": "https://image.tmdb.org/t/p/w500/oblysKmIpP7fg5iW5P212s8LGAg.jpg",
@@ -33,7 +33,7 @@
     },
     {
       "number": 4,
-      "emoji": "\ud83c\uddf7\ud83c\uddfa\ud83e\udd16\ud83d\udc94",
+      "emoji": "🇷🇺🤖💔",
       "reveal_title": "Rocky IV (1985)",
       "reveal_text": "If he dies, he dies.",
       "reveal_image": "https://image.tmdb.org/t/p/w500/fisJpm05tw6GCJ4v62TKBCoWuZM.jpg",
@@ -41,7 +41,7 @@
     },
     {
       "number": 5,
-      "emoji": "\ud83e\udde0\ud83e\udd4a\ud83e\udd20",
+      "emoji": "🧠🥊🤠",
       "reveal_title": "Rocky V (1990)",
       "reveal_text": "I'm nobody's robot! Nobody's boy!",
       "reveal_image": "https://image.tmdb.org/t/p/w500/aTgL1xBmPuH0SEHY6vpvSdLIiZD.jpg",
@@ -49,7 +49,7 @@
     },
     {
       "number": 6,
-      "emoji": "\ud83c\udf5d\ud83d\udc74\ud83e\udd4a",
+      "emoji": "🍝👴🥊",
       "reveal_title": "Rocky Balboa (2006)",
       "reveal_text": "It ain't about how hard you hit. It's about how hard you can get hit and keep moving forward.",
       "reveal_image": "https://image.tmdb.org/t/p/w780/jVWCvtn9SsQzghD7h9c6r899Wgh.jpg",

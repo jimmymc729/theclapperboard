@@ -1,13 +1,13 @@
 {
   "slug": "which-michael-caine-character-are-you",
-  "title": "Which Michael Caine Character Are You, Really?",
-  "dek": "Charmer, crook, butler, or burnt-out professor \u2014 your answers reveal which iconic Caine role is basically your on-screen twin.",
+  "title": "Alfie, Alfred or Charlie Croker: Which Michael Caine Are You?",
+  "dek": "Charmer, crook, butler or burnt-out professor. Your answers pick the Caine role that's your on-screen twin, so choose like you've got a plan.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/ksSpcJxiYaqDlgAgEFtbGieXQMM.jpg",
   "date": "2026-07-18",
   "generated_at": "2026-07-18T19:39:47.483446+00:00",
   "quiz": {
-    "intro": "No wrong answers here \u2014 just answer honestly and let's see which legendary Caine performance matches your soul.",
+    "intro": "Answer straight and we'll find the Caine performance that fits you like a tailored suit.",
     "questions": [
       {
         "question": "Someone crosses you in a deal. What's your actual move?",
@@ -21,11 +21,11 @@
             "result": "charlie"
           },
           {
-            "text": "Go quiet, go cold, and make them regret it personally",
+            "text": "Go silent, go cold, and make them regret it personally",
             "result": "carter"
           },
           {
-            "text": "Handle it calmly and loyally \u2014 I only raise my voice when it truly counts",
+            "text": "Handle it calmly and loyally. I only raise my voice when it truly counts",
             "result": "alfred"
           }
         ]
@@ -52,10 +52,10 @@
         ]
       },
       {
-        "question": "Be honest \u2014 how do you really feel about money?",
+        "question": "Be honest: how do you really feel about money?",
         "answers": [
           {
-            "text": "I don't care about money \u2014 I care about respect",
+            "text": "I don't care about money. I care about respect",
             "result": "carter"
           },
           {
@@ -76,7 +76,7 @@
         "question": "Your general conflict-resolution style is...",
         "answers": [
           {
-            "text": "De-escalate quietly and stay loyal to the people who matter",
+            "text": "De-escalate calmly and stay loyal to the people who matter",
             "result": "alfred"
           },
           {
@@ -105,7 +105,7 @@
             "result": "nigel"
           },
           {
-            "text": "Coldly at first \u2014 then with a complete, dramatic change of heart",
+            "text": "Coldly at first, then with a complete, dramatic change of heart",
             "result": "scrooge"
           },
           {
@@ -151,7 +151,7 @@
             "result": "alfie"
           },
           {
-            "text": "Overconfidence \u2014 I always think I can pull it off",
+            "text": "Overconfidence. I always think I can pull it off",
             "result": "charlie"
           }
         ]
@@ -164,11 +164,11 @@
             "result": "frank"
           },
           {
-            "text": "Only if there's fun \u2014 or someone attractive \u2014 involved",
+            "text": "Only if there's fun (or someone attractive) involved",
             "result": "alfie"
           },
           {
-            "text": "Absolutely \u2014 let's assemble a team and go big",
+            "text": "Without a doubt. Let's assemble a team and go big",
             "result": "charlie"
           },
           {
@@ -181,7 +181,7 @@
         "question": "How do you want people to remember you?",
         "answers": [
           {
-            "text": "Fondly, as unforgettable \u2014 flaws and all",
+            "text": "Fondly, as unforgettable, flaws and all",
             "result": "alfie"
           },
           {
@@ -206,7 +206,7 @@
             "result": "charlie"
           },
           {
-            "text": "A quiet, menacing one-liner that ends the conversation",
+            "text": "A low, menacing one-liner that ends the conversation",
             "result": "carter"
           },
           {
@@ -225,7 +225,7 @@
         "key": "alfie",
         "name": "Alfie Elkins",
         "subtitle": "Alfie (1966)",
-        "description": "You're charming, self-aware, and allergic to real commitment \u2014 a magnetic presence who'd rather crack wise to the camera than face the consequences of your own choices. Deep down, though, you know the empty feeling of a life spent avoiding what really matters.",
+        "description": "You're charming, self-aware, and allergic to real commitment, a magnetic presence who'd rather crack wise to the camera than face the consequences of your own choices. Deep down, though, you know the empty feeling of a life spent avoiding what really matters.",
         "image": "https://image.tmdb.org/t/p/w780/ksSpcJxiYaqDlgAgEFtbGieXQMM.jpg"
       },
       {
@@ -239,42 +239,42 @@
         "key": "carter",
         "name": "Jack Carter",
         "subtitle": "Get Carter (1971)",
-        "description": "You're intense, quiet, and absolutely not someone to mess with once you've decided someone's crossed a line. Underneath the cold exterior is a fierce, almost obsessive loyalty to your own people.",
+        "description": "You're intense, reserved, and very much not someone to mess with once you've decided someone's crossed a line. Underneath the cold exterior is a fierce, almost obsessive loyalty to your own people.",
         "image": "https://image.tmdb.org/t/p/w780/pRBCb6Hs6Xo4diXwpnBTcwMizE.jpg"
       },
       {
         "key": "alfred",
         "name": "Alfred Pennyworth",
         "subtitle": "The Dark Knight (2008)",
-        "description": "You're steady, devoted, and quietly the strongest person in any room \u2014 the one who shows up for the people you love without ever needing credit for it. Your calm exterior hides a willingness to sacrifice everything for someone else's mission.",
+        "description": "You're steady, devoted, and secretly the strongest person in any room: the one who shows up for the people you love without ever needing credit for it. Your calm exterior hides a willingness to sacrifice everything for someone else's mission.",
         "image": "https://image.tmdb.org/t/p/w500/5K0WR3yaodF8Cz4nTo0sNinFDdw.jpg"
       },
       {
         "key": "cutter",
         "name": "Cutter",
         "subtitle": "The Prestige (2006)",
-        "description": "You're methodical, private, and take real pride in mastering your craft, even if it means keeping people at arm's length. You'd rather quietly outthink a problem than make a scene about it.",
+        "description": "You're methodical, private, and take real pride in mastering your craft, even if it means keeping people at arm's length. You'd rather outthink a problem in private than make a scene about it.",
         "image": "https://image.tmdb.org/t/p/w780/mfJepkInUbiZ0mFXFhDNz8ko6Zr.jpg"
       },
       {
         "key": "nigel",
         "name": "Nigel Powers",
         "subtitle": "Austin Powers in Goldmember (2002)",
-        "description": "You're loud, cheeky, and treat life like one long adventure with a punchline attached. Tough love and terrible jokes are basically your entire parenting \u2014 and friendship \u2014 strategy.",
+        "description": "You're loud, cheeky, and treat life like one long adventure with a punchline attached. Tough love and terrible jokes are your whole strategy for parenting and friendship alike.",
         "image": "https://image.tmdb.org/t/p/w780/kuPpElzfYnzsCye0hF8EbJSrvwo.jpg"
       },
       {
         "key": "scrooge",
         "name": "Ebenezer Scrooge",
         "subtitle": "The Muppet Christmas Carol (1992)",
-        "description": "You're stubborn, guarded, and slow to open up \u2014 but when you finally do change your mind about something, you go all in. Redemption arcs exist for people exactly like you.",
+        "description": "You're stubborn, guarded, and slow to open up, but when you finally do change your mind about something, you go all in. Redemption arcs exist for people exactly like you.",
         "image": "https://image.tmdb.org/t/p/w780/2WWs8PqWcx34CsvqvVVQahdvUw8.jpg"
       },
       {
         "key": "frank",
         "name": "Frank Bryant",
         "subtitle": "Educating Rita (1983)",
-        "description": "You're witty, self-deprecating, and a little too comfortable drowning your disappointment in a drink \u2014 but you're also capable of real, unexpected growth when the right person walks into your life. Cynical on the outside, secretly hopeful underneath.",
+        "description": "You're witty, self-deprecating, and a little too comfortable drowning your disappointment in a drink. But you're also capable of real, unexpected growth when the right person walks into your life. Cynical on the outside, secretly hopeful underneath.",
         "image": "https://image.tmdb.org/t/p/w780/4WaqsTQUhGzRRuuY7FXPVM1lLda.jpg"
       }
     ]

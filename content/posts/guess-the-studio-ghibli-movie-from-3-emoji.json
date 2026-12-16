@@ -1,7 +1,7 @@
 {
   "slug": "guess-the-studio-ghibli-movie-from-3-emoji",
-  "title": "Guess The Ghibli Movie From Just 3 Emoji \u2014 No Cheating!",
-  "dek": "Ten iconic Studio Ghibli films, boiled down to three tiny emoji each \u2014 how many can you actually nail before scrolling to the answer?",
+  "title": "Ten Studio Ghibli Films In Three Emoji Each. Totoro Can't Help You.",
+  "dek": "Bathhouses, flying castles and a lot of food that looks better than yours. One pick each, so trust your gut.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg",
   "date": "2026-07-12",
@@ -9,7 +9,7 @@
   "items": [
     {
       "number": 1,
-      "emoji": "\ud83d\udec1\ud83d\udc7b\ud83d\udc09",
+      "emoji": "🛁👻🐉",
       "reveal_title": "Spirited Away (2001)",
       "reveal_text": "\"Once you've met someone you never really forget them. It just takes a while for your memories to return.\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg",
@@ -17,7 +17,7 @@
     },
     {
       "number": 2,
-      "emoji": "\ud83c\udf33\ud83d\ude8c\ud83d\udc31",
+      "emoji": "🌳🚌🐱",
       "reveal_title": "My Neighbor Totoro (1988)",
       "reveal_text": "\"Trees and people used to be good friends.\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/95ozIP0A2fKaAXxwDxUEVn74Iux.jpg",
@@ -25,7 +25,7 @@
     },
     {
       "number": 3,
-      "emoji": "\ud83d\udc3a\u2694\ufe0f\ud83c\udf32",
+      "emoji": "🐺⚔️🌲",
       "reveal_title": "Princess Mononoke (1997)",
       "reveal_text": "\"He is here with us now, telling us, it's time for both of us to live.\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/zmOiaTwOJOoXv1CnWCMPyZue1OF.jpg",
@@ -33,7 +33,7 @@
     },
     {
       "number": 4,
-      "emoji": "\ud83c\udff0\ud83d\udd25\u2764\ufe0f",
+      "emoji": "🏰🔥❤️",
       "reveal_title": "Howl's Moving Castle (2004)",
       "reveal_text": "\"A heart's a heavy burden.\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/iuFbU5jiNh8DAxLBGifZCvv3KmB.jpg",
@@ -41,7 +41,7 @@
     },
     {
       "number": 5,
-      "emoji": "\ud83e\uddf9\ud83d\udc08\u200d\u2b1b\ud83d\udce6",
+      "emoji": "🧹🐈‍⬛📦",
       "reveal_title": "Kiki's Delivery Service (1989)",
       "reveal_text": "\"Without even thinking about it, I used to be able to fly.\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/h5pAEVma835u8xoE60kmLVopLct.jpg",
@@ -49,7 +49,7 @@
     },
     {
       "number": 6,
-      "emoji": "\ud83d\udc1f\ud83c\udf0a\ud83d\udc67",
+      "emoji": "🐟🌊👧",
       "reveal_title": "Ponyo (2008)",
       "reveal_text": "\"Ponyo! Ponyo loves Sosuke! I will be a human too!\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/shqLeIkqPAAXM8iT6wVDiXUYz1p.jpg",
@@ -57,7 +57,7 @@
     },
     {
       "number": 7,
-      "emoji": "\u2601\ufe0f\ud83c\udfdd\ufe0f\ud83d\udc8e",
+      "emoji": "☁️🏝️💎",
       "reveal_title": "Castle in the Sky (1986)",
       "reveal_text": "Sheeta's declaration that \"the world cannot live without love.\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/syCMqs6Bp9bNzgBawnWAd1QvR1U.jpg",
@@ -65,7 +65,7 @@
     },
     {
       "number": 8,
-      "emoji": "\ud83d\udee9\ufe0f\ud83d\udca8\ud83d\udcd0",
+      "emoji": "🛩️💨📐",
       "reveal_title": "The Wind Rises (2013)",
       "reveal_text": "\"The wind is rising, we must try to live.\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/zZiflZpuaZerugtfdyXcg6dcylD.jpg",
@@ -73,7 +73,7 @@
     },
     {
       "number": 9,
-      "emoji": "\u2728\ud83d\udd6f\ufe0f\ud83d\udc94",
+      "emoji": "✨🕯️💔",
       "reveal_title": "Grave of the Fireflies (1988)",
       "reveal_text": "\"It's beautiful. The fireflies are like a million stars.\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/dlC0ed9Ugh3FzydnkBtV5lRXUu4.jpg",
@@ -81,8 +81,8 @@
     },
     {
       "number": 10,
-      "emoji": "\ud83e\udd8b\ud83c\udff9\ud83c\udf2c\ufe0f",
-      "reveal_title": "Nausica\u00e4 of the Valley of the Wind (1984)",
+      "emoji": "🦋🏹🌬️",
+      "reveal_title": "Nausicaä of the Valley of the Wind (1984)",
       "reveal_text": "\"We are the wind. We carry the seeds of the future.\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/ulVUa2MvnJAjAeRt7h23FFJVRKH.jpg",
       "trailer_key": "zaskbIZtfxQ"
@@ -126,7 +126,7 @@
       "url": "https://quotovia.com/grave-of-the-fireflies"
     },
     {
-      "title": "Nausica\u00e4 of the Valley of the Wind Quotes \u2014 Shapes",
+      "title": "Nausicaä of the Valley of the Wind Quotes — Shapes",
       "url": "https://shapes.inc/fandom/nausica-of-the-valley-of-the-wind/quotes"
     }
   ],

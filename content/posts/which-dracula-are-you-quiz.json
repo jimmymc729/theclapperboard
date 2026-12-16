@@ -1,13 +1,13 @@
 {
   "slug": "which-dracula-are-you-quiz",
-  "title": "Which Screen Dracula Are You, Actually?",
-  "dek": "Eight actors, eight castles, eight completely different ways to ruin someone's night \u2014 pick your habits and we'll hand you your fangs.",
+  "title": "Which Screen Dracula Are You? Be Honest With Yourself.",
+  "dek": "Lugosi, Lee, Oldman, Cage and four more Counts, each with a different way to ruin your night. Pick your habits and we'll hand you your fangs.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/lG24tPjxUOO9AGv0VkzaZBiM9zP.jpg",
   "date": "2026-08-17",
   "generated_at": "2026-08-17T22:53:09.942622+00:00",
   "quiz": {
-    "intro": "No wrong answers here \u2014 just answer like the monster you truly are.",
+    "intro": "Answer like the monster you truly are. The castle can tell.",
     "questions": [
       {
         "question": "Someone new walks into the room. What's your actual first move?",
@@ -46,7 +46,7 @@
             "result": "langella"
           },
           {
-            "text": "I retreat somewhere dark and get quietly, pitifully depressed.",
+            "text": "I retreat somewhere dark and get pitifully depressed.",
             "result": "kinski"
           }
         ]
@@ -59,7 +59,7 @@
             "result": "oldman"
           },
           {
-            "text": "Tasteful gothic elegance \u2014 think five-star haunted hotel.",
+            "text": "Tasteful gothic elegance. Think five-star haunted hotel.",
             "result": "langella"
           },
           {
@@ -76,7 +76,7 @@
         "question": "Your assistant/servant/sidekick messes up badly. What now?",
         "answers": [
           {
-            "text": "I forgive them smoothly \u2014 I need the help, and I'm gracious about it.",
+            "text": "I forgive them smoothly. I need the help, and I'm gracious about it.",
             "result": "langella"
           },
           {
@@ -97,7 +97,7 @@
         "question": "What's your idea of a perfect date?",
         "answers": [
           {
-            "text": "Honestly? I don't think I know how to do this anymore.",
+            "text": "Truthfully? I don't think I know how to do this anymore.",
             "result": "kinski"
           },
           {
@@ -122,7 +122,7 @@
             "result": "evans"
           },
           {
-            "text": "I go absolutely feral about it, immediately, no chill whatsoever.",
+            "text": "I go completely feral about it, immediately, no chill whatsoever.",
             "result": "cage"
           },
           {
@@ -164,7 +164,7 @@
             "result": "nielsen"
           },
           {
-            "text": "Quiet. Hypnotic. Somehow more terrifying for saying almost nothing.",
+            "text": "Still. Hypnotic. Somehow more terrifying for saying almost nothing.",
             "result": "lugosi"
           },
           {
@@ -199,22 +199,22 @@
         ]
       },
       {
-        "question": "Last one \u2014 what's your go-to look?",
+        "question": "Last one: what's your go-to look?",
         "answers": [
           {
             "text": "Blood-red contacts and just enough menace to be scary.",
             "result": "lee"
           },
           {
-            "text": "Wild wigs, sunglasses, a whole different look every scene.",
+            "text": "Outlandish wigs, sunglasses, a whole different look every scene.",
             "result": "oldman"
           },
           {
-            "text": "Dashing, romantic, borderline Byronic \u2014 Old Hollywood leading man.",
+            "text": "Dashing, romantic, borderline Byronic. An Old Hollywood leading man.",
             "result": "langella"
           },
           {
-            "text": "Bald, rat-like, deeply unsettling \u2014 beauty was never the point.",
+            "text": "Bald, rat-like, deeply unsettling. Beauty was never the point.",
             "result": "kinski"
           }
         ]
@@ -225,49 +225,49 @@
         "key": "lugosi",
         "name": "Bela Lugosi",
         "subtitle": "Dracula (1931)",
-        "description": "You don't need to raise your voice or move fast \u2014 you just stare, and people simply do what you say. Lugosi's slow, hypnotic, Hungarian-accented Count basically invented the template every vampire since has been ripping off, and you know exactly how much power there is in doing less.",
+        "description": "You don't need to raise your voice or move fast. You just stare, and people simply do what you say. Lugosi's slow, hypnotic, Hungarian-accented Count invented the template every vampire since has been ripping off, and you know exactly how much power there is in doing less.",
         "image": "https://image.tmdb.org/t/p/w780/lG24tPjxUOO9AGv0VkzaZBiM9zP.jpg"
       },
       {
         "key": "lee",
         "name": "Christopher Lee",
         "subtitle": "Dracula / Horror of Dracula (1958)",
-        "description": "You're not subtle, and you don't want to be. Lee's Hammer-era Dracula traded Lugosi's hypnosis for red eyes, fangs, and pure physical menace, turning the Count into a genuinely dangerous predator rather than a polite houseguest \u2014 and honestly, that's you at a party too.",
+        "description": "You're not subtle, and you don't want to be. Lee's Hammer-era Dracula traded Lugosi's hypnosis for red eyes, fangs, and pure physical menace, turning the Count into a dangerous predator rather than a polite houseguest. That's you at a party too.",
         "image": "https://image.tmdb.org/t/p/w780/vD6HYbaJQCWKSKIReGnZavQEzYA.jpg"
       },
       {
         "key": "oldman",
         "name": "Gary Oldman",
         "subtitle": "Bram Stoker's Dracula (1992)",
-        "description": "You're the one crying in the bathroom at the wedding, and everyone knows it. Oldman's Dracula reframed the character as a tragic romantic wrecked by centuries of grief, wild transformations and all, and you feel every bit of that operatic heartbreak.",
+        "description": "You're the one crying in the bathroom at the wedding, and everyone knows it. Oldman's Dracula reframed the character as a tragic romantic wrecked by centuries of grief, outlandish transformations and all, and you feel every bit of that operatic heartbreak.",
         "image": "https://image.tmdb.org/t/p/w780/tyBkBHKDrJyVUeCs550kMr61jnq.jpg"
       },
       {
         "key": "langella",
         "name": "Frank Langella",
         "subtitle": "Dracula (1979)",
-        "description": "You walk into a room and it's basically over for everyone. Langella played the Count as a full gothic romantic leading man, seductive and genuinely swoon-worthy rather than purely frightening, and you carry that same devastating old-world charm.",
+        "description": "You walk into a room and it's pretty much over for everyone. Langella played the Count as a full gothic romantic leading man, seductive and genuinely swoon-worthy rather than purely frightening, and you carry that same devastating old-world charm.",
         "image": "https://image.tmdb.org/t/p/w780/9aDnMjUHhfX0WaCicEaejdKgvlV.jpg"
       },
       {
         "key": "kinski",
         "name": "Klaus Kinski",
         "subtitle": "Nosferatu the Vampyre (1979)",
-        "description": "You're not scary so much as deeply, unshakably sad, and somehow that's worse. Kinski's rat-like, hollow-eyed Count is one of the only Draculas you almost feel bad for \u2014 mournful and pathetic instead of predatory \u2014 and that quiet misery is very on-brand for you.",
+        "description": "You're not scary so much as deeply, unshakably sad, and somehow that's worse. Kinski's rat-like, hollow-eyed Count is one of the only Draculas you almost feel bad for, mournful and pathetic instead of predatory, and that low-key misery is very on-brand for you.",
         "image": "https://image.tmdb.org/t/p/w780/uYfPaLfSM8iRUlS99JMu8J5Ibpw.jpg"
       },
       {
         "key": "evans",
         "name": "Luke Evans",
         "subtitle": "Dracula Untold (2014)",
-        "description": "You'd burn the world down to protect your people, and you have the battle scars to prove it. This version reimagined the Count as Vlad Tepes, a warrior-king who is not a black or white creature of the night, he's a family man and benevolent ruler who will stop at nothing in order to protect his kingdom \u2014 a good soldier before he was ever a monster, just like you.",
+        "description": "You'd burn the world down to protect your people, and you have the battle scars to prove it. This version reimagined the Count as Vlad Tepes, a warrior-king who is not a black or white creature of the night: he's a family man and benevolent ruler who will stop at nothing in order to protect his kingdom. A good soldier before he was ever a monster, just like you.",
         "image": "https://image.tmdb.org/t/p/w780/f02FFv77Rh62633YEjimv7C6JM3.jpg"
       },
       {
         "key": "cage",
         "name": "Nicolas Cage",
         "subtitle": "Renfield (2023)",
-        "description": "You're a lot. You know you're a lot. Cage's Dracula sips blood from a martini glass, guilt-trips his own familiar for centuries, and delivers a faux-aristocratic performance that sinks his acting teeth into the power of Dracula \u2014 unhinged, toxic, and never once boring, which is basically your whole personality.",
+        "description": "You're a lot. You know you're a lot. Cage's Dracula sips blood from a martini glass, guilt-trips his own familiar for centuries, and delivers a faux-aristocratic performance that sinks his acting teeth into the power of Dracula. Unhinged, toxic, and never once boring, which is pretty much your whole personality.",
         "image": "https://image.tmdb.org/t/p/w780/nBEFrdcVhwceGSFw83RksxY9Blg.jpg"
       },
       {

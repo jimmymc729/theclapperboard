@@ -1,13 +1,13 @@
 {
   "slug": "which-steve-carell-character-are-you",
-  "title": "Which Steve Carell Character Are You, Deep Down?",
-  "dek": "From cringe-comedy softie to Oscar-nominated menace, one of these eight guys is basically your personality on screen \u2014 take the quiz to find out which.",
+  "title": "Michael Scott, Gru or Brick? Which Steve Carell Are You Deep Down?",
+  "dek": "Cringe-comedy softie, minion dad or Oscar-nominated menace. One of these guys is your personality on screen, and you might not love which.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w500/dzJtsLspH5Bf8Tvw7OQC47ETNfJ.jpg",
   "date": "2026-08-17",
   "generated_at": "2026-08-17T22:49:32.435967+00:00",
   "quiz": {
-    "intro": "Answer honestly \u2014 there's no boss move, no lamp, and no wrestling mat wrong answer here.",
+    "intro": "Answer straight. Nobody's judging, except maybe Brick, and he loves lamp.",
     "questions": [
       {
         "question": "You accidentally say something wildly inappropriate in a meeting. What happens next?",
@@ -17,7 +17,7 @@
             "result": "michael"
           },
           {
-            "text": "I quietly implode and start listing every worst-case scenario in my head",
+            "text": "I implode inside and start listing every worst-case scenario in my head",
             "result": "frank"
           },
           {
@@ -38,7 +38,7 @@
             "result": "frank"
           },
           {
-            "text": "I treat it like just another day, then quietly go back to my routine",
+            "text": "I treat it like just another day, then slip back into my routine",
             "result": "andy"
           },
           {
@@ -52,7 +52,7 @@
         ]
       },
       {
-        "question": "Be honest \u2014 how do you handle a crush you're not supposed to have?",
+        "question": "Be honest: how do you handle a crush you're not supposed to have?",
         "answers": [
           {
             "text": "I get nervous, overthink every detail, and somehow still charm my way through",
@@ -168,7 +168,7 @@
             "result": "michael"
           },
           {
-            "text": "I let them comfort ME, honestly, and I'm grateful for it",
+            "text": "I let them comfort me, for once, and I'm grateful for it",
             "result": "frank"
           },
           {
@@ -185,11 +185,11 @@
             "result": "michael"
           },
           {
-            "text": "I've stopped fighting it \u2014 I assume they might be right",
+            "text": "I've stopped fighting it. I assume they might be right",
             "result": "frank"
           },
           {
-            "text": "I don't mind much, honestly. I'm comfortable being underestimated.",
+            "text": "I don't mind much. I'm comfortable being underestimated.",
             "result": "andy"
           },
           {
@@ -199,18 +199,18 @@
         ]
       },
       {
-        "question": "Last one \u2014 what's your idea of a perfect win?",
+        "question": "Last one: what's your idea of a perfect win?",
         "answers": [
           {
-            "text": "Just... surviving the week without another crisis, honestly",
+            "text": "Just... surviving the week without another crisis",
             "result": "frank"
           },
           {
-            "text": "Getting to keep my quiet, orderly little life exactly the way I like it",
+            "text": "Getting to keep my calm, orderly little life exactly the way I like it",
             "result": "andy"
           },
           {
-            "text": "Whatever random thing made me happy in the moment \u2014 a lamp, a compliment, doesn't matter",
+            "text": "Whatever random thing made me happy in the moment. A lamp, a compliment, doesn't matter",
             "result": "brick"
           },
           {
@@ -225,7 +225,7 @@
         "key": "michael",
         "name": "Michael Scott",
         "subtitle": "The Office (2005-2013)",
-        "description": "You need to be loved more than you need to be right, and you'll absolutely humiliate yourself trying to make that happen. Underneath the cringe, though, is a genuinely huge heart that shows up when it matters most.",
+        "description": "You need to be loved more than you need to be right, and you'll happily humiliate yourself trying to make that happen. Underneath the cringe, though, is a genuinely huge heart that shows up when it matters most.",
         "image": "https://image.tmdb.org/t/p/w500/dzJtsLspH5Bf8Tvw7OQC47ETNfJ.jpg"
       },
       {
@@ -239,7 +239,7 @@
         "key": "andy",
         "name": "Andy Stitzer",
         "subtitle": "The 40-Year-Old Virgin (2005)",
-        "description": "You're organized, a little insular, and completely fine doing things at your own pace no matter what anyone else thinks. You don't need to rush \u2014 when the right thing finally clicks, you're all in.",
+        "description": "You're organized, a little insular, and completely fine doing things at your own pace no matter what anyone else thinks. You don't need to rush. When the right thing finally clicks, you're all in.",
         "image": "https://image.tmdb.org/t/p/w780/1Way1vGQz2B64r93Ube4Rsj955H.jpg"
       },
       {
@@ -253,7 +253,7 @@
         "key": "gru",
         "name": "Gru",
         "subtitle": "Despicable Me (2010)",
-        "description": "You act tough and standoffish, but it's a total front \u2014 one small vulnerable moment and you're completely rearranged as a person. You'll deny it, but you're a softie who ended up loving the family you never planned on.",
+        "description": "You act tough and standoffish, but it's a total front. One small vulnerable moment and you're completely rearranged as a person. You'll deny it, but you're a softie who ended up loving the family you never planned on.",
         "image": "https://image.tmdb.org/t/p/w780/2XSeKDmIa2KxaiJy4J9e8FrIZhk.jpg"
       },
       {
@@ -274,7 +274,7 @@
         "key": "dan",
         "name": "Dan Burns",
         "subtitle": "Dan in Real Life (2007)",
-        "description": "You give great advice to literally everyone except yourself, and your instinct to protect the people you love tips over into controlling more often than you'd like. Once you loosen your grip a little, you're capable of real, unexpected romance.",
+        "description": "You give great advice to everyone except yourself, and your instinct to protect the people you love tips over into controlling more often than you'd like. Once you loosen your grip a little, you're capable of real, unexpected romance.",
         "image": "https://image.tmdb.org/t/p/w780/n64NLurZcIyT6EzrJVakFiKZUvA.jpg"
       }
     ]

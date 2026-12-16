@@ -1,16 +1,16 @@
 {
   "slug": "which-christopher-nolan-protagonist-are-you",
-  "title": "Which Christopher Nolan Protagonist Are You? (Yes, We Know Everyone's Obsessed With Him Right Now)",
-  "dek": "With Nolan's IMAX cameras still smoking from 'The Odyssey,' it's time to find out which of his tortured, time-bending, morally messy heroes actually matches YOUR brain.",
+  "title": "Cobb, Cooper or Leonard? Which Nolan Protagonist Are You?",
+  "dek": "Tortured, time-bending and morally messy, every one of them. Find out which Nolan hero has been living in your head all along.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg",
   "date": "2026-07-11",
   "generated_at": "2026-07-11T23:23:18.056767+00:00",
   "quiz": {
-    "intro": "No wrong answers here \u2014 just answer like you actually would, tattoos and tesseracts optional.",
+    "intro": "Answer like you actually would. Tattoos and tesseracts optional.",
     "questions": [
       {
-        "question": "Your best friend just betrayed you in a way you absolutely did not see coming. What's your first move?",
+        "question": "Your best friend just betrayed you in a way you did not see coming. What's your first move?",
         "answers": [
           {
             "text": "Write it down immediately before I can forget or rationalize it away.",
@@ -25,7 +25,7 @@
             "result": "cobb"
           },
           {
-            "text": "Put the mission first and grieve later \u2014 there isn't time right now.",
+            "text": "Put the mission first and grieve later. There isn't time right now.",
             "result": "cooper"
           }
         ]
@@ -42,7 +42,7 @@
             "result": "cobb"
           },
           {
-            "text": "Anywhere with my kids, honestly, even if it costs me years.",
+            "text": "Anywhere with my kids, even if it costs me years.",
             "result": "cooper"
           },
           {
@@ -67,7 +67,7 @@
             "result": "oppenheimer"
           },
           {
-            "text": "I sacrifice literally anything, repeatedly, until it's perfect.",
+            "text": "I sacrifice anything, repeatedly, until it's perfect.",
             "result": "angier"
           }
         ]
@@ -84,7 +84,7 @@
             "result": "oppenheimer"
           },
           {
-            "text": "My rivalry with one person consumed literally everything else in my life.",
+            "text": "My rivalry with one person consumed everything else in my life.",
             "result": "angier"
           },
           {
@@ -143,11 +143,11 @@
             "result": "protagonist"
           },
           {
-            "text": "The one you want flying cover when things get bad \u2014 no drama, just results.",
+            "text": "The one you want flying cover when things get bad. No drama, just results.",
             "result": "farrier"
           },
           {
-            "text": "Intensely focused, but genuinely unpredictable \u2014 you never know what he'll remember.",
+            "text": "Intensely focused but unpredictable. You never know what he'll remember.",
             "result": "leonard"
           },
           {
@@ -160,7 +160,7 @@
         "question": "What's your relationship with time?",
         "answers": [
           {
-            "text": "It's counted down by a fuel gauge, literally ticking toward zero.",
+            "text": "It's counted down by a fuel gauge, ticking toward zero for real.",
             "result": "farrier"
           },
           {
@@ -225,56 +225,56 @@
         "key": "leonard",
         "name": "Leonard Shelby",
         "subtitle": "Memento (2000)",
-        "description": "You're relentless, methodical, and maybe a little too confident in your own version of the truth. You build elaborate systems to survive chaos \u2014 even if, deep down, you're not totally sure you can trust them either.",
+        "description": "You're relentless, methodical, and maybe a little too confident in your own version of the truth. You build elaborate systems to survive chaos, even if, deep down, you're not totally sure you can trust them either.",
         "image": "https://image.tmdb.org/t/p/w780/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg"
       },
       {
         "key": "bruce",
         "name": "Bruce Wayne / Batman",
         "subtitle": "The Dark Knight Trilogy (2005-2012)",
-        "description": "You channel your pain into discipline instead of letting it consume you. You'll disappear for years to become exactly who the moment requires \u2014 and you'll never ask for credit when it works.",
+        "description": "You channel your pain into discipline instead of letting it consume you. You'll disappear for years to become exactly who the moment requires, and you'll never ask for credit when it works.",
         "image": "https://image.tmdb.org/t/p/w780/6fA9nie4ROlkyZAUlgKNjGNCbHG.jpg"
       },
       {
         "key": "cobb",
         "name": "Dom Cobb",
         "subtitle": "Inception (2010)",
-        "description": "You're brilliant, but you carry guilt like a second job. You'd rather build an entire fantasy than face a truth that's too painful \u2014 and honestly, you're never 100% sure which one you're standing in.",
+        "description": "You're brilliant, but you carry guilt like a second job. You'd rather build an entire fantasy than face a truth that's too painful, and you're never 100% sure which one you're standing in.",
         "image": "https://image.tmdb.org/t/p/w780/28kKbSUvUz6P5RE1AuMJMO7IMfK.jpg"
       },
       {
         "key": "cooper",
         "name": "Cooper",
         "subtitle": "Interstellar (2014)",
-        "description": "You're a rare mix of instinct and intellect \u2014 practical enough to fly the ship, sentimental enough to believe love might actually be a force of physics. You'll sacrifice years of your life for the people you love, and somehow still find your way back.",
+        "description": "You're a rare mix of instinct and intellect: practical enough to fly the ship, sentimental enough to believe love might actually be a force of physics. You'll sacrifice years of your life for the people you love, and somehow still find your way back.",
         "image": "https://image.tmdb.org/t/p/w780/l33oR0mnvf20avWyIMxW02EtQxn.jpg"
       },
       {
         "key": "oppenheimer",
         "name": "J. Robert Oppenheimer",
         "subtitle": "Oppenheimer (2023)",
-        "description": "You're driven by an idea bigger than yourself, even when you suspect it might destroy you. You carry the weight of your own brilliance quietly, and you're never quite sure the world will forgive you for it.",
+        "description": "You're driven by an idea bigger than yourself, even when you suspect it might destroy you. You carry the weight of your own brilliance without complaint, and you're never quite sure the world will forgive you for it.",
         "image": "https://image.tmdb.org/t/p/w780/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg"
       },
       {
         "key": "angier",
         "name": "Robert Angier",
         "subtitle": "The Prestige (2006)",
-        "description": "You're a showman with an obsessive streak \u2014 once someone gets in your way, you'll go to genuinely insane lengths to come out on top. It's not really about winning anymore; it's about the look on their faces when you do.",
+        "description": "You're a showman with an obsessive streak. Once someone gets in your way, you'll go to extreme lengths to come out on top. It's not really about winning anymore; it's about the look on their faces when you do.",
         "image": "https://image.tmdb.org/t/p/w780/qc9zR02j2apoEwMdptMYBoAFYUC.jpg"
       },
       {
         "key": "protagonist",
         "name": "The Protagonist",
         "subtitle": "Tenet (2020)",
-        "description": "You're all business \u2014 efficient, secretive, and willing to work a problem forward and backward until it makes sense. You don't need to fully understand the plan to trust that you're the right person to execute it.",
+        "description": "You're all business: efficient, secretive, and willing to work a problem forward and backward until it makes sense. You don't need to fully understand the plan to trust that you're the right person to execute it.",
         "image": "https://image.tmdb.org/t/p/w780/gPucRIw0n3MPv7r1FEdMpngNXr7.jpg"
       },
       {
         "key": "farrier",
         "name": "Farrier",
         "subtitle": "Dunkirk (2017)",
-        "description": "You're a quiet professional who says almost nothing and does absolutely everything. You'll push past the point of no return if it means finishing the job, and you never need applause to know you did it right.",
+        "description": "You're a calm professional who says almost nothing and does everything. You'll push past the point of no return if it means finishing the job, and you never need applause to know you did it right.",
         "image": "https://image.tmdb.org/t/p/w780/ddIkmH3TpR6XSc47jj0BrGK5Rbz.jpg"
       }
     ]

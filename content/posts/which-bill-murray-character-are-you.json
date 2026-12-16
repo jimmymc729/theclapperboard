@@ -1,16 +1,16 @@
 {
   "slug": "which-bill-murray-character-are-you",
-  "title": "Which Bill Murray Character Are You, Deep Down?",
-  "dek": "One legendary deadpan, eight wildly different guys \u2014 take this and find out if you're a con-man patriarch, a time-loop weatherman, or something in between.",
+  "title": "Which Bill Murray Character Are You? Ghostbuster, Weatherman or Worse?",
+  "dek": "One legendary deadpan, eight very different men. Are you a con-man patriarch, a time-looped weatherman or a sad captain on a boat?",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/6pcROMLzJr2Fj05AyTbbDSkBVtr.jpg",
   "date": "2026-08-13",
   "generated_at": "2026-08-13T19:34:07.218292+00:00",
   "quiz": {
-    "intro": "No wrong answers here \u2014 just answer like the version of you that shows up when nobody's watching.",
+    "intro": "Answer like the version of you that shows up when nobody's watching. Phil Connors would.",
     "questions": [
       {
-        "question": "Your day just fell apart \u2014 job, car, apartment, relationship, all of it. What's your next move?",
+        "question": "Your day just fell apart: job, car, apartment, relationship, all of it. What's your next move?",
         "answers": [
           {
             "text": "Turn it into a business opportunity nobody asked for.",
@@ -38,7 +38,7 @@
             "result": "phil"
           },
           {
-            "text": "Let them win \u2014 I'm too tired for this.",
+            "text": "Let them win. I'm too tired for this.",
             "result": "bob"
           },
           {
@@ -52,14 +52,14 @@
         ]
       },
       {
-        "question": "Be honest \u2014 what's your biggest personal flaw?",
+        "question": "Be honest: what's your biggest personal flaw?",
         "answers": [
           {
             "text": "I've checked out of my own life and my marriage.",
             "result": "bob"
           },
           {
-            "text": "I'm rich, disillusioned, and quietly desperate to be loved.",
+            "text": "I'm rich, disillusioned, and secretly desperate to be loved.",
             "result": "herman"
           },
           {
@@ -147,7 +147,7 @@
             "result": "steve"
           },
           {
-            "text": "None needed \u2014 I was right about the ghosts the whole time.",
+            "text": "None needed. I was right about the ghosts the whole time.",
             "result": "venkman"
           },
           {
@@ -178,14 +178,14 @@
         ]
       },
       {
-        "question": "Last one \u2014 pick a drink order that says something about you.",
+        "question": "Last one. Pick a drink order that says something about you.",
         "answers": [
           {
             "text": "Whatever's free at the open bar I'm working.",
             "result": "venkman"
           },
           {
-            "text": "The same drink, at the same bar, every single night \u2014 literally.",
+            "text": "The same drink, at the same bar, every single night. No exceptions.",
             "result": "phil"
           },
           {
@@ -204,28 +204,28 @@
         "key": "venkman",
         "name": "Peter Venkman",
         "subtitle": "Ghostbusters (1984)",
-        "description": "You talk a big game and somehow always land on your feet. You're the one who turns a scientific disaster into a business plan, and honestly, the franchise rights alone will make you rich beyond your wildest dreams.",
+        "description": "You talk a big game and somehow always land on your feet. You're the one who turns a scientific disaster into a business plan, and the franchise rights alone will make you rich beyond your dreams.",
         "image": "https://image.tmdb.org/t/p/w780/6pcROMLzJr2Fj05AyTbbDSkBVtr.jpg"
       },
       {
         "key": "phil",
         "name": "Phil Connors",
         "subtitle": "Groundhog Day (1993)",
-        "description": "You started out arrogant and more than a little insufferable, but repetition taught you something nobody could've told you the first time. You're proof that people actually can change \u2014 it just might take a few thousand tries.",
+        "description": "You started out arrogant and more than a little insufferable, but repetition taught you something nobody could've told you the first time. You're proof that people actually can change. It just might take a few thousand tries.",
         "image": "https://image.tmdb.org/t/p/w780/8B6Zo8q4KtUf6JuQMW2cyUdEWkM.jpg"
       },
       {
         "key": "bob",
         "name": "Bob Harris",
         "subtitle": "Lost in Translation (2003)",
-        "description": "You're quietly exhausted by a life that looks great on paper, and it took a chance connection in a city you don't understand to remind you how to feel something again. You don't say much, but when you do, it lands.",
+        "description": "You're bone-tired of a life that looks great on paper, and it took a chance connection in a city you don't understand to remind you how to feel something again. You don't say much, but when you do, it lands.",
         "image": "https://image.tmdb.org/t/p/w780/45He7gApNQyDbqCDjxew9BnHzjf.jpg"
       },
       {
         "key": "herman",
         "name": "Herman Blume",
         "subtitle": "Rushmore (1998)",
-        "description": "You've got the money and none of the fulfillment, and somehow it took an overachieving teenager to remind you what ambition used to feel like. You want to be loved, not pitied \u2014 there's a difference, and you know it.",
+        "description": "You've got the money and none of the fulfillment, and somehow it took an overachieving teenager to remind you what ambition used to feel like. You want to be loved, not pitied. There's a difference, and you know it.",
         "image": "https://image.tmdb.org/t/p/w780/m6AI69LyhJu4o7auQNTmjyMHBVT.jpg"
       },
       {
@@ -253,7 +253,7 @@
         "key": "steve",
         "name": "Steve Zissou",
         "subtitle": "The Life Aquatic with Steve Zissou (2004)",
-        "description": "You're an eccentric captain chasing revenge on a shark that may or may not be real, all while trying to figure out fatherhood for the first time. Your crew doesn't always get you, but they show up anyway \u2014 and so does everyone else's popcorn.",
+        "description": "You're an eccentric captain chasing revenge on a shark that may or may not be real, all while trying to figure out fatherhood for the first time. Your crew doesn't always get you, but they show up anyway, and so does everyone else's popcorn.",
         "image": "https://image.tmdb.org/t/p/w780/piPklfbMRK9JfriiwUPDkYTsS61.jpg"
       }
     ]

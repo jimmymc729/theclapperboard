@@ -1,13 +1,13 @@
 {
   "slug": "which-joker-are-you",
-  "title": "Which Joker Are You? Your Answers Will Reveal Your Inner Clown Prince",
-  "dek": "Eight actors, eight completely different flavors of chaos \u2014 take this quiz to find out which Clown Prince of Crime is secretly running your personality.",
+  "title": "Which Screen Joker Are You? Pick Your Poison and Find Out",
+  "dek": "Campy, theatrical, method or deeply unwell. Answer like nobody in Arkham is listening and we'll name the Clown Prince running your personality.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/LkXu70KAWSLzqUqwTyiPxabgpd.jpg",
   "date": "2026-07-13",
   "generated_at": "2026-07-13T15:20:26.635743+00:00",
   "quiz": {
-    "intro": "No wrong answers here \u2014 just pick the option that sounds most like something you'd actually say, and let the clown makeup do the rest.",
+    "intro": "Pick the answer you'd actually say out loud. The makeup does the rest.",
     "questions": [
       {
         "question": "Your friend cancels plans last minute. Your honest reaction?",
@@ -17,11 +17,11 @@
             "result": "romero"
           },
           {
-            "text": "I get theatrically, dramatically offended \u2014 this is a personal betrayal.",
+            "text": "I get theatrically, dramatically offended. This is a personal betrayal.",
             "result": "nicholson"
           },
           {
-            "text": "I go quiet. It confirms everything I already believed about people.",
+            "text": "I go silent. It confirms everything I already believed about people.",
             "result": "ledger"
           },
           {
@@ -42,7 +42,7 @@
             "result": "ledger"
           },
           {
-            "text": "Something so unhinged everyone just quietly backs away.",
+            "text": "Something so unhinged everyone just slowly backs away.",
             "result": "leto"
           },
           {
@@ -55,11 +55,11 @@
         "question": "What's your villain origin story, realistically?",
         "answers": [
           {
-            "text": "Honestly? Doesn't matter. Some men just want to watch it burn.",
+            "text": "Does it matter? Some men just want to watch it burn.",
             "result": "ledger"
           },
           {
-            "text": "Chaotic, loud, and impossible to pin down \u2014 on purpose.",
+            "text": "Chaotic, loud, and impossible to pin down. On purpose.",
             "result": "leto"
           },
           {
@@ -105,7 +105,7 @@
             "result": "monaghan"
           },
           {
-            "text": "Purple, green, and a laugh that's basically its own color.",
+            "text": "Purple, green, and a laugh that's practically its own color.",
             "result": "hamill"
           },
           {
@@ -143,7 +143,7 @@
             "result": "hamill"
           },
           {
-            "text": "Quiet. Too quiet. We're a little scared of him.",
+            "text": "Silent. Too silent. We're a little scared of him.",
             "result": "keoghan"
           },
           {
@@ -164,7 +164,7 @@
             "result": "keoghan"
           },
           {
-            "text": "A joy buzzer and a bad pun, honestly that's enough.",
+            "text": "A joy buzzer and a bad pun. That's plenty.",
             "result": "romero"
           },
           {
@@ -181,7 +181,7 @@
         "question": "What's your relationship with Batman, really?",
         "answers": [
           {
-            "text": "A fun rivalry, honestly \u2014 we're basically in on the same bit.",
+            "text": "A fun rivalry. We're both in on the same bit.",
             "result": "romero"
           },
           {
@@ -225,56 +225,56 @@
         "key": "romero",
         "name": "Cesar Romero",
         "subtitle": "Batman (1966 TV series & film)",
-        "description": "You're pure, unfiltered camp \u2014 all giggles, garish purple suits, and gleeful scenery-chewing with zero interest in tragic backstories. You refuse to take anything too seriously, mustache and all, and honestly, life's more fun that way.",
+        "description": "You're pure, unfiltered camp: all giggles, garish purple suits and gleeful scenery-chewing, with zero interest in tragic backstories. You refuse to take anything too seriously, mustache and all, and life's more fun that way.",
         "image": "https://image.tmdb.org/t/p/w780/LkXu70KAWSLzqUqwTyiPxabgpd.jpg"
       },
       {
         "key": "nicholson",
         "name": "Jack Nicholson",
         "subtitle": "Batman (1989)",
-        "description": "You're big, theatrical, and impossible to ignore \u2014 every room becomes your stage the second you walk in. You bring chaos with style, art with a body count, and you never let anyone forget who's really in charge.",
+        "description": "You're big, theatrical and impossible to ignore, and every room becomes your stage the second you walk in. You bring chaos with style, art with a body count, and you never let anyone forget who's really in charge.",
         "image": "https://image.tmdb.org/t/p/w780/frDS8A5vIP927KYAxTVVKRIbqZw.jpg"
       },
       {
         "key": "ledger",
         "name": "Heath Ledger",
         "subtitle": "The Dark Knight (2008)",
-        "description": "You're the quiet menace in the room \u2014 calm right up until you absolutely aren't. You don't need a plan, just a little chaos and the patience to watch it unfold.",
+        "description": "You're the calm menace in the room, composed right up until you very much aren't. You don't need a plan, just a little chaos and the patience to watch it unfold.",
         "image": "https://image.tmdb.org/t/p/w780/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg"
       },
       {
         "key": "leto",
         "name": "Jared Leto",
         "subtitle": "Suicide Squad (2016)",
-        "description": "You're loud, flashy, and a little unhinged in ways people are still talking about years later. Method to the max, chaos as a lifestyle \u2014 you commit fully, even when nobody asked you to.",
+        "description": "You're loud, flashy, and a little unhinged in ways people are still talking about years later. Method to the max, chaos as a lifestyle: you commit fully, even when nobody asked you to.",
         "image": "https://image.tmdb.org/t/p/w780/7CsoobQ9wzrVXPiqB15bDqEk9zG.jpg"
       },
       {
         "key": "phoenix",
         "name": "Joaquin Phoenix",
         "subtitle": "Joker (2019)",
-        "description": "You feel everything way too deeply, and it shows in every twitchy, uncomfortable, achingly human moment. Your chaos isn't about a master plan \u2014 it's about finally being seen, even if it takes a full unraveling to get there.",
+        "description": "You feel everything way too deeply, and it shows in every twitchy, uncomfortable, achingly human moment. Your chaos isn't about a master plan. It's about finally being seen, even if it takes a full unraveling to get there.",
         "image": "https://image.tmdb.org/t/p/w780/n6bUvigpRFqSwmPp1m2YADdbRBc.jpg"
       },
       {
         "key": "monaghan",
         "name": "Cameron Monaghan",
         "subtitle": "Gotham (TV series)",
-        "description": "You're a slow-burn transformation \u2014 charming and a little tragic before you fully tip over into chaos. You keep people guessing exactly how far you're willing to go, and honestly, so do you.",
+        "description": "You're a slow-burn transformation, charming and a little tragic before you fully tip over into chaos. You keep people guessing exactly how far you're willing to go, and if we're being frank, so do you.",
         "image": "https://image.tmdb.org/t/p/w500/oFdcWMQ30vJraCF2GjhQJDtSjb3.jpg"
       },
       {
         "key": "hamill",
         "name": "Mark Hamill",
         "subtitle": "Batman: The Animated Series",
-        "description": "Your laugh really is your whole personality \u2014 zany one second, genuinely bloodcurdling the next. You've mastered the art of making people laugh and flinch in the exact same breath.",
+        "description": "Your laugh really is your whole personality: zany one second, genuinely bloodcurdling the next. You've mastered the art of making people laugh and flinch in the exact same breath.",
         "image": "https://image.tmdb.org/t/p/w500/zMQ93JTLW8KxusKhOlHFZhih3YQ.jpg"
       },
       {
         "key": "keoghan",
         "name": "Barry Keoghan",
         "subtitle": "The Batman (2022)",
-        "description": "You're quiet, unsettling, and impossible to fully read \u2014 a single scene from you does more damage than most people's whole villain arc. You don't need noise to be terrifying; the silence does all the work.",
+        "description": "You're still, unsettling and impossible to fully read. A single scene from you does more damage than most people's whole villain arc. You don't need noise to be terrifying; the silence does all the work.",
         "image": "https://image.tmdb.org/t/p/w780/tRS6jvPM9qPrrnx2KRp3ew96Yot.jpg"
       }
     ]

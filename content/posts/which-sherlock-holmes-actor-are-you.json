@@ -1,13 +1,13 @@
 {
   "slug": "which-sherlock-holmes-actor-are-you",
-  "title": "Which Sherlock Holmes Actor Are You, Actually?",
-  "dek": "Eight actors have played the world's greatest detective completely differently \u2014 deduce which one matches your brain.",
+  "title": "Which Screen Sherlock Holmes Are You? Deduce It Yourself",
+  "dek": "Brett's intensity, Cumberbatch's mind palace or Ferrell's total confidence. Answer like a detective and we'll name the Holmes who thinks like you.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w500/1fvIyTqFsV4OrMjDwHalhswHqik.jpg",
   "date": "2026-07-12",
   "generated_at": "2026-07-12T01:01:26.988808+00:00",
   "quiz": {
-    "intro": "No wrong answers here \u2014 just answer like the case is already afoot.",
+    "intro": "Answer like the game is already afoot.",
     "questions": [
       {
         "question": "A client walks into your office sobbing. What's your first move?",
@@ -17,7 +17,7 @@
             "result": "brett"
           },
           {
-            "text": "Offer them a drink, then quietly needle out the real story with a smirk.",
+            "text": "Offer them a drink, then needle out the real story with a smirk.",
             "result": "rathbone"
           },
           {
@@ -46,7 +46,7 @@
             "result": "downey"
           },
           {
-            "text": "I quietly regret not appreciating him more while I still could.",
+            "text": "I regret not appreciating him more while I still could.",
             "result": "mckellen"
           }
         ]
@@ -139,11 +139,11 @@
         "question": "How would your friends describe your sense of humor?",
         "answers": [
           {
-            "text": "Understated \u2014 I let my sister get the punchlines.",
+            "text": "Understated. I let my sister get the punchlines.",
             "result": "cavill"
           },
           {
-            "text": "Impish and a bit theatrical, honestly.",
+            "text": "Impish and a bit theatrical, if I'm being frank.",
             "result": "cushing"
           },
           {
@@ -203,7 +203,7 @@
       {
         "key": "brett",
         "name": "Jeremy Brett",
-        "subtitle": "Sherlock Holmes (1984\u20131994, Granada TV)",
+        "subtitle": "Sherlock Holmes (1984 to 1994, Granada TV)",
         "description": "You're the purist's purist. For many, Brett's Granada performance remains the definitive interpretation of Doyle's detective, obsessively faithful to the source material down to the last detail. You'd rather burn out chasing precision than fake your way through a case.",
         "image": "https://image.tmdb.org/t/p/w500/1fvIyTqFsV4OrMjDwHalhswHqik.jpg"
       },
@@ -211,14 +211,14 @@
         "key": "rathbone",
         "name": "Basil Rathbone",
         "subtitle": "The Hound of the Baskervilles (1939) and beyond",
-        "description": "You're classic, composed, and just a little theatrical \u2014 the original screen Holmes whose clipped delivery and deerstalker silhouette became the character's default image for decades. You solve mysteries with dry wit instead of raised fists.",
+        "description": "You're classic, composed, and just a little theatrical: the original screen Holmes whose clipped delivery and deerstalker silhouette became the character's default image for decades. You solve mysteries with dry wit instead of raised fists.",
         "image": "https://image.tmdb.org/t/p/w500/wocobQGe4LGsclFd02a0HyeFy5G.jpg"
       },
       {
         "key": "cumberbatch",
         "name": "Benedict Cumberbatch",
-        "subtitle": "Sherlock (2010\u20132017, BBC)",
-        "description": "You're a modern deduction machine wrapped in social ineptitude. Cumberbatch's version dragged Holmes into the smartphone era, turning his mind palace into a genuine visual spectacle \u2014 brilliant, cold, and a little too aware of it.",
+        "subtitle": "Sherlock (2010 to 2017, BBC)",
+        "description": "You're a modern deduction machine wrapped in social ineptitude. Cumberbatch's version dragged Holmes into the smartphone era, turning his mind palace into a genuine visual spectacle: brilliant, cold, and a little too aware of it.",
         "image": "https://image.tmdb.org/t/p/w500/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
       },
       {
@@ -232,14 +232,14 @@
         "key": "mckellen",
         "name": "Ian McKellen",
         "subtitle": "Mr. Holmes (2015)",
-        "description": "You're the reflective one \u2014 the detective who's finally realized logic alone was never enough. McKellen's 93-year-old Holmes grapples with a failing memory while confronting his last, unsolved case, trading brilliance for hard-won humility.",
+        "description": "You're the reflective one, the detective who's finally realized logic alone was never enough. McKellen's 93-year-old Holmes grapples with a failing memory while confronting his last, unsolved case, trading brilliance for hard-won humility.",
         "image": "https://image.tmdb.org/t/p/w500/coWjgMEYJjk2OrNddlXCBm8EIr3.jpg"
       },
       {
         "key": "ferrell",
         "name": "Will Ferrell",
         "subtitle": "Holmes & Watson (2018)",
-        "description": "You're chaos in a deerstalker. Ferrell's broad, slapstick take turned the world's greatest detective into an overconfident goofball blustering his way through a case \u2014 critics hated it, but you're here for the bit anyway.",
+        "description": "You're chaos in a deerstalker. Ferrell's broad, slapstick take turned the world's greatest detective into an overconfident goofball blustering his way through a case. Critics hated it, but you're here for the bit anyway.",
         "image": "https://image.tmdb.org/t/p/w500/sXT9uCw7ceIxTdmL9XqtuYdNmgM.jpg"
       },
       {
