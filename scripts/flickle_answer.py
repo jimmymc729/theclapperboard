@@ -98,7 +98,10 @@ def answer_for(date_key: str, html: str) -> dict:
         quickjs = None
     y, m, d = map(int, date_key.split("-"))
     code = main_script(html)
-    marker = re.search(r"const answer = customMode \? customMovie : pickWeightedMovie\([^;]*\);", code)
+    # The picker's name changes now and then (pickWeightedMovie, then pickDailyAnswer with a
+    # schedule of locked answers in Dec 2026), so accept any function call here. Running the
+    # page's own picker keeps scheduled answers right.
+    marker = re.search(r"const answer = customMode \? customMovie : [A-Za-z_$][\w$]*\([^;]*\);", code)
     if not marker:
         sys.exit("Flickle page changed: could not find the daily answer line")
     capture = ('globalThis.__ANSWER = JSON.stringify({key: puzzleKey, mode: gameMode, movie: answer});'
