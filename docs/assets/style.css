@@ -2713,3 +2713,43 @@ a.quiz-retake-btn {
 .post-card-compact .post-card-image .mystery-emoji { font-size: 1.5rem; }
 .post-card-compact .post-card-image .mystery-quote { font-size: 2.4rem; }
 .post-card-compact .post-card-image .mystery-cover::before { height: 8px; background: repeating-linear-gradient(-45deg, #fff 0 8px, #14141a 8px 16px); }
+
+/* Higher-or-lower and odd-one-out rounds (render_pick_item). */
+.pick-question {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.35rem;
+  line-height: 1.3;
+  text-align: center;
+  margin: 0 0 16px;
+  padding: 22px 18px;
+  background: var(--bg-sunken);
+  border: 1px solid var(--border);
+  border-top: 6px solid var(--accent);
+  border-radius: var(--radius);
+}
+.pick-choices {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 0 0 10px;
+}
+.pick-choice.pick-has-img {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  padding: 8px 8px 12px;
+}
+.pick-choice img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+.pick-two .pick-choice span { font-size: 1rem; }
+@media (max-width: 420px) {
+  .pick-choices { grid-template-columns: repeat(2, 1fr); }
+  .pick-choices:not(.pick-two) .pick-choice.pick-has-img img { aspect-ratio: 3 / 4; }
+}
