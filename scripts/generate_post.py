@@ -91,6 +91,9 @@ MODEL = "claude-sonnet-5"
 # fine at a fraction of the price.
 VISION_MODEL = "claude-haiku-4-5-20251001"
 MAX_VISION_CANDIDATES = 6  # how many backdrop candidates to show Claude per lookup
+# Errors from this run, so a run that publishes nothing can say why (see end of main()).
+ERRORS = []
+
 POSTS_PER_RUN = 2  # cap on how many new posts a single run will generate/spend API budget on
 
 # Manually-pinned subjects that have been observed to get higher engagement on social
@@ -481,6 +484,10 @@ def choose_backdrop_with_vision(candidates: list, movie_title: str, context_text
     if the vision call fails or the reply can't be parsed."""
     if len(candidates) <= 1:
         return candidates[0] if candidates else ""
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        # --from-draft runs (Claude Code scheduled task) have no API key:
+        # take TMDB's top-ranked still rather than failing.
+        return candidates[0]
 
     content = [{
         "type": "text",
@@ -868,6 +875,150 @@ def resolve_item_images(item: dict, used_images: set) -> list:
     return resolved
 
 
+def build_post(slug: str, category: str, draft: dict, used_images: set, opinion: bool = False):
+    """Turn a writer's draft (the JSON object SYSTEM_PROMPT asks for) into a
+    finished post dict: resolves every lookup to a real TMDB image, adds
+    trailers, picks the cover. Returns None if the post can't be completed.
+    Shared by the API path (main) and --from-draft (drafts written by a
+    Claude Code scheduled task instead of the API)."""
+    if draft.get("quiz"):
+        quiz = draft["quiz"]
+        try:
+            validate_quiz(quiz)
+        except ValueError as e:
+            print(f"  FAILED ({slug}): invalid quiz structure — {e}")
+            return None
+
+        resolved_results = []
+        for r in quiz.get("results", []):
+            url = resolve_lookup(r.get("lookup", {}), r.get("description", ""), used_images)
+            if not url:
+                print(f"  no image found for quiz result '{r.get('name')}', aborting quiz")
+                resolved_results = []
+                break
+            used_images.add(url)
+            resolved_results.append({
+                "key": r["key"],
+                "name": r.get("name", ""),
+                "subtitle": r.get("subtitle", ""),
+                "description": r.get("description", ""),
+                "image": url,
+            })
+
+        if not resolved_results:
+            print(f"  FAILED ({slug}): could not resolve every quiz result's image, skipping post")
+            return None
+
+        result_keys = [r["key"] for r in resolved_results]
+        rotated_questions = rotate_quiz_answers(quiz.get("questions", []), result_keys)
+
+        post = {
+            "slug": slug,
+            "title": draft["title"],
+            "dek": draft.get("dek", ""),
+            "category": "Games",
+            "cover_image": resolved_results[0]["image"],
+            "date": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+            # Same calendar day as another post is common (several
+            # posts get published per run), and "date" alone has no
+            # time-of-day — without this, build_site.py's stable sort
+            # would fall back to alphabetical-by-slug for same-day
+            # posts instead of true publish order. See load_posts().
+            "generated_at": datetime.now(timezone.utc).isoformat(),
+            "quiz": {
+                "intro": quiz.get("intro", ""),
+                "questions": rotated_questions,
+                "results": resolved_results,
+            },
+            "sources": draft.get("sources", []),
+            "related": [],
+        }
+
+        return post
+
+    resolved_items = []
+    cover_candidates = []  # every resolved {"url","caption","type"} in this post, in order
+    for item in draft.get("items", []):
+        images = resolve_item_images(item, used_images)
+        if not images:
+            print(f"  no images resolved for item {item.get('number')}, skipping item")
+            continue
+        cover_candidates.extend(images)
+        plain_images = [{"url": i["url"], "caption": i["caption"]} for i in images]
+
+        clean = {k: v for k, v in item.items() if k != "lookups"}
+        if "emoji" in item or "quote" in item:
+            clean["reveal_image"] = plain_images[0]["url"]
+            # Games items reveal a single movie — attach its trailer
+            # as a bonus payoff after the viewer guesses correctly.
+            movie_lookup = next(
+                (l for l in item.get("lookups", []) if l.get("lookup_type") == "movie"), None
+            )
+            if movie_lookup:
+                try:
+                    trailer_key = tmdb_movie_trailer(
+                        movie_lookup["lookup_name"], movie_lookup.get("lookup_year")
+                    )
+                    if trailer_key:
+                        clean["trailer_key"] = trailer_key
+                except requests.RequestException as e:
+                    print(f"    trailer lookup failed for '{movie_lookup['lookup_name']}': {e}")
+        else:
+            clean["images"] = plain_images
+            # Regular items can also opt into a trailer embed (e.g.
+            # a post about upcoming/anticipated movies) by flagging
+            # "include_trailer": true on the relevant movie lookup.
+            trailer_lookup = next(
+                (l for l in item.get("lookups", [])
+                 if l.get("lookup_type") == "movie" and l.get("include_trailer")),
+                None,
+            )
+            if trailer_lookup:
+                try:
+                    trailer_key = tmdb_movie_trailer(
+                        trailer_lookup["lookup_name"], trailer_lookup.get("lookup_year")
+                    )
+                    if trailer_key:
+                        clean["trailer_key"] = trailer_key
+                except requests.RequestException as e:
+                    print(f"    trailer lookup failed for '{trailer_lookup['lookup_name']}': {e}")
+        resolved_items.append(clean)
+
+    if not resolved_items:
+        print(f"  FAILED ({slug}): no items resolved to real images, skipping post")
+        return None
+
+    # Prefer a movie still (landscape) as the cover — the homepage's
+    # trending hero slot is a wide box, and a portrait actor headshot
+    # forced into it crops badly and visibly distorts the layout next
+    # to it. Only fall back to a person photo if the post has no
+    # movie image anywhere in it.
+    cover_image = next(
+        (c["url"] for c in cover_candidates if c["type"] == "movie"),
+        cover_candidates[0]["url"],
+    )
+
+    post = {
+        "slug": slug,
+        "title": draft["title"],
+        "dek": draft.get("dek", ""),
+        "category": category,
+        "cover_image": cover_image,
+        "date": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+        # See the matching comment on the quiz branch above — this is
+        # what lets same-day posts sort by true publish order instead
+        # of falling back to alphabetical-by-slug.
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "items": resolved_items,
+        "sources": draft.get("sources", []),
+        "related": [],
+    }
+    if opinion:
+        post["opinion"] = True
+
+    return post
+
+
 def load_used_images() -> set:
     """Every image URL already published anywhere on the site — cover
     images plus every item/reveal image — so newly generated posts avoid
@@ -914,6 +1065,7 @@ def brainstorm_more(seen_slugs: set, count: int, label: str = "self-generated") 
         return new_ideas
     except Exception as e:
         print(f"  topic brainstorm failed: {e}", file=sys.stderr)
+        ERRORS.append(f"topic brainstorm: {e}")
         return []
 
 
@@ -976,154 +1128,18 @@ def main():
         try:
             draft = claude_generate(idea["category"], idea["instructions"])
 
-            if draft.get("quiz"):
-                quiz = draft["quiz"]
-                try:
-                    validate_quiz(quiz)
-                except ValueError as e:
-                    print(f"  FAILED ({slug}): invalid quiz structure — {e}")
-                    continue
-
-                resolved_results = []
-                for r in quiz.get("results", []):
-                    url = resolve_lookup(r.get("lookup", {}), r.get("description", ""), used_images)
-                    if not url:
-                        print(f"  no image found for quiz result '{r.get('name')}', aborting quiz")
-                        resolved_results = []
-                        break
-                    used_images.add(url)
-                    resolved_results.append({
-                        "key": r["key"],
-                        "name": r.get("name", ""),
-                        "subtitle": r.get("subtitle", ""),
-                        "description": r.get("description", ""),
-                        "image": url,
-                    })
-
-                if not resolved_results:
-                    print(f"  FAILED ({slug}): could not resolve every quiz result's image, skipping post")
-                    continue
-
-                result_keys = [r["key"] for r in resolved_results]
-                rotated_questions = rotate_quiz_answers(quiz.get("questions", []), result_keys)
-
-                post = {
-                    "slug": slug,
-                    "title": draft["title"],
-                    "dek": draft.get("dek", ""),
-                    "category": "Games",
-                    "cover_image": resolved_results[0]["image"],
-                    "date": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
-                    # Same calendar day as another post is common (several
-                    # posts get published per run), and "date" alone has no
-                    # time-of-day — without this, build_site.py's stable sort
-                    # would fall back to alphabetical-by-slug for same-day
-                    # posts instead of true publish order. See load_posts().
-                    "generated_at": datetime.now(timezone.utc).isoformat(),
-                    "quiz": {
-                        "intro": quiz.get("intro", ""),
-                        "questions": rotated_questions,
-                        "results": resolved_results,
-                    },
-                    "sources": draft.get("sources", []),
-                    "related": [],
-                }
-
-                out_path = CONTENT_DIR / f"{slug}.json"
-                out_path.write_text(json.dumps(post, indent=2) + "\n")
-                print(f"  wrote {out_path.relative_to(REPO_ROOT)} (quiz, {len(resolved_results)} results)")
-                existing_slugs.add(slug)
-                processed += 1
-                time.sleep(1)
+            post = build_post(slug, idea["category"], draft, used_images, bool(idea.get("opinion")))
+            if post is None:
                 continue
-
-            resolved_items = []
-            cover_candidates = []  # every resolved {"url","caption","type"} in this post, in order
-            for item in draft.get("items", []):
-                images = resolve_item_images(item, used_images)
-                if not images:
-                    print(f"  no images resolved for item {item.get('number')}, skipping item")
-                    continue
-                cover_candidates.extend(images)
-                plain_images = [{"url": i["url"], "caption": i["caption"]} for i in images]
-
-                clean = {k: v for k, v in item.items() if k != "lookups"}
-                if "emoji" in item or "quote" in item:
-                    clean["reveal_image"] = plain_images[0]["url"]
-                    # Games items reveal a single movie — attach its trailer
-                    # as a bonus payoff after the viewer guesses correctly.
-                    movie_lookup = next(
-                        (l for l in item.get("lookups", []) if l.get("lookup_type") == "movie"), None
-                    )
-                    if movie_lookup:
-                        try:
-                            trailer_key = tmdb_movie_trailer(
-                                movie_lookup["lookup_name"], movie_lookup.get("lookup_year")
-                            )
-                            if trailer_key:
-                                clean["trailer_key"] = trailer_key
-                        except requests.RequestException as e:
-                            print(f"    trailer lookup failed for '{movie_lookup['lookup_name']}': {e}")
-                else:
-                    clean["images"] = plain_images
-                    # Regular items can also opt into a trailer embed (e.g.
-                    # a post about upcoming/anticipated movies) by flagging
-                    # "include_trailer": true on the relevant movie lookup.
-                    trailer_lookup = next(
-                        (l for l in item.get("lookups", [])
-                         if l.get("lookup_type") == "movie" and l.get("include_trailer")),
-                        None,
-                    )
-                    if trailer_lookup:
-                        try:
-                            trailer_key = tmdb_movie_trailer(
-                                trailer_lookup["lookup_name"], trailer_lookup.get("lookup_year")
-                            )
-                            if trailer_key:
-                                clean["trailer_key"] = trailer_key
-                        except requests.RequestException as e:
-                            print(f"    trailer lookup failed for '{trailer_lookup['lookup_name']}': {e}")
-                resolved_items.append(clean)
-
-            if not resolved_items:
-                print(f"  FAILED ({slug}): no items resolved to real images, skipping post")
-                continue
-
-            # Prefer a movie still (landscape) as the cover — the homepage's
-            # trending hero slot is a wide box, and a portrait actor headshot
-            # forced into it crops badly and visibly distorts the layout next
-            # to it. Only fall back to a person photo if the post has no
-            # movie image anywhere in it.
-            cover_image = next(
-                (c["url"] for c in cover_candidates if c["type"] == "movie"),
-                cover_candidates[0]["url"],
-            )
-
-            post = {
-                "slug": slug,
-                "title": draft["title"],
-                "dek": draft.get("dek", ""),
-                "category": idea["category"],
-                "cover_image": cover_image,
-                "date": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
-                # See the matching comment on the quiz branch above — this is
-                # what lets same-day posts sort by true publish order instead
-                # of falling back to alphabetical-by-slug.
-                "generated_at": datetime.now(timezone.utc).isoformat(),
-                "items": resolved_items,
-                "sources": draft.get("sources", []),
-                "related": [],
-            }
-            if idea.get("opinion"):
-                post["opinion"] = True
-
+            n_desc = f"quiz, {len(post['quiz']['results'])} results" if post.get("quiz") else f"{len(post['items'])} items"
             out_path = CONTENT_DIR / f"{slug}.json"
             out_path.write_text(json.dumps(post, indent=2) + "\n")
-            print(f"  wrote {out_path.relative_to(REPO_ROOT)} ({len(resolved_items)} items)")
+            print(f"  wrote {out_path.relative_to(REPO_ROOT)} ({n_desc})")
             existing_slugs.add(slug)
             processed += 1
         except Exception as e:
             print(f"  FAILED ({slug}): {e}", file=sys.stderr)
+            ERRORS.append(f"{slug}: {e}")
 
         time.sleep(1)
 
@@ -1131,6 +1147,56 @@ def main():
         print(f"Fell short of target after {attempted} attempt(s) (capped at {MAX_ATTEMPTS}).")
     print(f"Done — published {processed} new post(s) this run.")
 
+    # Errors above are caught so one bad idea can't sink the run — but that also
+    # meant a run that published nothing (out of API credit, bad key) still
+    # showed green, and posting silently stopped for months. If nothing at all
+    # got published, fail this step with the first error as a GitHub
+    # annotation; the workflow lets the rest of the run carry on and marks the
+    # run failed at the end.
+    if processed == 0:
+        reason = (ERRORS[0] if ERRORS else "no ideas could be processed").replace("\n", " ")[:500]
+        print(f"::error title=No posts generated::{reason}")
+        sys.exit(1)
+
+
+def from_draft_cli():
+    """Finish one post from a draft JSON file written by someone other than
+    the API — the daily Claude Code scheduled task researches and writes the
+    draft itself (following SYSTEM_PROMPT), then runs:
+
+        python scripts/generate_post.py --from-draft draft.json --slug my-slug --category Movies
+
+    This does the TMDB image/trailer lookups and writes content/posts/<slug>.json
+    exactly as the API path does. Needs TMDB_API_KEY only. Exits 1 on failure."""
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--from-draft", required=True, help="path to the draft JSON object")
+    ap.add_argument("--slug", required=True)
+    ap.add_argument("--category", required=True, choices=["Actors", "Movies", "Games"])
+    ap.add_argument("--opinion", action="store_true")
+    args = ap.parse_args()
+
+    if not TMDB_API_KEY:
+        sys.exit("TMDB_API_KEY is not set.")
+    slug = slugify(args.slug)
+    out_path = CONTENT_DIR / f"{slug}.json"
+    if out_path.exists():
+        sys.exit(f"{out_path.relative_to(REPO_ROOT)} already exists - pick a new slug.")
+    draft = json.loads(Path(args.from_draft).read_text(), strict=False)
+    if "title" not in draft:
+        sys.exit("Draft has no title.")
+
+    post = build_post(slug, args.category, draft, load_used_images(), args.opinion)
+    if post is None:
+        sys.exit(f"Could not finish {slug} - see messages above.")
+    CONTENT_DIR.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps(post, indent=2) + "\n")
+    n_desc = f"quiz, {len(post['quiz']['results'])} results" if post.get("quiz") else f"{len(post['items'])} items"
+    print(f"wrote {out_path.relative_to(REPO_ROOT)} ({n_desc})")
+
 
 if __name__ == "__main__":
-    main()
+    if "--from-draft" in sys.argv:
+        from_draft_cli()
+    else:
+        main()
