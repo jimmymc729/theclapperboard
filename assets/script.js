@@ -5,7 +5,42 @@
 // every event, so callers don't need to pass which page this happened on.
 function trackEvent(name, params) {
   if (typeof gtag === "function") gtag("event", name, params || {});
+  // Every game type also sends one shared game_finish event, so GA can
+  // compare formats like for like (scripts/fetch_engagement.py reads it).
+  var FINISH = { game_completed: 1, poster_guess_completed: 1, year_guess_completed: 1, quiz_completed: 1 };
+  if (FINISH[name]) {
+    var meta = document.getElementById("game-meta");
+    var p = params || {};
+    var out = { game_format: meta ? meta.getAttribute("data-format") : "" };
+    if (p.total !== undefined) out.total = p.total;
+    if (p.score !== undefined) out.score = p.score;
+    if (typeof gtag === "function") gtag("event", "game_finish", out);
+  }
 }
+
+// game_start: the first tap or answer in any game on the page, once.
+// game_next_click: the "next game" link on a score card.
+(function () {
+  var meta = document.getElementById("game-meta");
+  if (!meta) return;
+  var fmt = meta.getAttribute("data-format");
+  var started = false;
+  function start(e) {
+    if (started) return;
+    var t = e.target;
+    if (!t || !t.closest) return;
+    if (!t.closest("button, input")) return;
+    if (!t.closest(".clue-item, .quiz, .poster-guess-item, .poster-guess-choices, .year-guess-item, .year-guess-controls, [class*='poster-guess'], [class*='year-guess']")) return;
+    started = true;
+    trackEvent("game_start", { game_format: fmt });
+  }
+  document.addEventListener("click", start, true);
+  document.addEventListener("change", start, true);
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest(".game-next") : null;
+    if (a) trackEvent("game_next_click", { game_format: fmt });
+  }, true);
+})();
 
 // Rewrites an existing share_row() (see build_site.py) in place once a
 // personalized score is known — e.g. "averaged 2.3 years off" — rather
