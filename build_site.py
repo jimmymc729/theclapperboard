@@ -97,6 +97,52 @@ def esc(value) -> str:
 
 
 REDIRECTS_PATH = Path(__file__).parent / "content" / "redirects.json"
+FLICKLE_HINTS_PATH = Path(__file__).parent / "content" / "flickle_hints.json"
+FLICKLE_ARCHIVE_PATH = Path(__file__).parent / "content" / "flickle_archive.json"
+
+# Recurring series. A post joins one explicitly ("series" in its JSON, set by
+# generate_post.py --series) or, for older posts, by its title. Columns with
+# no keyword rule only hold posts written for them.
+SERIES = [
+    ("box-office", "💰 Box Office", "Budgets, grosses, record runs and flops, with the numbers explained. New every Monday.",
+     r"box office|box-office|gross|budget|flop|highest-paid|paid a fortune"),
+    ("casting", "🎭 Casting Stories", "Who almost played the part, who got recast, and how the role was won.",
+     r"recast|almost (played|cast)|turned down|lost (more )?roles|audition|casting|cast as|almost played"),
+    ("behind-the-scenes", "🎬 Behind the Scenes", "How famous films were actually made, and what nearly went wrong.",
+     r"behind the scenes|behind-the-scenes|on set|filming|production|deleted|almost cut|disaster|secrets"),
+    ("streaming-weekend", "📺 Streaming This Weekend", "Every Friday: what is actually worth watching this weekend.", None),
+    ("trailer-week", "🎥 Trailers of the Week", "Every Wednesday: the new trailers worth your time, ranked.", None),
+]
+SERIES_BY_SLUG = {s[0]: s for s in SERIES}
+
+
+def post_series(p):
+    """The series a post belongs to, or None."""
+    if p.get("series") in SERIES_BY_SLUG:
+        return SERIES_BY_SLUG[p["series"]]
+    if p.get("category") in ("Flickle", "Games") or p.get("flickle_answer"):
+        return None
+    text = (p.get("title", "") + " " + p.get("slug", "").replace("-", " ")).lower()
+    for s_ in SERIES:
+        if s_[3] and re.search(s_[3], text):
+            return s_
+    return None
+
+
+def today_et() -> str:
+    """Today's date where most readers are (US Eastern), for "New today"."""
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
+    except Exception:
+        return datetime.now().strftime("%Y-%m-%d")
+
+
+def load_json_file(path, default):
+    try:
+        return json.loads(Path(path).read_text())
+    except (OSError, ValueError):
+        return default
 
 
 def load_redirects() -> dict:
@@ -407,6 +453,8 @@ def base_page(title: str, description: str, canonical_path: str, body: str, root
       <div class="wrap category-nav">
         <a href="{root}posts/index.html">All Posts</a>
         {"".join(f'<a href="{root}posts/{slug}/index.html">{esc(CATEGORY_EMOJI.get(cat, ""))} {esc(cat)}</a>' for cat, slug in CATEGORY_SLUGS.items())}
+        <a href="{root}flickle-hints-today/index.html">💡 Flickle Hints</a>
+        <a href="{root}series/index.html">📚 Series</a>
         {f'<a href="{root}trailers/index.html">🎥 Trailers</a>' if HAS_TRAILERS else ""}
       </div>
     </div>
@@ -421,7 +469,7 @@ def base_page(title: str, description: str, canonical_path: str, body: str, root
       <p>{esc(SITE['name'])} is an independent fan/entertainment site. Movie stills, posters, and
         photos are used for commentary and reference purposes and are sourced via TMDB. Not
         affiliated with any studio.</p>
-      <p>Made by the people behind <a {flickle_attrs("footer")}>{esc(SITE['flickle_name'])}</a>, the daily movie guessing game. <a href="{root}how-to-win-at-flickle/index.html">How to win at Flickle</a>.</p>
+      <p>Made by the people behind <a {flickle_attrs("footer")}>{esc(SITE['flickle_name'])}</a>, the daily movie guessing game. <a href="{root}flickle-hints-today/index.html">Today's Flickle hints</a> · <a href="{root}flickle-answers/index.html">Past Flickle answers</a> · <a href="{root}how-to-win-at-flickle/index.html">How to win at Flickle</a>.</p>
       <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
     </div>
   </footer>
@@ -612,7 +660,7 @@ def post_card(p, root: str, featured: bool = False, compact: bool = False) -> st
     return f"""    <a class="{cls}" href="{root}posts/{esc(p['slug'])}/index.html">
       <div class="post-card-image"><img src="{esc(p['cover_image'])}" alt="{esc(p['title'])}" loading="lazy"></div>
       <div class="post-card-body">
-        {category_pill(p.get('category', ''))}{game_type_pill(p)}{opinion_pill() if p.get('opinion') else ''}
+        {'<span class="pill pill-new">New</span>' if (p.get('date') or '')[:10] == today_et() else ''}{category_pill(p.get('category', ''))}{game_type_pill(p)}{opinion_pill() if p.get('opinion') else ''}
         <p class="post-card-title">{esc(p['title'])}</p>
       </div>
     </a>
@@ -791,6 +839,26 @@ def homepage_trailer_shelf(trailers: list) -> list:
     return shelf
 
 
+def latest_answer_post(posts):
+    return next((p for p in posts if p.get("flickle_answer")), None)
+
+
+def today_strip(posts, root: str) -> str:
+    """The daily reasons to come back, right under the masthead: hints for
+    today's Flickle, yesterday's answer, and how much is new today."""
+    ans = latest_answer_post(posts)
+    new_n = sum(1 for p in posts if (p.get("date") or "")[:10] == today_et())
+    ans_html = (f'<a class="today-card today-answer" href="{root}posts/{esc(ans["slug"])}/index.html">'
+                f'<b>🟩 Yesterday\'s answer</b><span>Hints first, then the movie →</span></a>') if ans else ""
+    new_html = (f'<a class="today-card today-new" href="{root}posts/index.html">'
+                f'<b>🆕 New today</b><span>{new_n} new post{"s" if new_n != 1 else ""} →</span></a>') if new_n else ""
+    return f"""  <section class="today-strip">
+    <a class="today-card today-hints" href="{root}flickle-hints-today/index.html"><b>💡 Stuck on today's Flickle?</b><span>Spoiler-free hints, one at a time →</span></a>
+    {ans_html}
+    {new_html}
+  </section>"""
+
+
 def render_home(posts, trailers: list, engagement: dict) -> str:
     root = ""
     # The top hero+small-card treatment is a fixed, prominent slot, not
@@ -860,6 +928,7 @@ def render_home(posts, trailers: list, engagement: dict) -> str:
     <h1>{esc(SITE['tagline'])}</h1>
   </section>
 
+{today_strip(posts, root)}
   <div class="trending-grid">
 {trending_html}
   </div>
@@ -891,7 +960,7 @@ def render_posts_index(posts, engagement: dict, category: str = None) -> str:
     if category == "Flickle":
         body = f"""  <section class="hero">
     <h1>🟩 Flickle answers and tips</h1>
-    <p>Yesterday's answer every morning, with hints first so you can still solve it. New to the game? Start with <a href="{root}how-to-win-at-flickle/index.html">how to win at Flickle</a>.</p>
+    <p>Yesterday's answer every morning, with hints first so you can still solve it. Stuck on today's? Get <a href="{root}flickle-hints-today/index.html">today's spoiler-free hints</a>. Every recent answer is on the <a href="{root}flickle-answers/index.html">past answers page</a>. New to the game? Start with <a href="{root}how-to-win-at-flickle/index.html">how to win at Flickle</a>.</p>
   </section>
 
 {toggle_html if posts else ""}
@@ -1012,6 +1081,134 @@ def render_flickle_guide() -> str:
         f"How to Win at Flickle: Clues Explained and the Best First Guess | {SITE['name']}",
         "What every Flickle tile means, exactly how close counts as close, and the best opening guess based on 180 real puzzles.",
         "/how-to-win-at-flickle/", body, root)
+
+
+def render_flickle_hints_page(hints: dict, answer_slugs: dict) -> str:
+    """Hints for the reader's own local day (Flickle picks the puzzle by the
+    player's local date). The hints sit base64-encoded in the page so search
+    snippets never show them; they open one at a time and the reader's
+    progress is remembered for the day."""
+    import base64
+    root = "../"
+    payload = {"dates": {d: v.get("hints", []) for d, v in (hints.get("dates") or {}).items()},
+               "answers": answer_slugs}
+    blob = base64.b64encode(json.dumps(payload, ensure_ascii=False).encode("utf-8")).decode("ascii")
+    body = f"""  <section class="fh-box">
+    <p class="fa-eyebrow">💡 Flickle hints · <span id="fh-date">today</span></p>
+    <h1 class="fh-title">Today's Flickle hints</h1>
+    <p class="fh-intro">Stuck on today's movie? Open one hint at a time. They start gentle and get stronger, and none of them names the film.</p>
+    <ol class="fh-list" id="fh-list"><li class="fh-wait">Loading today's hints…</li></ol>
+    <div class="fa-ctas">
+      <a class="fa-play" {flickle_attrs("hints-page", "today")}>Play today's Flickle →</a>
+    </div>
+    <p class="fh-after" id="fh-after"></p>
+    <p class="fa-guide"><a href="{root}flickle-answers/index.html">Past answers</a> · <a href="{root}how-to-win-at-flickle/index.html">How to win, and the best first guess</a></p>
+  </section>
+  <script type="application/json" id="fh-data">{blob}</script>
+  <script>
+  (function () {{
+    var data = JSON.parse(decodeURIComponent(escape(atob(document.getElementById("fh-data").textContent.trim()))));
+    function key(d) {{ return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }}
+    var now = new Date(), today = key(now), y = new Date(now); y.setDate(y.getDate() - 1);
+    var months = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+    document.getElementById("fh-date").textContent = months[now.getMonth()] + " " + now.getDate() + ", " + now.getFullYear();
+    var hints = data.dates[today] || [], list = document.getElementById("fh-list"), store = "fh-open-" + today;
+    var after = document.getElementById("fh-after"), ySlug = data.answers[key(y)];
+    after.innerHTML = ySlug ? 'Want yesterday\\'s answer? <a href="{root}posts/' + ySlug + '/index.html">See it here</a>, with hints first.' : "";
+    if (!hints.length) {{ list.innerHTML = '<li class="fh-wait">Today\\'s hints are on their way. Check back in a little while.</li>'; return; }}
+    var open = 0; try {{ open = parseInt(localStorage.getItem(store) || "0", 10) || 0; }} catch (e) {{}}
+    function draw() {{
+      list.innerHTML = "";
+      hints.forEach(function (h, i) {{
+        var li = document.createElement("li");
+        if (i < open) {{ li.className = "fh-open"; li.innerHTML = '<span class="fh-n">' + (i + 1) + '</span><span></span>'; li.lastChild.textContent = h; }}
+        else {{
+          var b = document.createElement("button"); b.type = "button"; b.className = "fh-btn";
+          b.textContent = i === open ? (i === hints.length - 1 ? "Show the last hint (almost a giveaway)" : "Show hint " + (i + 1)) : "Hint " + (i + 1);
+          b.disabled = i !== open;
+          b.onclick = function () {{ open = i + 1; try {{ localStorage.setItem(store, open); }} catch (e) {{}}
+            if (window.gtag) gtag("event", "flickle_hint", {{ hint: open }}); draw(); }};
+          li.appendChild(b);
+        }}
+        list.appendChild(li);
+      }});
+    }}
+    draw();
+  }})();
+  </script>
+"""
+    return base_page(
+        f"Flickle Hints Today: Spoiler-Free Clues | {SITE['name']}",
+        "Spoiler-free hints for today's Flickle, the daily movie guessing game. Open them one at a time, from gentle to almost a giveaway.",
+        "/flickle-hints-today/", body, root)
+
+
+def render_flickle_archive_page(archive: dict, answer_slugs: dict) -> str:
+    root = "../"
+    rows = []
+    for d in sorted(archive, reverse=True):
+        a = archive[d]
+        try:
+            dt = datetime.strptime(d, "%Y-%m-%d")
+            nice = f"{dt:%a} {dt:%b} {dt.day}"
+        except ValueError:
+            nice = d
+        cast = " and ".join((a.get("cast") or [])[:2])
+        extra = ". ".join(x for x in [f"Directed by {a['director']}" if a.get("director") else "", f"Starring {cast}" if cast else ""] if x)
+        story = (f'<a class="fx-story" href="{root}posts/{esc(answer_slugs[d])}/index.html">The story behind it</a>'
+                 if d in answer_slugs else "")
+        rows.append(f"""    <li class="fx-row">
+      <span class="fx-date">{esc(nice)}</span>
+      <details class="fx-ans"><summary>Show answer</summary><p><b>{esc(a.get("title", ""))}</b> ({esc(str(a.get("year") or ""))}). {esc(extra)}.</p></details>
+      <span class="fx-links"><a {flickle_attrs("answers-archive", "replay", {"mode": "archive", "date": d})}>Replay</a>{story}</span>
+    </li>""")
+    body = f"""  <section class="hero">
+    <h1>🟩 Past Flickle answers</h1>
+    <p>The answers to the last {len(rows)} daily Flickle puzzles. Each one stays hidden until you tap it, so you can replay any day first. Stuck on today's? Try <a href="{root}flickle-hints-today/index.html">today's hints</a>.</p>
+  </section>
+  <ol class="fx-list">
+{chr(10).join(rows)}
+  </ol>
+{flickle_cta(placement="answers-archive", big=True)}"""
+    return base_page(
+        f"Past Flickle Answers: The Last 30 Days | {SITE['name']}",
+        "Every recent Flickle answer, hidden until you tap it, with a link to replay each puzzle.",
+        "/flickle-answers/", body, root)
+
+
+def render_series_index(posts) -> str:
+    root = "../"
+    cards = []
+    for slug, name, desc, _ in SERIES:
+        n = sum(1 for p in posts if post_series(p) and post_series(p)[0] == slug)
+        cards.append(f"""    <a class="series-card" href="{root}series/{slug}/index.html">
+      <b>{esc(name)}</b><span>{esc(desc)}</span><em>{n} post{"s" if n != 1 else ""} →</em>
+    </a>""")
+    body = f"""  <section class="hero">
+    <h1>📚 Series</h1>
+    <p>Our regular columns and collections. Pick one and keep reading.</p>
+  </section>
+  <div class="series-grid">
+{chr(10).join(cards)}
+  </div>"""
+    return base_page(f"Series | {SITE['name']}", "The Clapperboard's regular columns and collections.", "/series/", body, root)
+
+
+def render_series_page(series, posts) -> str:
+    root = "../../"
+    slug, name, desc, _ = series
+    grid = post_grid_html(posts, root) if posts else ""
+    empty = "" if posts else '  <p class="series-empty">The first one is on its way.</p>'
+    body = f"""  <nav class="breadcrumb"><a href="{root}series/index.html">← All Series</a></nav>
+  <section class="hero">
+    <h1>{esc(name)}</h1>
+    <p>{esc(desc)}</p>
+  </section>
+{empty}
+    <div class="post-grid">
+{grid}
+    </div>"""
+    return base_page(f"{name.split(' ', 1)[-1]} | {SITE['name']}", desc, f"/series/{slug}/", body, root)
 
 
 def render_list_item(item, root: str) -> str:
@@ -1671,7 +1868,7 @@ def flickle_answer_block(p) -> str:
       <a class="fa-play" {flickle_attrs("answer-post", "today")}>Play today's Flickle →</a>
       <a class="fa-replay" {flickle_attrs("answer-post", "replay", {"mode": "archive", "date": a.get("date", "")})}>Replay this puzzle</a>
     </div>
-    <p class="fa-guide">New to Flickle? <a href="../../how-to-win-at-flickle/index.html">How to win, and the best first guess</a></p>
+    <p class="fa-guide">Stuck on today's? <a href="../../flickle-hints-today/index.html">Get today's hints</a> · <a href="../../flickle-answers/index.html">Past answers</a> · <a href="../../how-to-win-at-flickle/index.html">How to win</a></p>
   </section>
 """
 
@@ -1777,7 +1974,9 @@ def render_post_page(p, posts_by_slug: dict) -> str:
     meta_line = f"""    <p class="post-meta">By {esc(SITE['name'])} Staff · {esc(pretty_date(p.get('date')))} · {read_minutes(p)} min read</p>
 """
 
-    body = f"""  <nav class="breadcrumb"><a href="{root}posts/index.html">← All Posts</a></nav>
+    ser = post_series(p)
+    ser_html = f' <a class="series-chip" href="{root}series/{ser[0]}/index.html">From the series: {esc(ser[1])} →</a>' if ser else ""
+    body = f"""  <nav class="breadcrumb"><a href="{root}posts/index.html">← All Posts</a>{ser_html}</nav>
 
   <div class="post-header">
     <div class="list-item-text">
@@ -1901,6 +2100,26 @@ def main():
     guide_dir.mkdir(exist_ok=True)
     (guide_dir / "index.html").write_text(render_flickle_guide())
 
+    answer_slugs = {p["flickle_answer"]["date"]: p["slug"] for p in posts
+                    if p.get("flickle_answer") and p["flickle_answer"].get("date")}
+    hints = load_json_file(FLICKLE_HINTS_PATH, {})
+    hdir = OUT_DIR / "flickle-hints-today"
+    hdir.mkdir(exist_ok=True)
+    (hdir / "index.html").write_text(render_flickle_hints_page(hints, answer_slugs))
+    archive = load_json_file(FLICKLE_ARCHIVE_PATH, {})
+    if archive:
+        adir = OUT_DIR / "flickle-answers"
+        adir.mkdir(exist_ok=True)
+        (adir / "index.html").write_text(render_flickle_archive_page(archive, answer_slugs))
+
+    sdir = OUT_DIR / "series"
+    sdir.mkdir(exist_ok=True)
+    (sdir / "index.html").write_text(render_series_index(posts))
+    for ser in SERIES:
+        ser_posts = [p for p in posts if post_series(p) and post_series(p)[0] == ser[0]]
+        (sdir / ser[0]).mkdir(exist_ok=True)
+        (sdir / ser[0] / "index.html").write_text(render_series_page(ser, ser_posts))
+
     (OUT_DIR / ".nojekyll").write_text("")
 
     # lastmod = when a page's content really changed. Listing pages change
@@ -1915,6 +2134,11 @@ def main():
         dated.append((f"/posts/{slug}/", max(cat_dates, default=newest) or newest))
     dated += [(f"/posts/{p['slug']}/", p.get("updated") or p.get("date") or newest) for p in posts]
     dated.append(("/how-to-win-at-flickle/", "2026-12-16"))
+    dated.append(("/flickle-hints-today/", today))
+    if archive:
+        dated.append(("/flickle-answers/", max(archive)))
+    dated.append(("/series/", newest))
+    dated += [(f"/series/{ser[0]}/", newest) for ser in SERIES]
     if trailers:
         # Trailer pages are refreshed from TMDB on every run.
         dated.append(("/trailers/", today))
