@@ -1,7 +1,7 @@
 {
   "slug": "guess-the-movie-young-stars",
-  "title": "Can You Guess These Movies Starring Hollywood's Hottest Young Stars?",
-  "dek": "Eight real movies from young Hollywood's biggest names, three emoji each. No naming them until you tap.",
+  "title": "Young Hollywood In Three Emoji. Eight Movies, How Many Can You Name?",
+  "dek": "Glen Powell, Jacob Elordi and friends, boiled down to emoji. Keeping up with the new crowd is the whole test.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
   "date": "2026-07-10",
@@ -73,8 +73,17 @@
   ],
   "sources": [],
   "related": [
-    { "title": "8 Young Stars Hollywood Can't Stop Talking About Right Now", "slug": "young-stars-everyone-is-obsessed-with" },
-    { "title": "Can You Guess The Movie From Just 3 Emoji? (Round 3)", "slug": "guess-the-movie-from-one-emoji-3" },
-    { "title": "Can You Guess The Actor From Their Breakout Role Alone? (Round 2)", "slug": "guess-the-actor-from-their-breakout-role-2" }
+    {
+      "title": "8 Young Stars Hollywood Can't Stop Talking About Right Now",
+      "slug": "young-stars-everyone-is-obsessed-with"
+    },
+    {
+      "title": "Can You Guess The Movie From Just 3 Emoji? (Round 3)",
+      "slug": "guess-the-movie-from-one-emoji-3"
+    },
+    {
+      "title": "Can You Guess The Actor From Their Breakout Role Alone? (Round 2)",
+      "slug": "guess-the-actor-from-their-breakout-role-2"
+    }
   ]
 }

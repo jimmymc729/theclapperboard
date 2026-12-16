@@ -1,7 +1,7 @@
 {
   "slug": "guess-the-movie-from-famous-quote",
-  "title": "Can You Guess The Movie From Just Its Most Famous Quote?",
-  "dek": "No title, no poster — just the line everyone knows. See how many you actually get.",
+  "title": "Eight Movie Quotes You've Heard A Thousand Times. Can You Place Them?",
+  "dek": "No title, no poster, just the line everybody knows. Knowing it and placing it are two different things.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/87wqeMeUeMRLjsE1IWNKJcPlpuC.jpg",
   "date": "2026-07-10",
@@ -65,8 +65,17 @@
   ],
   "sources": [],
   "related": [
-    { "title": "Can You Guess The Movie From Its Poster Tagline?", "slug": "guess-the-movie-from-its-poster-tagline" },
-    { "title": "Can You Guess The Movie From Just 3 Emoji?", "slug": "guess-the-movie-from-one-emoji" },
-    { "title": "6 Movie Props That Sold For Jaw-Dropping Amounts At Auction", "slug": "movie-props-auction-prices" }
+    {
+      "title": "Can You Guess The Movie From Its Poster Tagline?",
+      "slug": "guess-the-movie-from-its-poster-tagline"
+    },
+    {
+      "title": "Can You Guess The Movie From Just 3 Emoji?",
+      "slug": "guess-the-movie-from-one-emoji"
+    },
+    {
+      "title": "6 Movie Props That Sold For Jaw-Dropping Amounts At Auction",
+      "slug": "movie-props-auction-prices"
+    }
   ]
 }

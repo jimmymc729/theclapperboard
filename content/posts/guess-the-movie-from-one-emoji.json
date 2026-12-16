@@ -1,7 +1,7 @@
 {
   "slug": "guess-the-movie-from-one-emoji",
-  "title": "Can You Guess The Movie From Just 3 Emoji?",
-  "dek": "No hints, no cheating. Tap to reveal once you've got your answer locked in.",
+  "title": "Name The Movie From Three Emoji. Jaws Is The Easy One.",
+  "dek": "Eight big ones, three emoji apiece. One pick per round, and the score card doesn't lie.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w500/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
   "date": "2026-07-10",
@@ -73,8 +73,17 @@
   ],
   "sources": [],
   "related": [
-    { "title": "5 Massive Movies Everyone's About To Be Talking About", "slug": "most-anticipated-upcoming-movies" },
-    { "title": "Can You Guess The Movie From Its Most Famous Quote?", "slug": "guess-the-movie-from-famous-quote" },
-    { "title": "6 Actors Who Turned Down Legendary Movie Roles", "slug": "actors-who-almost-played-iconic-roles" }
+    {
+      "title": "5 Massive Movies Everyone's About To Be Talking About",
+      "slug": "most-anticipated-upcoming-movies"
+    },
+    {
+      "title": "Can You Guess The Movie From Its Most Famous Quote?",
+      "slug": "guess-the-movie-from-famous-quote"
+    },
+    {
+      "title": "6 Actors Who Turned Down Legendary Movie Roles",
+      "slug": "actors-who-almost-played-iconic-roles"
+    }
   ]
 }

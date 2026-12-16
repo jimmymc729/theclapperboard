@@ -1,7 +1,7 @@
 {
   "slug": "guess-the-actor-from-their-breakout-role-2",
-  "title": "Can You Guess The Actor From Their Breakout Role Alone? (Round 2)",
-  "dek": "No name, no photo until you reveal it — just the part that made them a star.",
+  "title": "Six Breakout Roles, Six Stars. Who Played Each Part? (Round 2)",
+  "dek": "No name and no photo until you reveal it, just the role that made them famous. These stars broke out recently, so new release fans have the edge.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/rLo9T9jEg67UZPq3midjLnTUYYi.jpg",
   "date": "2026-07-10",
@@ -45,8 +45,17 @@
   ],
   "sources": [],
   "related": [
-    { "title": "Can You Guess The Actor From Their Breakout Role Alone?", "slug": "guess-the-actor-from-their-breakout-role" },
-    { "title": "6 Child Actors Who Grew Up To Become A-List Stars", "slug": "child-actors-who-became-a-list-stars" },
-    { "title": "Can You Guess The Movie From Just Its Most Famous Quote? (Round 2)", "slug": "guess-the-movie-from-famous-quote-2" }
+    {
+      "title": "Can You Guess The Actor From Their Breakout Role Alone?",
+      "slug": "guess-the-actor-from-their-breakout-role"
+    },
+    {
+      "title": "6 Child Actors Who Grew Up To Become A-List Stars",
+      "slug": "child-actors-who-became-a-list-stars"
+    },
+    {
+      "title": "Can You Guess The Movie From Just Its Most Famous Quote? (Round 2)",
+      "slug": "guess-the-movie-from-famous-quote-2"
+    }
   ]
 }

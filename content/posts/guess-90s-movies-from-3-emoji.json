@@ -1,7 +1,7 @@
 {
   "slug": "guess-90s-movies-from-3-emoji",
-  "title": "Guess The 90s Movie From Just 3 Emoji (This Is Harder Than It Looks)",
-  "dek": "Ten iconic 90s flicks, three emoji each, zero mercy \u2014 can you crack them all before scrolling to the reveal?",
+  "title": "Ten 90s Movies, Three Emoji Each. Titanic Won't Save You Every Time.",
+  "dek": "Dinosaurs, a sinking ship and a kid home alone. Your old VHS shelf, now in emoji. One pick per clue, so think before you tap.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/2Nhw5RdJXUZlHpbXqImtbvtqjdA.jpg",
   "date": "2026-07-12",
@@ -9,7 +9,7 @@
   "items": [
     {
       "number": 1,
-      "emoji": "\ud83e\udd96\ud83e\uddec\u26c8\ufe0f",
+      "emoji": "🦖🧬⛈️",
       "reveal_title": "Jurassic Park (1993)",
       "reveal_text": "\"Life finds a way.\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/2Nhw5RdJXUZlHpbXqImtbvtqjdA.jpg",
@@ -17,7 +17,7 @@
     },
     {
       "number": 2,
-      "emoji": "\ud83d\udea2\ud83e\uddca\ud83d\udc94",
+      "emoji": "🚢🧊💔",
       "reveal_title": "Titanic (1997)",
       "reveal_text": "\"I'm the king of the world!\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/rzdPqYx7Um4FUZeD8wpXqjAUcEm.jpg",
@@ -25,7 +25,7 @@
     },
     {
       "number": 3,
-      "emoji": "\ud83d\udc8a\ud83d\udd76\ufe0f\ud83d\udc07",
+      "emoji": "💊🕶️🐇",
       "reveal_title": "The Matrix (1999)",
       "reveal_text": "\"There is no spoon.\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/oCkOhekO65sH5o3UnnWPStYHEnv.jpg",
@@ -33,7 +33,7 @@
     },
     {
       "number": 4,
-      "emoji": "\ud83c\udfe0\ud83d\udc66\ud83e\uddf4",
+      "emoji": "🏠👦🧴",
       "reveal_title": "Home Alone (1990)",
       "reveal_text": "\"Keep the change, ya filthy animal!\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/6uLhSLXzB1ooJ3522ydrBZ2Hh0W.jpg",
@@ -41,7 +41,7 @@
     },
     {
       "number": 5,
-      "emoji": "\ud83d\udcbc\ud83c\udf54\ud83d\udd7a",
+      "emoji": "💼🍔🕺",
       "reveal_title": "Pulp Fiction (1994)",
       "reveal_text": "\"Say 'what' again. I dare you, I double dare you!\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/52StM7zDmcjeKxWkW55X5LtoLQi.jpg",
@@ -49,7 +49,7 @@
     },
     {
       "number": 6,
-      "emoji": "\ud83e\udd81\ud83d\udc51\ud83c\udf05",
+      "emoji": "🦁👑🌅",
       "reveal_title": "The Lion King (1994)",
       "reveal_text": "\"Hakuna Matata.\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/wXsQvli6tWqja51pYxXNG1LFIGV.jpg",
@@ -57,7 +57,7 @@
     },
     {
       "number": 7,
-      "emoji": "\ud83c\udf6b\ud83c\udfc3\u200d\u2642\ufe0f\ud83e\udeb6",
+      "emoji": "🍫🏃‍♂️🪶",
       "reveal_title": "Forrest Gump (1994)",
       "reveal_text": "\"Life is like a box of chocolates. You never know what you're gonna get.\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/qdIMHd4sEfJSckfVJfKQvisL02a.jpg",
@@ -65,7 +65,7 @@
     },
     {
       "number": 8,
-      "emoji": "\ud83d\udc7d\ud83d\udef8\ud83c\uddfa\ud83c\uddf8",
+      "emoji": "👽🛸🇺🇸",
       "reveal_title": "Independence Day (1996)",
       "reveal_text": "\"Welcome to Earth.\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/9zf66m93AhY1YSnTCXMNIougaVt.jpg",
@@ -73,7 +73,7 @@
     },
     {
       "number": 9,
-      "emoji": "\ud83d\udc9b\ud83e\udde5\ud83d\udcf1",
+      "emoji": "💛🧥📱",
       "reveal_title": "Clueless (1995)",
       "reveal_text": "\"As if!\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/65d0MccsiRSPTVicregKQL8owoo.jpg",
@@ -81,7 +81,7 @@
     },
     {
       "number": 10,
-      "emoji": "\ud83d\udd2a\ud83d\udc7b\ud83d\udcde",
+      "emoji": "🔪👻📞",
       "reveal_title": "Scream (1996)",
       "reveal_text": "\"What's your favorite scary movie?\"",
       "reveal_image": "https://image.tmdb.org/t/p/w780/afF6JgQtzWhe67TzN9jdz6dACCK.jpg",

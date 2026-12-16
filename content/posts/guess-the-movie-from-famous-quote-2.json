@@ -1,7 +1,7 @@
 {
   "slug": "guess-the-movie-from-famous-quote-2",
-  "title": "Can You Guess The Movie From Just Its Most Famous Quote? (Round 2)",
-  "dek": "Eight more instantly-recognizable lines. No naming the movie until you tap.",
+  "title": "Eight More Famous Movie Quotes. Round Two Is Where It Gets Real.",
+  "dek": "You breezed through round one, so we dug deeper. Same rules: one line, four choices, one shot.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
   "date": "2026-07-10",
@@ -64,8 +64,17 @@
   ],
   "sources": [],
   "related": [
-    { "title": "Can You Guess The Movie From Just Its Most Famous Quote?", "slug": "guess-the-movie-from-famous-quote" },
-    { "title": "Can You Guess The Movie From Just 3 Emoji?", "slug": "guess-the-movie-from-one-emoji" },
-    { "title": "Can You Guess The Actor From Their Breakout Role Alone?", "slug": "guess-the-actor-from-their-breakout-role" }
+    {
+      "title": "Can You Guess The Movie From Just Its Most Famous Quote?",
+      "slug": "guess-the-movie-from-famous-quote"
+    },
+    {
+      "title": "Can You Guess The Movie From Just 3 Emoji?",
+      "slug": "guess-the-movie-from-one-emoji"
+    },
+    {
+      "title": "Can You Guess The Actor From Their Breakout Role Alone?",
+      "slug": "guess-the-actor-from-their-breakout-role"
+    }
   ]
 }

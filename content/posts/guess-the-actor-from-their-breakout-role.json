@@ -1,7 +1,7 @@
 {
   "slug": "guess-the-actor-from-their-breakout-role",
-  "title": "Can You Guess The Actor From Their Breakout Role Alone?",
-  "dek": "No name, no photo until you reveal it — just the part that made them a star.",
+  "title": "Name The Star From The Role That Made Them. Six To Crack.",
+  "dek": "No name and no photo until you reveal it, just the part that put them on the map. Julia Roberts fans, you've got a head start.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w500/mDKMsjOMytyBiy7MHNZTa7gp7wj.jpg",
   "date": "2026-07-10",
@@ -45,7 +45,13 @@
   ],
   "sources": [],
   "related": [
-    { "title": "Can You Guess The Movie From Its Most Famous Quote?", "slug": "guess-the-movie-from-famous-quote" },
-    { "title": "6 Actors Who Turned Down Legendary Movie Roles", "slug": "actors-who-almost-played-iconic-roles" }
+    {
+      "title": "Can You Guess The Movie From Its Most Famous Quote?",
+      "slug": "guess-the-movie-from-famous-quote"
+    },
+    {
+      "title": "6 Actors Who Turned Down Legendary Movie Roles",
+      "slug": "actors-who-almost-played-iconic-roles"
+    }
   ]
 }

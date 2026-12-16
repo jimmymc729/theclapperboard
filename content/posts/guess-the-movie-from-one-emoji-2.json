@@ -1,7 +1,7 @@
 {
   "slug": "guess-the-movie-from-one-emoji-2",
-  "title": "Can You Guess The Movie From Just 3 More Emoji?",
-  "dek": "Eight more movies, three emoji each. No skipping ahead.",
+  "title": "Three Emoji, Eight Movies, Round Two. Home Alone Is Your Warm Up.",
+  "dek": "Eight more crowd favourites squeezed into three emoji each. You get one pick per round, so make it count.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w500/7E8nLijS9AwwUEPu2oFYOVKhdFA.jpg",
   "date": "2026-07-10",
@@ -19,7 +19,7 @@
       "emoji": "🦁👑🌅",
       "reveal_title": "The Lion King (1994)",
       "reveal_image": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
-      "reveal_text": "Hakuna Matata — it means no worries, for the rest of your days.",
+      "reveal_text": "Hakuna Matata. It means no worries, for the rest of your days.",
       "trailer_key": "lFzVJEksoDY"
     },
     {
@@ -73,8 +73,17 @@
   ],
   "sources": [],
   "related": [
-    { "title": "Can You Guess The Movie From Just 3 Emoji?", "slug": "guess-the-movie-from-one-emoji" },
-    { "title": "Can You Guess The Movie From Just Its Most Famous Quote?", "slug": "guess-the-movie-from-famous-quote" },
-    { "title": "Can You Guess The Movie From Just Its Poster Tagline?", "slug": "guess-the-movie-from-its-poster-tagline" }
+    {
+      "title": "Can You Guess The Movie From Just 3 Emoji?",
+      "slug": "guess-the-movie-from-one-emoji"
+    },
+    {
+      "title": "Can You Guess The Movie From Just Its Most Famous Quote?",
+      "slug": "guess-the-movie-from-famous-quote"
+    },
+    {
+      "title": "Can You Guess The Movie From Just Its Poster Tagline?",
+      "slug": "guess-the-movie-from-its-poster-tagline"
+    }
   ]
 }

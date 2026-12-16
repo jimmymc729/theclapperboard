@@ -1,7 +1,7 @@
 {
   "slug": "guess-the-director-from-their-signature-style",
-  "title": "Can You Guess The Director From Their Signature Style Alone?",
-  "dek": "No name, no title — just the trademarks that make their movies instantly recognizable.",
+  "title": "Six Directors, Described Only By Their Habits. Who's Who?",
+  "dek": "No names, no titles, just the trademarks that give them away. Six directors, one pick each. Film nerds should clear this in their sleep.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w500/zOVCqKUzjFKqa1eDMcOzvXwthY4.jpg",
   "date": "2026-07-10",
@@ -44,15 +44,39 @@
     }
   ],
   "sources": [
-    { "title": "17 Trademarks of Wes Anderson's Idiosyncratic Visual Style — No Film School", "url": "https://nofilmschool.com/2018/03/17-trademarks-wes-andersons-idiosyncratic-filmmaking" },
-    { "title": "List of cameo appearances by Alfred Hitchcock — Wikipedia", "url": "https://en.wikipedia.org/wiki/List_of_cameo_appearances_by_Alfred_Hitchcock" },
-    { "title": "The cinematic trademarks of Quentin Tarantino: The trunk shot — Far Out Magazine", "url": "https://faroutmagazine.co.uk/quentin-tarantino-trademarks-the-boot-shot/" },
-    { "title": "Why Christopher Nolan Avoids Using CGI So Much — ScreenRant", "url": "https://screenrant.com/christopher-nolan-movies-no-cgi-practical-effects-reason/" },
-    { "title": "M. Night Shyamalan's Cameos in His Own Films, Ranked — Collider", "url": "https://collider.com/m-night-shyamalan-cameos-ranked/" }
+    {
+      "title": "17 Trademarks of Wes Anderson's Idiosyncratic Visual Style — No Film School",
+      "url": "https://nofilmschool.com/2018/03/17-trademarks-wes-andersons-idiosyncratic-filmmaking"
+    },
+    {
+      "title": "List of cameo appearances by Alfred Hitchcock — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_cameo_appearances_by_Alfred_Hitchcock"
+    },
+    {
+      "title": "The cinematic trademarks of Quentin Tarantino: The trunk shot — Far Out Magazine",
+      "url": "https://faroutmagazine.co.uk/quentin-tarantino-trademarks-the-boot-shot/"
+    },
+    {
+      "title": "Why Christopher Nolan Avoids Using CGI So Much — ScreenRant",
+      "url": "https://screenrant.com/christopher-nolan-movies-no-cgi-practical-effects-reason/"
+    },
+    {
+      "title": "M. Night Shyamalan's Cameos in His Own Films, Ranked — Collider",
+      "url": "https://collider.com/m-night-shyamalan-cameos-ranked/"
+    }
   ],
   "related": [
-    { "title": "Can You Guess The Actor From Their Breakout Role Alone?", "slug": "guess-the-actor-from-their-breakout-role" },
-    { "title": "5 Huge Movies That Were Secretly Filmed Under Completely Different Titles", "slug": "movies-filmed-under-fake-decoy-titles" },
-    { "title": "4 Iconic Movie Scenes That Almost Got Cut From The Final Film", "slug": "iconic-scenes-almost-cut" }
+    {
+      "title": "Can You Guess The Actor From Their Breakout Role Alone?",
+      "slug": "guess-the-actor-from-their-breakout-role"
+    },
+    {
+      "title": "5 Huge Movies That Were Secretly Filmed Under Completely Different Titles",
+      "slug": "movies-filmed-under-fake-decoy-titles"
+    },
+    {
+      "title": "4 Iconic Movie Scenes That Almost Got Cut From The Final Film",
+      "slug": "iconic-scenes-almost-cut"
+    }
   ]
 }

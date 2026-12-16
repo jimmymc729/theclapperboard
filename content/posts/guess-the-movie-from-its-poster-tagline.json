@@ -1,7 +1,7 @@
 {
   "slug": "guess-the-movie-from-its-poster-tagline",
-  "title": "Can You Guess The Movie From Just Its Poster Tagline?",
-  "dek": "No image, no title — just the line that sold millions of tickets.",
+  "title": "Six Classic Poster Taglines. Name The Movie They Sold.",
+  "dek": "No image, no title, just the hook from the poster. If you've spent time in a video shop, you've got an edge.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/AmR3JG1VQVxU8TfAvljUhfSFUOx.jpg",
   "date": "2026-07-10",
@@ -50,13 +50,31 @@
     }
   ],
   "sources": [
-    { "title": "30 of the Best Movie Taglines of All Time — Paste Magazine", "url": "https://www.pastemagazine.com/movies/movie-marketing/best-movie-taglines-of-all-time-memorable-iconic-posters-quotes" },
-    { "title": "The Jaws Franchise Gave Us One of the Greatest Movie Taglines of All Time — ComicBook.com", "url": "https://comicbook.com/movies/news/jaws-jaws-2-steven-spielberg-jaws-50th-anniversary/" },
-    { "title": "Poltergeist (1982) — Taglines — IMDb", "url": "https://www.imdb.com/title/tt0084516/taglines/" },
-    { "title": "Rosemary's Baby (1968) — Taglines — IMDb", "url": "https://www.imdb.com/title/tt0063522/taglines/" }
+    {
+      "title": "30 of the Best Movie Taglines of All Time — Paste Magazine",
+      "url": "https://www.pastemagazine.com/movies/movie-marketing/best-movie-taglines-of-all-time-memorable-iconic-posters-quotes"
+    },
+    {
+      "title": "The Jaws Franchise Gave Us One of the Greatest Movie Taglines of All Time — ComicBook.com",
+      "url": "https://comicbook.com/movies/news/jaws-jaws-2-steven-spielberg-jaws-50th-anniversary/"
+    },
+    {
+      "title": "Poltergeist (1982) — Taglines — IMDb",
+      "url": "https://www.imdb.com/title/tt0084516/taglines/"
+    },
+    {
+      "title": "Rosemary's Baby (1968) — Taglines — IMDb",
+      "url": "https://www.imdb.com/title/tt0063522/taglines/"
+    }
   ],
   "related": [
-    { "title": "Can You Guess The Movie From Just 3 Emoji?", "slug": "guess-the-movie-from-one-emoji" },
-    { "title": "Can You Guess The Movie From Its Most Famous Quote?", "slug": "guess-the-movie-from-famous-quote" }
+    {
+      "title": "Can You Guess The Movie From Just 3 Emoji?",
+      "slug": "guess-the-movie-from-one-emoji"
+    },
+    {
+      "title": "Can You Guess The Movie From Its Most Famous Quote?",
+      "slug": "guess-the-movie-from-famous-quote"
+    }
   ]
 }

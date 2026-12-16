@@ -1,7 +1,7 @@
 {
   "slug": "guess-the-movie-from-one-emoji-3",
-  "title": "Can You Guess The Movie From Just 3 Emoji? (Round 3)",
-  "dek": "Eight more movies, three emoji each. No skipping ahead.",
+  "title": "Round Three: Eight Classics In Three Emoji Each. Grease Gets You Started.",
+  "dek": "From Hitchcock to the Grinch, the emoji are doing their best impressions. One pick each, no do overs.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w500/nnl6OWkyPpuMm595hmAxNW3rZFn.jpg",
   "date": "2026-07-10",
@@ -72,8 +72,17 @@
   ],
   "sources": [],
   "related": [
-    { "title": "Can You Guess The Movie From Just 3 Emoji?", "slug": "guess-the-movie-from-one-emoji" },
-    { "title": "Can You Guess The Movie From Just 3 More Emoji?", "slug": "guess-the-movie-from-one-emoji-2" },
-    { "title": "Can You Guess The Director From Their Signature Style Alone?", "slug": "guess-the-director-from-their-signature-style" }
+    {
+      "title": "Can You Guess The Movie From Just 3 Emoji?",
+      "slug": "guess-the-movie-from-one-emoji"
+    },
+    {
+      "title": "Can You Guess The Movie From Just 3 More Emoji?",
+      "slug": "guess-the-movie-from-one-emoji-2"
+    },
+    {
+      "title": "Can You Guess The Director From Their Signature Style Alone?",
+      "slug": "guess-the-director-from-their-signature-style"
+    }
   ]
 }

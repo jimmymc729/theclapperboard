@@ -1,7 +1,7 @@
 {
   "slug": "guess-the-movie-from-its-poster-tagline-2",
-  "title": "Can You Guess The Movie From Just Its Poster Tagline? (Round 2)",
-  "dek": "Six more real taglines. No naming the movie until you tap.",
+  "title": "Six More Poster Taglines. Which Movie Was Selling Itself?",
+  "dek": "Round two of the taglines that got people into seats. A couple of these have outlived the films they sold.",
   "category": "Games",
   "cover_image": "https://image.tmdb.org/t/p/w780/xcjJ5khg2yzOa282mza39Lbrm7j.jpg",
   "date": "2026-07-10",
@@ -51,8 +51,17 @@
   ],
   "sources": [],
   "related": [
-    { "title": "Can You Guess The Movie From Just Its Poster Tagline?", "slug": "guess-the-movie-from-its-poster-tagline" },
-    { "title": "Can You Guess The Movie From Just Its Most Famous Quote? (Round 2)", "slug": "guess-the-movie-from-famous-quote-2" },
-    { "title": "Can You Guess The Movie From Just 3 Emoji? (Round 3)", "slug": "guess-the-movie-from-one-emoji-3" }
+    {
+      "title": "Can You Guess The Movie From Just Its Poster Tagline?",
+      "slug": "guess-the-movie-from-its-poster-tagline"
+    },
+    {
+      "title": "Can You Guess The Movie From Just Its Most Famous Quote? (Round 2)",
+      "slug": "guess-the-movie-from-famous-quote-2"
+    },
+    {
+      "title": "Can You Guess The Movie From Just 3 Emoji? (Round 3)",
+      "slug": "guess-the-movie-from-one-emoji-3"
+    }
   ]
 }
