@@ -55,8 +55,8 @@ SITE = {
 
 GA_MEASUREMENT_ID = "G-B3W2EJRMYK"  # Google Analytics 4 property for theclapperboard.com
 
-CATEGORY_EMOJI = {"Actors": "🎭", "Movies": "🎬", "Games": "🎮"}
-CATEGORY_SLUGS = {"Actors": "actors", "Movies": "movies", "Games": "games"}
+CATEGORY_EMOJI = {"Actors": "🎭", "Movies": "🎬", "Games": "🎮", "Flickle": "🟩"}
+CATEGORY_SLUGS = {"Actors": "actors", "Movies": "movies", "Games": "games", "Flickle": "flickle"}
 
 REACTIONS = [("😂", "LOL"), ("😍", "LOVE"), ("😱", "WOW"), ("🧠", "TIL")]
 
@@ -96,9 +96,38 @@ def esc(value) -> str:
     return html.escape(str(value)) if value is not None else ""
 
 
+REDIRECTS_PATH = Path(__file__).parent / "content" / "redirects.json"
+
+
+def load_redirects() -> dict:
+    """Retired posts: {"old-slug": "/posts/new-slug/"}. A retired post's JSON
+    stays in content/posts (nothing is deleted), but it's left out of every
+    list and the sitemap, and its URL becomes a redirect page so old links
+    and search results still land somewhere useful."""
+    if REDIRECTS_PATH.exists():
+        data = json.loads(REDIRECTS_PATH.read_text())
+        return {k: v for k, v in data.items() if not k.startswith("_")}
+    return {}
+
+
+def redirect_page(target: str) -> str:
+    url = SITE["url"] + target
+    return f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Moved | {esc(SITE['name'])}</title>
+<link rel="canonical" href="{esc(url)}">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={esc(url)}">
+</head><body><p>This page has moved: <a href="{esc(url)}">{esc(url)}</a></p></body></html>
+"""
+
+
 def load_posts():
     posts = []
+    retired = load_redirects()
     for f in sorted(CONTENT_DIR.glob("*.json")):
+        if f.stem in retired:
+            continue
         data = json.loads(f.read_text())
         data.setdefault("slug", f.stem)
         posts.append(data)
@@ -392,7 +421,7 @@ def base_page(title: str, description: str, canonical_path: str, body: str, root
       <p>{esc(SITE['name'])} is an independent fan/entertainment site. Movie stills, posters, and
         photos are used for commentary and reference purposes and are sourced via TMDB. Not
         affiliated with any studio.</p>
-      <p>Made by the people behind <a {flickle_attrs("footer")}>{esc(SITE['flickle_name'])}</a>, the daily movie guessing game.</p>
+      <p>Made by the people behind <a {flickle_attrs("footer")}>{esc(SITE['flickle_name'])}</a>, the daily movie guessing game. <a href="{root}how-to-win-at-flickle/index.html">How to win at Flickle</a>.</p>
       <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
     </div>
   </footer>
@@ -403,27 +432,28 @@ def base_page(title: str, description: str, canonical_path: str, body: str, root
 """
 
 
-def flickle_href(placement: str, variant: str = "") -> str:
+def flickle_href(placement: str, variant: str = "", extra: dict = None) -> str:
     """Every Flickle link carries UTM tags naming the spot it came from
     (header, inline, end-of-post, sticky bar, game finish...) and which
     copy it showed, so Flickle's own analytics can tell which placements
     actually send players. The whole point of this site is sending people
     to Flickle, so this is the number that matters."""
     from urllib.parse import urlencode
-    params = {
+    params = dict(extra or {})
+    params.update({
         "utm_source": "theclapperboard",
         "utm_medium": "referral",
         "utm_campaign": placement,
-    }
+    })
     if variant:
         params["utm_content"] = variant
     return f"{SITE['flickle_url']}/?{urlencode(params)}"
 
 
-def flickle_attrs(placement: str, variant: str = "") -> str:
+def flickle_attrs(placement: str, variant: str = "", extra: dict = None) -> str:
     """href + target + the data attributes script.js reads to log a
     flickle_click event in GA (placement + variant) before leaving."""
-    return (f'href="{esc(flickle_href(placement, variant))}" target="_blank" rel="noopener" '
+    return (f'href="{esc(flickle_href(placement, variant, extra))}" target="_blank" rel="noopener" '
             f'data-flickle="{esc(placement)}" data-variant="{esc(variant)}"')
 
 
@@ -549,6 +579,8 @@ def post_accent_class(p) -> str:
     language the emoji/quote game cards already use), so a Quiz or Trivia
     or Our Take piece reads as visually distinct from a plain listicle at
     a skim, not just on close reading of the pill text under the image."""
+    if p.get("flickle_answer") or p.get("category") == "Flickle":
+        return " post-card-flickle"
     if p.get("quiz"):
         return " post-card-quiz"
     if p.get("poster_guess"):
@@ -856,6 +888,18 @@ def render_posts_index(posts, engagement: dict, category: str = None) -> str:
         ("newest", "Newest", f'    <div class="post-grid">\n{newest_grid}\n    </div>\n'),
         ("trending", "🔥 Trending", f'    <div class="post-grid">\n{trending_grid}\n    </div>\n'),
     ])
+    if category == "Flickle":
+        body = f"""  <section class="hero">
+    <h1>🟩 Flickle answers and tips</h1>
+    <p>Yesterday's answer every morning, with hints first so you can still solve it. New to the game? Start with <a href="{root}how-to-win-at-flickle/index.html">how to win at Flickle</a>.</p>
+  </section>
+
+{toggle_html if posts else ""}
+{flickle_cta(placement="flickle-section", big=True)}"""
+        return base_page(
+            f"Flickle Answers and Hints | {SITE['name']}",
+            "Yesterday's Flickle answer with hints first, plus tips for winning the daily movie puzzle.",
+            canonical, body, root)
     body = f"""  <section class="hero">
     <h1>{esc(title)}</h1>
     <p>{len(posts)} post{"s" if len(posts) != 1 else ""}{f" in {esc(category)}" if category else ""}.</p>
@@ -869,6 +913,105 @@ def render_posts_index(posts, engagement: dict, category: str = None) -> str:
         body,
         root,
     )
+
+
+FLICKLE_GUIDE_STATS = {
+    # From the 180 daily puzzles 2026-06-18 to 2026-12-14, read straight from
+    # the game with scripts/flickle_answer.py. Refresh by re-running that over
+    # a new date range if the game's answer list changes a lot.
+    "n": 180, "year_median": 2013, "year_mid50": "2001 and 2019", "share_since_2000": 78,
+    "runtime_median": 126, "runtime_mid50": "108 and 143",
+    "box_top": "$150M to $500M", "box_top_share": 41, "usa_share": 75, "franchise_share": 49,
+    "studios": "Warner Bros. (25), Paramount (19), Marvel Studios (17) and Columbia (13)",
+}
+
+
+def render_flickle_guide() -> str:
+    root = "../"
+    st = FLICKLE_GUIDE_STATS
+
+    def tile(label, value, state):
+        return f'<div class="fg-tile fg-{state}"><span>{esc(label)}</span><b>{esc(value)}</b></div>'
+
+    example = "".join([
+        tile("Year", "2008 ↓ earlier", "miss"), tile("Runtime", "152m ↓ shorter", "miss"),
+        tile("Title words", "3", "hit"), tile("Genre", "Action", "hit"),
+        tile("Director", "Christopher Nolan", "miss"), tile("Cast match", "No shared cast", "miss"),
+        tile("Studio", "Warner Bros. Pictures", "miss"), tile("Rating", "PG-13", "hit"),
+        tile("Box office", "$1B+ ↓ lower", "miss"), tile("Country", "United Kingdom", "miss"),
+    ])
+    rows = [
+        ("Year", "within 5 years", "Arrow says earlier or later"),
+        ("Runtime", "within 10 minutes", "Arrow says longer or shorter"),
+        ("Title words", "one word off", "Arrow says more or fewer words"),
+        ("Box office", "one band off", "Bands: under $50M, $50M to $150M, $150M to $500M, $500M to $1B, $1B+"),
+        ("Rating", "one step off", "G, PG, PG-13, R, NC-17. Arrow says stricter or softer"),
+        ("Studio", "same studio family", "Disney, Pixar, Marvel, Lucasfilm and 20th Century are one family. Warner and New Line are another, as are Sony and Columbia"),
+        ("Genre", "no yellow", "Every genre you share with the answer turns green"),
+        ("Cast", "no yellow", "Green if any actor appears in both films"),
+        ("Director, country", "no yellow", "Exact match or nothing"),
+    ]
+    table = "".join(f"<tr><th>{esc(a)}</th><td>{esc(b)}</td><td>{esc(c)}</td></tr>" for a, b, c in rows)
+    body = f"""  <article class="post fg">
+    <p class="fa-eyebrow fg-eyebrow">🟩 Flickle guide</p>
+    <h1>How to Win at Flickle: The Clues Explained, Plus the Best First Guess</h1>
+    <p class="post-dek">What each tile is telling you, how close counts as close, and what {st['n']} real puzzles say about the answers.</p>
+
+    <section class="list-item-text">
+      <h2>How Flickle works</h2>
+      <p>Flickle gives you one mystery movie a day and ten guesses to find it. Type any film, and the game lays out ten tiles comparing your guess with the answer: year, runtime, number of words in the title, genre, director, cast, studio, rating, box office and country. Green means a match. Yellow means close. Grey means not close. Arrows on the number tiles tell you which way to go.</p>
+      <p>Here is a real first guess, <i>The Dark Knight</i>, on the 20 November puzzle:</p>
+      <div class="fg-board">{example}</div>
+      <p>Seven grey tiles sounds bad, but this guess narrowed things a lot. The answer is an earlier film, shorter than 152 minutes, earned less than $1 billion, has a three-word title, is rated PG-13 and is at least partly an action movie. That rules out most of the list in one move.</p>
+    </section>
+
+    <section class="list-item-text">
+      <h2>What counts as close</h2>
+      <p>Yellow is not a vague hint. Each tile has a fixed range, taken from the game's own rules:</p>
+      <div class="fg-table-wrap"><table class="fg-table"><thead><tr><th>Tile</th><th>Yellow means</th><th>Notes</th></tr></thead><tbody>{table}</tbody></table></div>
+      <p>So a yellow year with an up arrow means the answer came out 1 to 5 years after your guess. Your next guess should land inside that window, not just "a bit later".</p>
+    </section>
+
+    <section class="list-item-text">
+      <h2>What the answers usually look like</h2>
+      <p>We read the last {st['n']} daily answers straight from the game. A few patterns stand out:</p>
+      <ul>
+        <li><b>Mostly modern.</b> {st['share_since_2000']}% came out in 2000 or later. The middle year was {st['year_median']}, and half of all answers fell between {st['year_mid50']}.</li>
+        <li><b>About two hours.</b> The middle runtime was {st['runtime_median']} minutes, and half ran between {st['runtime_mid50']} minutes.</li>
+        <li><b>Hits, not obscurities.</b> The most common box-office band was {st['box_top']} ({st['box_top_share']}% of answers). About half belong to a franchise.</li>
+        <li><b>Mostly American.</b> {st['usa_share']}% list the USA as their country, with the UK a distant second.</li>
+        <li><b>Big studios.</b> The most frequent were {st['studios']}.</li>
+      </ul>
+    </section>
+
+    <section class="list-item-text">
+      <h2>The best first guess</h2>
+      <p>A good opener sits in the middle of all those ranges, so it lights up as many yellow and green tiles as possible. We scored every one of Flickle's 7,600 films against the last {st['n']} answers. The top openers were <b>San Andreas</b> (2015), <b>Ocean's Eight</b> (2018), <b>Jack Reacher: Never Go Back</b> (2016) and <b>The Suicide Squad</b> (2021).</p>
+      <p>The difference is large. <i>San Andreas</i> landed within 10 minutes of the answer's runtime 53 times in 180 puzzles. <i>Titanic</i>, at 194 minutes, managed it 3 times. On box office, <i>San Andreas</i> was in or next to the right band 143 times, against 57 for <i>Titanic</i>. A famous film is not automatically a good first guess. A typical one is.</p>
+    </section>
+
+    <section class="list-item-text">
+      <h2>Five habits that win more games</h2>
+      <ol>
+        <li><b>Split the range, don't creep.</b> If the year arrow says later and the tile is grey, the answer is at least 6 years on. Jump well past that rather than adding a year at a time.</li>
+        <li><b>Use runtime and box office together.</b> They cut the list in different directions, and two yellows on those tiles often leave only a handful of films.</li>
+        <li><b>Keep genres you've confirmed.</b> Once a genre is green, every later guess should share it.</li>
+        <li><b>Change one thing at a time when you're close.</b> If year and runtime are green but the studio is grey, try the same era and length from a different studio.</li>
+        <li><b>Count the title words.</b> It's the easiest tile to ignore and one of the most useful once the field is small.</li>
+      </ol>
+    </section>
+
+    <section class="list-item-text">
+      <h2>Stuck on yesterday's puzzle?</h2>
+      <p>Every morning we post <a href="{root}posts/flickle/index.html">yesterday's Flickle answer</a> with three hints first, so you can still solve it in the archive before you look.</p>
+    </section>
+  </article>
+{flickle_cta(placement="guide", big=True)}
+"""
+    return base_page(
+        f"How to Win at Flickle: Clues Explained and the Best First Guess | {SITE['name']}",
+        "What every Flickle tile means, exactly how close counts as close, and the best opening guess based on 180 real puzzles.",
+        "/how-to-win-at-flickle/", body, root)
 
 
 def render_list_item(item, root: str) -> str:
@@ -1476,6 +1619,63 @@ def pick_related_posts(p, posts_by_slug: dict) -> list:
     return [posts_by_slug[s] for s in chosen_slugs[:MIN_RELATED]]
 
 
+def box_band(v) -> str:
+    """Flickle's own box-office bands, so the answer box matches the tile."""
+    if not v:
+        return ""
+    for cap, label in [(50e6, "Under $50M"), (150e6, "$50M to $150M"), (500e6, "$150M to $500M"), (1e9, "$500M to $1B")]:
+        if v < cap:
+            return label
+    return "$1B+"
+
+
+def flickle_answer_block(p) -> str:
+    """Hints-then-answer box at the top of a "yesterday's Flickle answer"
+    post. People arrive two ways: players who got stuck (they want a nudge
+    before the answer) and players checking what they missed. So three
+    hints open one at a time, then the answer with the clue values Flickle
+    shows, then two ways back into Flickle: today's puzzle, or replaying
+    this one in the archive."""
+    a = p["flickle_answer"]
+    try:
+        d = datetime.strptime(a["date"], "%Y-%m-%d")
+        nice = f"{d:%A}, {d:%B} {d.day}, {d.year}"
+    except (KeyError, ValueError):
+        nice = a.get("date", "")
+    genres = ", ".join((a.get("genres") or [])[:3]) or "Film"
+    year = a.get("year")
+    decade = f"the {str(year)[:3]}0s" if year else "an unknown year"
+    cast = a.get("cast") or []
+    hint3 = " and ".join(cast[:2]) if cast else "a well-known cast"
+    poster = a.get("poster") or ""
+    poster_html = f'<img class="fa-poster" src="{esc(poster)}" alt="{esc(a.get("title", ""))} poster" loading="lazy">' if poster else ""
+    rows = [("Year", year), ("Runtime", f"{a['runtime']} min" if a.get("runtime") else ""),
+            ("Genre", genres), ("Director", a.get("director")), ("Studio", a.get("studio")),
+            ("Box office", box_band(a.get("box_office"))), ("Country", a.get("country"))]
+    table = "".join(f"<tr><th>{k}</th><td>{esc(str(v))}</td></tr>" for k, v in rows if v)
+    return f"""  <section class="fa-box list-item-text">
+    <p class="fa-eyebrow">🟩 Flickle answer · {esc(nice)}</p>
+    <p class="fa-intro">Still working on this one in the archive? Open the hints one at a time.</p>
+    <details class="fa-hint"><summary>Hint 1: genre and decade</summary><p>{esc(genres)}, released in {esc(decade)}.</p></details>
+    <details class="fa-hint"><summary>Hint 2: the director</summary><p>Directed by {esc(a.get("director") or "a well-known director")}.</p></details>
+    <details class="fa-hint"><summary>Hint 3: the stars</summary><p>Starring {esc(hint3)}.</p></details>
+    <details class="fa-answer"><summary>Show the answer</summary>
+      <div class="fa-reveal">{poster_html}
+        <div>
+          <p class="fa-title">{esc(a.get("title", ""))} ({esc(str(year or ""))})</p>
+          <table class="fa-clues">{table}</table>
+        </div>
+      </div>
+    </details>
+    <div class="fa-ctas">
+      <a class="fa-play" {flickle_attrs("answer-post", "today")}>Play today's Flickle →</a>
+      <a class="fa-replay" {flickle_attrs("answer-post", "replay", {"mode": "archive", "date": a.get("date", "")})}>Replay this puzzle</a>
+    </div>
+    <p class="fa-guide">New to Flickle? <a href="../../how-to-win-at-flickle/index.html">How to win, and the best first guess</a></p>
+  </section>
+"""
+
+
 def render_post_page(p, posts_by_slug: dict) -> str:
     root = "../../"
     canonical_path = f"/posts/{p['slug']}/"
@@ -1519,7 +1719,8 @@ def render_post_page(p, posts_by_slug: dict) -> str:
     # any game post (quiz or trivia); the bottom CTA ("now go prove it")
     # still runs after the game either way, so nothing is actually lost —
     # it was previously just duplicated in the one spot doing the most harm.
-    top_cta = "" if is_game else flickle_cta(placement="post-inline", category=p.get("category", ""), key=p["slug"])
+    top_cta = "" if (is_game or p.get("flickle_answer")) else flickle_cta(placement="post-inline", category=p.get("category", ""), key=p["slug"])
+    answer_html = flickle_answer_block(p) if p.get("flickle_answer") else ""
 
     # Trivia-format games (unlike the quiz, which already has its own
     # progress bar) are a flat list with nothing pulling a visitor from clue
@@ -1591,6 +1792,7 @@ def render_post_page(p, posts_by_slug: dict) -> str:
     </div>
   </div>
 
+{answer_html}
 {progress_html}
 {"".join(items_html[:1])}
 {top_cta}
@@ -1670,7 +1872,7 @@ def main():
 
     for category, slug in CATEGORY_SLUGS.items():
         cat_posts = [p for p in posts if p.get("category") == category]
-        if not cat_posts:
+        if not cat_posts and category != "Flickle":
             continue
         cat_dir = posts_dir / slug
         cat_dir.mkdir(exist_ok=True)
@@ -1690,6 +1892,15 @@ def main():
                 r_dir.mkdir(exist_ok=True)
                 (r_dir / "index.html").write_text(render_quiz_result_page(p["slug"], p["title"], r))
 
+    for old_slug, target in load_redirects().items():
+        rdir = posts_dir / old_slug
+        rdir.mkdir(exist_ok=True)
+        (rdir / "index.html").write_text(redirect_page(target))
+
+    guide_dir = OUT_DIR / "how-to-win-at-flickle"
+    guide_dir.mkdir(exist_ok=True)
+    (guide_dir / "index.html").write_text(render_flickle_guide())
+
     (OUT_DIR / ".nojekyll").write_text("")
 
     # lastmod = when a page's content really changed. Listing pages change
@@ -1702,7 +1913,8 @@ def main():
     for category, slug in CATEGORY_SLUGS.items():
         cat_dates = [p.get("date", "") for p in posts if p.get("category") == category]
         dated.append((f"/posts/{slug}/", max(cat_dates, default=newest) or newest))
-    dated += [(f"/posts/{p['slug']}/", p.get("date") or newest) for p in posts]
+    dated += [(f"/posts/{p['slug']}/", p.get("updated") or p.get("date") or newest) for p in posts]
+    dated.append(("/how-to-win-at-flickle/", "2026-12-16"))
     if trailers:
         # Trailer pages are refreshed from TMDB on every run.
         dated.append(("/trailers/", today))
