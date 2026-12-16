@@ -1,5 +1,6 @@
 name: Add posts and rebuild site
 
+# (Steps 1 below are now done by a daily Claude Code scheduled task instead.)
 # 1. Processes ideas from scripts/post_ideas.txt that don't have a
 #    content/posts/*.json file yet, and — once that queue runs dry — has
 #    Claude invent new topics itself (checking against what's already
@@ -70,12 +71,6 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Generate any missing posts
-        env:
-          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python scripts/generate_post.py
-
       - name: Fetch latest movie trailers
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
@@ -135,3 +130,26 @@ jobs:
           done
           echo "Failed to push after 5 attempts — giving up for this run."
           exit 1
+
+      # New posts are written by a daily Claude Code scheduled task (on the
+      # Claude plan, no API credits) that pushes content/posts/*.json here.
+      # This run then rebuilds docs/. If that task stops for any reason, this
+      # fails the run (GitHub emails on failed scheduled runs) instead of
+      # posting going quiet for months like it did in Sept-Dec 2026.
+      - name: Check new posts are still arriving
+        run: |
+          python - <<'PY'
+          import json, pathlib, sys
+          from datetime import datetime, timezone
+          stamps = []
+          for f in pathlib.Path("content/posts").glob("*.json"):
+              ts = json.loads(f.read_text()).get("generated_at")
+              if ts:
+                  stamps.append(datetime.fromisoformat(ts))
+          newest = max(stamps)
+          days = (datetime.now(timezone.utc) - newest).days
+          print(f"Newest post: {newest:%Y-%m-%d} ({days} days ago)")
+          if days >= 3:
+              print(f"::error title=No new posts::No new post for {days} days - check the Clapperboard scheduled task at https://claude.ai/code/routines")
+              sys.exit(1)
+          PY
