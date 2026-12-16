@@ -2479,16 +2479,17 @@ a.quiz-retake-btn {
 
 /* ---- Come-back-daily features: today strip, Flickle hints, past answers, series ---- */
 .pill-new { background: var(--accent); color: #fff; margin-right: 6px; }
-.today-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 0 0 28px; }
+.today-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 12px 0 28px; }
 .today-card {
-  display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: var(--radius);
+  display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 10px;
+  border: 2px solid transparent; /* same border on every card so they line up; .today-hints colours it */
   text-decoration: none; color: #fff; background: var(--text); box-shadow: var(--shadow-sm);
   transition: transform .15s ease, box-shadow .15s ease;
 }
 .today-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
 .today-card b { font-family: var(--font-display); font-size: 1.05rem; font-weight: 800; }
 .today-card span { font-size: .9rem; color: #c8c8d0; }
-.today-hints { background: linear-gradient(135deg, #1d3b25, #14141a 70%); border: 2px solid #6fcf6f; }
+.today-hints { background: linear-gradient(135deg, #1d3b25, #14141a 70%); border-color: #6fcf6f; }
 .today-answer { background: #14141a; }
 .today-new { background: var(--accent); }
 .today-new span { color: #ffe3e8; }
