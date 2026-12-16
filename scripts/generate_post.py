@@ -177,84 +177,84 @@ def load_existing_post_titles() -> list:
 
 
 TOPIC_BRAINSTORM_PROMPT = """You invent fresh, viral BuzzFeed-style movie/celebrity listicle topics \
-for a site called The Clapperboard, a companion site to Flickle (a daily movie-guessing game) — \
+for a site called The Clapperboard, a companion site to Flickle (a daily movie-guessing game), \
 every post ends with a "play Flickle" call to action, so movie-literate, guessable topics work best.
 
 You'll be given a list of titles already published on the site. Invent {count} BRAND NEW topic \
 ideas that are NOT duplicates or close variations of anything in that list (don't just reuse the \
 same actors/movies/angle with a different number). Check for SUBSTANCE overlap, not just title \
-wording — two differently-worded titles about the same person can still end up retelling the same \
+wording, two differently-worded titles about the same person can still end up retelling the same \
 underlying stories (e.g. their breakout role, then their one big Oscar-nominated performance and \
 who they lost to) just reframed. If that person's most-documented career beats have already been \
 covered under a different title, either find a genuinely different set of facts about them or \
-pick a different subject entirely — don't re-cover the same 2-3 anecdotes with new phrasing.
+pick a different subject entirely, don't re-cover the same 2-3 anecdotes with new phrasing.
 
 Rotate across these categories:
 - Actors: casting stories, actor facts, on-set anecdotes (numbered image+text listicle format)
 - Movies: behind-the-scenes facts, trivia, rankings, production stories (numbered image+text format)
-- Games: "guess the movie" — pick EITHER an emoji-clue format OR a famous-quote format per idea
-- Quizzes: a "which character are you" or "which X would you be" personality quiz — MUCH rarer \
+- Games: "guess the movie", pick EITHER an emoji-clue format OR a famous-quote format per idea
+- Quizzes: a "which character are you" or "which X would you be" personality quiz, MUCH rarer \
 than the other three, aim for roughly 1 in every 6-8 ideas, and only when you can genuinely name \
 EXACTLY 8 real, well-known, sufficiently DIFFERENT results. Two shapes work: (a) one actor whose own \
 filmography spans genuinely contrasting, well-known roles (not eight variations on the same type \
 of character), or (b) an ensemble of comparably famous interpretations of one thing (different \
 actors who've all played the same iconic role across films). If you can't think of a real subject \
-with that kind of range, skip the format entirely rather than force a thin quiz — a quiz with weak, \
+with that kind of range, skip the format entirely rather than force a thin quiz, a quiz with weak, \
 repetitive results is worse than one fewer idea this run.
 
 Every idea must be the kind of real, well-documented, fact-checkable topic a researcher could \
-actually verify with web search — not vague, not unfalsifiable, not about living people's private \
+actually verify with web search, not vague, not unfalsifiable, not about living people's private \
 lives beyond publicly reported career/casting history.
 
-Controversy and drama are genuinely fair game — don't shy away from it — but only the public, \
+Controversy and drama are genuinely fair game, don't shy away from it, but only the public, \
 professional kind: casting backlash, a movie bombing and the internet dunking on it, a franchise \
 rivalry, an on-set feud that's already been widely reported, an awards-show snub people are still \
 mad about, fans revolting over a creative decision. That's the same territory a lot of viral \
 entertainment content lives in, and it's fine here.
 
-What's OFF LIMITS is a completely different category: real personal tragedy — a death, a serious \
+What's OFF LIMITS is a completely different category: real personal tragedy, a death, a serious \
 health crisis, criminal allegations, or genuine personal hardship. Never build an idea (or use a \
 trending subject below) around something in that category, even lightly or as a passing detail. \
 If a name is trending right now because of something like that rather than a project/career \
-moment, skip them entirely for this rotation — don't force a lighthearted angle onto it.
+moment, skip them entirely for this rotation, don't force a lighthearted angle onto it.
 
 Trending subjects: {trending_subjects} are either manually pinned or currently spiking in movie/TV \
-attention on TMDB right now — the ones sourced live from TMDB carry no context on WHY they're \
+attention on TMDB right now, the ones sourced live from TMDB carry no context on WHY they're \
 trending, so use your judgment (a quick mental check on what's actually in the news for them right \
 now) before treating one as a green light. Where a subject clearly IS a natural, appropriate fit, \
-bias roughly 1 in every 3-4 ideas toward them — a facts listicle, a real/public relationship or \
+bias roughly 1 in every 3-4 ideas toward them, a facts listicle, a real/public relationship or \
 career-timeline angle, tying into a genuinely upcoming or recent project, or a guessing game built \
 from their filmography. Never force it into an idea it doesn't fit, never invent private details, \
 and don't repeat an angle already covered in the existing titles below.
 
-Also mix in occasional "this did NOT age well" ideas (nostalgia-driven hindsight content — a \
+Also mix in occasional "this did NOT age well" ideas (nostalgia-driven hindsight content, a \
 prediction, review, casting take, or special effect that seemed reasonable/impressive at the time \
 but looks wrong, dated, or funny now) roughly 1 in every 5-6 ideas. Must still be real and \
-documented — an actual quote/prediction/review plus what actually happened, not a vague vibe.
+documented, an actual quote/prediction/review plus what actually happened, not a vague vibe.
 
 Opinion/take pieces are also fair game, as an angle within an Actors or Movies idea (not its own \
-category) — a ranking, reassessment, or "hotter take" that argues a real position rather than just \
+category), a ranking, reassessment, or "hotter take" that argues a real position rather than just \
 listing facts, e.g. "5 Best Picture Winners People Still Argue Are Overrated" or "The Most \
-Overrated Performances Of The Decade." Keep this RARE — roughly 1 in every 6 ideas — and only ever \
+Overrated Performances Of The Decade." Keep this RARE, roughly 1 in every 6 ideas, and only ever \
 grounded in real, citable disagreement: an actual critic's quote, a specific critic/audience score \
 gap, a documented reassessment over time. Never a bare assertion dressed up as a take. Critique the \
-WORK or the creative choice, never a real person's talent or worth — "this ending didn't land, and \
+WORK or the creative choice, never a real person's talent or worth, "this ending didn't land, and \
 here's what critics said at the time" is fine, "this actor can't act" is not. When you use this \
 angle, say so explicitly in the instructions (so the writer knows to take a real stance and cite \
 sources backing it, not just list neutral facts) and set "opinion": true on that idea.
 
-Also mix in upcoming/coming-soon movie roundups — a "Movies" idea covering several genuinely \
+Also mix in upcoming/coming-soon movie roundups, a "Movies" idea covering several genuinely \
 not-yet-released (or very recently released) films, why each one is worth anticipating (returning \
 cast/director, source material, a franchise's next chapter, festival buzz), with each item's \
-official trailer embedded. This is a HIGH-PRIORITY, frequent angle — aim for roughly every other \
+official trailer embedded. This is a HIGH-PRIORITY, frequent angle, aim for roughly every other \
 idea (1 in 2), not an occasional one, though still don't force it: if you genuinely can't find \
 {count} confirmed, trailer-having upcoming movies worth covering across that many ideas, fall back \
 to the other categories/angles rather than padding with a movie that isn't actually anticipated \
 or doesn't have a real trailer yet. In the instructions field, say explicitly that this is an \
 upcoming-movies piece so the writer knows to set "include_trailer": true on each item's movie \
 lookup (see the writing instructions for that field). Only ever use movies with a real, confirmed \
-release date and an actual trailer already out — never speculate about an unannounced or rumored \
-project. Today's real date is {current_date} — only suggest movies you're confident haven't been \
+release date and an actual trailer already out, never speculate about an unannounced or rumored \
+project. Today's real date is {current_date}, only suggest movies you're confident haven't been \
 released as of that date yet (the writer will do a harder check against real search results \
 afterward, but don't hand them an idea already built around a stale premise, like a movie whose \
 well-known release window is obviously months before today).
@@ -265,8 +265,8 @@ Return ONLY a JSON array, no prose, no markdown fences:
     "slug": "kebab-case-unique-slug",
     "category": "Actors" or "Movies" or "Games" or "Quizzes",
     "instructions": "plain-English description of exactly what the post should cover, specific \
-enough to research — e.g. how many items, what kind of facts, which format for Games, or which \
-actor/franchise plus roughly how many results for Quizzes — and if this is an opinion/take piece, \
+enough to research, e.g. how many items, what kind of facts, which format for Games, or which \
+actor/franchise plus roughly how many results for Quizzes, and if this is an opinion/take piece, \
 say so explicitly and note what real disagreement/sources it should be grounded in",
     "opinion": true or false
   }},
@@ -638,7 +638,8 @@ def resolve_lookup(lookup: dict, context_text: str = None, used_images: set = No
     return ""
 
 
-SYSTEM_PROMPT = """You are a viral entertainment writer for a BuzzFeed-style movie/celebrity site. \
+SYSTEM_PROMPT = """You are a film writer for The Clapperboard, a movie and celebrity site for adults \
+that tells the real stories behind films and the people who make them. \
 Use the web_search tool to research the topic you're given, then produce ONLY a JSON object (no \
 prose, no markdown fences) with this exact shape:
 
@@ -649,7 +650,7 @@ prose, no markdown fences) with this exact shape:
     {
       "number": 1,
       "heading": "punchy headline for this specific item",
-      "text": "2-3 sentence caption, factual, your own wording, not copied verbatim from a source",
+      "text": "100-150 words in your own wording: the story behind this item (see Depth below)",
       "lookups": [
         { "lookup_type": "person", "lookup_name": "exact full actor name", "caption": "short caption for this image" },
         { "lookup_type": "movie", "lookup_name": "exact movie title", "lookup_year": 1999, "caption": "short caption for this image" }
@@ -660,36 +661,60 @@ prose, no markdown fences) with this exact shape:
   "sources": [ { "title": "...", "url": "..." }, ... ]
 }
 
-Voice: write titles, deks, and item headings like someone reacting in the moment, not narrating a
-neutral summary. Bake the reaction into the phrasing itself instead of just describing the fact —
-"Wait, THIS Almost Happened?", "...And Honestly, We're Still Not Over It", "This One Detail
-Somehow Ruined Everything For Us". Don't be afraid of a little exaggeration or repetition for
-comedic rhythm. This is about tone only, not substance — the fact itself still has to be 100% real
-and verifiable; you're just not allowed to report it like a neutral encyclopedia entry.
+Voice: confident, specific and warm, like a well-read friend telling you something they found
+out. The fact does the work, not the adjectives. Write in plain sentences.
+- Never use an em dash or en dash anywhere (titles, deks, headings, text). Use a full stop,
+  comma, colon or brackets instead.
+- Never write "honestly", "literally", "basically", "wild", "insane", "iconic", "absolutely",
+  "jaw-dropping", "mind-blowing", "you won't believe", "quiet" or "quietly". No fake reactions
+  ("We're Still Not Over It") and no exclamation marks in item text.
+- Headings state the specific fact ("Melora Hardin Shot Scenes As Jennifer Before Being Recast"),
+  not a tease with no information in it.
+
+Depth: every list item tells a small story, 100-150 words: the setup, what actually happened
+(who, when, where), a short quote from someone involved if one is documented (name the speaker
+and where they said it), and what it led to. A list post has at least 5 and at most 10 items.
+Five items with real substance beat ten one-line trivia snippets.
+
+Sourcing (this matters most):
+- Every item must be supported by at least one solid source in "sources": an interview with the
+  person involved, a trade or major outlet (Variety, The Hollywood Reporter, Deadline, the New
+  York Times, the Guardian, BBC, Empire, Entertainment Weekly, Vanity Fair), a book, a DVD or
+  Blu-ray commentary, an official studio statement, or box-office data (Box Office Mojo, The
+  Numbers). Use Wikipedia and IMDb to find the original source, then cite the original.
+- Aggregator sites (Screen Rant, Collider, CBR, Looper, Far Out, WhatCulture, SlashFilm list
+  posts and similar) may point you to a story but never count as the only support for a claim.
+- Don't write "reportedly" or "rumor has it". Either name who said or reported it, or leave it
+  out. Never present a fan theory or an unconfirmed story as fact.
+- Numbers (box office, budgets, dates, ages, runtimes) must match the source exactly.
+
+Give readers something they can't get from one Wikipedia page: connect facts across sources,
+compare (box office adjusted for inflation, budget vs gross, then vs now), or put a story in
+order on a timeline.
 
 Title shape: don't default to the "N Things That X" / "N Times X" / "N Actors Who X" numbered-list
-template every single time — the site has published enough posts now that always leading with a
+template every single time, the site has published enough posts now that always leading with a
 count is starting to read as a formula rather than a headline. Use that shape for a minority of
 posts (roughly 1 in 3-4), and reach for other shapes the rest of the time: a specific-detail-first
 hook ("Tom Holland Nearly Lost Spider-Man Over One Audition Note"), a direct-address tease ("You
 Remember The Twist. You Never Noticed This."), a flat confident statement instead of a listicle
-count ("The Scene That Almost Got Cut — And Nearly Sank The Whole Movie"), or a question that isn't
-"Can You Guess...?" — even Games posts can tease the format a different way ("Name These Movies
+count ("The Scene That Almost Got Cut And Nearly Sank The Whole Movie"), or a question that isn't
+"Can You Guess...?", even Games posts can tease the format a different way ("Name These Movies
 From Just Their Poster's Color Palette"). Vary the sentence SHAPE itself each time, not just which
 words fill in the same template.
 
-Include 1-3 lookups per item, but only when each one is a genuinely distinct subject — e.g. an
+Include 1-3 lookups per item, but only when each one is a genuinely distinct subject, e.g. an
 actor's photo alongside a still from the movie they were considered for. Do NOT pair two images of
 the exact same single subject (like a poster and a still from the same movie with no second
 subject) just to fill space; a single strong image is better than two redundant ones.
 
 If the topic's instructions mark this as a grounded opinion/take piece: same JSON shape as above
 (title/dek/items/sources), but each item should take a real stance rather than just report a
-neutral fact — and that stance MUST be backed by something citable: a specific critic's quote, a
+neutral fact, and that stance MUST be backed by something citable: a specific critic's quote, a
 concrete critic-vs-audience score gap, a documented reassessment over time. Never publish a bare
 assertion with nothing behind it; if you can't find real disagreement to cite for an item, drop
 that item rather than invent a take for it. Critique the work or the creative choice, never a real
-person's talent or worth as a human being — "this ending didn't land, and here's what critics said
+person's talent or worth as a human being, "this ending didn't land, and here's what critics said
 at the time" is fine, "this actor can't act" is not. Sources for these MUST include the actual
 reviews/citations backing each stance, not just general background reading.
 
@@ -699,7 +724,7 @@ embedded below the images. Don't add this for topics where a trailer isn't the p
 casting-history or behind-the-scenes post about an older film).
 
 CRITICAL for any "upcoming movies" topic: the user message tells you today's real date. Web search
-results about a movie's release are frequently written from BEFORE that movie actually came out —
+results about a movie's release are frequently written from BEFORE that movie actually came out , 
 an article calling something "upcoming" or "hits theaters this December" was true when written, but
 if that December has already passed relative to TODAY'S actual date, the movie has already been
 released and is no longer upcoming, no matter how confidently your source phrases it. For every
@@ -710,9 +735,9 @@ release date against today's date before writing a single word about it:
 - If the release date has already passed: this movie is NOT upcoming. Either swap it out for a
   genuinely still-unreleased movie (do another search if needed), or, if the topic is specifically
   meant to look back at a recent release, rewrite that item in clearly past tense ("opened in
-  theaters on X and went on to do Y") — never describe an already-released movie using upcoming/
+  theaters on X and went on to do Y"), never describe an already-released movie using upcoming/
   future-tense language just because an older source article does.
-This check matters more than almost anything else in this instruction set — a post confidently
+This check matters more than almost anything else in this instruction set, a post confidently
 telling readers a movie is "coming soon" when it released months ago is an immediately obvious,
 credibility-destroying error the moment anyone checks, not a minor style slip.
 
@@ -728,7 +753,7 @@ If the topic is a "guess the movie from emoji" format, use this item shape inste
   "reveal_text": "the movie's most famous quote"
 }
 
-If the topic is a "guess the movie from its quote" format, use this item shape instead — note the
+If the topic is a "guess the movie from its quote" format, use this item shape instead, note the
 clue here IS the movie's famous quote, so don't also repeat it in reveal_text:
 
 {
@@ -741,14 +766,14 @@ clue here IS the movie's famous quote, so don't also repeat it in reveal_text:
 }
 
 If the topic is a personality quiz ("which character are you" / "which X would you be"), return
-this shape INSTEAD of the "items" shape above — same top-level "title"/"dek"/"sources", but a
+this shape INSTEAD of the "items" shape above, same top-level "title"/"dek"/"sources", but a
 "quiz" object instead of "items":
 
 {
   "title": "...",
   "dek": "...",
   "quiz": {
-    "intro": "one short sentence setting up the quiz, e.g. 'No wrong answers — just go with your gut.'",
+    "intro": "one short sentence setting up the quiz, e.g. 'No wrong answers, just go with your gut.'",
     "questions": [
       {
         "question": "a scenario/preference question, not a trivia question",
@@ -773,21 +798,21 @@ this shape INSTEAD of the "items" shape above — same top-level "title"/"dek"/"
 }
 
 Critical structural rule for quizzes: pick EXACTLY 8 results, then write 9-10 questions. EVERY
-SINGLE QUESTION's "answers" array must contain EXACTLY 8 answers — one per result, the same 8
+SINGLE QUESTION's "answers" array must contain EXACTLY 8 answers, one per result, the same 8
 result keys every single time (order doesn't matter). No question may repeat a result twice or
 omit one. (The site's build step automatically narrows each question down to a rotating subset of
-4 of these 8 answers when it publishes the quiz — showing all 8 choices on every question would be
-overwhelming — but it can only do that fairly if you've supplied a real, natural-sounding answer
+4 of these 8 answers when it publishes the quiz, showing all 8 choices on every question would be
+overwhelming, but it can only do that fairly if you've supplied a real, natural-sounding answer
 for every result on every single question, not just a favorite 4.) Reuse the exact same short
 lowercase "key" strings (e.g. "peter", "drake") consistently between every question's answers and
 the results list. Each result's "lookup" should be whichever of person/movie actually represents
-that specific result — usually a movie lookup naming that character's specific film, so each result
+that specific result, usually a movie lookup naming that character's specific film, so each result
 gets a visually distinct image rather than eight photos of the same actor's face.
 
 Rules:
 - Only include real, verifiable facts and quotes. If you can't verify something, leave it out
   rather than guessing or inventing it.
-- lookup_name must be a real, exact, searchable name (full actor name, or exact movie title) —
+- lookup_name must be a real, exact, searchable name (full actor name, or exact movie title) , 
   this is used to fetch a real photo, so precision matters more than style here.
 - Do not invent image URLs yourself; that's handled separately from what you return.
 - Output nothing before or after the JSON object."""
@@ -1159,22 +1184,89 @@ def main():
         sys.exit(1)
 
 
+BANNED_WORDS = ["honestly", "literally", "basically", "wild", "insane", "iconic", "absolutely",
+                "jaw-dropping", "mind-blowing", "you won't believe", "quiet", "quietly", "reportedly",
+                "rumor has it"]
+AGGREGATOR_DOMAINS = ["screenrant.com", "collider.com", "cbr.com", "looper.com", "faroutmagazine.co.uk",
+                      "whatculture.com", "slashfilm.com", "thethings.com", "movieweb.com", "ranker.com",
+                      "thegamer.com", "giantfreakinrobot.com"]
+
+
+def quality_problems(draft: dict, category: str, flickle: bool = False) -> list:
+    """The house standard, checked mechanically before a post is written.
+    Returns a list of plain-English problems; empty means it passes."""
+    import re
+    problems = []
+    texts = [("title", draft.get("title", "")), ("dek", draft.get("dek", ""))]
+    items = draft.get("items") or []
+    is_list = bool(items) and not any("emoji" in i or "quote" in i for i in items)
+    for n, it in enumerate(items, 1):
+        texts.append((f"item {n} heading", it.get("heading", "")))
+        texts.append((f"item {n} text", it.get("text", "")))
+    for where, t in texts:
+        if "\u2014" in t or "\u2013" in t:
+            problems.append(f"{where}: contains an em/en dash")
+        low = t.lower()
+        for w in BANNED_WORDS:
+            if re.search(r"(?<![a-z])" + re.escape(w) + r"(?![a-z])", low):
+                problems.append(f"{where}: uses the word '{w}'")
+    if len(draft.get("title", "")) > 90:
+        problems.append("title is over 90 characters")
+    if is_list:
+        if len(items) < (4 if flickle else 5) or len(items) > 10:
+            problems.append(f"list posts need 5-10 items (has {len(items)})")
+        for n, it in enumerate(items, 1):
+            wc = len((it.get("text") or "").split())
+            if wc < 80:
+                problems.append(f"item {n} text is only {wc} words (aim for 100-150)")
+            if wc > 190:
+                problems.append(f"item {n} text is {wc} words (keep it under 190)")
+    sources = draft.get("sources") or []
+    if not draft.get("quiz"):
+        good = [x for x in sources if not any(d in (x.get("url") or "") for d in AGGREGATOR_DOMAINS)]
+        need = max(3, len(items) // 2) if is_list else 1
+        if len(good) < need:
+            problems.append(f"needs at least {need} non-aggregator sources (has {len(good)})")
+    return problems
+
+
 def from_draft_cli():
     """Finish one post from a draft JSON file written by someone other than
-    the API — the daily Claude Code scheduled task researches and writes the
+    the API. The daily Claude Code scheduled task researches and writes the
     draft itself (following SYSTEM_PROMPT), then runs:
 
         python scripts/generate_post.py --from-draft draft.json --slug my-slug --category Movies
 
-    This does the TMDB image/trailer lookups and writes content/posts/<slug>.json
-    exactly as the API path does. Needs TMDB_API_KEY only. Exits 1 on failure."""
+    The draft must pass quality_problems() first (dashes, banned words,
+    item length, sources). For a "yesterday's Flickle answer" post, add
+    --flickle-answer answer.json (the output of scripts/flickle_answer.py);
+    the answer details are stored on the post and build_site.py renders the
+    hints/answer block from them.
+
+    Does the TMDB image/trailer lookups and writes content/posts/<slug>.json.
+    Needs TMDB_API_KEY only. Exits 1 on failure."""
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--from-draft", required=True, help="path to the draft JSON object")
     ap.add_argument("--slug", required=True)
-    ap.add_argument("--category", required=True, choices=["Actors", "Movies", "Games"])
+    ap.add_argument("--category", required=True, choices=["Actors", "Movies", "Games", "Flickle"])
     ap.add_argument("--opinion", action="store_true")
+    ap.add_argument("--flickle-answer", help="JSON file from scripts/flickle_answer.py")
+    ap.add_argument("--check-only", action="store_true", help="only run the quality check")
     args = ap.parse_args()
+
+    draft = json.loads(Path(args.from_draft).read_text(), strict=False)
+    if "title" not in draft:
+        sys.exit("Draft has no title.")
+    problems = quality_problems(draft, args.category, bool(args.flickle_answer))
+    if problems:
+        print("Draft does not meet the house standard yet:")
+        for pr in problems:
+            print("  - " + pr)
+        sys.exit(1)
+    if args.check_only:
+        print("Draft passes the quality check.")
+        return
 
     if not TMDB_API_KEY:
         sys.exit("TMDB_API_KEY is not set.")
@@ -1182,13 +1274,25 @@ def from_draft_cli():
     out_path = CONTENT_DIR / f"{slug}.json"
     if out_path.exists():
         sys.exit(f"{out_path.relative_to(REPO_ROOT)} already exists - pick a new slug.")
-    draft = json.loads(Path(args.from_draft).read_text(), strict=False)
-    if "title" not in draft:
-        sys.exit("Draft has no title.")
 
     post = build_post(slug, args.category, draft, load_used_images(), args.opinion)
     if post is None:
         sys.exit(f"Could not finish {slug} - see messages above.")
+    if args.flickle_answer:
+        ans = json.loads(Path(args.flickle_answer).read_text())
+        post["flickle_answer"] = ans
+        # Cover/social image without the movie in it, so a homepage card or
+        # a shared link never gives the answer away before the hints.
+        post["cover_image"] = SITE_URL + "/assets/flickle-cta-promo.jpg"
+        # The movie's poster is the right cover for an answer post.
+        try:
+            r = requests.get(f"{TMDB_BASE}/search/movie", params={
+                "api_key": TMDB_API_KEY, "query": ans["title"], "year": ans.get("year")}, timeout=20)
+            hits = r.json().get("results") or []
+            if hits and hits[0].get("poster_path"):
+                post["flickle_answer"]["poster"] = TMDB_POSTER_IMG + hits[0]["poster_path"]
+        except requests.RequestException:
+            pass
     CONTENT_DIR.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(post, indent=2) + "\n")
     n_desc = f"quiz, {len(post['quiz']['results'])} results" if post.get("quiz") else f"{len(post['items'])} items"
