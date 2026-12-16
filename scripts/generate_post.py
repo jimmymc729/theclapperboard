@@ -661,19 +661,40 @@ prose, no markdown fences) with this exact shape:
   "sources": [ { "title": "...", "url": "..." }, ... ]
 }
 
-Voice: confident, specific and warm, like a well-read friend telling you something they found
-out. The fact does the work, not the adjectives. Write in plain sentences.
+What this site is for: posts people actually enjoy and keep reading to the end, then come back
+for. Being interesting comes first. (The site promotes Flickle, the owner's movie game, on every
+page by itself, so don't work Flickle into the writing.)
+
+Perspective: every post has a point of view, the way a film-loving friend tells you about a movie.
+Decide what you think the story really is before you write ("Marvel bet everything on Downey and
+it's the one thing that worked", "this flop was the studio's fault, not the director's") and argue
+it across the post. Say "we think" or just say it plainly. Take sides, call something a mistake
+or a triumph, admit when something is genuinely surprising. The take must rest on real, cited
+facts (quotes, numbers, what happened), and it judges the work and the decisions, never a real
+person's worth or talent as a human being.
+
+Voice: conversational, confident and a little playful. Write like you're talking to one reader
+over a drink, not filing a report.
+- Open with the most interesting thing, a scene, a line, a surprise. Never open with how or when
+  you checked something ("When we checked the page on December 16...") or with background.
+- Tell it as a story: who wanted what, what went wrong or right, what it means. Each item should
+  leave the reader wanting the next one.
+- Use few numbers: only the one or two that carry the point, said in a way that lands ("the lowest
+  score any Avengers movie has ever had"), not a string of figures and review counts.
+- Quote people sparingly and pick the sharpest line. One great quote beats five okay ones.
+- Short and long sentences mixed. Contractions are fine. A joke is fine if it's earned.
 - Never use an em dash or en dash anywhere (titles, deks, headings, text). Use a full stop,
   comma, colon or brackets instead.
 - Never write "honestly", "literally", "basically", "wild", "insane", "iconic", "absolutely",
   "jaw-dropping", "mind-blowing", "you won't believe", "quiet" or "quietly". No fake reactions
   ("We're Still Not Over It") and no exclamation marks in item text.
-- Headings state the specific fact ("Melora Hardin Shot Scenes As Jennifer Before Being Recast"),
-  not a tease with no information in it.
+- Headings make you want to read the item and still say something real ("Downey's Doom Is The
+  Only Part Critics Agree On"), never a vague tease and never a dry label ("The Tomatometer Reads
+  46% From 162 Reviews").
 
 Depth: every list item tells a small story, 100-150 words: the setup, what actually happened
-(who, when, where), a short quote from someone involved if one is documented (name the speaker
-and where they said it), and what it led to. A list post has at least 5 and at most 10 items.
+(who, when, where), the best quote if there is one (name the speaker and where they said it),
+and why it matters for the post's take. A list post has at least 5 and at most 10 items.
 Five items with real substance beat ten one-line trivia snippets.
 
 Sourcing (this matters most):
@@ -709,8 +730,7 @@ the exact same single subject (like a poster and a still from the same movie wit
 subject) just to fill space; a single strong image is better than two redundant ones.
 
 If the topic's instructions mark this as a grounded opinion/take piece: same JSON shape as above
-(title/dek/items/sources), but each item should take a real stance rather than just report a
-neutral fact, and that stance MUST be backed by something citable: a specific critic's quote, a
+(title/dek/items/sources), and the take is the whole point: each item argues one part of it, and that stance MUST be backed by something citable: a specific critic's quote, a
 concrete critic-vs-audience score gap, a documented reassessment over time. Never publish a bare
 assertion with nothing behind it; if you can't find real disagreement to cite for an item, drop
 that item rather than invent a take for it. Critique the work or the creative choice, never a real
@@ -1221,6 +1241,9 @@ def quality_problems(draft: dict, category: str, flickle: bool = False) -> list:
                 problems.append(f"item {n} text is only {wc} words (aim for 100-150)")
             if wc > 190:
                 problems.append(f"item {n} text is {wc} words (keep it under 190)")
+            nums = len(re.findall(r"\d[\d,.]*%?", it.get("text") or ""))
+            if nums > 8:
+                problems.append(f"item {n} has {nums} numbers: keep only the one or two that carry the point")
     sources = draft.get("sources") or []
     if not draft.get("quiz"):
         good = [x for x in sources if not any(d in (x.get("url") or "") for d in AGGREGATOR_DOMAINS)]
