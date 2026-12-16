@@ -309,9 +309,29 @@ def game_type_pill(p) -> str:
     if p.get("year_guess"):
         return '<span class="pill pill-year">🗓️ Guess The Year</span>'
     if p.get("category") == "Games" and p.get("items"):
-        first_item = p["items"][0]
-        if "emoji" in first_item or "quote" in first_item:
+        kind = clue_kind(p)
+        if kind == "versus":
+            return '<span class="pill pill-trivia">⚖️ This Or That</span>'
+        if kind == "odd":
+            return '<span class="pill pill-trivia">🔍 Odd One Out</span>'
+        if kind:
             return '<span class="pill pill-trivia">🎯 Trivia</span>'
+    return ""
+
+
+def is_clue_item(it) -> bool:
+    return "emoji" in it or "quote" in it or "pick" in it
+
+
+def clue_kind(p) -> str:
+    """emoji / quote / versus / odd, from the first clue item."""
+    for it in p.get("items") or []:
+        if "pick" in it:
+            return it["pick"]
+        if "emoji" in it:
+            return "emoji"
+        if "quote" in it:
+            return "quote"
     return ""
 
 
@@ -319,7 +339,7 @@ def is_clue_game(p) -> bool:
     """An emoji-clue or quote-clue guessing game (the "Trivia" pill)."""
     if p.get("category") != "Games" or p.get("quiz") or p.get("poster_guess") or p.get("year_guess"):
         return False
-    return any("emoji" in it or "quote" in it for it in p.get("items") or [])
+    return any(is_clue_item(it) for it in p.get("items") or [])
 
 
 def bare_title(t: str) -> str:
@@ -337,8 +357,15 @@ def cover_html(p, cls: str = "") -> str:
     instead: the clue style, a big glyph, and how many movies are inside."""
     if not is_clue_game(p):
         return f'<img src="{esc(p["cover_image"])}" alt="{esc(p["title"])}" loading="lazy">'
-    items = [it for it in p.get("items") or [] if "emoji" in it or "quote" in it]
-    if "emoji" in items[0]:
+    items = [it for it in p.get("items") or [] if is_clue_item(it)]
+    kind = clue_kind(p)
+    if kind == "versus":
+        glyph = '<span class="mystery-emoji">🆚</span>'
+        label = "This or that?"
+    elif kind == "odd":
+        glyph = '<span class="mystery-emoji">🔍</span>'
+        label = "Spot the odd one out"
+    elif kind == "emoji":
         glyph = f'<span class="mystery-emoji">{esc(items[0]["emoji"])}</span>'
         label = "Name it from the emoji"
     else:
@@ -347,7 +374,7 @@ def cover_html(p, cls: str = "") -> str:
     return f"""<div class="mystery-cover{cls}" role="img" aria-label="{esc(p['title'])}">
         {glyph}
         <span class="mystery-label">{label}</span>
-        <span class="mystery-count">{len(items)} to guess &middot; how many can you get?</span>
+        <span class="mystery-count">{len(items)} {"rounds" if kind in ("versus", "odd") else "to guess"} &middot; how many can you get?</span>
       </div>"""
 
 
@@ -356,10 +383,10 @@ def next_clue_game(p, posts_by_slug: dict):
     quote), ranked by views, and each game points at the one after it in
     that ranking, so finishing any game leads somewhere new instead of
     every game sending people to the same top post."""
-    fmt = "emoji" if any("emoji" in it for it in p.get("items") or []) else "quote"
+    fmt = clue_kind(p)
     games = [q for q in posts_by_slug.values() if is_clue_game(q)]
     def f(q):
-        return "emoji" if any("emoji" in it for it in q.get("items") or []) else "quote"
+        return clue_kind(q)
     ranked = sorted(games, key=lambda q: (f(q) != fmt, -ENGAGEMENT.get(q["slug"], {}).get("views", 0), q["slug"]))
     slugs = [q["slug"] for q in ranked]
     if p["slug"] not in slugs or len(slugs) < 2:
@@ -688,10 +715,8 @@ def post_accent_class(p) -> str:
         return " post-card-poster"
     if p.get("year_guess"):
         return " post-card-year"
-    if p.get("category") == "Games" and p.get("items"):
-        first_item = p["items"][0]
-        if "emoji" in first_item or "quote" in first_item:
-            return " post-card-trivia"
+    if p.get("category") == "Games" and p.get("items") and clue_kind(p):
+        return " post-card-trivia"
     if p.get("opinion"):
         return " post-card-opinion"
     return ""
@@ -1555,6 +1580,50 @@ def render_emoji_item(item, root: str, slug: str, post_title: str, choices=None)
 """
 
 
+def render_pick_item(item, slug: str, post_title: str) -> str:
+    """Higher-or-lower and odd-one-out rounds. The options and the right
+    answer are written into the post, in the post's own order (no
+    shuffle: for higher-or-lower the pair order is part of the puzzle).
+    Uses the same .clue-item / .clue-choice / details.reveal markup as the
+    emoji and quote games, so scoring, the score card and the next-game
+    link all come for free from script.js."""
+    kind = item["pick"]
+    answer = item["answer"]
+    opts = item["options"]
+    mark = ' data-correct="true"'
+    btns = []
+    for o in opts:
+        img = f'<img src="{esc(o["image"])}" alt="" loading="lazy">' if o.get("image") else ""
+        btns.append(f'      <button type="button" class="clue-choice pick-choice{" pick-has-img" if img else ""}"{mark if o["title"] == answer else ""}>{img}<span>{esc(o["title"])}</span></button>\n')
+    cls = "pick-choices pick-two" if len(opts) == 2 else "pick-choices"
+    reveal_img = item.get("reveal_image") or next((o.get("image") for o in opts if o["title"] == answer), "")
+    img_html = f'<img src="{esc(reveal_img)}" alt="{esc(answer)}" loading="lazy">' if reveal_img else ""
+    anchor_path = f"/posts/{slug}/#item-{item['number']}"
+    share_text = f'{item["question"]} I got it. Bet you can\'t:'
+    return f"""  <div class="list-item clue-item pick-item pick-{esc(kind)}" id="item-{item['number']}">
+    <div class="list-item-text">
+      <span class="list-item-number">{item['number']}</span>
+    </div>
+    <p class="pick-question">{esc(item["question"])}</p>
+    <div class="{cls}">
+{"".join(btns)}    </div>
+    <p class="clue-status" aria-live="polite"></p>
+    <details class="reveal" data-item="{item['number']}">
+      <summary>Not sure? Show the answer</summary>
+      <div class="reveal-body">
+        {img_html}
+        <div>
+          <p class="reveal-eyebrow">Answer</p>
+          <p class="reveal-title">{esc(answer)}</p>
+          <p class="reveal-quote">{esc(item.get("reveal_text", ""))}</p>
+        </div>
+      </div>
+{share_row(anchor_path, post_title, label="Challenge a friend", share_text=share_text)}
+    </details>
+  </div>
+"""
+
+
 def render_quote_item(item, root: str, slug: str, post_title: str, choices=None) -> str:
     """A guess-the-movie-from-its-quote item — same reveal mechanic (and
     same post-reveal share row, see render_emoji_item) as the emoji format,
@@ -1857,6 +1926,8 @@ def _format(p) -> str:
     if p.get("quiz"):
         return "quiz"
     items = p.get("items") or [{}]
+    if "pick" in items[0]:
+        return items[0]["pick"]
     if "emoji" in items[0]:
         return "emoji"
     if "quote" in items[0]:
@@ -1958,7 +2029,7 @@ def render_post_page(p, posts_by_slug: dict) -> str:
     root = "../../"
     canonical_path = f"/posts/{p['slug']}/"
 
-    trivia_items = [item for item in p.get("items", []) if "emoji" in item or "quote" in item]
+    trivia_items = [item for item in p.get("items", []) if is_clue_item(item)]
     is_quiz = bool(p.get("quiz"))
     is_poster_guess = bool(p.get("poster_guess"))
     is_year_guess = bool(p.get("year_guess"))
@@ -1982,12 +2053,16 @@ def render_post_page(p, posts_by_slug: dict) -> str:
         # dispatch, makes that class of bug structurally impossible from
         # here on regardless of what the source JSON actually contains.
         clue_titles = [bare_title(it.get("reveal_title", "")) for it in p.get("items", []) if "emoji" in it or "quote" in it]
+        if p.get("intro") and is_trivia:
+            items_html.append(f'<p class="quiz-intro">{esc(p["intro"])}</p>')
         for idx, item in enumerate(p.get("items", []), start=1):
             item["number"] = idx
             if "emoji" in item:
                 items_html.append(render_emoji_item(item, root, p["slug"], p["title"], clue_choices_for(item, clue_titles, p["slug"])))
             elif "quote" in item:
                 items_html.append(render_quote_item(item, root, p["slug"], p["title"], clue_choices_for(item, clue_titles, p["slug"])))
+            elif "pick" in item:
+                items_html.append(render_pick_item(item, p["slug"], p["title"]))
             else:
                 items_html.append(render_list_item(item, root))
 
