@@ -2392,3 +2392,87 @@ a.quiz-retake-btn {
 @media (max-width: 420px) {
   .flickle-sticky-text span { display: none; }
 }
+
+/* ---------------------------------------------------------------
+   Flickle answer posts (see flickle_answer_block() in build_site.py)
+   --------------------------------------------------------------- */
+.post-card-flickle { border-top: 8px solid #6fcf6f; }
+@media (max-width: 700px) {
+  .post-card.post-card-compact.post-card-flickle { border-top: 0; border-left: 6px solid #6fcf6f; }
+}
+.fa-box {
+  background: var(--text);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 22px 22px 18px;
+  margin: 8px auto 40px;
+  box-shadow: var(--shadow-md);
+}
+.fa-eyebrow { margin: 0 0 6px; color: var(--gold); font-weight: 800; font-size: .8rem; letter-spacing: .05em; text-transform: uppercase; }
+.fa-intro { margin: 0 0 14px; color: #c8c8d0; font-size: .95rem; }
+.fa-box details {
+  background: #1d1f2b;
+  border: 1px solid #2d3040;
+  border-radius: 10px;
+  margin: 0 0 8px;
+}
+.fa-box summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 12px 14px;
+  font-weight: 800;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.fa-box summary::-webkit-details-marker { display: none; }
+.fa-box summary::after { content: "Show"; font-size: .78rem; color: #9a9db0; font-weight: 700; }
+.fa-box details[open] summary::after { content: "Hide"; }
+.fa-box details p { margin: 0; padding: 0 14px 14px; color: #e8e8f0; }
+.fa-hint summary::before { content: ""; width: 12px; height: 12px; border-radius: 3px; background: #e7c95a; margin-right: 10px; flex: 0 0 auto; }
+.fa-hint summary { justify-content: flex-start; }
+.fa-hint summary::after { margin-left: auto; }
+.fa-answer { border-color: #6fcf6f !important; }
+.fa-answer summary { color: #6fcf6f; }
+.fa-reveal { display: flex; gap: 16px; padding: 0 14px 14px; align-items: flex-start; }
+.fa-poster { width: 110px; border-radius: 8px; flex: 0 0 auto; }
+.fa-title { padding: 0 !important; margin: 0 0 8px !important; font-family: var(--font-display); font-size: 1.35rem; font-weight: 900; color: #fff !important; }
+.fa-clues { border-collapse: collapse; font-size: .9rem; }
+.fa-clues th { text-align: left; color: #9a9db0; font-weight: 700; padding: 3px 14px 3px 0; }
+.fa-clues td { color: #fff; padding: 3px 0; }
+.fa-ctas { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.fa-play, .fa-replay {
+  text-decoration: none; font-weight: 800; padding: 12px 18px; border-radius: 999px; font-size: .95rem;
+}
+.fa-play { background: var(--accent); color: #fff; flex: 1 1 auto; text-align: center; }
+.fa-play:hover { background: var(--accent-dark); }
+.fa-replay { border: 2px solid #3c4054; color: #fff; }
+.fa-replay:hover { border-color: #9a9db0; }
+@media (max-width: 480px) {
+  .fa-reveal { flex-direction: column; }
+  .fa-replay { flex: 1 1 auto; text-align: center; }
+}
+
+/* Flickle guide page */
+.fg h1 { margin-top: 4px; }
+.fg-eyebrow { color: var(--accent-dark); }
+.fg h2 { font-family: var(--font-display); font-size: 1.45rem; margin: 34px 0 10px; }
+.fg ul, .fg ol { padding-left: 1.3em; line-height: 1.65; }
+.fg li { margin-bottom: 8px; }
+.fg-board {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
+  background: var(--text); padding: 14px; border-radius: var(--radius); margin: 14px 0;
+  max-width: 460px;
+}
+.fg-tile { border-radius: 10px; padding: 10px 8px; text-align: center; color: #fff; }
+.fg-tile span { display: block; font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; opacity: .85; }
+.fg-tile b { display: block; font-size: .98rem; margin-top: 3px; }
+.fg-miss { background: #434655; }
+.fg-near { background: #b99a3b; }
+.fg-hit { background: #6fb676; }
+.fg-table-wrap { overflow-x: auto; }
+.fg-table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+.fg-table th, .fg-table td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border, #e6e6ea); vertical-align: top; }
+.fg-table thead th { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted, #666); }
+.fa-guide { margin: 12px 0 0; font-size: .9rem; color: #c8c8d0; }
+.fa-guide a { color: #fff; }
