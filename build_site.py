@@ -2142,7 +2142,11 @@ def render_post_page(p, posts_by_slug: dict) -> str:
 
     ser = post_series(p)
     ser_html = f' <a class="series-chip" href="{root}series/{ser[0]}/index.html">From the series: {esc(ser[1])} →</a>' if ser else ""
-    body = f"""  <nav class="breadcrumb"><a href="{root}posts/index.html">← All Posts</a>{ser_html}</nav>
+    # Tells script.js which game format this page is, so every game sends
+    # the same game_start / game_finish events (GA reads them per format).
+    game_fmt = ("poster" if is_poster_guess else "year" if is_year_guess else _format(p)) if is_game else ""
+    game_meta = f'<span id="game-meta" data-format="{game_fmt}" hidden></span>' if is_game else ""
+    body = f"""  {game_meta}<nav class="breadcrumb"><a href="{root}posts/index.html">← All Posts</a>{ser_html}</nav>
 
   <div class="post-header">
     <div class="list-item-text">
