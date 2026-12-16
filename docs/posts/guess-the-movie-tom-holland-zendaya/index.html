@@ -19,13 +19,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/style.css?v=f1f02961">
+<link rel="stylesheet" href="../../assets/style.css?v=a9f19937">
 <meta property="og:title" content="Can You Guess These Tom Holland &amp; Zendaya Movies From 3 Emoji? | The Clapperboard">
 <meta property="og:description" content="Solo roles, shared roles — all real movies, no naming them until you tap.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/">
-<meta property="og:image" content="https://image.tmdb.org/t/p/w1280/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg">
-<meta name="twitter:image" content="https://image.tmdb.org/t/p/w1280/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg">
+<meta property="og:image" content="https://theclapperboard.com/assets/game-share.jpg">
+<meta name="twitter:image" content="https://theclapperboard.com/assets/game-share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Can You Guess These Tom Holland &amp; Zendaya Movies From 3 Emoji? | The Clapperboard">
 <meta name="twitter:description" content="Solo roles, shared roles — all real movies, no naming them until you tap.">
@@ -63,7 +63,11 @@
     <p class="post-meta">By The Clapperboard Staff · July 10, 2026 · 1 min read</p>
 
     </div>
-    <div class="post-cover"><img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg" alt="Can You Guess These Tom Holland &amp; Zendaya Movies From 3 Emoji?" loading="lazy"></div>
+    <div class="post-cover"><div class="mystery-cover" role="img" aria-label="Can You Guess These Tom Holland &amp; Zendaya Movies From 3 Emoji?">
+        <span class="mystery-emoji">🕷️🏫🎒</span>
+        <span class="mystery-label">Guess the movie from the emoji</span>
+        <span class="mystery-count">8 movies &middot; can you name them?</span>
+      </div></div>
     <div class="list-item-text">
   <div class="share-row">
     <span class="share-label">Share this</span>
@@ -82,17 +86,24 @@
 
   <div class="list-item-text">
     <div class="game-progress" id="game-progress" data-total="8">
-      <span class="game-progress-count">0</span> / 8 revealed
+      Score <span class="game-progress-score">0</span> &middot; <span class="game-progress-count">0</span> / 8 played
     </div>
   </div>
 
-  <div class="list-item" id="item-1">
+  <div class="list-item clue-item" id="item-1">
     <div class="list-item-text">
       <span class="list-item-number">1</span>
     </div>
     <div class="emoji-clue">🕷️🏫🎒</div>
+    <div class="clue-choices">
+      <button type="button" class="clue-choice">Cherry</button>
+      <button type="button" class="clue-choice">Dune: Part Two</button>
+      <button type="button" class="clue-choice" data-correct="true">Spider-Man: Homecoming</button>
+      <button type="button" class="clue-choice">The Greatest Showman</button>
+    </div>
+    <p class="clue-status" aria-live="polite"></p>
     <details class="reveal" data-item="1">
-      <summary>Reveal the answer</summary>
+      <summary>Not sure? Show the answer</summary>
       <div class="reveal-body">
         <img src="https://image.tmdb.org/t/p/w500/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg" alt="Spider-Man: Homecoming (2017)" loading="lazy">
         <div>
@@ -103,12 +114,12 @@
       </div>
   <div class="share-row">
     <span class="share-label">Challenge a friend</span>
-    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B7%EF%B8%8F%F0%9F%8F%AB%F0%9F%8E%92%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-1" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B7%EF%B8%8F%F0%9F%8F%AB%F0%9F%8E%92%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/%23item-1" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B7%EF%B8%8F%F0%9F%8F%AB%F0%9F%8E%92%20I%20got%20it.%20Bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-1" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B7%EF%B8%8F%F0%9F%8F%AB%F0%9F%8E%92%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/%23item-1" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-1" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-1&title=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B7%EF%B8%8F%F0%9F%8F%AB%F0%9F%8E%92%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B7%EF%B8%8F%F0%9F%8F%AB%F0%9F%8E%92%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-1" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B7%EF%B8%8F%F0%9F%8F%AB%F0%9F%8E%92%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-1" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-1&title=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B7%EF%B8%8F%F0%9F%8F%AB%F0%9F%8E%92%20I%20got%20it.%20Bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B7%EF%B8%8F%F0%9F%8F%AB%F0%9F%8E%92%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-1" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B7%EF%B8%8F%F0%9F%8F%AB%F0%9F%8E%92%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-1" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/#item-1" aria-label="Copy link">🔗</button>
   </div>
 
@@ -117,13 +128,20 @@
   </div>
 
 
-  <div class="list-item" id="item-2">
+  <div class="list-item clue-item" id="item-2">
     <div class="list-item-text">
       <span class="list-item-number">2</span>
     </div>
     <div class="emoji-clue">🗺️💰⛵</div>
+    <div class="clue-choices">
+      <button type="button" class="clue-choice">The Impossible</button>
+      <button type="button" class="clue-choice" data-correct="true">Uncharted</button>
+      <button type="button" class="clue-choice">Dune: Part Two</button>
+      <button type="button" class="clue-choice">Spider-Man: No Way Home</button>
+    </div>
+    <p class="clue-status" aria-live="polite"></p>
     <details class="reveal" data-item="2">
-      <summary>Reveal the answer</summary>
+      <summary>Not sure? Show the answer</summary>
       <div class="reveal-body">
         <img src="https://image.tmdb.org/t/p/w500/rJHC1RUORuUhtfNb4Npclx0xnOf.jpg" alt="Uncharted (2022)" loading="lazy">
         <div>
@@ -134,25 +152,32 @@
       </div>
   <div class="share-row">
     <span class="share-label">Challenge a friend</span>
-    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%97%BA%EF%B8%8F%F0%9F%92%B0%E2%9B%B5%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-2" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%97%BA%EF%B8%8F%F0%9F%92%B0%E2%9B%B5%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/%23item-2" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%97%BA%EF%B8%8F%F0%9F%92%B0%E2%9B%B5%20I%20got%20it.%20Bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-2" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%97%BA%EF%B8%8F%F0%9F%92%B0%E2%9B%B5%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/%23item-2" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-2" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-2&title=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%97%BA%EF%B8%8F%F0%9F%92%B0%E2%9B%B5%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%97%BA%EF%B8%8F%F0%9F%92%B0%E2%9B%B5%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-2" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%97%BA%EF%B8%8F%F0%9F%92%B0%E2%9B%B5%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-2" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-2&title=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%97%BA%EF%B8%8F%F0%9F%92%B0%E2%9B%B5%20I%20got%20it.%20Bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%97%BA%EF%B8%8F%F0%9F%92%B0%E2%9B%B5%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-2" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%97%BA%EF%B8%8F%F0%9F%92%B0%E2%9B%B5%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-2" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/#item-2" aria-label="Copy link">🔗</button>
   </div>
 
 <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/eHp3MbsCbMg" title="YouTube trailer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     </details>
   </div>
-  <div class="list-item" id="item-3">
+  <div class="list-item clue-item" id="item-3">
     <div class="list-item-text">
       <span class="list-item-number">3</span>
     </div>
     <div class="emoji-clue">🌊🏖️👨‍👩‍👦</div>
+    <div class="clue-choices">
+      <button type="button" class="clue-choice">Spider-Man: Homecoming</button>
+      <button type="button" class="clue-choice">Cherry</button>
+      <button type="button" class="clue-choice" data-correct="true">The Impossible</button>
+      <button type="button" class="clue-choice">The Greatest Showman</button>
+    </div>
+    <p class="clue-status" aria-live="polite"></p>
     <details class="reveal" data-item="3">
-      <summary>Reveal the answer</summary>
+      <summary>Not sure? Show the answer</summary>
       <div class="reveal-body">
         <img src="https://image.tmdb.org/t/p/w500/k0DLCiDbnYywOHiISALbl2EH2NE.jpg" alt="The Impossible (2012)" loading="lazy">
         <div>
@@ -163,25 +188,32 @@
       </div>
   <div class="share-row">
     <span class="share-label">Challenge a friend</span>
-    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8C%8A%F0%9F%8F%96%EF%B8%8F%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A6%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-3" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8C%8A%F0%9F%8F%96%EF%B8%8F%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A6%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/%23item-3" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8C%8A%F0%9F%8F%96%EF%B8%8F%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A6%20I%20got%20it.%20Bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-3" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8C%8A%F0%9F%8F%96%EF%B8%8F%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A6%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/%23item-3" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-3" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-3&title=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8C%8A%F0%9F%8F%96%EF%B8%8F%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A6%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8C%8A%F0%9F%8F%96%EF%B8%8F%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A6%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-3" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8C%8A%F0%9F%8F%96%EF%B8%8F%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A6%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-3" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-3&title=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8C%8A%F0%9F%8F%96%EF%B8%8F%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A6%20I%20got%20it.%20Bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8C%8A%F0%9F%8F%96%EF%B8%8F%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A6%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-3" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8C%8A%F0%9F%8F%96%EF%B8%8F%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A6%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-3" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/#item-3" aria-label="Copy link">🔗</button>
   </div>
 
 <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/PaY8EeUYh10" title="YouTube trailer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     </details>
   </div>
-  <div class="list-item" id="item-4">
+  <div class="list-item clue-item" id="item-4">
     <div class="list-item-text">
       <span class="list-item-number">4</span>
     </div>
     <div class="emoji-clue">🏜️🪱👑</div>
+    <div class="clue-choices">
+      <button type="button" class="clue-choice" data-correct="true">Dune: Part Two</button>
+      <button type="button" class="clue-choice">Cherry</button>
+      <button type="button" class="clue-choice">Spider-Man: No Way Home</button>
+      <button type="button" class="clue-choice">Uncharted</button>
+    </div>
+    <p class="clue-status" aria-live="polite"></p>
     <details class="reveal" data-item="4">
-      <summary>Reveal the answer</summary>
+      <summary>Not sure? Show the answer</summary>
       <div class="reveal-body">
         <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg" alt="Dune: Part Two (2024)" loading="lazy">
         <div>
@@ -192,25 +224,32 @@
       </div>
   <div class="share-row">
     <span class="share-label">Challenge a friend</span>
-    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8F%9C%EF%B8%8F%F0%9F%AA%B1%F0%9F%91%91%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-4" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8F%9C%EF%B8%8F%F0%9F%AA%B1%F0%9F%91%91%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/%23item-4" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8F%9C%EF%B8%8F%F0%9F%AA%B1%F0%9F%91%91%20I%20got%20it.%20Bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-4" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8F%9C%EF%B8%8F%F0%9F%AA%B1%F0%9F%91%91%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/%23item-4" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-4" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-4&title=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8F%9C%EF%B8%8F%F0%9F%AA%B1%F0%9F%91%91%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8F%9C%EF%B8%8F%F0%9F%AA%B1%F0%9F%91%91%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-4" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8F%9C%EF%B8%8F%F0%9F%AA%B1%F0%9F%91%91%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-4" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-4&title=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8F%9C%EF%B8%8F%F0%9F%AA%B1%F0%9F%91%91%20I%20got%20it.%20Bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8F%9C%EF%B8%8F%F0%9F%AA%B1%F0%9F%91%91%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-4" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8F%9C%EF%B8%8F%F0%9F%AA%B1%F0%9F%91%91%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-4" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/#item-4" aria-label="Copy link">🔗</button>
   </div>
 
 <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/Way9Dexny3w" title="YouTube trailer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     </details>
   </div>
-  <div class="list-item" id="item-5">
+  <div class="list-item clue-item" id="item-5">
     <div class="list-item-text">
       <span class="list-item-number">5</span>
     </div>
     <div class="emoji-clue">🎪🎩🎶</div>
+    <div class="clue-choices">
+      <button type="button" class="clue-choice" data-correct="true">The Greatest Showman</button>
+      <button type="button" class="clue-choice">Challengers</button>
+      <button type="button" class="clue-choice">Cherry</button>
+      <button type="button" class="clue-choice">Dune: Part Two</button>
+    </div>
+    <p class="clue-status" aria-live="polite"></p>
     <details class="reveal" data-item="5">
-      <summary>Reveal the answer</summary>
+      <summary>Not sure? Show the answer</summary>
       <div class="reveal-body">
         <img src="https://image.tmdb.org/t/p/w500/b9CeobiihCx1uG1tpw8hXmpi7nm.jpg" alt="The Greatest Showman (2017)" loading="lazy">
         <div>
@@ -221,25 +260,32 @@
       </div>
   <div class="share-row">
     <span class="share-label">Challenge a friend</span>
-    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%AA%F0%9F%8E%A9%F0%9F%8E%B6%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-5" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%AA%F0%9F%8E%A9%F0%9F%8E%B6%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/%23item-5" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%AA%F0%9F%8E%A9%F0%9F%8E%B6%20I%20got%20it.%20Bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-5" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%AA%F0%9F%8E%A9%F0%9F%8E%B6%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/%23item-5" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-5" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-5&title=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%AA%F0%9F%8E%A9%F0%9F%8E%B6%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%AA%F0%9F%8E%A9%F0%9F%8E%B6%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-5" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%AA%F0%9F%8E%A9%F0%9F%8E%B6%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-5" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-5&title=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%AA%F0%9F%8E%A9%F0%9F%8E%B6%20I%20got%20it.%20Bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%AA%F0%9F%8E%A9%F0%9F%8E%B6%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-5" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%AA%F0%9F%8E%A9%F0%9F%8E%B6%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-5" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/#item-5" aria-label="Copy link">🔗</button>
   </div>
 
 <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/EodWwczRIe4" title="YouTube trailer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     </details>
   </div>
-  <div class="list-item" id="item-6">
+  <div class="list-item clue-item" id="item-6">
     <div class="list-item-text">
       <span class="list-item-number">6</span>
     </div>
     <div class="emoji-clue">🕸️🌀👥</div>
+    <div class="clue-choices">
+      <button type="button" class="clue-choice">The Impossible</button>
+      <button type="button" class="clue-choice" data-correct="true">Spider-Man: No Way Home</button>
+      <button type="button" class="clue-choice">Challengers</button>
+      <button type="button" class="clue-choice">Uncharted</button>
+    </div>
+    <p class="clue-status" aria-live="polite"></p>
     <details class="reveal" data-item="6">
-      <summary>Reveal the answer</summary>
+      <summary>Not sure? Show the answer</summary>
       <div class="reveal-body">
         <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg" alt="Spider-Man: No Way Home (2021)" loading="lazy">
         <div>
@@ -250,25 +296,32 @@
       </div>
   <div class="share-row">
     <span class="share-label">Challenge a friend</span>
-    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B8%EF%B8%8F%F0%9F%8C%80%F0%9F%91%A5%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-6" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B8%EF%B8%8F%F0%9F%8C%80%F0%9F%91%A5%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/%23item-6" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B8%EF%B8%8F%F0%9F%8C%80%F0%9F%91%A5%20I%20got%20it.%20Bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-6" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B8%EF%B8%8F%F0%9F%8C%80%F0%9F%91%A5%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/%23item-6" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-6" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-6&title=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B8%EF%B8%8F%F0%9F%8C%80%F0%9F%91%A5%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B8%EF%B8%8F%F0%9F%8C%80%F0%9F%91%A5%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-6" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B8%EF%B8%8F%F0%9F%8C%80%F0%9F%91%A5%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-6" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-6&title=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B8%EF%B8%8F%F0%9F%8C%80%F0%9F%91%A5%20I%20got%20it.%20Bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B8%EF%B8%8F%F0%9F%8C%80%F0%9F%91%A5%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-6" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%95%B8%EF%B8%8F%F0%9F%8C%80%F0%9F%91%A5%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-6" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/#item-6" aria-label="Copy link">🔗</button>
   </div>
 
 <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/JfVOs4VSpmA" title="YouTube trailer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     </details>
   </div>
-  <div class="list-item" id="item-7">
+  <div class="list-item clue-item" id="item-7">
     <div class="list-item-text">
       <span class="list-item-number">7</span>
     </div>
     <div class="emoji-clue">🎾❤️🔥</div>
+    <div class="clue-choices">
+      <button type="button" class="clue-choice">The Greatest Showman</button>
+      <button type="button" class="clue-choice">Spider-Man: No Way Home</button>
+      <button type="button" class="clue-choice" data-correct="true">Challengers</button>
+      <button type="button" class="clue-choice">Cherry</button>
+    </div>
+    <p class="clue-status" aria-live="polite"></p>
     <details class="reveal" data-item="7">
-      <summary>Reveal the answer</summary>
+      <summary>Not sure? Show the answer</summary>
       <div class="reveal-body">
         <img src="https://image.tmdb.org/t/p/w500/H6vke7zGiuLsz4v4RPeReb9rsv.jpg" alt="Challengers (2024)" loading="lazy">
         <div>
@@ -279,25 +332,32 @@
       </div>
   <div class="share-row">
     <span class="share-label">Challenge a friend</span>
-    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%BE%E2%9D%A4%EF%B8%8F%F0%9F%94%A5%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-7" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%BE%E2%9D%A4%EF%B8%8F%F0%9F%94%A5%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/%23item-7" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%BE%E2%9D%A4%EF%B8%8F%F0%9F%94%A5%20I%20got%20it.%20Bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-7" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%BE%E2%9D%A4%EF%B8%8F%F0%9F%94%A5%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/%23item-7" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-7" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-7&title=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%BE%E2%9D%A4%EF%B8%8F%F0%9F%94%A5%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%BE%E2%9D%A4%EF%B8%8F%F0%9F%94%A5%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-7" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%BE%E2%9D%A4%EF%B8%8F%F0%9F%94%A5%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-7" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-7&title=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%BE%E2%9D%A4%EF%B8%8F%F0%9F%94%A5%20I%20got%20it.%20Bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%BE%E2%9D%A4%EF%B8%8F%F0%9F%94%A5%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-7" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%8E%BE%E2%9D%A4%EF%B8%8F%F0%9F%94%A5%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-7" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/#item-7" aria-label="Copy link">🔗</button>
   </div>
 
 <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/MDnVk5jIJr0" title="YouTube trailer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     </details>
   </div>
-  <div class="list-item" id="item-8">
+  <div class="list-item clue-item" id="item-8">
     <div class="list-item-text">
       <span class="list-item-number">8</span>
     </div>
     <div class="emoji-clue">💊🎖️🏦</div>
+    <div class="clue-choices">
+      <button type="button" class="clue-choice">Spider-Man: Homecoming</button>
+      <button type="button" class="clue-choice">Spider-Man: No Way Home</button>
+      <button type="button" class="clue-choice" data-correct="true">Cherry</button>
+      <button type="button" class="clue-choice">Dune: Part Two</button>
+    </div>
+    <p class="clue-status" aria-live="polite"></p>
     <details class="reveal" data-item="8">
-      <summary>Reveal the answer</summary>
+      <summary>Not sure? Show the answer</summary>
       <div class="reveal-body">
         <img src="https://image.tmdb.org/t/p/w500/pwDvkDyaHEU9V7cApQhbcSJMG1w.jpg" alt="Cherry (2021)" loading="lazy">
         <div>
@@ -308,12 +368,12 @@
       </div>
   <div class="share-row">
     <span class="share-label">Challenge a friend</span>
-    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%92%8A%F0%9F%8E%96%EF%B8%8F%F0%9F%8F%A6%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-8" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%92%8A%F0%9F%8E%96%EF%B8%8F%F0%9F%8F%A6%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/%23item-8" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%92%8A%F0%9F%8E%96%EF%B8%8F%F0%9F%8F%A6%20I%20got%20it.%20Bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-8" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%92%8A%F0%9F%8E%96%EF%B8%8F%F0%9F%8F%A6%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/%23item-8" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-8" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-8&title=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%92%8A%F0%9F%8E%96%EF%B8%8F%F0%9F%8F%A6%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%92%8A%F0%9F%8E%96%EF%B8%8F%F0%9F%8F%A6%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-8" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%92%8A%F0%9F%8E%96%EF%B8%8F%F0%9F%8F%A6%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-8" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-8&title=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%92%8A%F0%9F%8E%96%EF%B8%8F%F0%9F%8F%A6%20I%20got%20it.%20Bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%92%8A%F0%9F%8E%96%EF%B8%8F%F0%9F%8F%A6%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-8" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20the%20emoji%3F%20%F0%9F%92%8A%F0%9F%8E%96%EF%B8%8F%F0%9F%8F%A6%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F%23item-8" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/#item-8" aria-label="Copy link">🔗</button>
   </div>
 
@@ -322,19 +382,26 @@
   </div>
 
 
-  <div class="game-complete" id="game-complete" hidden>
-    <p class="game-complete-text">🎉 You cleared all 8. Nice work.</p>
-    <a class="game-complete-flickle" href="https://flickle.io/?utm_source=theclapperboard&amp;utm_medium=referral&amp;utm_campaign=game-finish&amp;utm_content=trivia" target="_blank" rel="noopener" data-flickle="game-finish" data-variant="trivia">Ready for a harder one? Play today's Flickle →</a>
+  <div class="game-complete clue-complete" id="game-complete" data-title="Can You Guess These Tom Holland &amp; Zendaya Movies From 3 Emoji?" hidden>
+    <p class="game-complete-eyebrow">Final score</p>
+    <p class="game-complete-score"><span id="clue-final-score">0</span>/8</p>
+    <p class="game-complete-grid" id="clue-final-grid" aria-hidden="true"></p>
+    <p class="game-complete-sub" id="clue-final-verdict"></p>
   <div class="share-row" id="trivia-complete-share">
     <span class="share-label">Share your score</span>
-    <a href="https://twitter.com/intent/tweet?text=I%20just%20cleared%20all%208%20in%20The%20Clapperboard%27s%20guessing%20game%20%F0%9F%8E%AF&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=I%20just%20cleared%20all%208%20in%20The%20Clapperboard%27s%20guessing%20game%20%F0%9F%8E%AF%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=I%20just%20played%20%22Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F%22%20on%20The%20Clapperboard%20%F0%9F%8E%AC&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=I%20just%20played%20%22Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F%22%20on%20The%20Clapperboard%20%F0%9F%8E%AC%20https%3A//theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F&title=I%20just%20cleared%20all%208%20in%20The%20Clapperboard%27s%20guessing%20game%20%F0%9F%8E%AF" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=I%20just%20cleared%20all%208%20in%20The%20Clapperboard%27s%20guessing%20game%20%F0%9F%8E%AF%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=I%20just%20cleared%20all%208%20in%20The%20Clapperboard%27s%20guessing%20game%20%F0%9F%8E%AF%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F&title=I%20just%20played%20%22Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F%22%20on%20The%20Clapperboard%20%F0%9F%8E%AC" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=I%20just%20played%20%22Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F%22%20on%20The%20Clapperboard%20%F0%9F%8E%AC%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F&body=I%20just%20played%20%22Can%20You%20Guess%20These%20Tom%20Holland%20%26%20Zendaya%20Movies%20From%203%20Emoji%3F%22%20on%20The%20Clapperboard%20%F0%9F%8E%AC%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-the-movie-tom-holland-zendaya%2F" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-the-movie-tom-holland-zendaya/" aria-label="Copy link">🔗</button>
   </div>
+    <a class="game-next" href="../../posts/guess-the-rdj-movie-3-emoji/index.html" data-next="guess-the-rdj-movie-3-emoji">
+      <span class="game-next-eyebrow">Next game</span>
+      <span class="game-next-title">We Turned Robert Downey Jr.&#x27;s Entire Career Into Emoji — Good Luck →</span>
+    </a>
+    <a class="game-complete-flickle" href="https://flickle.io/?utm_source=theclapperboard&amp;utm_medium=referral&amp;utm_campaign=game-finish&amp;utm_content=trivia" target="_blank" rel="noopener" data-flickle="game-finish" data-variant="trivia">Want a harder one? Play today's Flickle →</a>
   </div>
 
 
@@ -398,21 +465,33 @@
       </div>
     </a>
     <a class="post-card post-card-compact post-card-trivia" href="../../posts/guess-marvel-movies-3-emoji/index.html">
-      <div class="post-card-image"><img src="https://image.tmdb.org/t/p/w780/s6cQgJSkviamXAXBggT2xmj7JiG.jpg" alt="Guess The MCU Movie From Just 3 Emoji (No Spidey/MJ Round This Time)" loading="lazy"></div>
+      <div class="post-card-image"><div class="mystery-cover" role="img" aria-label="Guess The MCU Movie From Just 3 Emoji (No Spidey/MJ Round This Time)">
+        <span class="mystery-emoji">🤖⚡🕳️</span>
+        <span class="mystery-label">Guess the movie from the emoji</span>
+        <span class="mystery-count">10 movies &middot; can you name them?</span>
+      </div></div>
       <div class="post-card-body">
         <span class="pill">🎮 Games</span><span class="pill pill-trivia">🎯 Trivia</span>
         <p class="post-card-title">Guess The MCU Movie From Just 3 Emoji (No Spidey/MJ Round This Time)</p>
       </div>
     </a>
     <a class="post-card post-card-compact post-card-trivia" href="../../posts/guess-the-movie-young-stars/index.html">
-      <div class="post-card-image"><img src="https://image.tmdb.org/t/p/w780/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg" alt="Can You Guess These Movies Starring Hollywood&#x27;s Hottest Young Stars?" loading="lazy"></div>
+      <div class="post-card-image"><div class="mystery-cover" role="img" aria-label="Can You Guess These Movies Starring Hollywood&#x27;s Hottest Young Stars?">
+        <span class="mystery-emoji">✈️🕶️🏐</span>
+        <span class="mystery-label">Guess the movie from the emoji</span>
+        <span class="mystery-count">8 movies &middot; can you name them?</span>
+      </div></div>
       <div class="post-card-body">
         <span class="pill">🎮 Games</span><span class="pill pill-trivia">🎯 Trivia</span>
         <p class="post-card-title">Can You Guess These Movies Starring Hollywood&#x27;s Hottest Young Stars?</p>
       </div>
     </a>
     <a class="post-card post-card-compact post-card-trivia" href="../../posts/guess-the-movie-from-famous-quote-2/index.html">
-      <div class="post-card-image"><img src="https://image.tmdb.org/t/p/w780/qJ2tW6WMUDux911r6m7haRef0WH.jpg" alt="Can You Guess The Movie From Just Its Most Famous Quote? (Round 2)" loading="lazy"></div>
+      <div class="post-card-image"><div class="mystery-cover" role="img" aria-label="Can You Guess The Movie From Just Its Most Famous Quote? (Round 2)">
+        <span class="mystery-quote">&ldquo;&nbsp;&rdquo;</span>
+        <span class="mystery-label">Guess the movie from one line</span>
+        <span class="mystery-count">8 movies &middot; can you name them?</span>
+      </div></div>
       <div class="post-card-body">
         <span class="pill">🎮 Games</span><span class="pill pill-trivia">🎯 Trivia</span>
         <p class="post-card-title">Can You Guess The Movie From Just Its Most Famous Quote? (Round 2)</p>
@@ -445,6 +524,6 @@
     </div>
   </footer>
 
-  <script src="../../assets/script.js?v=f1f02961"></script>
+  <script src="../../assets/script.js?v=a9f19937"></script>
 </body>
 </html>

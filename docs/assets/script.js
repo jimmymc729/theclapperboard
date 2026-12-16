@@ -149,33 +149,87 @@ function refreshShareText(rowId, text) {
   var reveals = document.querySelectorAll("details.reveal");
   if (!reveals.length) return;
 
+  // Emoji and quote clue games. Each clue gets one pick from four titles
+  // (or "Show the answer", which counts as a miss). The score, a row of
+  // squares and a verdict appear once every clue is played, with a share
+  // row and a link to the next game.
   var progressEl = document.getElementById("game-progress");
-  var progressCountEl = progressEl ? progressEl.querySelector(".game-progress-count") : null;
+  var countEl = progressEl ? progressEl.querySelector(".game-progress-count") : null;
+  var scoreEl = progressEl ? progressEl.querySelector(".game-progress-score") : null;
   var completeEl = document.getElementById("game-complete");
   var total = progressEl ? parseInt(progressEl.getAttribute("data-total") || "0", 10) : 0;
+  var results = {}; // item number -> true (right) / false (wrong or skipped)
+  var played = 0, score = 0, finished = false;
 
-  // Tracks which items have already been counted, keyed by their
-  // data-item value — re-opening a clue you already revealed shouldn't
-  // increment the counter a second time.
-  var revealedIds = {};
-  var revealedCount = 0;
+  function verdict(s, t) {
+    var r = t ? s / t : 0;
+    if (r === 1) return "Perfect score. You've clearly seen these more than once.";
+    if (r >= 0.75) return "Strong showing. Movie night is safe with you.";
+    if (r >= 0.5) return "Not bad. A rewatch or two and you'd ace it.";
+    return "Rough one. Good news: every one of these is worth a watch.";
+  }
+
+  function record(item, correct) {
+    if (!item || item in results) return;
+    results[item] = correct;
+    played++;
+    if (correct) score++;
+    if (countEl) countEl.textContent = played;
+    if (scoreEl) scoreEl.textContent = score;
+    trackEvent("clue_guess", { item: item, correct: correct });
+    if (!finished && total && played >= total && completeEl) finish();
+  }
+
+  function finish() {
+    finished = true;
+    var keys = Object.keys(results).sort(function (a, b) { return a - b; });
+    var grid = keys.map(function (k) { return results[k] ? "🟩" : "🟥"; }).join("");
+    document.getElementById("clue-final-score").textContent = score;
+    document.getElementById("clue-final-grid").textContent = grid;
+    document.getElementById("clue-final-verdict").textContent = verdict(score, total);
+    refreshShareText("trivia-complete-share",
+      "I got " + score + "/" + total + " on \"" + (completeEl.getAttribute("data-title") || "") + "\" " + grid + " Can you beat it?");
+    completeEl.hidden = false;
+    trackEvent("game_completed", { total: total, score: score });
+  }
 
   reveals.forEach(function (details) {
+    var item = details.getAttribute("data-item") || undefined;
+    var wrap = details.closest(".clue-item");
+    var buttons = wrap ? Array.prototype.slice.call(wrap.querySelectorAll(".clue-choice")) : [];
+    var status = wrap ? wrap.querySelector(".clue-status") : null;
+
+    function lock(picked) {
+      buttons.forEach(function (b) {
+        b.disabled = true;
+        if (b.getAttribute("data-correct") === "true") b.classList.add("clue-correct");
+        else if (b === picked) b.classList.add("clue-wrong");
+        else b.classList.add("clue-faded");
+      });
+    }
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        if (btn.disabled) return;
+        var correct = btn.getAttribute("data-correct") === "true";
+        lock(btn);
+        if (status) {
+          status.textContent = correct ? "Got it!" : "Not this time.";
+          status.className = "clue-status " + (correct ? "is-right" : "is-wrong");
+        }
+        record(item, correct);
+        details.open = true;
+      });
+    });
+
     details.addEventListener("toggle", function () {
       if (!details.open) return;
-
-      var item = details.getAttribute("data-item") || undefined;
       trackEvent("game_reveal", { item: item });
-
-      if (progressCountEl && item && !revealedIds[item]) {
-        revealedIds[item] = true;
-        revealedCount++;
-        progressCountEl.textContent = revealedCount;
-
-        if (total && revealedCount >= total && completeEl) {
-          completeEl.hidden = false;
-          trackEvent("game_completed", { total: total });
-        }
+      if (item && !(item in results)) {
+        // Opened "Show the answer" without picking: a miss.
+        lock(null);
+        if (status) { status.textContent = "Skipped."; status.className = "clue-status is-wrong"; }
+        record(item, false);
       }
     });
   });

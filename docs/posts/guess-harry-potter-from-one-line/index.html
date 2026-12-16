@@ -19,13 +19,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/style.css?v=f1f02961">
+<link rel="stylesheet" href="../../assets/style.css?v=a9f19937">
 <meta property="og:title" content="One Line Is All You Get — Can You Name Every Harry Potter Movie? | The Clapperboard">
 <meta property="og:description" content="No wands, no faces, no title cards — just eight unmistakable lines of dialogue standing between you and full Potterhead bragging rights.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://theclapperboard.com/posts/guess-harry-potter-from-one-line/">
-<meta property="og:image" content="https://image.tmdb.org/t/p/w1280/5jkE2SzR5uR2egEb1rRhF22JyWN.jpg">
-<meta name="twitter:image" content="https://image.tmdb.org/t/p/w1280/5jkE2SzR5uR2egEb1rRhF22JyWN.jpg">
+<meta property="og:image" content="https://theclapperboard.com/assets/game-share.jpg">
+<meta name="twitter:image" content="https://theclapperboard.com/assets/game-share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="One Line Is All You Get — Can You Name Every Harry Potter Movie? | The Clapperboard">
 <meta name="twitter:description" content="No wands, no faces, no title cards — just eight unmistakable lines of dialogue standing between you and full Potterhead bragging rights.">
@@ -63,7 +63,11 @@
     <p class="post-meta">By The Clapperboard Staff · September 4, 2026 · 1 min read</p>
 
     </div>
-    <div class="post-cover"><img src="https://image.tmdb.org/t/p/w780/5jkE2SzR5uR2egEb1rRhF22JyWN.jpg" alt="One Line Is All You Get — Can You Name Every Harry Potter Movie?" loading="lazy"></div>
+    <div class="post-cover"><div class="mystery-cover" role="img" aria-label="One Line Is All You Get — Can You Name Every Harry Potter Movie?">
+        <span class="mystery-quote">&ldquo;&nbsp;&rdquo;</span>
+        <span class="mystery-label">Guess the movie from one line</span>
+        <span class="mystery-count">8 movies &middot; can you name them?</span>
+      </div></div>
     <div class="list-item-text">
   <div class="share-row">
     <span class="share-label">Share this</span>
@@ -82,17 +86,24 @@
 
   <div class="list-item-text">
     <div class="game-progress" id="game-progress" data-total="8">
-      <span class="game-progress-count">0</span> / 8 revealed
+      Score <span class="game-progress-score">0</span> &middot; <span class="game-progress-count">0</span> / 8 played
     </div>
   </div>
 
-  <div class="list-item" id="item-1">
+  <div class="list-item clue-item" id="item-1">
     <div class="list-item-text">
       <span class="list-item-number">1</span>
     </div>
     <blockquote class="quote-clue">&ldquo;You&#x27;re a wizard, Harry.&rdquo;</blockquote>
+    <div class="clue-choices">
+      <button type="button" class="clue-choice">Harry Potter and the Prisoner of Azkaban</button>
+      <button type="button" class="clue-choice" data-correct="true">Harry Potter and the Sorcerer&#x27;s Stone</button>
+      <button type="button" class="clue-choice">Harry Potter and the Deathly Hallows: Part 2</button>
+      <button type="button" class="clue-choice">Harry Potter and the Deathly Hallows: Part 1</button>
+    </div>
+    <p class="clue-status" aria-live="polite"></p>
     <details class="reveal" data-item="1">
-      <summary>Reveal the answer</summary>
+      <summary>Not sure? Show the answer</summary>
       <div class="reveal-body">
         <img src="https://image.tmdb.org/t/p/w780/5jkE2SzR5uR2egEb1rRhF22JyWN.jpg" alt="Harry Potter and the Sorcerer&#x27;s Stone (2001)" loading="lazy">
         <div>
@@ -102,12 +113,12 @@
       </div>
   <div class="share-row">
     <span class="share-label">Challenge a friend</span>
-    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22You%27re%20a%20wizard%2C%20Harry.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-1" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22You%27re%20a%20wizard%2C%20Harry.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/%23item-1" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22You%27re%20a%20wizard%2C%20Harry.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-1" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22You%27re%20a%20wizard%2C%20Harry.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/%23item-1" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-1" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-1&title=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22You%27re%20a%20wizard%2C%20Harry.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22You%27re%20a%20wizard%2C%20Harry.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-1" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22You%27re%20a%20wizard%2C%20Harry.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-1" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-1&title=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22You%27re%20a%20wizard%2C%20Harry.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22You%27re%20a%20wizard%2C%20Harry.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-1" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22You%27re%20a%20wizard%2C%20Harry.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-1" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-harry-potter-from-one-line/#item-1" aria-label="Copy link">🔗</button>
   </div>
 
@@ -116,13 +127,20 @@
   </div>
 
 
-  <div class="list-item" id="item-2">
+  <div class="list-item clue-item" id="item-2">
     <div class="list-item-text">
       <span class="list-item-number">2</span>
     </div>
     <blockquote class="quote-clue">&ldquo;Harry Potter must not go back to Hogwarts School of Witchcraft and Wizardry this year!&rdquo;</blockquote>
+    <div class="clue-choices">
+      <button type="button" class="clue-choice">Harry Potter and the Deathly Hallows: Part 1</button>
+      <button type="button" class="clue-choice" data-correct="true">Harry Potter and the Chamber of Secrets</button>
+      <button type="button" class="clue-choice">Harry Potter and the Prisoner of Azkaban</button>
+      <button type="button" class="clue-choice">Harry Potter and the Deathly Hallows: Part 2</button>
+    </div>
+    <p class="clue-status" aria-live="polite"></p>
     <details class="reveal" data-item="2">
-      <summary>Reveal the answer</summary>
+      <summary>Not sure? Show the answer</summary>
       <div class="reveal-body">
         <img src="https://image.tmdb.org/t/p/w780/qSrq6ACzPDv4xerGJ78iS3N827K.jpg" alt="Harry Potter and the Chamber of Secrets (2002)" loading="lazy">
         <div>
@@ -132,25 +150,32 @@
       </div>
   <div class="share-row">
     <span class="share-label">Challenge a friend</span>
-    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Harry%20Potter%20must%20not%20go%20back%20to%20Hogwarts%20School%20of%20Witchcraft%20and%20Wizardry%20this%20year%21%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-2" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Harry%20Potter%20must%20not%20go%20back%20to%20Hogwarts%20School%20of%20Witchcraft%20and%20Wizardry%20this%20year%21%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/%23item-2" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Harry%20Potter%20must%20not%20go%20back%20to%20Hogwarts%20School%20of%20Witchcraft%20and%20Wizardry%20this%20year%21%22%20I%20got%20it.%20Bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-2" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Harry%20Potter%20must%20not%20go%20back%20to%20Hogwarts%20School%20of%20Witchcraft%20and%20Wizardry%20this%20year%21%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/%23item-2" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-2" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-2&title=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Harry%20Potter%20must%20not%20go%20back%20to%20Hogwarts%20School%20of%20Witchcraft%20and%20Wizardry%20this%20year%21%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Harry%20Potter%20must%20not%20go%20back%20to%20Hogwarts%20School%20of%20Witchcraft%20and%20Wizardry%20this%20year%21%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-2" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Harry%20Potter%20must%20not%20go%20back%20to%20Hogwarts%20School%20of%20Witchcraft%20and%20Wizardry%20this%20year%21%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-2" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-2&title=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Harry%20Potter%20must%20not%20go%20back%20to%20Hogwarts%20School%20of%20Witchcraft%20and%20Wizardry%20this%20year%21%22%20I%20got%20it.%20Bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Harry%20Potter%20must%20not%20go%20back%20to%20Hogwarts%20School%20of%20Witchcraft%20and%20Wizardry%20this%20year%21%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-2" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Harry%20Potter%20must%20not%20go%20back%20to%20Hogwarts%20School%20of%20Witchcraft%20and%20Wizardry%20this%20year%21%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-2" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-harry-potter-from-one-line/#item-2" aria-label="Copy link">🔗</button>
   </div>
 
 <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/nE11U5iBnH0" title="YouTube trailer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     </details>
   </div>
-  <div class="list-item" id="item-3">
+  <div class="list-item clue-item" id="item-3">
     <div class="list-item-text">
       <span class="list-item-number">3</span>
     </div>
     <blockquote class="quote-clue">&ldquo;I solemnly swear that I am up to no good.&rdquo;</blockquote>
+    <div class="clue-choices">
+      <button type="button" class="clue-choice">Harry Potter and the Order of the Phoenix</button>
+      <button type="button" class="clue-choice">Harry Potter and the Sorcerer&#x27;s Stone</button>
+      <button type="button" class="clue-choice" data-correct="true">Harry Potter and the Prisoner of Azkaban</button>
+      <button type="button" class="clue-choice">Harry Potter and the Deathly Hallows: Part 2</button>
+    </div>
+    <p class="clue-status" aria-live="polite"></p>
     <details class="reveal" data-item="3">
-      <summary>Reveal the answer</summary>
+      <summary>Not sure? Show the answer</summary>
       <div class="reveal-body">
         <img src="https://image.tmdb.org/t/p/w780/obKmfNexgL4ZP5cAmzdL4KbHHYX.jpg" alt="Harry Potter and the Prisoner of Azkaban (2004)" loading="lazy">
         <div>
@@ -160,25 +185,32 @@
       </div>
   <div class="share-row">
     <span class="share-label">Challenge a friend</span>
-    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22I%20solemnly%20swear%20that%20I%20am%20up%20to%20no%20good.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-3" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22I%20solemnly%20swear%20that%20I%20am%20up%20to%20no%20good.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/%23item-3" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22I%20solemnly%20swear%20that%20I%20am%20up%20to%20no%20good.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-3" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22I%20solemnly%20swear%20that%20I%20am%20up%20to%20no%20good.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/%23item-3" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-3" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-3&title=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22I%20solemnly%20swear%20that%20I%20am%20up%20to%20no%20good.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22I%20solemnly%20swear%20that%20I%20am%20up%20to%20no%20good.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-3" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22I%20solemnly%20swear%20that%20I%20am%20up%20to%20no%20good.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-3" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-3&title=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22I%20solemnly%20swear%20that%20I%20am%20up%20to%20no%20good.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22I%20solemnly%20swear%20that%20I%20am%20up%20to%20no%20good.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-3" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22I%20solemnly%20swear%20that%20I%20am%20up%20to%20no%20good.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-3" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-harry-potter-from-one-line/#item-3" aria-label="Copy link">🔗</button>
   </div>
 
 <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/VwErvYgoH70" title="YouTube trailer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     </details>
   </div>
-  <div class="list-item" id="item-4">
+  <div class="list-item clue-item" id="item-4">
     <div class="list-item-text">
       <span class="list-item-number">4</span>
     </div>
     <blockquote class="quote-clue">&ldquo;Dark and difficult times lie ahead. Soon we must all face the choice between what is right and what is easy.&rdquo;</blockquote>
+    <div class="clue-choices">
+      <button type="button" class="clue-choice">Harry Potter and the Half-Blood Prince</button>
+      <button type="button" class="clue-choice">Harry Potter and the Deathly Hallows: Part 1</button>
+      <button type="button" class="clue-choice" data-correct="true">Harry Potter and the Goblet of Fire</button>
+      <button type="button" class="clue-choice">Harry Potter and the Order of the Phoenix</button>
+    </div>
+    <p class="clue-status" aria-live="polite"></p>
     <details class="reveal" data-item="4">
-      <summary>Reveal the answer</summary>
+      <summary>Not sure? Show the answer</summary>
       <div class="reveal-body">
         <img src="https://image.tmdb.org/t/p/w780/1OV7hau4D3rWGS5bu8sqBYeVpe.jpg" alt="Harry Potter and the Goblet of Fire (2005)" loading="lazy">
         <div>
@@ -188,25 +220,32 @@
       </div>
   <div class="share-row">
     <span class="share-label">Challenge a friend</span>
-    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dark%20and%20difficult%20times%20lie%20ahead.%20Soon%20we%20must%20all%20face%20the%20choice%20between%20what%20is%20right%20and%20what%20is%20easy.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-4" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dark%20and%20difficult%20times%20lie%20ahead.%20Soon%20we%20must%20all%20face%20the%20choice%20between%20what%20is%20right%20and%20what%20is%20easy.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/%23item-4" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dark%20and%20difficult%20times%20lie%20ahead.%20Soon%20we%20must%20all%20face%20the%20choice%20between%20what%20is%20right%20and%20what%20is%20easy.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-4" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dark%20and%20difficult%20times%20lie%20ahead.%20Soon%20we%20must%20all%20face%20the%20choice%20between%20what%20is%20right%20and%20what%20is%20easy.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/%23item-4" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-4" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-4&title=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dark%20and%20difficult%20times%20lie%20ahead.%20Soon%20we%20must%20all%20face%20the%20choice%20between%20what%20is%20right%20and%20what%20is%20easy.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dark%20and%20difficult%20times%20lie%20ahead.%20Soon%20we%20must%20all%20face%20the%20choice%20between%20what%20is%20right%20and%20what%20is%20easy.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-4" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dark%20and%20difficult%20times%20lie%20ahead.%20Soon%20we%20must%20all%20face%20the%20choice%20between%20what%20is%20right%20and%20what%20is%20easy.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-4" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-4&title=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dark%20and%20difficult%20times%20lie%20ahead.%20Soon%20we%20must%20all%20face%20the%20choice%20between%20what%20is%20right%20and%20what%20is%20easy.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dark%20and%20difficult%20times%20lie%20ahead.%20Soon%20we%20must%20all%20face%20the%20choice%20between%20what%20is%20right%20and%20what%20is%20easy.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-4" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dark%20and%20difficult%20times%20lie%20ahead.%20Soon%20we%20must%20all%20face%20the%20choice%20between%20what%20is%20right%20and%20what%20is%20easy.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-4" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-harry-potter-from-one-line/#item-4" aria-label="Copy link">🔗</button>
   </div>
 
 <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/4xkFJgcCQRE" title="YouTube trailer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     </details>
   </div>
-  <div class="list-item" id="item-5">
+  <div class="list-item clue-item" id="item-5">
     <div class="list-item-text">
       <span class="list-item-number">5</span>
     </div>
     <blockquote class="quote-clue">&ldquo;Working hard is important. But there is something that matters even more: believing in yourself.&rdquo;</blockquote>
+    <div class="clue-choices">
+      <button type="button" class="clue-choice">Harry Potter and the Chamber of Secrets</button>
+      <button type="button" class="clue-choice" data-correct="true">Harry Potter and the Order of the Phoenix</button>
+      <button type="button" class="clue-choice">Harry Potter and the Deathly Hallows: Part 1</button>
+      <button type="button" class="clue-choice">Harry Potter and the Prisoner of Azkaban</button>
+    </div>
+    <p class="clue-status" aria-live="polite"></p>
     <details class="reveal" data-item="5">
-      <summary>Reveal the answer</summary>
+      <summary>Not sure? Show the answer</summary>
       <div class="reveal-body">
         <img src="https://image.tmdb.org/t/p/w780/sO2VWeJ8qagNtYoznyLRL8TeSkw.jpg" alt="Harry Potter and the Order of the Phoenix (2007)" loading="lazy">
         <div>
@@ -216,25 +255,32 @@
       </div>
   <div class="share-row">
     <span class="share-label">Challenge a friend</span>
-    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Working%20hard%20is%20important.%20But%20there%20is%20something%20that%20matters%20even%20more%3A%20believing%20in%20yourself.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-5" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Working%20hard%20is%20important.%20But%20there%20is%20something%20that%20matters%20even%20more%3A%20believing%20in%20yourself.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/%23item-5" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Working%20hard%20is%20important.%20But%20there%20is%20something%20that%20matters%20even%20more%3A%20believing%20in%20yourself.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-5" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Working%20hard%20is%20important.%20But%20there%20is%20something%20that%20matters%20even%20more%3A%20believing%20in%20yourself.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/%23item-5" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-5" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-5&title=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Working%20hard%20is%20important.%20But%20there%20is%20something%20that%20matters%20even%20more%3A%20believing%20in%20yourself.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Working%20hard%20is%20important.%20But%20there%20is%20something%20that%20matters%20even%20more%3A%20believing%20in%20yourself.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-5" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Working%20hard%20is%20important.%20But%20there%20is%20something%20that%20matters%20even%20more%3A%20believing%20in%20yourself.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-5" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-5&title=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Working%20hard%20is%20important.%20But%20there%20is%20something%20that%20matters%20even%20more%3A%20believing%20in%20yourself.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Working%20hard%20is%20important.%20But%20there%20is%20something%20that%20matters%20even%20more%3A%20believing%20in%20yourself.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-5" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Working%20hard%20is%20important.%20But%20there%20is%20something%20that%20matters%20even%20more%3A%20believing%20in%20yourself.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-5" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-harry-potter-from-one-line/#item-5" aria-label="Copy link">🔗</button>
   </div>
 
 <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/47PHbQTmw5g" title="YouTube trailer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     </details>
   </div>
-  <div class="list-item" id="item-6">
+  <div class="list-item clue-item" id="item-6">
     <div class="list-item-text">
       <span class="list-item-number">6</span>
     </div>
     <blockquote class="quote-clue">&ldquo;But I am the Chosen One.&rdquo;</blockquote>
+    <div class="clue-choices">
+      <button type="button" class="clue-choice" data-correct="true">Harry Potter and the Half-Blood Prince</button>
+      <button type="button" class="clue-choice">Harry Potter and the Sorcerer&#x27;s Stone</button>
+      <button type="button" class="clue-choice">Harry Potter and the Order of the Phoenix</button>
+      <button type="button" class="clue-choice">Harry Potter and the Goblet of Fire</button>
+    </div>
+    <p class="clue-status" aria-live="polite"></p>
     <details class="reveal" data-item="6">
-      <summary>Reveal the answer</summary>
+      <summary>Not sure? Show the answer</summary>
       <div class="reveal-body">
         <img src="https://image.tmdb.org/t/p/w780/kT8bDEAgEYBKhRJtqM97qTw6uRW.jpg" alt="Harry Potter and the Half-Blood Prince (2009)" loading="lazy">
         <div>
@@ -244,25 +290,32 @@
       </div>
   <div class="share-row">
     <span class="share-label">Challenge a friend</span>
-    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22But%20I%20am%20the%20Chosen%20One.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-6" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22But%20I%20am%20the%20Chosen%20One.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/%23item-6" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22But%20I%20am%20the%20Chosen%20One.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-6" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22But%20I%20am%20the%20Chosen%20One.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/%23item-6" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-6" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-6&title=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22But%20I%20am%20the%20Chosen%20One.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22But%20I%20am%20the%20Chosen%20One.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-6" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22But%20I%20am%20the%20Chosen%20One.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-6" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-6&title=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22But%20I%20am%20the%20Chosen%20One.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22But%20I%20am%20the%20Chosen%20One.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-6" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22But%20I%20am%20the%20Chosen%20One.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-6" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-harry-potter-from-one-line/#item-6" aria-label="Copy link">🔗</button>
   </div>
 
 <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/tAiy66Xrsz4" title="YouTube trailer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     </details>
   </div>
-  <div class="list-item" id="item-7">
+  <div class="list-item clue-item" id="item-7">
     <div class="list-item-text">
       <span class="list-item-number">7</span>
     </div>
     <blockquote class="quote-clue">&ldquo;Dobby has no master. Dobby is a free elf, and Dobby has come to save Harry Potter and his friends!&rdquo;</blockquote>
+    <div class="clue-choices">
+      <button type="button" class="clue-choice" data-correct="true">Harry Potter and the Deathly Hallows: Part 1</button>
+      <button type="button" class="clue-choice">Harry Potter and the Deathly Hallows: Part 2</button>
+      <button type="button" class="clue-choice">Harry Potter and the Prisoner of Azkaban</button>
+      <button type="button" class="clue-choice">Harry Potter and the Chamber of Secrets</button>
+    </div>
+    <p class="clue-status" aria-live="polite"></p>
     <details class="reveal" data-item="7">
-      <summary>Reveal the answer</summary>
+      <summary>Not sure? Show the answer</summary>
       <div class="reveal-body">
         <img src="https://image.tmdb.org/t/p/w780/5i2QAYnbN5vOZUUolLPYHTb9spe.jpg" alt="Harry Potter and the Deathly Hallows: Part 1 (2010)" loading="lazy">
         <div>
@@ -272,25 +325,32 @@
       </div>
   <div class="share-row">
     <span class="share-label">Challenge a friend</span>
-    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dobby%20has%20no%20master.%20Dobby%20is%20a%20free%20elf%2C%20and%20Dobby%20has%20come%20to%20save%20Harry%20Potter%20and%20his%20friends%21%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-7" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dobby%20has%20no%20master.%20Dobby%20is%20a%20free%20elf%2C%20and%20Dobby%20has%20come%20to%20save%20Harry%20Potter%20and%20his%20friends%21%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/%23item-7" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dobby%20has%20no%20master.%20Dobby%20is%20a%20free%20elf%2C%20and%20Dobby%20has%20come%20to%20save%20Harry%20Potter%20and%20his%20friends%21%22%20I%20got%20it.%20Bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-7" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dobby%20has%20no%20master.%20Dobby%20is%20a%20free%20elf%2C%20and%20Dobby%20has%20come%20to%20save%20Harry%20Potter%20and%20his%20friends%21%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/%23item-7" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-7" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-7&title=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dobby%20has%20no%20master.%20Dobby%20is%20a%20free%20elf%2C%20and%20Dobby%20has%20come%20to%20save%20Harry%20Potter%20and%20his%20friends%21%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dobby%20has%20no%20master.%20Dobby%20is%20a%20free%20elf%2C%20and%20Dobby%20has%20come%20to%20save%20Harry%20Potter%20and%20his%20friends%21%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-7" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dobby%20has%20no%20master.%20Dobby%20is%20a%20free%20elf%2C%20and%20Dobby%20has%20come%20to%20save%20Harry%20Potter%20and%20his%20friends%21%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-7" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-7&title=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dobby%20has%20no%20master.%20Dobby%20is%20a%20free%20elf%2C%20and%20Dobby%20has%20come%20to%20save%20Harry%20Potter%20and%20his%20friends%21%22%20I%20got%20it.%20Bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dobby%20has%20no%20master.%20Dobby%20is%20a%20free%20elf%2C%20and%20Dobby%20has%20come%20to%20save%20Harry%20Potter%20and%20his%20friends%21%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-7" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22Dobby%20has%20no%20master.%20Dobby%20is%20a%20free%20elf%2C%20and%20Dobby%20has%20come%20to%20save%20Harry%20Potter%20and%20his%20friends%21%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-7" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-harry-potter-from-one-line/#item-7" aria-label="Copy link">🔗</button>
   </div>
 
 <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/Su1LOpjvdZ4" title="YouTube trailer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     </details>
   </div>
-  <div class="list-item" id="item-8">
+  <div class="list-item clue-item" id="item-8">
     <div class="list-item-text">
       <span class="list-item-number">8</span>
     </div>
     <blockquote class="quote-clue">&ldquo;After all this time?... Always.&rdquo;</blockquote>
+    <div class="clue-choices">
+      <button type="button" class="clue-choice">Harry Potter and the Sorcerer&#x27;s Stone</button>
+      <button type="button" class="clue-choice">Harry Potter and the Prisoner of Azkaban</button>
+      <button type="button" class="clue-choice" data-correct="true">Harry Potter and the Deathly Hallows: Part 2</button>
+      <button type="button" class="clue-choice">Harry Potter and the Deathly Hallows: Part 1</button>
+    </div>
+    <p class="clue-status" aria-live="polite"></p>
     <details class="reveal" data-item="8">
-      <summary>Reveal the answer</summary>
+      <summary>Not sure? Show the answer</summary>
       <div class="reveal-body">
         <img src="https://image.tmdb.org/t/p/w780/eKUk4oN4ucwnLJml7wRnjuB9AQH.jpg" alt="Harry Potter and the Deathly Hallows: Part 2 (2011)" loading="lazy">
         <div>
@@ -300,12 +360,12 @@
       </div>
   <div class="share-row">
     <span class="share-label">Challenge a friend</span>
-    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22After%20all%20this%20time%3F...%20Always.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-8" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22After%20all%20this%20time%3F...%20Always.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/%23item-8" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22After%20all%20this%20time%3F...%20Always.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-8" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22After%20all%20this%20time%3F...%20Always.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/%23item-8" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-8" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-8&title=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22After%20all%20this%20time%3F...%20Always.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22After%20all%20this%20time%3F...%20Always.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-8" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22After%20all%20this%20time%3F...%20Always.%22%20I%20got%20it%20%E2%80%94%20bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-8" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-8&title=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22After%20all%20this%20time%3F...%20Always.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22After%20all%20this%20time%3F...%20Always.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-8" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=Can%20you%20guess%20this%20movie%20from%20just%20one%20quote%3F%20%22After%20all%20this%20time%3F...%20Always.%22%20I%20got%20it.%20Bet%20you%20can%27t%3A%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F%23item-8" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-harry-potter-from-one-line/#item-8" aria-label="Copy link">🔗</button>
   </div>
 
@@ -314,19 +374,26 @@
   </div>
 
 
-  <div class="game-complete" id="game-complete" hidden>
-    <p class="game-complete-text">🎉 You cleared all 8. Nice work.</p>
-    <a class="game-complete-flickle" href="https://flickle.io/?utm_source=theclapperboard&amp;utm_medium=referral&amp;utm_campaign=game-finish&amp;utm_content=trivia" target="_blank" rel="noopener" data-flickle="game-finish" data-variant="trivia">Ready for a harder one? Play today's Flickle →</a>
+  <div class="game-complete clue-complete" id="game-complete" data-title="One Line Is All You Get — Can You Name Every Harry Potter Movie?" hidden>
+    <p class="game-complete-eyebrow">Final score</p>
+    <p class="game-complete-score"><span id="clue-final-score">0</span>/8</p>
+    <p class="game-complete-grid" id="clue-final-grid" aria-hidden="true"></p>
+    <p class="game-complete-sub" id="clue-final-verdict"></p>
   <div class="share-row" id="trivia-complete-share">
     <span class="share-label">Share your score</span>
-    <a href="https://twitter.com/intent/tweet?text=I%20just%20cleared%20all%208%20in%20The%20Clapperboard%27s%20guessing%20game%20%F0%9F%8E%AF&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
-    <a href="https://bsky.app/intent/compose?text=I%20just%20cleared%20all%208%20in%20The%20Clapperboard%27s%20guessing%20game%20%F0%9F%8E%AF%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=I%20just%20played%20%22One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F%22%20on%20The%20Clapperboard%20%F0%9F%8E%AC&url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F" target="_blank" rel="noopener" aria-label="Share on X/Twitter" data-method="twitter">𝕏</a>
+    <a href="https://bsky.app/intent/compose?text=I%20just%20played%20%22One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F%22%20on%20The%20Clapperboard%20%F0%9F%8E%AC%20https%3A//theclapperboard.com/posts/guess-harry-potter-from-one-line/" target="_blank" rel="noopener" aria-label="Share on Bluesky" data-method="bluesky">🦋</a>
     <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F" target="_blank" rel="noopener" aria-label="Share on Facebook" data-method="facebook">f</a>
-    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F&title=I%20just%20cleared%20all%208%20in%20The%20Clapperboard%27s%20guessing%20game%20%F0%9F%8E%AF" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
-    <a href="https://api.whatsapp.com/send?text=I%20just%20cleared%20all%208%20in%20The%20Clapperboard%27s%20guessing%20game%20%F0%9F%8E%AF%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
-    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=I%20just%20cleared%20all%208%20in%20The%20Clapperboard%27s%20guessing%20game%20%F0%9F%8E%AF%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F" aria-label="Share by email" data-method="email">✉</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F&title=I%20just%20played%20%22One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F%22%20on%20The%20Clapperboard%20%F0%9F%8E%AC" target="_blank" rel="noopener" aria-label="Share on Reddit" data-method="reddit">r/</a>
+    <a href="https://api.whatsapp.com/send?text=I%20just%20played%20%22One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F%22%20on%20The%20Clapperboard%20%F0%9F%8E%AC%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F" target="_blank" rel="noopener" aria-label="Share on WhatsApp" data-method="whatsapp">💬</a>
+    <a href="mailto:?subject=One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F&body=I%20just%20played%20%22One%20Line%20Is%20All%20You%20Get%20%E2%80%94%20Can%20You%20Name%20Every%20Harry%20Potter%20Movie%3F%22%20on%20The%20Clapperboard%20%F0%9F%8E%AC%20https%3A%2F%2Ftheclapperboard.com%2Fposts%2Fguess-harry-potter-from-one-line%2F" aria-label="Share by email" data-method="email">✉</a>
     <button type="button" class="share-copy-btn" data-method="copy" data-url="https://theclapperboard.com/posts/guess-harry-potter-from-one-line/" aria-label="Copy link">🔗</button>
   </div>
+    <a class="game-next" href="../../posts/guess-christmas-movie-one-line/index.html" data-next="guess-christmas-movie-one-line">
+      <span class="game-next-eyebrow">Next game</span>
+      <span class="game-next-title">We Bet You Can Name These Christmas Movies From ONE Line →</span>
+    </a>
+    <a class="game-complete-flickle" href="https://flickle.io/?utm_source=theclapperboard&amp;utm_medium=referral&amp;utm_campaign=game-finish&amp;utm_content=trivia" target="_blank" rel="noopener" data-flickle="game-finish" data-variant="trivia">Want a harder one? Play today's Flickle →</a>
   </div>
 
 
@@ -369,28 +436,44 @@
   <section>
     <h2 class="section-heading">Keep Reading</h2>
     <div class="post-grid related-grid">    <a class="post-card post-card-compact post-card-trivia" href="../../posts/guess-tarantino-movie-from-emoji/index.html">
-      <div class="post-card-image"><img src="https://image.tmdb.org/t/p/w780/w7RDIgQM6bLT7JXtH4iUQd3Iwxm.jpg" alt="Guess The Tarantino Movie From Just 3 Emoji" loading="lazy"></div>
+      <div class="post-card-image"><div class="mystery-cover" role="img" aria-label="Guess The Tarantino Movie From Just 3 Emoji">
+        <span class="mystery-emoji">💼🍔💃</span>
+        <span class="mystery-label">Guess the movie from the emoji</span>
+        <span class="mystery-count">8 movies &middot; can you name them?</span>
+      </div></div>
       <div class="post-card-body">
         <span class="pill">🎮 Games</span><span class="pill pill-trivia">🎯 Trivia</span>
         <p class="post-card-title">Guess The Tarantino Movie From Just 3 Emoji</p>
       </div>
     </a>
     <a class="post-card post-card-compact post-card-trivia" href="../../posts/guess-the-matt-damon-movie-from-one-line/index.html">
-      <div class="post-card-image"><img src="https://image.tmdb.org/t/p/w780/uzM4Rdr7aMQNdT8MqKY5Mic733N.jpg" alt="Matt Damon Just Went Full Greek Hero — But Can You Still Name His Most Iconic Lines?" loading="lazy"></div>
+      <div class="post-card-image"><div class="mystery-cover" role="img" aria-label="Matt Damon Just Went Full Greek Hero — But Can You Still Name His Most Iconic Lines?">
+        <span class="mystery-quote">&ldquo;&nbsp;&rdquo;</span>
+        <span class="mystery-label">Guess the movie from one line</span>
+        <span class="mystery-count">8 movies &middot; can you name them?</span>
+      </div></div>
       <div class="post-card-body">
         <span class="pill">🎮 Games</span><span class="pill pill-trivia">🎯 Trivia</span>
         <p class="post-card-title">Matt Damon Just Went Full Greek Hero — But Can You Still Name His Most Iconic Lines?</p>
       </div>
     </a>
     <a class="post-card post-card-compact post-card-trivia" href="../../posts/guess-the-action-movie-from-one-line/index.html">
-      <div class="post-card-image"><img src="https://image.tmdb.org/t/p/w780/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg" alt="Say The Line And We&#x27;ll Guess The Movie (Kidding — YOU Guess The Movie)" loading="lazy"></div>
+      <div class="post-card-image"><div class="mystery-cover" role="img" aria-label="Say The Line And We&#x27;ll Guess The Movie (Kidding — YOU Guess The Movie)">
+        <span class="mystery-quote">&ldquo;&nbsp;&rdquo;</span>
+        <span class="mystery-label">Guess the movie from one line</span>
+        <span class="mystery-count">8 movies &middot; can you name them?</span>
+      </div></div>
       <div class="post-card-body">
         <span class="pill">🎮 Games</span><span class="pill pill-trivia">🎯 Trivia</span>
         <p class="post-card-title">Say The Line And We&#x27;ll Guess The Movie (Kidding — YOU Guess The Movie)</p>
       </div>
     </a>
     <a class="post-card post-card-compact post-card-trivia" href="../../posts/guess-the-2000s-movie-one-line/index.html">
-      <div class="post-card-image"><img src="https://image.tmdb.org/t/p/w780/v2nvvwbWOAEPQeq8wsvUkhb1HI1.jpg" alt="8 Iconic 2000s Movie Lines — Can Your Brain Actually Place Them?" loading="lazy"></div>
+      <div class="post-card-image"><div class="mystery-cover" role="img" aria-label="8 Iconic 2000s Movie Lines — Can Your Brain Actually Place Them?">
+        <span class="mystery-quote">&ldquo;&nbsp;&rdquo;</span>
+        <span class="mystery-label">Guess the movie from one line</span>
+        <span class="mystery-count">8 movies &middot; can you name them?</span>
+      </div></div>
       <div class="post-card-body">
         <span class="pill">🎮 Games</span><span class="pill pill-trivia">🎯 Trivia</span>
         <p class="post-card-title">8 Iconic 2000s Movie Lines — Can Your Brain Actually Place Them?</p>
@@ -441,6 +524,6 @@
     </div>
   </footer>
 
-  <script src="../../assets/script.js?v=f1f02961"></script>
+  <script src="../../assets/script.js?v=a9f19937"></script>
 </body>
 </html>
