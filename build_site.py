@@ -315,6 +315,59 @@ def game_type_pill(p) -> str:
     return ""
 
 
+def is_clue_game(p) -> bool:
+    """An emoji-clue or quote-clue guessing game (the "Trivia" pill)."""
+    if p.get("category") != "Games" or p.get("quiz") or p.get("poster_guess") or p.get("year_guess"):
+        return False
+    return any("emoji" in it or "quote" in it for it in p.get("items") or [])
+
+
+def bare_title(t: str) -> str:
+    """'Jaws (1975)' -> 'Jaws', for the multiple-choice buttons."""
+    return re.sub(r"\s*\(\d{4}\)\s*$", "", t or "").strip()
+
+
+GAME_SHARE_IMAGE = "assets/game-share.jpg"
+
+
+def cover_html(p, cls: str = "") -> str:
+    """The cover picture for a post card or post page. Clue games used to
+    show a still from one of their own answers (79 of 92 did), which gave
+    a clue away before anyone played. They get a drawn "mystery" card
+    instead: the clue style, a big glyph, and how many movies are inside."""
+    if not is_clue_game(p):
+        return f'<img src="{esc(p["cover_image"])}" alt="{esc(p["title"])}" loading="lazy">'
+    items = [it for it in p.get("items") or [] if "emoji" in it or "quote" in it]
+    if "emoji" in items[0]:
+        glyph = f'<span class="mystery-emoji">{esc(items[0]["emoji"])}</span>'
+        label = "Guess the movie from the emoji"
+    else:
+        glyph = '<span class="mystery-quote">&ldquo;&nbsp;&rdquo;</span>'
+        label = "Guess the movie from one line"
+    return f"""<div class="mystery-cover{cls}" role="img" aria-label="{esc(p['title'])}">
+        {glyph}
+        <span class="mystery-label">{label}</span>
+        <span class="mystery-count">{len(items)} movies &middot; can you name them?</span>
+      </div>"""
+
+
+def next_clue_game(p, posts_by_slug: dict):
+    """The game offered when you finish one. Same format first (emoji or
+    quote), ranked by views, and each game points at the one after it in
+    that ranking, so finishing any game leads somewhere new instead of
+    every game sending people to the same top post."""
+    fmt = "emoji" if any("emoji" in it for it in p.get("items") or []) else "quote"
+    games = [q for q in posts_by_slug.values() if is_clue_game(q)]
+    def f(q):
+        return "emoji" if any("emoji" in it for it in q.get("items") or []) else "quote"
+    ranked = sorted(games, key=lambda q: (f(q) != fmt, -ENGAGEMENT.get(q["slug"], {}).get("views", 0), q["slug"]))
+    slugs = [q["slug"] for q in ranked]
+    if p["slug"] not in slugs or len(slugs) < 2:
+        return None
+    i = slugs.index(p["slug"])
+    return ranked[(i + 1) % len(ranked)] if ranked[(i + 1) % len(ranked)]["slug"] != p["slug"] else None
+
+
 def theater_status_pill(iso: str, theatrical: bool = True) -> str:
     """Trailers now cover both already-released and still-upcoming movies
     (see scripts/update_trailers.py), so a flat "In theaters {date}" label
@@ -658,7 +711,7 @@ def post_card(p, root: str, featured: bool = False, compact: bool = False) -> st
         cls += " post-card-compact"
     cls += post_accent_class(p)
     return f"""    <a class="{cls}" href="{root}posts/{esc(p['slug'])}/index.html">
-      <div class="post-card-image"><img src="{esc(p['cover_image'])}" alt="{esc(p['title'])}" loading="lazy"></div>
+      <div class="post-card-image">{cover_html(p)}</div>
       <div class="post-card-body">
         {'<span class="pill pill-new">New</span>' if (p.get('date') or '')[:10] == today_et() else ''}{category_pill(p.get('category', ''))}{game_type_pill(p)}{opinion_pill() if p.get('opinion') else ''}
         <p class="post-card-title">{esc(p['title'])}</p>
@@ -794,7 +847,7 @@ def trending_hero_card(p, root: str, number: int) -> str:
     bottom of the image — BuzzFeed's classic #1 trending-story treatment."""
     return f"""    <a class="trending-card trending-hero" href="{root}posts/{esc(p['slug'])}/index.html">
       <div class="trending-hero-image">
-        <img src="{esc(p['cover_image'])}" alt="{esc(p['title'])}" loading="lazy">
+        {cover_html(p)}
         <div class="trending-hero-scrim">
           <span class="trending-number">{number}</span>
           <p class="trending-hero-title">{esc(p['title'])}</p>
@@ -810,7 +863,7 @@ def trending_small_card(p, root: str, number: int) -> str:
     the hero card, same pattern BuzzFeed uses for its other trending slots."""
     return f"""    <a class="trending-card trending-item" href="{root}posts/{esc(p['slug'])}/index.html">
       <div class="trending-item-image">
-        <img src="{esc(p['cover_image'])}" alt="{esc(p['title'])}" loading="lazy">
+        {cover_html(p)}
         <span class="trending-number">{number}</span>
       </div>
       <p class="trending-item-title">{esc(p['title'])}</p>
@@ -1439,7 +1492,35 @@ def render_trailer_page(t: dict) -> str:
     )
 
 
-def render_emoji_item(item, root: str, slug: str, post_title: str) -> str:
+def clue_choices_html(item, choices) -> str:
+    if not choices:
+        return ""
+    answer = bare_title(item["reveal_title"])
+    mark = ' data-correct="true"'
+    btns = "".join(
+        f'      <button type="button" class="clue-choice"{mark if c == answer else ""}>{esc(c)}</button>\n'
+        for c in choices
+    )
+    return f"""    <div class="clue-choices">
+{btns}    </div>
+    <p class="clue-status" aria-live="polite"></p>
+"""
+
+
+def clue_choices_for(item, all_titles: list, slug: str) -> list:
+    """The right title plus three others from the same game, in an order
+    fixed per item (seeded), so rebuilds don't reshuffle every page."""
+    answer = bare_title(item["reveal_title"])
+    others = sorted({t for t in all_titles if t and t.lower() != answer.lower()})
+    if len(others) < 2:
+        return []
+    rng = random.Random(f"{slug}-{item['number']}")
+    picks = rng.sample(others, k=min(3, len(others))) + [answer]
+    rng.shuffle(picks)
+    return picks
+
+
+def render_emoji_item(item, root: str, slug: str, post_title: str, choices=None) -> str:
     """A guess-the-movie emoji clue with a native <details> reveal.
 
     The share row inside the reveal only ever becomes visible once that
@@ -1451,14 +1532,14 @@ def render_emoji_item(item, root: str, slug: str, post_title: str) -> str:
     clue's own anchor on the page rather than just the post's URL."""
     trailer = youtube_embed(item.get("trailer_key", ""))
     anchor_path = f"/posts/{slug}/#item-{item['number']}"
-    share_text = f"Can you guess this movie from just the emoji? {item['emoji']} I got it — bet you can't:"
-    return f"""  <div class="list-item" id="item-{item['number']}">
+    share_text = f"Can you guess this movie from just the emoji? {item['emoji']} I got it. Bet you can't:"
+    return f"""  <div class="list-item clue-item" id="item-{item['number']}">
     <div class="list-item-text">
       <span class="list-item-number">{item['number']}</span>
     </div>
     <div class="emoji-clue">{item['emoji']}</div>
-    <details class="reveal" data-item="{item['number']}">
-      <summary>Reveal the answer</summary>
+{clue_choices_html(item, choices)}    <details class="reveal" data-item="{item['number']}">
+      <summary>{"Not sure? Show the answer" if choices else "Reveal the answer"}</summary>
       <div class="reveal-body">
         <img src="{esc(item['reveal_image'])}" alt="{esc(item['reveal_title'])}" loading="lazy">
         <div>
@@ -1474,21 +1555,21 @@ def render_emoji_item(item, root: str, slug: str, post_title: str) -> str:
 """
 
 
-def render_quote_item(item, root: str, slug: str, post_title: str) -> str:
+def render_quote_item(item, root: str, slug: str, post_title: str, choices=None) -> str:
     """A guess-the-movie-from-its-quote item — same reveal mechanic (and
     same post-reveal share row, see render_emoji_item) as the emoji format,
     but sized/styled for sentence-length text instead of a few large emoji
     characters."""
     trailer = youtube_embed(item.get("trailer_key", ""))
     anchor_path = f"/posts/{slug}/#item-{item['number']}"
-    share_text = f'Can you guess this movie from just one quote? "{item["quote"]}" I got it — bet you can\'t:'
-    return f"""  <div class="list-item" id="item-{item['number']}">
+    share_text = f'Can you guess this movie from just one quote? "{item["quote"]}" I got it. Bet you can\'t:'
+    return f"""  <div class="list-item clue-item" id="item-{item['number']}">
     <div class="list-item-text">
       <span class="list-item-number">{item['number']}</span>
     </div>
     <blockquote class="quote-clue">&ldquo;{esc(item['quote'])}&rdquo;</blockquote>
-    <details class="reveal" data-item="{item['number']}">
-      <summary>Reveal the answer</summary>
+{clue_choices_html(item, choices)}    <details class="reveal" data-item="{item['number']}">
+      <summary>{"Not sure? Show the answer" if choices else "Reveal the answer"}</summary>
       <div class="reveal-body">
         <img src="{esc(item['reveal_image'])}" alt="{esc(item['reveal_title'])}" loading="lazy">
         <div>
@@ -1900,12 +1981,13 @@ def render_post_page(p, posts_by_slug: dict) -> str:
         # "6"). Renumbering sequentially at render time, right before
         # dispatch, makes that class of bug structurally impossible from
         # here on regardless of what the source JSON actually contains.
+        clue_titles = [bare_title(it.get("reveal_title", "")) for it in p.get("items", []) if "emoji" in it or "quote" in it]
         for idx, item in enumerate(p.get("items", []), start=1):
             item["number"] = idx
             if "emoji" in item:
-                items_html.append(render_emoji_item(item, root, p["slug"], p["title"]))
+                items_html.append(render_emoji_item(item, root, p["slug"], p["title"], clue_choices_for(item, clue_titles, p["slug"])))
             elif "quote" in item:
-                items_html.append(render_quote_item(item, root, p["slug"], p["title"]))
+                items_html.append(render_quote_item(item, root, p["slug"], p["title"], clue_choices_for(item, clue_titles, p["slug"])))
             else:
                 items_html.append(render_list_item(item, root))
 
@@ -1933,20 +2015,29 @@ def render_post_page(p, posts_by_slug: dict) -> str:
         total = len(trivia_items)
         progress_html = f"""  <div class="list-item-text">
     <div class="game-progress" id="game-progress" data-total="{total}">
-      <span class="game-progress-count">0</span> / {total} revealed
+      Score <span class="game-progress-score">0</span> &middot; <span class="game-progress-count">0</span> / {total} played
     </div>
   </div>
 """
         trivia_share = share_row(
             canonical_path, p["title"],
             label="Share your score",
-            share_text=f"I just cleared all {total} in The Clapperboard's guessing game 🎯",
+            share_text=f"I just played \"{p['title']}\" on The Clapperboard 🎬",
             row_id="trivia-complete-share",
         )
-        complete_html = f"""  <div class="game-complete" id="game-complete" hidden>
-    <p class="game-complete-text">🎉 You cleared all {total}. Nice work.</p>
-    <a class="game-complete-flickle" {flickle_attrs("game-finish", "trivia")}>Ready for a harder one? Play today's Flickle →</a>
-{trivia_share}  </div>
+        nxt = next_clue_game(p, posts_by_slug)
+        next_html = f"""    <a class="game-next" href="{root}posts/{esc(nxt['slug'])}/index.html" data-next="{esc(nxt['slug'])}">
+      <span class="game-next-eyebrow">Next game</span>
+      <span class="game-next-title">{esc(nxt['title'])} →</span>
+    </a>
+""" if nxt else ""
+        complete_html = f"""  <div class="game-complete clue-complete" id="game-complete" data-title="{esc(p['title'])}" hidden>
+    <p class="game-complete-eyebrow">Final score</p>
+    <p class="game-complete-score"><span id="clue-final-score">0</span>/{total}</p>
+    <p class="game-complete-grid" id="clue-final-grid" aria-hidden="true"></p>
+    <p class="game-complete-sub" id="clue-final-verdict"></p>
+{trivia_share}{next_html}    <a class="game-complete-flickle" {flickle_attrs("game-finish", "trivia")}>Want a harder one? Play today's Flickle →</a>
+  </div>
 """
 
     related_posts = pick_related_posts(p, posts_by_slug)
@@ -1985,7 +2076,7 @@ def render_post_page(p, posts_by_slug: dict) -> str:
       <p class="post-dek">{esc(p.get('dek', ''))}</p>
 {meta_line}
     </div>
-    <div class="post-cover"><img src="{esc(p['cover_image'])}" alt="{esc(p['title'])}" loading="lazy"></div>
+    <div class="post-cover">{cover_html(p)}</div>
     <div class="list-item-text">
 {share_row(canonical_path, p['title'])}
     </div>
@@ -2019,7 +2110,7 @@ def render_post_page(p, posts_by_slug: dict) -> str:
         canonical_path,
         body,
         root,
-        image=p.get("cover_image", ""),
+        image=f"{SITE['url']}/{GAME_SHARE_IMAGE}" if is_clue_game(p) else p.get("cover_image", ""),
         schema=post_schema(p),
     )
 
