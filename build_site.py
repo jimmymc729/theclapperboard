@@ -340,14 +340,14 @@ def cover_html(p, cls: str = "") -> str:
     items = [it for it in p.get("items") or [] if "emoji" in it or "quote" in it]
     if "emoji" in items[0]:
         glyph = f'<span class="mystery-emoji">{esc(items[0]["emoji"])}</span>'
-        label = "Guess the movie from the emoji"
+        label = "Name it from the emoji"
     else:
         glyph = '<span class="mystery-quote">&ldquo;&nbsp;&rdquo;</span>'
-        label = "Guess the movie from one line"
+        label = "Name it from one line"
     return f"""<div class="mystery-cover{cls}" role="img" aria-label="{esc(p['title'])}">
         {glyph}
         <span class="mystery-label">{label}</span>
-        <span class="mystery-count">{len(items)} movies &middot; can you name them?</span>
+        <span class="mystery-count">{len(items)} to guess &middot; how many can you get?</span>
       </div>"""
 
 
