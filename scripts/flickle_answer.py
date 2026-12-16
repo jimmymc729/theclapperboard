@@ -68,8 +68,34 @@ def main_script(html: str) -> str:
             return b
     sys.exit("Flickle page changed: could not find pickWeightedMovie")
 
+NODE_RUNNER = r"""
+const vm = require("vm"), fs = require("fs");
+const src = JSON.parse(fs.readFileSync(0, "utf8"));
+const ctx = vm.createContext({});
+vm.runInContext(src.prelude, ctx);
+try { vm.runInContext(src.code, ctx, { timeout: 120000 }); }
+catch (e) { if (!String(e && e.message).includes("__FLICKLE_DONE__")) throw e; }
+process.stdout.write(String(vm.runInContext("globalThis.__ANSWER", ctx)));
+"""
+
+def run_in_node(prelude: str, code: str) -> str:
+    """Same as the quickjs path, in Node's vm (a fresh global like quickjs).
+    Used where the quickjs wheel isn't available (e.g. Python 3.13)."""
+    import shutil, subprocess
+    node = shutil.which("node")
+    if not node:
+        sys.exit("Neither the quickjs package nor node is available to run Flickle's code")
+    r = subprocess.run([node, "-e", NODE_RUNNER], input=json.dumps({"prelude": prelude, "code": code}),
+                       capture_output=True, text=True, timeout=180)
+    if r.returncode != 0 or not r.stdout.strip():
+        sys.exit("node could not run Flickle's code: " + r.stderr[-800:])
+    return r.stdout
+
 def answer_for(date_key: str, html: str) -> dict:
-    import quickjs
+    try:
+        import quickjs
+    except ImportError:
+        quickjs = None
     y, m, d = map(int, date_key.split("-"))
     code = main_script(html)
     marker = re.search(r"const answer = customMode \? customMovie : pickWeightedMovie\([^;]*\);", code)
@@ -78,18 +104,22 @@ def answer_for(date_key: str, html: str) -> dict:
     capture = ('globalThis.__ANSWER = JSON.stringify({key: puzzleKey, mode: gameMode, movie: answer});'
                'throw new Error("__FLICKLE_DONE__");')
     code = code[:marker.end()] + capture + code[marker.end():]
-    ctx = quickjs.Context()
-    ctx.set_memory_limit(1024 * 1024 * 1024)
-    ctx.set_time_limit(120)
     # noon local (the engine runs in this machine's time zone; noon keeps the date safe)
-    ctx.eval(f"var __Y={y},__M={m - 1},__D={d};")
-    ctx.eval(STUBS.replace("__FAKE_NOW_MS__", "new Date(__Y,__M,__D,12,0,0).getTime()"))
-    try:
-        ctx.eval(code)
-    except Exception as e:
-        if "__FLICKLE_DONE__" not in str(e):
-            raise
-    out = json.loads(ctx.eval("globalThis.__ANSWER"))
+    prelude = f"var __Y={y},__M={m - 1},__D={d};" + STUBS.replace(
+        "__FAKE_NOW_MS__", "new Date(__Y,__M,__D,12,0,0).getTime()")
+    if quickjs is None:
+        out = json.loads(run_in_node(prelude, code))
+    else:
+        ctx = quickjs.Context()
+        ctx.set_memory_limit(1024 * 1024 * 1024)
+        ctx.set_time_limit(120)
+        ctx.eval(prelude)
+        try:
+            ctx.eval(code)
+        except Exception as e:
+            if "__FLICKLE_DONE__" not in str(e):
+                raise
+        out = json.loads(ctx.eval("globalThis.__ANSWER"))
     if out["key"] != date_key or out["mode"] != "daily":
         sys.exit(f"Unexpected puzzle key/mode: {out['key']} {out['mode']}")
     mv = out["movie"]
