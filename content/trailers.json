@@ -1,5 +1,81 @@
 [
   {
+    "id": 1372443,
+    "title": "Mr. Irrelevant",
+    "release_date": "2026-12-25",
+    "poster": "https://image.tmdb.org/t/p/w500/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/xhQsgJwT9vSLsqNWQCqKEgx6A1G.jpg",
+    "overview": "The last player selected in the 1983 NFL draft by the New York Giants, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells, his newfound love, and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.",
+    "theatrical": true,
+    "trailer_published": "2026-12-16T15:00:11.000Z",
+    "videos": [
+      {
+        "key": "JekP9UleNaQ",
+        "name": "Final Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-16T15:00:11.000Z"
+      },
+      {
+        "key": "5DddMUVQ5xQ",
+        "name": "New Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-23T17:00:14.000Z"
+      },
+      {
+        "key": "cwVE1qf6Ixs",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-13T15:00:05.000Z"
+      },
+      {
+        "key": "spBmRZwautw",
+        "name": "Tickets on sale now for the most inspiring movie of the year.",
+        "type": "Teaser",
+        "published_at": "2026-12-08T17:31:16.000Z"
+      }
+    ],
+    "popularity": 8.42,
+    "original_language": "en"
+  },
+  {
+    "id": 1300926,
+    "title": "The Angry Birds Movie 3",
+    "release_date": "2026-12-23",
+    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
+    "theatrical": true,
+    "trailer_published": "2026-12-16T10:52:20.000Z",
+    "videos": [
+      {
+        "key": "FjYzudbOzlY",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-11-04T13:59:35.000Z"
+      },
+      {
+        "key": "a9DB_aUMzME",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-29T13:00:01.000Z"
+      },
+      {
+        "key": "IEo3_mRsj0s",
+        "name": "\"Guess Who?\"",
+        "type": "Teaser",
+        "published_at": "2026-12-16T10:52:20.000Z"
+      },
+      {
+        "key": "EjT0RNPT54A",
+        "name": "Your Whole Feed in One Movie!",
+        "type": "Teaser",
+        "published_at": "2026-12-16T04:00:10.000Z"
+      }
+    ],
+    "popularity": 23.82,
+    "original_language": "en"
+  },
+  {
     "id": 1534061,
     "title": "The Young People",
     "release_date": "2027-08-20",
@@ -84,44 +160,6 @@
     "original_language": "en"
   },
   {
-    "id": 1300926,
-    "title": "The Angry Birds Movie 3",
-    "release_date": "2026-12-23",
-    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
-    "theatrical": true,
-    "trailer_published": "2026-12-14T23:33:44.000Z",
-    "videos": [
-      {
-        "key": "FjYzudbOzlY",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-11-04T13:59:35.000Z"
-      },
-      {
-        "key": "a9DB_aUMzME",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-06-29T13:00:01.000Z"
-      },
-      {
-        "key": "ISgGkXNJmyE",
-        "name": "TV Spots: \"A Family Story Like No Other\"",
-        "type": "Teaser",
-        "published_at": "2026-12-14T23:33:44.000Z"
-      },
-      {
-        "key": "jCpLSRpq46E",
-        "name": "Slingshot",
-        "type": "Teaser",
-        "published_at": "2026-12-14T18:32:45.000Z"
-      }
-    ],
-    "popularity": 23.82,
-    "original_language": "en"
-  },
-  {
     "id": 1090869,
     "title": "The Lord of the Rings: The Hunt for Gollum",
     "release_date": "2027-12-17",
@@ -183,7 +221,7 @@
     "id": 1170608,
     "title": "Dune: Part Three",
     "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
     "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
     "theatrical": true,
@@ -221,7 +259,7 @@
     "id": 1260649,
     "title": "Jumanji: Open World",
     "release_date": "2026-12-25",
-    "poster": "https://image.tmdb.org/t/p/w500/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
     "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its chaos into our world.",
     "theatrical": true,
@@ -582,6 +620,32 @@
     "original_language": "en"
   },
   {
+    "id": 1718699,
+    "title": "Not Alone",
+    "release_date": "2027-04-16",
+    "poster": "https://image.tmdb.org/t/p/w500/rcTPOhSlqNd30fdVJPjfc6X6nx1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/pu9qQUWDfWdp50Cy6sz9Apd9K7P.jpg",
+    "overview": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance\u2014only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
+    "theatrical": true,
+    "trailer_published": "2026-12-09T15:58:32.000Z",
+    "videos": [
+      {
+        "key": "XP4GCk7IcuY",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-09T15:58:32.000Z"
+      },
+      {
+        "key": "wtUdmUTNbO4",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-30T15:01:59.000Z"
+      }
+    ],
+    "popularity": 6.89,
+    "original_language": "en"
+  },
+  {
     "id": 1566920,
     "title": "The Apothecary Diaries: The Late Lady's Treasure",
     "release_date": "2027-03-26",
@@ -631,38 +695,6 @@
       }
     ],
     "popularity": 5.34,
-    "original_language": "en"
-  },
-  {
-    "id": 1372443,
-    "title": "Mr. Irrelevant",
-    "release_date": "2026-12-25",
-    "poster": "https://image.tmdb.org/t/p/w500/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/xhQsgJwT9vSLsqNWQCqKEgx6A1G.jpg",
-    "overview": "The last player selected in the 1983 NFL draft by the New York Giants, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells, his newfound love, and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.",
-    "theatrical": true,
-    "trailer_published": "2026-12-08T17:31:16.000Z",
-    "videos": [
-      {
-        "key": "5DddMUVQ5xQ",
-        "name": "New Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-23T17:00:14.000Z"
-      },
-      {
-        "key": "cwVE1qf6Ixs",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-13T15:00:05.000Z"
-      },
-      {
-        "key": "spBmRZwautw",
-        "name": "Tickets on sale now for the most inspiring movie of the year.",
-        "type": "Teaser",
-        "published_at": "2026-12-08T17:31:16.000Z"
-      }
-    ],
-    "popularity": 8.42,
     "original_language": "en"
   },
   {
@@ -721,7 +753,7 @@
     "id": 1306322,
     "title": "Spaceballs: The New One",
     "release_date": "2027-04-23",
-    "poster": "https://image.tmdb.org/t/p/w500/hpL58seyWxFiqYEA3zAN7CBJ37q.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/xwwWL9qkjeTuxF3CfFtwY5UStIv.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/iXNIjG6blR7YvJoJJAvbBrO4ZXh.jpg",
     "overview": "Forty years after the events of the first Spaceballs, the galaxy is once again under threat. A threat so evil, so unstoppable, so completely lacking in any original ideas, that it has vowed to bring back the past... every last bit of it. With Lone Starr in hiding, Queen Vespa on the throne, and the Schwartz stretched thinner than a franchise releasing TV episodes theatrically, the only hope for the galaxy is Vespa's undisciplined son, Prince Starburst, and a mysterious Palace advisor named Destiny. Together, they must find Lone Starr, Yogurt, and any other iconic legacy characters fans are demanding before they discover the hard way that, while some threats you can fight, the reboot is not one of them.",
     "theatrical": true,
@@ -741,6 +773,26 @@
       }
     ],
     "popularity": 9.6,
+    "original_language": "en"
+  },
+  {
+    "id": 1554353,
+    "title": "The Simpsons vs. the Future: The Movie",
+    "release_date": "2027-09-03",
+    "poster": "https://image.tmdb.org/t/p/w500/rgjhlRfSSPmAN8mtDROw3NZsn1K.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/moJRnabE13YGQRy5BPIdEOVMCb6.jpg",
+    "overview": "Twenty years after their big-screen debut, the Simpsons are back in theaters, and this time they\u2019re taking on their future selves.",
+    "theatrical": true,
+    "trailer_published": "2026-12-07T17:00:28.000Z",
+    "videos": [
+      {
+        "key": "mbkjiQ4JYnw",
+        "name": "The Simpsons will Return to Theaters",
+        "type": "Teaser",
+        "published_at": "2026-12-07T17:00:28.000Z"
+      }
+    ],
+    "popularity": 6.21,
     "original_language": "en"
   },
   {
@@ -939,7 +991,7 @@
     "id": 1567605,
     "title": "Ebenezer",
     "release_date": "2026-11-13",
-    "poster": "https://image.tmdb.org/t/p/w500/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/qkaHqrtTois7OdnBDQ79q1aqeml.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
     "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
     "theatrical": true,
@@ -979,7 +1031,7 @@
     "release_date": "2026-12-10",
     "poster": "https://image.tmdb.org/t/p/w500/dJ5C16tdpi1OJ5wGAlZUi3AlkAI.jpg",
     "backdrop": "",
-    "overview": "",
+    "overview": "Seenu and Srilatha's arranged marriage in a Telangana village blossoms into love, until misunderstandings push them towards an Idupu Kayitham, the divorce paper.",
     "theatrical": false,
     "trailer_published": "2026-12-05T11:30:04.000Z",
     "videos": [
@@ -1032,29 +1084,41 @@
     "original_language": "en"
   },
   {
-    "id": 1268053,
-    "title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
-    "release_date": "2027-01-21",
-    "poster": "https://image.tmdb.org/t/p/w500/lLoL2xtH0STFTIBvmN0PGaQILyg.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/htMaNPQfNvtbOJf1VY0pliSHMqu.jpg",
-    "overview": "Fifteen years after Pooh, Tigger, and Rabbit are captured and turned into attractions for the sinister Woozles Circus, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother\u2019s disappearance to the circus, Momo and her best friend Billie take jobs inside the bizarre traveling show to uncover the truth.  Behind the bright lights and carnival magic, they discover a nightmare: the circus hides monstrous half-human creatures, violent secrets, and a trail of missing victims. As Pooh and the others struggle under cruel captivity, their bloodthirsty instincts begin to resurface, turning the carnival into a slaughterhouse.  Trapped inside a deadly world of twisted fairy tales and brutal horrors, Momo must unravel the connection between her mother and the circus before she and Billie become the next victims of the Woozles\u2019 terrifying show.",
-    "theatrical": true,
-    "trailer_published": "2026-12-04T03:00:36.000Z",
+    "id": 1643567,
+    "title": "Ghosts: The Possession of Button House",
+    "release_date": "2026-10-23",
+    "poster": "https://image.tmdb.org/t/p/w500/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
+    "overview": "It's a matter of life and death for Alison, Mike, Mia and the Ghosts.",
+    "theatrical": false,
+    "trailer_published": "2026-12-04T17:26:57.000Z",
     "videos": [
       {
-        "key": "VpayIL-9kg4",
+        "key": "iLKGXt5JHKk",
         "name": "Official Trailer",
         "type": "Trailer",
-        "published_at": "2026-12-04T03:00:36.000Z"
+        "published_at": "2026-09-15T09:00:11.000Z"
       },
       {
-        "key": "swcW56xOU3o",
+        "key": "enE6YJoy-n0",
         "name": "Official Trailer",
         "type": "Trailer",
-        "published_at": "2026-10-28T20:33:29.000Z"
+        "published_at": "2026-06-22T14:30:23.000Z"
+      },
+      {
+        "key": "q7cK4La6OZ8",
+        "name": "Ghosts: The Possession of Button House is available to watch at home on December 7th.",
+        "type": "Teaser",
+        "published_at": "2026-12-04T17:26:57.000Z"
+      },
+      {
+        "key": "eScEV48YjT8",
+        "name": "heading to the cinema this weekend? Julian would like a moment of your time.",
+        "type": "Teaser",
+        "published_at": "2026-11-06T14:03:15.000Z"
       }
     ],
-    "popularity": 4.41,
+    "popularity": 9.76,
     "original_language": "en"
   },
   {
@@ -1140,6 +1204,44 @@
     ],
     "popularity": 0.98,
     "original_language": "en"
+  },
+  {
+    "id": 1381071,
+    "title": "Godzilla Minus Zero",
+    "release_date": "2026-11-06",
+    "poster": "https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+    "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+    "theatrical": true,
+    "trailer_published": "2026-12-02T15:00:35.000Z",
+    "videos": [
+      {
+        "key": "XbWoyfA44qA",
+        "name": "Minus Color Official Trailer [Subtitled]",
+        "type": "Trailer",
+        "published_at": "2026-12-02T15:00:35.000Z"
+      },
+      {
+        "key": "Pu0pH5BuCPM",
+        "name": "Official Trailer 3 [Subtitled]",
+        "type": "Trailer",
+        "published_at": "2026-11-05T17:00:30.000Z"
+      },
+      {
+        "key": "pWJjYoqVSjQ",
+        "name": "Official Trailer 2 [Subtitled]",
+        "type": "Trailer",
+        "published_at": "2026-10-11T12:00:36.000Z"
+      },
+      {
+        "key": "-9MA9BnA7Uo",
+        "name": "Official UK Trailer [Subtitled]",
+        "type": "Trailer",
+        "published_at": "2026-09-08T14:00:05.000Z"
+      }
+    ],
+    "popularity": 49.86,
+    "original_language": "ja"
   },
   {
     "id": 1402181,
@@ -1246,26 +1348,6 @@
     "original_language": "en"
   },
   {
-    "id": 701244,
-    "title": "The Take",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9kBIW4o8xE137IE6XbLdnxXlgTn.jpg",
-    "overview": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
-    "theatrical": true,
-    "trailer_published": "2026-12-01T14:00:00.000Z",
-    "videos": [
-      {
-        "key": "XR0zx5NUu-I",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-12-01T14:00:00.000Z"
-      }
-    ],
-    "popularity": 4.41,
-    "original_language": "en"
-  },
-  {
     "id": 1623160,
     "title": "Proxies",
     "release_date": "2026-12-11",
@@ -1354,26 +1436,6 @@
     ],
     "popularity": 10.87,
     "original_language": "en"
-  },
-  {
-    "id": 1503283,
-    "title": "Makkal Kaavalan",
-    "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/1eGwXKgRElxN1b80wK6qk6ddteg.jpg",
-    "overview": "Ambethkar is an honest trainee police officer who tries to do his job sincerely in a caste-divided region with warring factions, only to face hostility from within the system and locals as his fight for dignity turns him into an unintended protector of the people.",
-    "theatrical": false,
-    "trailer_published": "2026-11-30T15:39:20.000Z",
-    "videos": [
-      {
-        "key": "dd8HECibD_E",
-        "name": "Makkal Kaavalan \u2013 Official Tamil Movie Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-30T15:39:20.000Z"
-      }
-    ],
-    "popularity": 4.83,
-    "original_language": "ta"
   },
   {
     "id": 656908,
@@ -1504,6 +1566,44 @@
     "original_language": "en"
   },
   {
+    "id": 1084409,
+    "title": "A Talent for Murder",
+    "release_date": "2026-10-23",
+    "poster": "https://image.tmdb.org/t/p/w500/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
+    "overview": "A young man travels from New York to Switzerland to try to persuade acclaimed thriller writer Patricia Highsmith to write one final installment of her Tom Ripley series, with his efforts gradually turning more sinister.",
+    "theatrical": true,
+    "trailer_published": "2026-11-24T18:00:26.000Z",
+    "videos": [
+      {
+        "key": "2AMYg6UmmjM",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-03T20:30:50.000Z"
+      },
+      {
+        "key": "IzFgGhFrx0o",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-08-28T16:13:18.000Z"
+      },
+      {
+        "key": "z6TwabAewUs",
+        "name": "Helen Mirren's Coldest Lines",
+        "type": "Teaser",
+        "published_at": "2026-11-24T18:00:26.000Z"
+      },
+      {
+        "key": "OIcwsuYcQ7Q",
+        "name": "In UK Cinemas November 20",
+        "type": "Teaser",
+        "published_at": "2026-11-01T18:16:54.000Z"
+      }
+    ],
+    "popularity": 9.22,
+    "original_language": "en"
+  },
+  {
     "id": 1473784,
     "title": "Bunker",
     "release_date": "2026-12-11",
@@ -1527,32 +1627,6 @@
       }
     ],
     "popularity": 5.11,
-    "original_language": "en"
-  },
-  {
-    "id": 1370191,
-    "title": "Tender Loving Care",
-    "release_date": "2026-12-11",
-    "poster": "https://image.tmdb.org/t/p/w500/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
-    "overview": "A government child protection worker moves back in with her upbeat best friend, a social services officer struggling with daily hostility, while her aging parents worry about her happiness amid their own family crisis.",
-    "theatrical": true,
-    "trailer_published": "2026-11-23T20:15:09.000Z",
-    "videos": [
-      {
-        "key": "t-yPlxz2i3Y",
-        "name": "Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-11-23T20:15:09.000Z"
-      },
-      {
-        "key": "-CDgxJgiQY4",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-05T12:59:33.000Z"
-      }
-    ],
-    "popularity": 4.71,
     "original_language": "en"
   },
   {
@@ -1643,6 +1717,44 @@
       }
     ],
     "popularity": 97.39,
+    "original_language": "en"
+  },
+  {
+    "id": 1384758,
+    "title": "Ice Age: Boiling Point",
+    "release_date": "2027-02-05",
+    "poster": "https://image.tmdb.org/t/p/w500/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
+    "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat \u2013 this time joined by Baby Scrat and the enormous Jurassic Scrat \u2013 and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
+    "theatrical": true,
+    "trailer_published": "2026-11-19T17:15:28.000Z",
+    "videos": [
+      {
+        "key": "uYtay82EPfk",
+        "name": "Official International Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-19T17:15:28.000Z"
+      },
+      {
+        "key": "e67Qtn_3hkc",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-19T17:00:11.000Z"
+      },
+      {
+        "key": "3fjmjX0QOIg",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-06-04T16:00:18.000Z"
+      },
+      {
+        "key": "f93TgnGk66k",
+        "name": "In Theaters in 2026",
+        "type": "Teaser",
+        "published_at": "2024-11-08T19:39:09.000Z"
+      }
+    ],
+    "popularity": 12.37,
     "original_language": "en"
   },
   {
@@ -2374,11 +2486,31 @@
     "original_language": "en"
   },
   {
+    "id": 1690098,
+    "title": "Sidelined 3: End Game",
+    "release_date": "2026-11-26",
+    "poster": "https://image.tmdb.org/t/p/w500/aFJ06nRgATIASqUQQU8NROJy7ll.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/504d0Q9TpwPFlCTIa4OY0F2DVX.jpg",
+    "overview": "A rising college football star arrives in New York as a Heisman hopeful, but his visit takes a personal turn when he reconnects with his former high school sweetheart, who is focused on building a new life without him.",
+    "theatrical": false,
+    "trailer_published": "2026-11-05T15:01:39.000Z",
+    "videos": [
+      {
+        "key": "7PdTI2IslE8",
+        "name": "Sidelined 3: End Game | Official Trailer | Tubi Original",
+        "type": "Trailer",
+        "published_at": "2026-11-05T15:01:39.000Z"
+      }
+    ],
+    "popularity": 6.67,
+    "original_language": "en"
+  },
+  {
     "id": 1515392,
     "title": "Bad Day",
     "release_date": "2026-12-11",
     "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
     "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
     "theatrical": false,
     "trailer_published": "2026-11-05T15:00:00.000Z",
@@ -3126,32 +3258,6 @@
     "original_language": "es"
   },
   {
-    "id": 1050981,
-    "title": "Being Heumann",
-    "release_date": "2026-11-06",
-    "poster": "https://image.tmdb.org/t/p/w500/ouGH1PS0xjDyfTQOhppn7QzJqQZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
-    "overview": "Scrappy, defiant, and done being treated like a burden, Judy Heumann turns her outrage into a revolution. In 1977, she and more than 100 disability rights protestors send a very loud message: The system is broken\u2014not us.",
-    "theatrical": true,
-    "trailer_published": "2026-10-12T16:00:00.000Z",
-    "videos": [
-      {
-        "key": "CQp2pUXLvJk",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-12T16:00:00.000Z"
-      },
-      {
-        "key": "9INUY8uKRyU",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-08-27T17:18:59.000Z"
-      }
-    ],
-    "popularity": 4.73,
-    "original_language": "en"
-  },
-  {
     "id": 1570488,
     "title": "A Dog's Perfect Christmas",
     "release_date": "2026-11-04",
@@ -3250,6 +3356,32 @@
     "original_language": "en"
   },
   {
+    "id": 1480276,
+    "title": "Inherit",
+    "release_date": "2026-11-19",
+    "poster": "https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
+    "overview": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+    "theatrical": false,
+    "trailer_published": "2026-10-08T07:25:09.000Z",
+    "videos": [
+      {
+        "key": "Iho_Pe9VqkM",
+        "name": "\u0e04\u0e38\u0e13\u0e22\u0e32\u0e22\u0e27\u0e23\u0e19\u0e32\u0e0f | \u0e15\u0e31\u0e27\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e32\u0e07\u0e01\u0e32\u0e23 | 19 \u0e1e.\u0e22. \u0e43\u0e19\u0e42\u0e23\u0e07\u0e20\u0e32\u0e1e\u0e22\u0e19\u0e15\u0e23\u0e4c",
+        "type": "Trailer",
+        "published_at": "2026-10-08T07:25:09.000Z"
+      },
+      {
+        "key": "PUIt5ZJuL9k",
+        "name": "\u0e15\u0e31\u0e27\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e41\u0e23\u0e01\u0e20\u0e32\u0e1e\u0e22\u0e19\u0e15\u0e23\u0e4c \u2018\u0e04\u0e38\u0e13\u0e22\u0e32\u0e22\u0e27\u0e23\u0e19\u0e32\u0e0f\u2019 | INHERIT Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-08-05T10:00:04.000Z"
+      }
+    ],
+    "popularity": 50.87,
+    "original_language": "th"
+  },
+  {
     "id": 1543469,
     "title": "Heartland",
     "release_date": "2026-11-13",
@@ -3305,26 +3437,6 @@
       }
     ],
     "popularity": 22.6,
-    "original_language": "en"
-  },
-  {
-    "id": 1630464,
-    "title": "Clarissa",
-    "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/dRa0MqKx6HHMsO0ju6KAp6F8fHK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg",
-    "overview": "Across a single day in Lagos, Clarissa prepares to host a high society party at her home, as her complicated past begins to consume her, in the form of now-distant friends and loves from her youth. Simultaneously, Septimus, a young soldier, is haunted by his own memories of the horrors he has witnessed and endured. As perspectives traverse past and present, across the bourgeois and those too easily forgotten by society, a delicate portrait of contemporary Nigeria emerges.",
-    "theatrical": true,
-    "trailer_published": "2026-10-01T16:00:15.000Z",
-    "videos": [
-      {
-        "key": "sJAqmdXaM8U",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-01T16:00:15.000Z"
-      }
-    ],
-    "popularity": 4.72,
     "original_language": "en"
   },
   {
@@ -3440,6 +3552,26 @@
     "original_language": "en"
   },
   {
+    "id": 1154730,
+    "title": "La Gradiva",
+    "release_date": "2026-12-18",
+    "poster": "https://image.tmdb.org/t/p/w500/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/kt8bR6HCWto7MRzLy1J67OVeOpy.jpg",
+    "overview": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
+    "theatrical": true,
+    "trailer_published": "2026-09-18T23:08:33.000Z",
+    "videos": [
+      {
+        "key": "5yY6V9MbEoE",
+        "name": "Official Trailer [Subtitled]",
+        "type": "Trailer",
+        "published_at": "2026-09-18T23:08:33.000Z"
+      }
+    ],
+    "popularity": 5.73,
+    "original_language": "fr"
+  },
+  {
     "id": 1437511,
     "title": "How to Rob a Bank",
     "release_date": "2026-11-13",
@@ -3476,26 +3608,6 @@
     ],
     "popularity": 94.21,
     "original_language": "en"
-  },
-  {
-    "id": 1654940,
-    "title": "One Year to Live, Buy a Man",
-    "release_date": "2026-11-05",
-    "poster": "https://image.tmdb.org/t/p/w500/fez7kLyGzpowduJapTFZZ1feCS0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/6vGH7JZFLzFawpwCcnNweF8j3KD.jpg",
-    "overview": "Given a year to live, frugal 40-year-old Yui finally lets herself spend: \"buying\" nightclub host Sena. What begins as a contract takes an unexpected turn.",
-    "theatrical": false,
-    "trailer_published": "2026-09-15T23:00:00.000Z",
-    "videos": [
-      {
-        "key": "WH-RRKQGdJ8",
-        "name": "Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-09-15T23:00:00.000Z"
-      }
-    ],
-    "popularity": 4.74,
-    "original_language": "ja"
   },
   {
     "id": 1771194,
@@ -3722,32 +3834,6 @@
     "original_language": "en"
   },
   {
-    "id": 1567149,
-    "title": "Kamen Rider Kabuto 20th: \u200b\u200bThe One Who Inherits the Heavens",
-    "release_date": "2026-11-06",
-    "poster": "https://image.tmdb.org/t/p/w500/5LBfnGFPXn5hUmywY7L4jDTEi9E.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/A9D1tp0USj38oBIFk32P3YVouo3.jpg",
-    "overview": "20 years after the events of the series, humans and Worms are walking towards the path of coexistence. However, ZECT is secretly developing a new Masked Rider System. Yui Kagami, the son of Arata Kagami/Kamen Rider Gatack is qualified to use the new system. Arata Kagami also investigates a ZECT conspiracy all by himself, but a shadow of an unexpected person appears before him...!",
-    "theatrical": false,
-    "trailer_published": "2026-07-10T02:00:26.000Z",
-    "videos": [
-      {
-        "key": "Dzi6MrhZH2w",
-        "name": "Kamen Rider Kabuto 20th Anniversary: The One Who Inherits the Heavens - 60-Second Teaser",
-        "type": "Trailer",
-        "published_at": "2026-07-10T02:00:26.000Z"
-      },
-      {
-        "key": "MUv5YoXHT08",
-        "name": "\"Kamen Rider Kabuto 20th Anniversary: \u200b\u200bThe One Who Inherits the Heavens\" Teaser Trailer",
-        "type": "Teaser",
-        "published_at": "2026-03-23T02:14:34.000Z"
-      }
-    ],
-    "popularity": 4.55,
-    "original_language": "ja"
-  },
-  {
     "id": 1594516,
     "title": "Holiday Ever After: A Disney World Wish Come True",
     "release_date": "2026-11-28",
@@ -3778,7 +3864,7 @@
     "title": "Unholy Night",
     "release_date": "2026-12-04",
     "poster": "https://image.tmdb.org/t/p/w500/81ihdQpZDOfsKCQQrsGYLnGMkhu.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/n32q6TVuhIBacyCOGwfGULOKG95.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/qkgrtXdYIdntZmrhz3JolhahXKF.jpg",
     "overview": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
     "theatrical": false,
     "trailer_published": "2026-07-02T15:36:03.000Z",
@@ -3941,7 +4027,7 @@
     "id": 1505644,
     "title": "ENE Repeat",
     "release_date": "2026-11-19",
-    "poster": "https://image.tmdb.org/t/p/w500/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/lyQW4uFvoHWBOYo3WWF3Ke57PPV.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
     "overview": "Vivek and his gang of friends embark on an attempt to create an ambitious survival film.",
     "theatrical": true,
@@ -3956,25 +4042,5 @@
     ],
     "popularity": 5.09,
     "original_language": "te"
-  },
-  {
-    "id": 1824685,
-    "title": "Who Killed the Banker's Widow?",
-    "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/9n7qh21FnsS2mO7dIIHK61Q6vxy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
-    "overview": "The crime scene is a car wash \u2014 that belongs to her own family. When a wealthy Spanish widow turns up dead, the suspects are all in her inner circle.",
-    "theatrical": false,
-    "trailer_published": "2025-05-19T08:00:00.000Z",
-    "videos": [
-      {
-        "key": "DETBsFN1iqg",
-        "name": "A Widow's Game | Official Trailer | Netflix",
-        "type": "Trailer",
-        "published_at": "2025-05-19T08:00:00.000Z"
-      }
-    ],
-    "popularity": 4.65,
-    "original_language": "es"
   }
 ]
