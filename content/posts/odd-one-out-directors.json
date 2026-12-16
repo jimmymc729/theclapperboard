@@ -1,0 +1,190 @@
+{
+  "slug": "odd-one-out-directors",
+  "title": "Odd One Out: Eight Directors, Four Movies Each. Find The Imposter",
+  "dek": "Nolan, Spielberg, Tarantino and five more. In every round one film belongs to somebody else, and some of the imposters are sneaky.",
+  "category": "Games",
+  "cover_image": "https://image.tmdb.org/t/p/w500/ygBWtUkOpUXmrpMNULAUPhtY2eT.jpg",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T23:15:49.339876+00:00",
+  "intro": "Each round names a director and four movies. Three are theirs. Tap the one that isn't.",
+  "items": [
+    {
+      "number": 1,
+      "pick": "odd",
+      "question": "Three of these were directed by Christopher Nolan. Which one wasn't?",
+      "options": [
+        {
+          "title": "Memento"
+        },
+        {
+          "title": "The Prestige"
+        },
+        {
+          "title": "Arrival"
+        },
+        {
+          "title": "Interstellar"
+        }
+      ],
+      "answer": "Arrival",
+      "reveal_text": "Arrival is Denis Villeneuve's. Memento, The Prestige and Interstellar are all Nolan.",
+      "reveal_image": "https://image.tmdb.org/t/p/w500/ygBWtUkOpUXmrpMNULAUPhtY2eT.jpg"
+    },
+    {
+      "number": 2,
+      "pick": "odd",
+      "question": "Three of these were directed by Steven Spielberg. Which one wasn't?",
+      "options": [
+        {
+          "title": "Poltergeist"
+        },
+        {
+          "title": "Jaws"
+        },
+        {
+          "title": "Hook"
+        },
+        {
+          "title": "Minority Report"
+        }
+      ],
+      "answer": "Poltergeist",
+      "reveal_text": "Tobe Hooper directed Poltergeist. Spielberg co-wrote and produced it, and people still argue about how much he steered the set.",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/bvkPno6U02lLyvPWCnmibq4eIaN.jpg"
+    },
+    {
+      "number": 3,
+      "pick": "odd",
+      "question": "Three of these were directed by James Cameron. Which one wasn't?",
+      "options": [
+        {
+          "title": "The Abyss"
+        },
+        {
+          "title": "True Lies"
+        },
+        {
+          "title": "Aliens"
+        },
+        {
+          "title": "Predator"
+        }
+      ],
+      "answer": "Predator",
+      "reveal_text": "Predator is John McTiernan's. The Abyss, True Lies and Aliens are all Cameron.",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/x6aNbv9hCgBolIbnwlocwzhS9Eq.jpg"
+    },
+    {
+      "number": 4,
+      "pick": "odd",
+      "question": "Three of these were directed by Quentin Tarantino. Which one wasn't?",
+      "options": [
+        {
+          "title": "Reservoir Dogs"
+        },
+        {
+          "title": "Snatch"
+        },
+        {
+          "title": "Jackie Brown"
+        },
+        {
+          "title": "The Hateful Eight"
+        }
+      ],
+      "answer": "Snatch",
+      "reveal_text": "Snatch is Guy Ritchie's. Easy to mix up: fast talk, criminals, lots of swearing.",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/zky54sJji2fFfP9wihhxi4IPwgB.jpg"
+    },
+    {
+      "number": 5,
+      "pick": "odd",
+      "question": "Three of these were directed by Ridley Scott. Which one wasn't?",
+      "options": [
+        {
+          "title": "Alien"
+        },
+        {
+          "title": "Gladiator"
+        },
+        {
+          "title": "The Fifth Element"
+        },
+        {
+          "title": "Black Hawk Down"
+        }
+      ],
+      "answer": "The Fifth Element",
+      "reveal_text": "The Fifth Element is Luc Besson's. Alien, Gladiator and Black Hawk Down are all Scott.",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/bx1W729hyWQqNQoiq9LsX30FBf.jpg"
+    },
+    {
+      "number": 6,
+      "pick": "odd",
+      "question": "Three of these were directed by Alfred Hitchcock. Which one wasn't?",
+      "options": [
+        {
+          "title": "Rear Window"
+        },
+        {
+          "title": "Vertigo"
+        },
+        {
+          "title": "Psycho"
+        },
+        {
+          "title": "Rosemary's Baby"
+        }
+      ],
+      "answer": "Rosemary's Baby",
+      "reveal_text": "Rosemary's Baby is Roman Polanski's. It feels like Hitchcock, which is why it's here.",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/qszuXKhzYR24oRpsmh7eZaPbvL8.jpg"
+    },
+    {
+      "number": 7,
+      "pick": "odd",
+      "question": "Three of these were directed by Wes Anderson. Which one wasn't?",
+      "options": [
+        {
+          "title": "Napoleon Dynamite"
+        },
+        {
+          "title": "Rushmore"
+        },
+        {
+          "title": "Moonrise Kingdom"
+        },
+        {
+          "title": "Isle of Dogs"
+        }
+      ],
+      "answer": "Napoleon Dynamite",
+      "reveal_text": "Napoleon Dynamite is Jared Hess's. The deadpan and the symmetry fool a lot of people.",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/sUGwd2X3G5VJcgc2vju7BPTEcI2.jpg"
+    },
+    {
+      "number": 8,
+      "pick": "odd",
+      "question": "Three of these were directed by the Coen brothers. Which one wasn't?",
+      "options": [
+        {
+          "title": "Fargo"
+        },
+        {
+          "title": "There Will Be Blood"
+        },
+        {
+          "title": "Raising Arizona"
+        },
+        {
+          "title": "No Country for Old Men"
+        }
+      ],
+      "answer": "There Will Be Blood",
+      "reveal_text": "There Will Be Blood is Paul Thomas Anderson's. It went up against No Country for Old Men for Best Picture, and the Coens won.",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/3aqBWOTG7PIJQS6Ij0Vz6JQCdeQ.jpg"
+    }
+  ],
+  "sources": [],
+  "related": []
+}
