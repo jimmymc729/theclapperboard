@@ -2528,3 +2528,188 @@ a.quiz-retake-btn {
 .series-card span { color: var(--text-muted); font-size: .92rem; }
 .series-card em { font-style: normal; font-weight: 800; color: var(--accent-dark); margin-top: auto; }
 .series-empty { color: var(--text-muted); }
+
+/* Clue games: four answer buttons under each emoji/quote clue, a score
+   in the progress pill and a final score card (see render_emoji_item()
+   and the clue-game block in script.js). */
+.clue-choices {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 0 0 10px;
+}
+.clue-choice {
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.25;
+  padding: 13px 14px;
+  min-height: 52px;
+  background: var(--bg);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease, opacity 0.15s ease;
+}
+.clue-choice:hover:not(:disabled) {
+  border-color: var(--text);
+  transform: translateY(-1px);
+}
+.clue-choice:disabled { cursor: default; }
+.clue-choice.clue-correct {
+  background: #1fa463;
+  border-color: #1fa463;
+  color: #fff;
+}
+.clue-choice.clue-wrong {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.clue-choice.clue-faded { opacity: 0.4; }
+.clue-status {
+  min-height: 1.4em;
+  margin: 0 0 6px;
+  text-align: center;
+  font-family: var(--font-display);
+  font-weight: 800;
+}
+.clue-status.is-right { color: #1fa463; }
+.clue-status.is-wrong { color: var(--accent-dark); }
+@media (max-width: 420px) {
+  .clue-choices { grid-template-columns: 1fr; }
+}
+
+.game-progress-score {
+  color: #1fa463;
+  font-weight: 900;
+}
+
+.clue-complete { padding: 26px 22px 22px; }
+.game-complete-eyebrow {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #c8c8d0;
+}
+.game-complete-score {
+  margin: 2px 0 6px;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 3rem;
+  line-height: 1;
+}
+.game-complete-grid {
+  margin: 0 0 4px;
+  font-size: 1.15rem;
+  letter-spacing: 2px;
+  word-break: break-all;
+}
+.game-next {
+  display: block;
+  margin: 18px auto 12px;
+  max-width: 440px;
+  padding: 14px 18px;
+  background: var(--accent);
+  border-radius: var(--radius);
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.game-next:hover { background: var(--accent-dark); transform: translateY(-1px); }
+.game-next-eyebrow {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+.game-next-title {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+/* Drawn cover for clue games, so the cover never shows an answer. */
+.mystery-cover {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 26px 16px 18px;
+  box-sizing: border-box;
+  text-align: center;
+  color: #fff;
+  background: radial-gradient(circle at 50% 40%, #2a2a36, #14141a 70%);
+  overflow: hidden;
+}
+.mystery-cover::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 14px;
+  background: repeating-linear-gradient(-45deg, #fff 0 14px, #14141a 14px 28px);
+}
+.mystery-emoji { font-size: clamp(2.2rem, 9vw, 4.2rem); line-height: 1.1; }
+.mystery-quote {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(3rem, 12vw, 6rem);
+  line-height: 0.8;
+  color: var(--gold);
+}
+.mystery-label {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(0.85rem, 2.6vw, 1.25rem);
+}
+.mystery-count {
+  font-family: var(--font-mono);
+  font-size: clamp(0.62rem, 1.8vw, 0.8rem);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #c8c8d0;
+}
+.post-card-image .mystery-cover,
+.trending-item-image .mystery-cover { gap: 4px; padding: 18px 10px 10px; }
+.post-card-image .mystery-emoji,
+.trending-item-image .mystery-emoji { font-size: 2.4rem; }
+.post-card-image .mystery-quote,
+.trending-item-image .mystery-quote { font-size: 3.2rem; }
+.post-card-image .mystery-label,
+.trending-item-image .mystery-label { font-size: 0.85rem; }
+
+/* Clue games: the answer reveal is the fallback, not the main action. */
+.clue-item details.reveal > summary {
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px dashed var(--border);
+  box-shadow: none;
+  font-size: 0.9rem;
+}
+.clue-item details.reveal > summary:hover { color: var(--text); border-color: var(--text-muted); background: transparent; }
+.clue-item details.reveal[open] > summary { display: none; }
+.clue-complete .game-complete-flickle {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: none;
+  font-size: 0.92rem;
+}
+.clue-complete .game-complete-flickle:hover { background: rgba(255, 255, 255, 0.1); }
+.post-card-image .mystery-label,
+.trending-item-image .mystery-label { display: none; }
+.mystery-emoji { white-space: nowrap; }
+.post-card-compact .post-card-image .mystery-count { display: none; }
+.post-card-compact .post-card-image .mystery-emoji { font-size: 1.5rem; }
+.post-card-compact .post-card-image .mystery-quote { font-size: 2.4rem; }
+.post-card-compact .post-card-image .mystery-cover::before { height: 8px; background: repeating-linear-gradient(-45deg, #fff 0 8px, #14141a 8px 16px); }
