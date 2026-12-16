@@ -1253,6 +1253,8 @@ def from_draft_cli():
     ap.add_argument("--opinion", action="store_true")
     ap.add_argument("--flickle-answer", help="JSON file from scripts/flickle_answer.py")
     ap.add_argument("--check-only", action="store_true", help="only run the quality check")
+    ap.add_argument("--series", choices=["box-office", "casting", "behind-the-scenes", "streaming-weekend", "trailer-week"],
+                    help="put the post in one of the site's series (see SERIES in build_site.py)")
     args = ap.parse_args()
 
     draft = json.loads(Path(args.from_draft).read_text(), strict=False)
@@ -1293,6 +1295,8 @@ def from_draft_cli():
                 post["flickle_answer"]["poster"] = TMDB_POSTER_IMG + hits[0]["poster_path"]
         except requests.RequestException:
             pass
+    if args.series:
+        post["series"] = args.series
     CONTENT_DIR.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(post, indent=2) + "\n")
     n_desc = f"quiz, {len(post['quiz']['results'])} results" if post.get("quiz") else f"{len(post['items'])} items"
