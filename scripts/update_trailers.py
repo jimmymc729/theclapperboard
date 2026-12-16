@@ -356,6 +356,10 @@ def main():
             "theatrical": theatrical,
             "trailer_published": trailer_published,
             "videos": videos,
+            # Kept so the homepage shelf can skip obscure titles (see
+            # homepage_trailer_shelf() in build_site.py).
+            "popularity": round(popularity_score.get(movie_id, movie.get("popularity", 0)) or 0, 2),
+            "original_language": movie.get("original_language", ""),
         }
 
     # Counters tracked across ALL passes (not just their "own" pass) — a
