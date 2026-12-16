@@ -84,6 +84,44 @@
     "original_language": "en"
   },
   {
+    "id": 1300926,
+    "title": "The Angry Birds Movie 3",
+    "release_date": "2026-12-23",
+    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
+    "theatrical": true,
+    "trailer_published": "2026-12-14T23:33:44.000Z",
+    "videos": [
+      {
+        "key": "FjYzudbOzlY",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-11-04T13:59:35.000Z"
+      },
+      {
+        "key": "a9DB_aUMzME",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-29T13:00:01.000Z"
+      },
+      {
+        "key": "ISgGkXNJmyE",
+        "name": "TV Spots: \"A Family Story Like No Other\"",
+        "type": "Teaser",
+        "published_at": "2026-12-14T23:33:44.000Z"
+      },
+      {
+        "key": "jCpLSRpq46E",
+        "name": "Slingshot",
+        "type": "Teaser",
+        "published_at": "2026-12-14T18:32:45.000Z"
+      }
+    ],
+    "popularity": 23.82,
+    "original_language": "en"
+  },
+  {
     "id": 1090869,
     "title": "The Lord of the Rings: The Hunt for Gollum",
     "release_date": "2027-12-17",
@@ -764,6 +802,32 @@
     "original_language": "en"
   },
   {
+    "id": 1241052,
+    "title": "Mouse",
+    "release_date": "2026-11-06",
+    "poster": "https://image.tmdb.org/t/p/w500/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg",
+    "overview": "When an introverted high-schooler's life is suddenly upended at the start of the summer, she forms unexpected bonds while navigating the fraught, fragile, and often funny stages of grief.",
+    "theatrical": true,
+    "trailer_published": "2026-12-07T11:36:30.000Z",
+    "videos": [
+      {
+        "key": "pk6UusrLwaM",
+        "name": "MOUSE | OFFICIAL TRAILER | IN CINEMAS JANUARY 29 | Altitude Films",
+        "type": "Trailer",
+        "published_at": "2026-12-07T11:36:30.000Z"
+      },
+      {
+        "key": "sfvh4VZsFuY",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-01T16:01:00.000Z"
+      }
+    ],
+    "popularity": 5.09,
+    "original_language": "en"
+  },
+  {
     "id": 1440769,
     "title": "The Beekeeper 2",
     "release_date": "2027-01-15",
@@ -1026,6 +1090,38 @@
     "original_language": "en"
   },
   {
+    "id": 1419019,
+    "title": "Dawn of Soengsang",
+    "release_date": "2026-12-31",
+    "poster": "https://image.tmdb.org/t/p/w500/sOOxDsgDG8quEHXXf7iyFiA66YJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/fSloCoc1aZBhEi8Q1ehSkX0WPsq.jpg",
+    "overview": "In the era when the communists ruled the city, the red zone of the struggle for power, hid the evil legend of the forest, roaring and fanging, occupying the haunted land for hundreds of years.",
+    "theatrical": true,
+    "trailer_published": "2026-12-03T07:00:01.000Z",
+    "videos": [
+      {
+        "key": "JIhs4ubu4LM",
+        "name": "\u0e2a\u0e21\u0e34\u0e07\u0e17\u0e35\u0e48\u0e40\u0e2a\u0e34\u0e07\u0e2a\u0e32\u0e07 (Dawn Of Soengsang) - Official Trailer [Eng Sub]",
+        "type": "Trailer",
+        "published_at": "2026-12-03T07:00:01.000Z"
+      },
+      {
+        "key": "6UNNOXrHvAo",
+        "name": "\u0e2a\u0e21\u0e34\u0e07\u0e17\u0e35\u0e48\u0e40\u0e2a\u0e34\u0e07\u0e2a\u0e32\u0e07 (Dawn Of Soengsang) - Official Teaser [Eng Sub]",
+        "type": "Teaser",
+        "published_at": "2026-11-03T12:00:05.000Z"
+      },
+      {
+        "key": "anjaY0A92ks",
+        "name": "\u0e2a\u0e21\u0e34\u0e07\u0e17\u0e35\u0e48\u0e40\u0e2a\u0e34\u0e07\u0e2a\u0e32\u0e07 (Dawn Of Soengsang) - FIRST LOOK TEASER [Eng Sub]",
+        "type": "Teaser",
+        "published_at": "2026-09-15T12:00:17.000Z"
+      }
+    ],
+    "popularity": 5.05,
+    "original_language": "th"
+  },
+  {
     "id": 1075981,
     "title": "Visitation",
     "release_date": "2027-01-29",
@@ -1044,44 +1140,6 @@
     ],
     "popularity": 0.98,
     "original_language": "en"
-  },
-  {
-    "id": 1381071,
-    "title": "Godzilla Minus Zero",
-    "release_date": "2026-11-06",
-    "poster": "https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-    "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-    "theatrical": true,
-    "trailer_published": "2026-12-02T15:00:35.000Z",
-    "videos": [
-      {
-        "key": "XbWoyfA44qA",
-        "name": "Minus Color Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-12-02T15:00:35.000Z"
-      },
-      {
-        "key": "Pu0pH5BuCPM",
-        "name": "Official Trailer 3 [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-11-05T17:00:30.000Z"
-      },
-      {
-        "key": "pWJjYoqVSjQ",
-        "name": "Official Trailer 2 [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-10-11T12:00:36.000Z"
-      },
-      {
-        "key": "-9MA9BnA7Uo",
-        "name": "Official UK Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-09-08T14:00:05.000Z"
-      }
-    ],
-    "popularity": 49.86,
-    "original_language": "ja"
   },
   {
     "id": 1402181,
@@ -1266,26 +1324,6 @@
     "original_language": "en"
   },
   {
-    "id": 1499546,
-    "title": "It Will Happen Tonight",
-    "release_date": "2026-10-22",
-    "poster": "https://image.tmdb.org/t/p/w500/g4c8HGej6x1bJxcsQdqL3rbzinY.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
-    "overview": "In Oslo, Thea and Matteo are awaiting the birth of their child. Meanwhile, in Mumbai, Charles asks Greta to marry him in public. Seven years later, in Rome, Matteo is playing tennis when Greta shows up for a match, dressed as a bride. For him it's love at first sight, but she's just married. Life goes on, yet Matteo cannot forget Greta. Seven years later, they meet again by chance; both are married and have children with other people. Love always brings them together at the wrong time. Loosely based on the short story collection \"Legami\" by Eshkol Nevo.",
-    "theatrical": false,
-    "trailer_published": "2026-11-30T18:24:01.000Z",
-    "videos": [
-      {
-        "key": "TPJgDh_ZU4Y",
-        "name": "Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-30T18:24:01.000Z"
-      }
-    ],
-    "popularity": 4.48,
-    "original_language": "it"
-  },
-  {
     "id": 1492198,
     "title": "Artificial",
     "release_date": "2026-12-15",
@@ -1466,6 +1504,32 @@
     "original_language": "en"
   },
   {
+    "id": 1473784,
+    "title": "Bunker",
+    "release_date": "2026-12-11",
+    "poster": "https://image.tmdb.org/t/p/w500/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/6wGVsj5R33KSSCiZpQy6akylJ0y.jpg",
+    "overview": "When an architect accepts a morally ambiguous project \u2014 building a survivalist bunker for a tech billionaire \u2014 his wife of 17 years begins to question their relationship.",
+    "theatrical": true,
+    "trailer_published": "2026-11-24T11:00:13.000Z",
+    "videos": [
+      {
+        "key": "6Z-78xNh2KI",
+        "name": "UK Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-24T11:00:13.000Z"
+      },
+      {
+        "key": "fdkwGvMB5zQ",
+        "name": "Official US Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-21T20:08:41.000Z"
+      }
+    ],
+    "popularity": 5.11,
+    "original_language": "en"
+  },
+  {
     "id": 1370191,
     "title": "Tender Loving Care",
     "release_date": "2026-12-11",
@@ -1617,26 +1681,6 @@
       }
     ],
     "popularity": 72.83,
-    "original_language": "en"
-  },
-  {
-    "id": 458896,
-    "title": "The Nightingale",
-    "release_date": "2027-03-19",
-    "poster": "https://image.tmdb.org/t/p/w500/b6CN8AAjev9ud7z9DXCKk0ipAsm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/q7MGYSDVZ0WB1Z1Cx5X8jtUbwza.jpg",
-    "overview": "Two sisters are forced to embark on separate courageous, dangerous paths in a fight for survival and freedom during World War II.",
-    "theatrical": true,
-    "trailer_published": "2026-11-19T14:17:16.000Z",
-    "videos": [
-      {
-        "key": "gNHr2-JjKRM",
-        "name": "Official Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-19T14:17:16.000Z"
-      }
-    ],
-    "popularity": 4.4,
     "original_language": "en"
   },
   {
@@ -2142,26 +2186,6 @@
     "original_language": "en"
   },
   {
-    "id": 1822888,
-    "title": "The Chosen: The Three Kings",
-    "release_date": "2026-12-14",
-    "poster": "https://image.tmdb.org/t/p/w500/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
-    "overview": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
-    "theatrical": false,
-    "trailer_published": "2026-11-09T21:24:50.000Z",
-    "videos": [
-      {
-        "key": "t5CHJRKBYIA",
-        "name": "Premieres This December",
-        "type": "Teaser",
-        "published_at": "2026-11-09T21:24:50.000Z"
-      }
-    ],
-    "popularity": 4.45,
-    "original_language": "en"
-  },
-  {
     "id": 1480503,
     "title": "CoComelon: The Movie",
     "release_date": "2027-02-19",
@@ -2290,26 +2314,6 @@
     ],
     "popularity": 23.37,
     "original_language": "en"
-  },
-  {
-    "id": 1777750,
-    "title": "Detective Conan: The Counterfeit Case of Ultra 30",
-    "release_date": "2026-10-22",
-    "poster": "https://image.tmdb.org/t/p/w500/io19chlZOFbFcdH1FGguKu1YN77.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/oOTK35O5J9XdSiVgxRPMzCLNWjZ.jpg",
-    "overview": "As a new 10,000-yen banknote featuring the Touto Tower design is issued and the nation is swept up in excitement, Conan and the Junior Detective League, accompanied by Professor Agasa, Ran, and Sonoko, visit the Nagano factory of the Japan Banknote Printing Bureau. Meanwhile, counterfeit money is discovered at the scene of a murder in Tokyo, prompting the Metropolitan Police Department to establish an investigation headquarters. As the unprecedented circulation of counterfeit new banknotes throws the public into confusion, Conan and Heiji head to Osaka, where the counterfeit money is believed to have been printed.",
-    "theatrical": false,
-    "trailer_published": "2026-11-05T19:00:35.000Z",
-    "videos": [
-      {
-        "key": "7Ptzhr16J9g",
-        "name": "Detective Conan: The Counterfeit Case of Ultra 30 | Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-05T19:00:35.000Z"
-      }
-    ],
-    "popularity": 4.43,
-    "original_language": "ja"
   },
   {
     "id": 1697911,
@@ -3436,26 +3440,6 @@
     "original_language": "en"
   },
   {
-    "id": 1154730,
-    "title": "La Gradiva",
-    "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/kt8bR6HCWto7MRzLy1J67OVeOpy.jpg",
-    "overview": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
-    "theatrical": true,
-    "trailer_published": "2026-09-18T23:08:33.000Z",
-    "videos": [
-      {
-        "key": "5yY6V9MbEoE",
-        "name": "Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-09-18T23:08:33.000Z"
-      }
-    ],
-    "popularity": 5.73,
-    "original_language": "fr"
-  },
-  {
     "id": 1437511,
     "title": "How to Rob a Bank",
     "release_date": "2026-11-13",
@@ -3868,6 +3852,26 @@
     "original_language": "en"
   },
   {
+    "id": 1621673,
+    "title": "Sukiyaki",
+    "release_date": "2026-10-24",
+    "poster": "https://image.tmdb.org/t/p/w500/75A08il8gi8ToPCEAFqWdCwoZ1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7vo7poCkZdqz06I0ZRUmaoFihX8.jpg",
+    "overview": "In 1963, as Japan emerged from the shadows of war into an era of extraordinary transformation, an unlikely song made music history. \"Ue o Muite Arukou,\" known internationally as \"Sukiyaki,\" became the first Japanese song to top the U.S. Billboard charts, remaining at No. 1 for three weeks and captivating listeners around the world.",
+    "theatrical": false,
+    "trailer_published": "2026-01-22T20:00:01.000Z",
+    "videos": [
+      {
+        "key": "2PMG0jhb6tE",
+        "name": "\u3010\u8d85\u7279\u5831\u3011\u6620\u753b\u300eSUKIYAKI \u4e0a\u3092\u5411\u3044\u3066\u6b69\u3053\u3046\u300f\uff1c12\u670825\u65e5(\u91d1)\u516c\u958b\uff1e",
+        "type": "Teaser",
+        "published_at": "2026-01-22T20:00:01.000Z"
+      }
+    ],
+    "popularity": 5.41,
+    "original_language": "ja"
+  },
+  {
     "id": 1145110,
     "title": "King",
     "release_date": "2026-12-24",
@@ -3932,6 +3936,26 @@
     ],
     "popularity": 1.42,
     "original_language": "en"
+  },
+  {
+    "id": 1505644,
+    "title": "ENE Repeat",
+    "release_date": "2026-11-19",
+    "poster": "https://image.tmdb.org/t/p/w500/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
+    "overview": "Vivek and his gang of friends embark on an attempt to create an ambitious survival film.",
+    "theatrical": true,
+    "trailer_published": "2025-06-29T05:37:01.000Z",
+    "videos": [
+      {
+        "key": "l0FcBZJLY9I",
+        "name": "Motion Poster",
+        "type": "Teaser",
+        "published_at": "2025-06-29T05:37:01.000Z"
+      }
+    ],
+    "popularity": 5.09,
+    "original_language": "te"
   },
   {
     "id": 1824685,
