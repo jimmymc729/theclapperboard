@@ -427,3 +427,62 @@ function refreshShareText(rowId, text) {
     });
   });
 })();
+
+
+// Flickle clicks. Every Flickle link carries data-flickle (where on the
+// page it sits) and data-variant (which headline it showed); this logs a
+// flickle_click event in GA so the placements can be compared. The link
+// opens in a new tab, and the beacon transport means the event still gets
+// sent even as the browser switches away.
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[data-flickle]");
+  if (!a) return;
+  trackEvent("flickle_click", {
+    placement: a.getAttribute("data-flickle"),
+    variant: a.getAttribute("data-variant") || "",
+    transport_type: "beacon",
+  });
+});
+
+// Sticky Flickle bar on post pages: slides up once the reader is a third
+// of the way down, stays out of the way of the end-of-post Flickle card
+// (it hides while that card is on screen), and the x hides it for the
+// rest of the visit.
+(function () {
+  var bar = document.getElementById("flickle-sticky");
+  if (!bar) return;
+  var KEY = "clapperboard-flickle-bar-closed";
+  try { if (sessionStorage.getItem(KEY)) return; } catch (err) {}
+
+  var bigCard = document.querySelector(".flickle-cta-big");
+  var bigVisible = false;
+  if (bigCard && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) {
+      bigVisible = entries[0].isIntersecting;
+      update();
+    }).observe(bigCard);
+  }
+
+  var closed = false;
+  function update() {
+    if (closed) return;
+    var doc = document.documentElement;
+    var progress = (window.scrollY + window.innerHeight) / doc.scrollHeight;
+    var show = window.scrollY > window.innerHeight * 0.6 && progress > 0.33 && !bigVisible;
+    if (show && !bar.classList.contains("show")) {
+      bar.hidden = false;
+      bar.classList.add("show");
+      if (!bar.dataset.logged) { bar.dataset.logged = "1"; trackEvent("flickle_bar_shown", {}); }
+    } else if (!show) {
+      bar.classList.remove("show");
+    }
+  }
+  window.addEventListener("scroll", update, { passive: true });
+
+  bar.querySelector(".flickle-sticky-close").addEventListener("click", function () {
+    closed = true;
+    bar.classList.remove("show");
+    try { sessionStorage.setItem(KEY, "1"); } catch (err) {}
+    trackEvent("flickle_bar_closed", {});
+  });
+})();
