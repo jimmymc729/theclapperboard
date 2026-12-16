@@ -1,0 +1,90 @@
+{
+  "slug": "guess-christmas-movie-from-3-emoji",
+  "title": "Can You Name These 8 Christmas Movies From Just 3 Emoji?",
+  "dek": "Ten days out from December 25, here's the holiday watchlist as a puzzle \u2014 no titles, no names, just emoji.",
+  "category": "Games",
+  "cover_image": "https://image.tmdb.org/t/p/w780/ySmjHc3LZd4VmmIa6sgwkMIm6xl.jpg",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T06:23:46.042116+00:00",
+  "items": [
+    {
+      "number": 1,
+      "emoji": "\ud83c\udfe0\ud83d\udc66\ud83e\udea4",
+      "reveal_title": "Home Alone (1990)",
+      "reveal_text": "Keep the change, ya filthy animal.",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/ySmjHc3LZd4VmmIa6sgwkMIm6xl.jpg",
+      "trailer_key": "dzdpqRGA1qc"
+    },
+    {
+      "number": 2,
+      "emoji": "\ud83e\udddd\ud83c\udf5d\ud83c\udfd9\ufe0f",
+      "reveal_title": "Elf (2003)",
+      "reveal_text": "I just like smiling. Smiling's my favorite.",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+      "trailer_key": "14o38xfHlXc"
+    },
+    {
+      "number": 3,
+      "emoji": "\ud83c\udfe2\ud83c\udf84\ud83d\udd2b",
+      "reveal_title": "Die Hard (1988)",
+      "reveal_text": "Now I have a machine gun. Ho-ho-ho.",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/yl7T3riL71VTcO7SaalSJM0C328.jpg",
+      "trailer_key": "4Wi28Vsi_ZU"
+    },
+    {
+      "number": 4,
+      "emoji": "\ud83d\ude82\ud83d\udd14\ud83c\udf28\ufe0f",
+      "reveal_title": "The Polar Express (2004)",
+      "reveal_text": "One thing about trains: it doesn't matter where they're going. What matters is deciding to get on.",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/y8Mabq84N0d5fm83CWb9Zkltkwr.jpg",
+      "trailer_key": "f0oyHtZiJJs"
+    },
+    {
+      "number": 5,
+      "emoji": "\ud83d\udc8c\ud83e\udea7\ud83d\udc8d",
+      "reveal_title": "Love Actually (2003)",
+      "reveal_text": "To me, you are perfect.",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+      "trailer_key": "r3mJrSA1x5s"
+    },
+    {
+      "number": 6,
+      "emoji": "\ud83d\udd2b\ud83e\uddb5\ud83d\udc53",
+      "reveal_title": "A Christmas Story (1983)",
+      "reveal_text": "You'll shoot your eye out!",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/z2zQfmjsNSorb4axGUU5cfea5aS.jpg",
+      "trailer_key": "ptbPSR9pAB8"
+    },
+    {
+      "number": 7,
+      "emoji": "\ud83c\udf83\ud83c\udf84\ud83d\udc80",
+      "reveal_title": "The Nightmare Before Christmas (1993)",
+      "reveal_text": "What's this? What's this?",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/dSfrsjhqC6lYe7LYDYnzWeXZmEl.jpg",
+      "trailer_key": "IoYahD_xNR0"
+    },
+    {
+      "number": 8,
+      "emoji": "\ud83d\udca1\ud83d\udebd\ud83c\udf32",
+      "reveal_title": "National Lampoon's Christmas Vacation (1989)",
+      "reveal_text": "Save the neck for me, Clark.",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
+      "trailer_key": "tLVd4ipC5Lc"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AFI: Home Alone (1990)",
+      "url": "https://catalog.afi.com/Catalog/moviedetails/65510"
+    },
+    {
+      "title": "IMDb: Elf (2003) quotes",
+      "url": "https://www.imdb.com/title/tt0319343/quotes/"
+    },
+    {
+      "title": "IMDb: Die Hard (1988) quotes",
+      "url": "https://www.imdb.com/title/tt0095016/quotes/"
+    }
+  ],
+  "related": []
+}
