@@ -75,6 +75,22 @@ HOMEPAGE_TRAILER_SHELF_COUNT = 20
 # Small helpers
 # --------------------------------------------------------------------------
 
+def _asset_version() -> str:
+    """Short hash of style.css + script.js, added to their URLs (?v=...) so
+    browsers pick up a changed stylesheet straight away instead of showing
+    a cached old one next to new page markup."""
+    import hashlib
+    h = hashlib.sha1()
+    for name in ("style.css", "script.js"):
+        f = Path(__file__).parent / "assets" / name
+        if f.exists():
+            h.update(f.read_bytes())
+    return h.hexdigest()[:8]
+
+
+ASSET_VERSION = _asset_version()
+
+
 def esc(value) -> str:
     """HTML-escape anything, treating None as empty string."""
     return html.escape(str(value)) if value is not None else ""
@@ -337,7 +353,7 @@ def base_page(title: str, description: str, canonical_path: str, body: str, root
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{root}assets/style.css">
+<link rel="stylesheet" href="{root}assets/style.css?v={ASSET_VERSION}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:type" content="article">
@@ -354,8 +370,8 @@ def base_page(title: str, description: str, canonical_path: str, body: str, root
     <div class="wrap header-inner">
       <a class="brand" href="{root}index.html">🎬 {esc(SITE['name'])}</a>
       <nav class="header-nav">
-        <a href="{root}posts/index.html">All Posts</a>
-        <a class="flickle-link" href="{SITE['flickle_url']}" target="_blank" rel="noopener">Play {esc(SITE['flickle_name'])} →</a>
+        <a class="header-all-posts" href="{root}posts/index.html">All Posts</a>
+        <a class="flickle-link" {flickle_attrs("header")}>Play {esc(SITE['flickle_name'])} →</a>
       </nav>
     </div>
     <div class="category-nav-wrap">
@@ -376,75 +392,152 @@ def base_page(title: str, description: str, canonical_path: str, body: str, root
       <p>{esc(SITE['name'])} is an independent fan/entertainment site. Movie stills, posters, and
         photos are used for commentary and reference purposes and are sourced via TMDB. Not
         affiliated with any studio.</p>
-      <p><a href="{SITE['flickle_url']}" target="_blank" rel="noopener">{esc(SITE['flickle_name'])}</a> —
-        {esc(SITE['flickle_tagline'])}</p>
+      <p>Made by the people behind <a {flickle_attrs("footer")}>{esc(SITE['flickle_name'])}</a>, the daily movie guessing game.</p>
       <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
     </div>
   </footer>
 
-  <script src="{root}assets/script.js"></script>
+  <script src="{root}assets/script.js?v={ASSET_VERSION}"></script>
 </body>
 </html>
 """
 
 
-def flickle_cta(context: str = "", big: bool = False) -> str:
-    """This single component renders every Flickle CTA on the site (top and
-    bottom of posts, trailer pages, quiz results, homepage) — one shared
-    function, so a change here improves every page at once rather than
-    needing to be repeated per template.
+def flickle_href(placement: str, variant: str = "") -> str:
+    """Every Flickle link carries UTM tags naming the spot it came from
+    (header, inline, end-of-post, sticky bar, game finish...) and which
+    copy it showed, so Flickle's own analytics can tell which placements
+    actually send players. The whole point of this site is sending people
+    to Flickle, so this is the number that matters."""
+    from urllib.parse import urlencode
+    params = {
+        "utm_source": "theclapperboard",
+        "utm_medium": "referral",
+        "utm_campaign": placement,
+    }
+    if variant:
+        params["utm_content"] = variant
+    return f"{SITE['flickle_url']}/?{urlencode(params)}"
 
-    It used to be pure text (eyebrow + headline + subtext + button), with
-    no visual proof of what Flickle actually looks like. A real promo still
-    (Tom Holland reacting to the game, the actual clue-reveal UI visible on
-    the phone) replaced that blank space — someone can now see the game
-    before ever clicking through, the same "show, don't tell" logic that
-    makes a good ad work. Uses an absolute production URL (same convention
-    as content-embedded custom photos, see custom-photos/) rather than a
-    root-relative path, since this is a single shared asset referenced from
-    every page depth rather than per-content data.
 
-    The whole card is a single <a> (not just the button) so the entire
-    image/headline/subtext area is clickable, not only the small button at
-    the end — a bigger, more forgiving click target converts better than
-    forcing someone to land precisely on the pill. The visual "button" is
-    now a <span> rather than a nested <a>, since nested links are invalid
-    HTML and browsers handle them inconsistently.
+def flickle_attrs(placement: str, variant: str = "") -> str:
+    """href + target + the data attributes script.js reads to log a
+    flickle_click event in GA (placement + variant) before leaving."""
+    return (f'href="{esc(flickle_href(placement, variant))}" target="_blank" rel="noopener" '
+            f'data-flickle="{esc(placement)}" data-variant="{esc(variant)}"')
 
-    big=True swaps in a full-width-image variant (image spans the whole
-    card edge to edge, text/button row sits below it) instead of the
-    default compact side-by-side layout. Used sparingly (currently just the
-    bottom-of-post CTA — the "just finished reading" moment) rather than
-    everywhere, so it reads as a deliberate emphasis rather than the site's
-    normal rhythm. Both variants share the same eyebrow/headline/sub/button
-    markup and CSS classes — only the wrapping structure around the image
-    differs — so a copy or promo-asset change here still updates both at
-    once."""
-    headline = context or f"Play today's {esc(SITE['flickle_name'])}."
-    promo_url = f"{SITE['url']}/assets/flickle-cta-promo.jpg"
-    image_html = f"""<div class="flickle-cta-image-wrap">
-        <img class="flickle-cta-image" src="{promo_url}" alt="Flickle — every guess reveals new clues about today's mystery movie" loading="lazy">
-      </div>"""
+
+# Headline copy for the Flickle ads. Picked per page (stable per slug, so a
+# page always shows the same line) and reported as utm_content, so over
+# time the analytics show which line gets the most clicks. No dashes, no
+# hype words: plain, specific, and about the game itself.
+FLICKLE_LINES = {
+    "default": [
+        ("ten-guesses", "Can you find today's mystery movie in 10 guesses?"),
+        ("warmer", "Every guess tells you if you're getting warmer. Find today's movie."),
+        ("one-movie", "One mystery movie. Ten guesses. How fast can you get it?"),
+    ],
+    "Movies": [
+        ("movies-stories", "You know the stories behind the films. Can you name today's mystery movie?"),
+        ("movies-ten", "Can you find today's mystery movie in 10 guesses?"),
+    ],
+    "Actors": [
+        ("actors-knowledge", "Put that movie knowledge to work. Find today's mystery film in 10 guesses."),
+        ("actors-ten", "Can you find today's mystery movie in 10 guesses?"),
+    ],
+    "Games": [
+        ("games-real-test", "Warmed up? Today's Flickle is the real test. One movie, 10 guesses."),
+        ("games-next", "Liked that? Try today's mystery movie. 10 guesses, new puzzle daily."),
+    ],
+}
+
+
+def flickle_line(category: str = "", key: str = "") -> tuple:
+    import zlib
+    lines = FLICKLE_LINES.get(category) or FLICKLE_LINES["default"]
+    return lines[zlib.crc32(key.encode()) % len(lines)] if key else lines[0]
+
+
+def flickle_board_html() -> str:
+    """A small code-drawn Flickle board: two past guesses with coloured
+    clue tiles and a third row waiting. It shows how the game works at a
+    glance (and stays sharp on any screen) where a photo can only hint.
+    No real movie titles, so nothing spoils any day's answer."""
+    rows = [
+        [("Year", "1994", "↑", "no"), ("Runtime", "142m", "↓", "close"),
+         ("Genre", "Drama", "", "no"), ("Box office", "$$", "↑", "close")],
+        [("Year", "2008", "↑", "close"), ("Runtime", "128m", "", "yes"),
+         ("Genre", "Action", "", "yes"), ("Box office", "$$$", "", "yes")],
+    ]
+    out = ['<div class="fk-board" aria-hidden="true">',
+           '<div class="fk-row fk-head">' + "".join(f"<span>{h}</span>" for h, *_ in rows[0]) + "</div>"]
+    for r in rows:
+        out.append('<div class="fk-row">' + "".join(
+            f'<span class="fk-tile fk-{state}">{val}{f"<i>{arrow}</i>" if arrow else ""}</span>'
+            for _, val, arrow, state in r) + "</div>")
+    out.append('<div class="fk-row">' + '<span class="fk-tile fk-wait">?</span>' * 4 + "</div>")
+    out.append("</div>")
+    return "".join(out)
+
+
+def flickle_cta(context: str = "", big: bool = False, placement: str = "inline",
+                category: str = "", key: str = "") -> str:
+    """Every Flickle ad on the site (posts, trailer pages, quiz results,
+    homepage) comes from here. Driving players to Flickle is the site's
+    main job, so these are built to show the game rather than describe it:
+
+    - the compact card shows a mini Flickle board drawn in HTML (two
+      guesses with green/yellow/grey clue tiles), so a reader sees the
+      mechanic instantly;
+    - the big end-of-post card keeps the promo photo (a real reaction +
+      the real game UI) with the same copy underneath.
+
+    The whole card is one link. `placement` and the chosen headline go
+    into the UTM tags and the GA click event (see flickle_href)."""
+    variant, line = flickle_line(category, key)
+    if context:
+        variant, line = "custom", context
+    headline = esc(line)
+    sub = "Each guess shows whether the year, runtime, genre and box office are close. New puzzle every day."
     text_and_button = f"""<div class="flickle-cta-text">
-        <p class="flickle-cta-eyebrow">Think you know movies?</p>
+        <p class="flickle-cta-eyebrow">Flickle · the daily movie puzzle</p>
         <p class="flickle-cta-headline">{headline}</p>
-        <p class="flickle-cta-sub">{esc(SITE['flickle_tagline'])}</p>
+        <p class="flickle-cta-sub">{sub}</p>
       </div>
-      <span class="flickle-cta-button">Play {esc(SITE['flickle_name'])} →</span>"""
+      <span class="flickle-cta-button">Play today's puzzle →</span>"""
 
     if big:
-        return f"""    <a class="flickle-cta flickle-cta-big" href="{SITE['flickle_url']}" target="_blank" rel="noopener">
-      {image_html}
+        promo_url = f"{SITE['url']}/assets/flickle-cta-promo.jpg"
+        return f"""    <a class="flickle-cta flickle-cta-big" {flickle_attrs(placement, variant)}>
+      <div class="flickle-cta-image-wrap">
+        <img class="flickle-cta-image" src="{promo_url}" alt="Flickle: every guess reveals new clues about today's mystery movie" loading="lazy">
+      </div>
       <div class="flickle-cta-bottom-row">
         {text_and_button}
       </div>
     </a>
 """
 
-    return f"""    <a class="flickle-cta" href="{SITE['flickle_url']}" target="_blank" rel="noopener">
-      {image_html}
+    return f"""    <a class="flickle-cta flickle-cta-board" {flickle_attrs(placement, variant)}>
+      {flickle_board_html()}
       {text_and_button}
     </a>
+"""
+
+
+def flickle_sticky_bar(placement: str = "sticky", key: str = "") -> str:
+    """Slim bar pinned to the bottom of post pages. Hidden until the reader
+    has scrolled a third of the way down (script.js), dismissible for the
+    rest of the visit. On phones this is the one Flickle prompt that's
+    always a thumb's reach away."""
+    return f"""  <div class="flickle-sticky" id="flickle-sticky" hidden>
+    <a class="flickle-sticky-link" {flickle_attrs(placement, "bar")}>
+      <span class="flickle-sticky-tiles" aria-hidden="true"><i class="fk-yes"></i><i class="fk-close"></i><i class="fk-no"></i></span>
+      <span class="flickle-sticky-text"><b>Today's mystery movie is live.</b> <span>Can you get it in 10 guesses?</span></span>
+      <span class="flickle-sticky-btn">Play</span>
+    </a>
+    <button class="flickle-sticky-close" type="button" aria-label="Close">×</button>
+  </div>
 """
 
 
@@ -741,7 +834,7 @@ def render_home(posts, trailers: list, engagement: dict) -> str:
   <a class="see-all-link" href="{root}posts/index.html">See All Posts →</a>
 
 {trailers_html}
-{flickle_cta()}
+{flickle_cta(placement="home")}
 {toggle_html}"""
     return base_page(
         f"{SITE['name']} — {SITE['tagline']}",
@@ -958,7 +1051,7 @@ def render_trailers_page(trailers: list) -> str:
   </section>
 
 {toggle_html}
-{flickle_cta()}
+{flickle_cta(placement="trailers")}
 """
     return base_page(
         f"Latest Movie Trailers | {SITE['name']}",
@@ -994,7 +1087,7 @@ def render_trailer_page(t: dict) -> str:
     </div>
   </div>
 
-{flickle_cta("Now go prove it — play today's Flickle.", big=True)}
+{flickle_cta("Just watched the trailer? See if you can guess today's mystery movie in 10 tries.", big=True, placement="trailer-page")}
 """
     return base_page(
         f"{t['title']} Trailer | {SITE['name']}",
@@ -1136,6 +1229,7 @@ def render_poster_guess(pg: dict, slug: str, root: str, post_title: str) -> str:
 {"".join(blocks)}    <div class="game-complete" id="game-complete" hidden>
       <p class="game-complete-text">🎬 You cleared all {total}!</p>
       <p class="game-complete-sub" id="poster-guess-summary"></p>
+      <a class="game-complete-flickle" {flickle_attrs("game-finish", "poster")}>Ready for a harder one? Play today's Flickle →</a>
 {score_share}    </div>
   </div>
 """
@@ -1195,6 +1289,7 @@ def render_year_guess(yg: dict, slug: str, root: str, post_title: str) -> str:
 {"".join(blocks)}    <div class="game-complete" id="game-complete" hidden>
       <p class="game-complete-text">🗓️ You guessed all {total}!</p>
       <p class="game-complete-sub" id="year-guess-summary"></p>
+      <a class="game-complete-flickle" {flickle_attrs("game-finish", "year")}>Ready for a harder one? Play today's Flickle →</a>
 {score_share}    </div>
   </div>
 """
@@ -1299,7 +1394,7 @@ def render_quiz_result_page(slug: str, quiz_title: str, r: dict) -> str:
     </div>
   </div>
 
-{flickle_cta("Now go prove it — play today's Flickle.")}
+{flickle_cta("Your result's in. Now try today's mystery movie: 10 guesses to get it.", placement="quiz-result")}
 """
     return base_page(
         f"I got {r['name']}! | {quiz_title} | {SITE['name']}",
@@ -1424,7 +1519,7 @@ def render_post_page(p, posts_by_slug: dict) -> str:
     # any game post (quiz or trivia); the bottom CTA ("now go prove it")
     # still runs after the game either way, so nothing is actually lost —
     # it was previously just duplicated in the one spot doing the most harm.
-    top_cta = "" if is_game else flickle_cta()
+    top_cta = "" if is_game else flickle_cta(placement="post-inline", category=p.get("category", ""), key=p["slug"])
 
     # Trivia-format games (unlike the quiz, which already has its own
     # progress bar) are a flat list with nothing pulling a visitor from clue
@@ -1451,14 +1546,15 @@ def render_post_page(p, posts_by_slug: dict) -> str:
             row_id="trivia-complete-share",
         )
         complete_html = f"""  <div class="game-complete" id="game-complete" hidden>
-    <p class="game-complete-text">🎉 You cleared all {total} — nice work.</p>
+    <p class="game-complete-text">🎉 You cleared all {total}. Nice work.</p>
+    <a class="game-complete-flickle" {flickle_attrs("game-finish", "trivia")}>Ready for a harder one? Play today's Flickle →</a>
 {trivia_share}  </div>
 """
 
     related_posts = pick_related_posts(p, posts_by_slug)
     related_html = ""
     if related_posts:
-        cards = "".join(post_card(rp, root) for rp in related_posts)
+        cards = "".join(post_card(rp, root, compact=True) for rp in related_posts)
         related_html = f"""  <section>
     <h2 class="section-heading">Keep Reading</h2>
     <div class="post-grid related-grid">{cards}</div>
@@ -1502,7 +1598,7 @@ def render_post_page(p, posts_by_slug: dict) -> str:
 
 {complete_html}
 
-{flickle_cta("Now go prove it — play today's Flickle.", big=True)}
+{flickle_cta(big=True, placement="post-end", category=p.get("category", ""), key=p["slug"] + "-end")}
 
 {reaction_strip(p['slug'])}
 
@@ -1513,6 +1609,7 @@ def render_post_page(p, posts_by_slug: dict) -> str:
   <div class="list-item-text">
 {related_html}
 {sources_html}
+{flickle_sticky_bar(key=p["slug"])}
   </div>
 """
     return base_page(
