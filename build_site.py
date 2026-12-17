@@ -426,6 +426,18 @@ def cover_html(p, cls: str = "") -> str:
         return f'<img src="{esc(p["cover_image"])}" alt="{esc(p["title"])}" loading="lazy">'
     items = [it for it in p.get("items") or [] if is_clue_item(it)]
     kind = clue_kind(p)
+    # This-or-that and odd-one-out name every film on screen anyway, so
+    # their stills give nothing away: the cover is a collage of them.
+    stills = list(dict.fromkeys(it.get("reveal_image") for it in items if it.get("reveal_image")))
+    if kind in ("versus", "odd") and len(stills) >= (2 if kind == "versus" else 4):
+        n = 2 if kind == "versus" else 4
+        pick = stills[1:n + 1] if len(stills) > n else stills[:n]
+        imgs = "".join(f'<img src="{esc(u)}" alt="" loading="lazy">' for u in pick)
+        badge = ('<span class="collage-vs">VS</span>' if kind == "versus"
+                 else '<span class="collage-tag">Odd one out</span>')
+        return f"""<div class="collage-cover collage-{kind}{cls}" role="img" aria-label="{esc(p['title'])}">
+        {imgs}{badge}
+      </div>"""
     if kind == "versus":
         glyph = '<span class="mystery-emoji">🆚</span>'
         label = "This or that?"
