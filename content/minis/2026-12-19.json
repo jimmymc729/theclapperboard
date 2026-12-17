@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-19",
+  "grid": [
+    "HURT#",
+    "ASHES",
+    "THINE",
+    "SENSE",
+    "#REED"
+  ],
+  "across": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 0,
+      "answer": "HURT",
+      "clue": "John who played the Elephant Man"
+    },
+    {
+      "n": 5,
+      "row": 1,
+      "col": 0,
+      "answer": "ASHES",
+      "clue": "What a phoenix rises from"
+    },
+    {
+      "n": 7,
+      "row": 2,
+      "col": 0,
+      "answer": "THINE",
+      "clue": "'To ___ own self be true' ('Hamlet')"
+    },
+    {
+      "n": 8,
+      "row": 3,
+      "col": 0,
+      "answer": "SENSE",
+      "clue": "'The Sixth ___' (1999), with 'I see dead people'"
+    },
+    {
+      "n": 9,
+      "row": 4,
+      "col": 1,
+      "answer": "REED",
+      "clue": "Oliver who played Bill Sikes in 'Oliver!'"
+    }
+  ],
+  "down": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 0,
+      "answer": "HATS",
+      "clue": "Indy's fedora and Oddjob's bowler, for two"
+    },
+    {
+      "n": 2,
+      "row": 0,
+      "col": 1,
+      "answer": "USHER",
+      "clue": "Theater worker with a flashlight"
+    },
+    {
+      "n": 3,
+      "row": 0,
+      "col": 2,
+      "answer": "RHINE",
+      "clue": "River in the title 'Watch on the ___' (1943)"
+    },
+    {
+      "n": 4,
+      "row": 0,
+      "col": 3,
+      "answer": "TENSE",
+      "clue": "Like the mood in a Hitchcock finale"
+    },
+    {
+      "n": 6,
+      "row": 1,
+      "col": 4,
+      "answer": "SEED",
+      "clue": "What Audrey II grew from in 'Little Shop of Horrors'"
+    }
+  ]
+}

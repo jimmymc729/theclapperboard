@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-18",
+  "grid": [
+    "#CUT#",
+    "SONAR",
+    "ARISE",
+    "PATTY",
+    "#LEE#"
+  ],
+  "across": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 1,
+      "answer": "CUT",
+      "clue": "What the director yells to stop a take"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 0,
+      "answer": "SONAR",
+      "clue": "Submarine tech that pings through 'The Hunt for Red October'"
+    },
+    {
+      "n": 6,
+      "row": 2,
+      "col": 0,
+      "answer": "ARISE",
+      "clue": "Get up"
+    },
+    {
+      "n": 7,
+      "row": 3,
+      "col": 0,
+      "answer": "PATTY",
+      "clue": "Krabby ___, SpongeBob's specialty"
+    },
+    {
+      "n": 8,
+      "row": 4,
+      "col": 1,
+      "answer": "LEE",
+      "clue": "Spike who directed 'Do the Right Thing'"
+    }
+  ],
+  "down": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 1,
+      "answer": "CORAL",
+      "clue": "Reef where Marlin and Nemo live"
+    },
+    {
+      "n": 2,
+      "row": 0,
+      "col": 2,
+      "answer": "UNITE",
+      "clue": "What the Avengers must do to stop Thanos"
+    },
+    {
+      "n": 3,
+      "row": 0,
+      "col": 3,
+      "answer": "TASTE",
+      "clue": "What critic Anton Ego judges in 'Ratatouille'"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 0,
+      "answer": "SAP",
+      "clue": "Tree fluid, or a sucker for a weepie"
+    },
+    {
+      "n": 5,
+      "row": 1,
+      "col": 4,
+      "answer": "REY",
+      "clue": "Daisy Ridley's Jedi in the Star Wars sequels"
+    }
+  ]
+}
