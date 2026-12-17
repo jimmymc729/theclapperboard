@@ -15,16 +15,21 @@
       "options": [
         {
           "title": "Grease",
-          "year": 1978
+          "year": 1978,
+          "image": "https://image.tmdb.org/t/p/w780/2SRJMIoJzABzgyGw01U6VbQbvJD.jpg",
+          "tmdb_id": 621
         },
         {
           "title": "Star Wars",
-          "year": 1977
+          "year": 1977,
+          "image": "https://image.tmdb.org/t/p/w780/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+          "tmdb_id": 11
         }
       ],
       "answer": "Star Wars",
       "reveal_text": "Star Wars opened in May 1977. Grease followed in June 1978, about a year later.",
-      "reveal_image": "https://image.tmdb.org/t/p/w500/6FfCtAuVAW8XJjZ7eWeLibRLWTw.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/4qCqAdHcNKeAHcK8tJ8wNJZa9cx.jpg",
+      "reveal_still": true
     },
     {
       "number": 2,
@@ -33,16 +38,21 @@
       "options": [
         {
           "title": "Willy Wonka & the Chocolate Factory",
-          "year": 1971
+          "year": 1971,
+          "image": "https://image.tmdb.org/t/p/w780/ko7hMSCtXoJFfpYAIbrowwgH0eq.jpg",
+          "tmdb_id": 252
         },
         {
           "title": "The Godfather",
-          "year": 1972
+          "year": 1972,
+          "image": "https://image.tmdb.org/t/p/w780/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
+          "tmdb_id": 238
         }
       ],
       "answer": "Willy Wonka & the Chocolate Factory",
       "reveal_text": "Willy Wonka came out in June 1971. The Godfather arrived in March 1972.",
-      "reveal_image": "https://image.tmdb.org/t/p/w500/vmpsZkrs4Uvkp9r1atL8B3frA63.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/aAL7kV0l3yZtbCFs7J8m4gXldqR.jpg",
+      "reveal_still": true
     },
     {
       "number": 3,
@@ -51,16 +61,21 @@
       "options": [
         {
           "title": "Back to the Future",
-          "year": 1985
+          "year": 1985,
+          "image": "https://image.tmdb.org/t/p/w780/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+          "tmdb_id": 105
         },
         {
           "title": "The Terminator",
-          "year": 1984
+          "year": 1984,
+          "image": "https://image.tmdb.org/t/p/w780/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+          "tmdb_id": 218
         }
       ],
       "answer": "The Terminator",
       "reveal_text": "The Terminator landed in October 1984, eight months before Back to the Future in July 1985.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/40Dnz5mmoGi23JK1QvoiInQ7bKc.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/ahUaAgnkFu7QlBh5h4LCNeaSurV.jpg",
+      "reveal_still": true
     },
     {
       "number": 4,
@@ -69,16 +84,21 @@
       "options": [
         {
           "title": "Titanic",
-          "year": 1997
+          "year": 1997,
+          "image": "https://image.tmdb.org/t/p/w780/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+          "tmdb_id": 597
         },
         {
           "title": "The Matrix",
-          "year": 1999
+          "year": 1999,
+          "image": "https://image.tmdb.org/t/p/w780/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+          "tmdb_id": 603
         }
       ],
       "answer": "Titanic",
       "reveal_text": "Titanic sailed in December 1997. The Matrix came out in March 1999.",
-      "reveal_image": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/rzdPqYx7Um4FUZeD8wpXqjAUcEm.jpg",
+      "reveal_still": true
     },
     {
       "number": 5,
@@ -87,16 +107,21 @@
       "options": [
         {
           "title": "Shrek",
-          "year": 2001
+          "year": 2001,
+          "image": "https://image.tmdb.org/t/p/w780/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+          "tmdb_id": 808
         },
         {
           "title": "Gladiator",
-          "year": 2000
+          "year": 2000,
+          "image": "https://image.tmdb.org/t/p/w780/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
+          "tmdb_id": 98
         }
       ],
       "answer": "Gladiator",
       "reveal_text": "Gladiator opened in May 2000, a full year before Shrek in May 2001.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/u1CC2m4owXbAbQfGzXNMcbnUv6G.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/jhk6D8pim3yaByu1801kMoxXFaX.jpg",
+      "reveal_still": true
     },
     {
       "number": 6,
@@ -105,16 +130,21 @@
       "options": [
         {
           "title": "Jurassic Park",
-          "year": 1993
+          "year": 1993,
+          "image": "https://image.tmdb.org/t/p/w780/yDouuYvRwt1Z8oAyi2ZplngPDrZ.jpg",
+          "tmdb_id": 329
         },
         {
           "title": "Toy Story",
-          "year": 1995
+          "year": 1995,
+          "image": "https://image.tmdb.org/t/p/w780/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+          "tmdb_id": 862
         }
       ],
       "answer": "Jurassic Park",
       "reveal_text": "Jurassic Park arrived in June 1993. Toy Story came two and a half years later, in November 1995.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/o7LzVmlOSYc3EspyVMC9bsTTARc.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/4SyDTF02R5BepqSdQmOaNCHObzF.jpg",
+      "reveal_still": true
     },
     {
       "number": 7,
@@ -123,16 +153,21 @@
       "options": [
         {
           "title": "Mean Girls",
-          "year": 2004
+          "year": 2004,
+          "image": "https://image.tmdb.org/t/p/w780/nP3y0TkR6XniFs9J53qQkg4Bnnk.jpg",
+          "tmdb_id": 10625
         },
         {
           "title": "Legally Blonde",
-          "year": 2001
+          "year": 2001,
+          "image": "https://image.tmdb.org/t/p/w780/viU23X3BIycUFf6TOlm9c7TxLgM.jpg",
+          "tmdb_id": 8835
         }
       ],
       "answer": "Legally Blonde",
       "reveal_text": "Legally Blonde came out in July 2001. Mean Girls followed in April 2004.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/udQe3ULuZr82E2Pvqpl9CrGt6Fy.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/q8rx9140Ue0AnXasfPe08nvPDBk.jpg",
+      "reveal_still": true
     },
     {
       "number": 8,
@@ -141,16 +176,21 @@
       "options": [
         {
           "title": "The Wizard of Oz",
-          "year": 1939
+          "year": 1939,
+          "image": "https://image.tmdb.org/t/p/w780/g1OvTd1eF346vmx8qsJnjaiooZ6.jpg",
+          "tmdb_id": 630
         },
         {
           "title": "Casablanca",
-          "year": 1942
+          "year": 1942,
+          "image": "https://image.tmdb.org/t/p/w780/87wqeMeUeMRLjsE1IWNKJcPlpuC.jpg",
+          "tmdb_id": 289
         }
       ],
       "answer": "The Wizard of Oz",
       "reveal_text": "The Wizard of Oz premiered in August 1939. Casablanca premiered in November 1942.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/qAvou7F5P4VcIR72JzzrnKEQSN3.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/qCU097AXMPAsmpVK4j9kzMTxt2d.jpg",
+      "reveal_still": true
     },
     {
       "number": 9,
@@ -159,16 +199,21 @@
       "options": [
         {
           "title": "Mrs. Doubtfire",
-          "year": 1993
+          "year": 1993,
+          "image": "https://image.tmdb.org/t/p/w780/xAWx1UGc6LEMpao5FaNxgTNljay.jpg",
+          "tmdb_id": 788
         },
         {
           "title": "Home Alone",
-          "year": 1990
+          "year": 1990,
+          "image": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+          "tmdb_id": 771
         }
       ],
       "answer": "Home Alone",
       "reveal_text": "Home Alone opened in November 1990. Mrs. Doubtfire came three years later, in November 1993.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/hrFfag6GnsGlyvcRXmnAuurwVAV.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/ySmjHc3LZd4VmmIa6sgwkMIm6xl.jpg",
+      "reveal_still": true
     },
     {
       "number": 10,
@@ -177,16 +222,21 @@
       "options": [
         {
           "title": "E.T. the Extra-Terrestrial",
-          "year": 1982
+          "year": 1982,
+          "image": "https://image.tmdb.org/t/p/w780/mXLVA0YL6tcXi6SJSuAh9ONXFj5.jpg",
+          "tmdb_id": 601
         },
         {
           "title": "Ghostbusters",
-          "year": 1984
+          "year": 1984,
+          "image": "https://image.tmdb.org/t/p/w780/c6yfABGVKuB5cjoOwdX4AJMlzUz.jpg",
+          "tmdb_id": 620
         }
       ],
       "answer": "E.T. the Extra-Terrestrial",
       "reveal_text": "E.T. came out in June 1982, two summers before Ghostbusters in June 1984.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/nxjkgFpYaT8PtySODYGxcOFa6pS.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/1jVEONg10d7lJunwl9GAS6tUGkB.jpg",
+      "reveal_still": true
     }
   ],
   "sources": [],

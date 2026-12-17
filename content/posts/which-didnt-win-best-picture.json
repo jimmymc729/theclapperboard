@@ -15,24 +15,33 @@
       "options": [
         {
           "title": "The Godfather",
-          "year": 1972
+          "year": 1972,
+          "image": "https://image.tmdb.org/t/p/w780/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
+          "tmdb_id": 238
         },
         {
           "title": "Jaws",
-          "year": 1975
+          "year": 1975,
+          "image": "https://image.tmdb.org/t/p/w780/i1yf91svRHX45l9BXL8rVFzLoPH.jpg",
+          "tmdb_id": 578
         },
         {
           "title": "Forrest Gump",
-          "year": 1994
+          "year": 1994,
+          "image": "https://image.tmdb.org/t/p/w780/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
+          "tmdb_id": 13
         },
         {
           "title": "Titanic",
-          "year": 1997
+          "year": 1997,
+          "image": "https://image.tmdb.org/t/p/w780/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+          "tmdb_id": 597
         }
       ],
       "answer": "Jaws",
       "reveal_text": "Jaws was nominated for Best Picture, but One Flew Over the Cuckoo's Nest won that year.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/kJMLPj5enrZti8udTVeULlM70mz.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/i81949wTuXe4fsUSV9Yu0D9ezJ8.jpg",
+      "reveal_still": true
     },
     {
       "number": 2,
@@ -41,24 +50,33 @@
       "options": [
         {
           "title": "Gladiator",
-          "year": 2000
+          "year": 2000,
+          "image": "https://image.tmdb.org/t/p/w780/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
+          "tmdb_id": 98
         },
         {
           "title": "The Departed",
-          "year": 2006
+          "year": 2006,
+          "image": "https://image.tmdb.org/t/p/w780/6WRrGYalXXveItfpnipYdayFkQB.jpg",
+          "tmdb_id": 1422
         },
         {
           "title": "Saving Private Ryan",
-          "year": 1998
+          "year": 1998,
+          "image": "https://image.tmdb.org/t/p/w780/rW2xRFlJRbTnBJlQTSjQmjevIwb.jpg",
+          "tmdb_id": 857
         },
         {
           "title": "Chicago",
-          "year": 2002
+          "year": 2002,
+          "image": "https://image.tmdb.org/t/p/w780/rl6D2DtgF16vpKuu0M7AFeFdyvB.jpg",
+          "tmdb_id": 1574
         }
       ],
       "answer": "Saving Private Ryan",
       "reveal_text": "Saving Private Ryan lost Best Picture to Shakespeare in Love, still one of the most argued-about results in Oscar history.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/pu6wG3bovFBWCD4LdhbGE2GqeP7.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/bdD39MpSVhKjxarTxLSfX6baoMP.jpg",
+      "reveal_still": true
     },
     {
       "number": 3,
@@ -67,24 +85,33 @@
       "options": [
         {
           "title": "Pulp Fiction",
-          "year": 1994
+          "year": 1994,
+          "image": "https://image.tmdb.org/t/p/w780/cOGysF4SXauEKz18mFGmkZW6O2T.jpg",
+          "tmdb_id": 680
         },
         {
           "title": "Schindler's List",
-          "year": 1993
+          "year": 1993,
+          "image": "https://image.tmdb.org/t/p/w780/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
+          "tmdb_id": 424
         },
         {
           "title": "The Silence of the Lambs",
-          "year": 1991
+          "year": 1991,
+          "image": "https://image.tmdb.org/t/p/w780/mbOx1wxMLikzwWUO9TKAcFIy6op.jpg",
+          "tmdb_id": 274
         },
         {
           "title": "Unforgiven",
-          "year": 1992
+          "year": 1992,
+          "image": "https://image.tmdb.org/t/p/w780/rvRGFevvZK48onX0PYI1eQLbuJd.jpg",
+          "tmdb_id": 33
         }
       ],
       "answer": "Pulp Fiction",
       "reveal_text": "Pulp Fiction lost Best Picture to Forrest Gump. Tarantino and Roger Avary won the screenplay award instead.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/9pGM43a9VmXxwIxmhJoiDkcB2hT.jpg",
+      "reveal_still": true
     },
     {
       "number": 4,
@@ -93,24 +120,33 @@
       "options": [
         {
           "title": "Casablanca",
-          "year": 1942
+          "year": 1942,
+          "image": "https://image.tmdb.org/t/p/w780/87wqeMeUeMRLjsE1IWNKJcPlpuC.jpg",
+          "tmdb_id": 289
         },
         {
           "title": "The Sound of Music",
-          "year": 1965
+          "year": 1965,
+          "image": "https://image.tmdb.org/t/p/w780/ioQYjcRnU54ir5ltgyS7k53zw5x.jpg",
+          "tmdb_id": 15121
         },
         {
           "title": "The Wizard of Oz",
-          "year": 1939
+          "year": 1939,
+          "image": "https://image.tmdb.org/t/p/w780/g1OvTd1eF346vmx8qsJnjaiooZ6.jpg",
+          "tmdb_id": 630
         },
         {
           "title": "West Side Story",
-          "year": 1961
+          "year": 1961,
+          "image": "https://image.tmdb.org/t/p/w780/swYJtp5GISfsCMZ46y2WNBBwJsq.jpg",
+          "tmdb_id": 1725
         }
       ],
       "answer": "The Wizard of Oz",
       "reveal_text": "The Wizard of Oz was nominated, but Gone with the Wind swept that year.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/qAvou7F5P4VcIR72JzzrnKEQSN3.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/qCU097AXMPAsmpVK4j9kzMTxt2d.jpg",
+      "reveal_still": true
     },
     {
       "number": 5,
@@ -119,24 +155,33 @@
       "options": [
         {
           "title": "Moonlight",
-          "year": 2016
+          "year": 2016,
+          "image": "https://image.tmdb.org/t/p/w780/jm1oD3eB08LImSwL1LrzF9AJQ5b.jpg",
+          "tmdb_id": 376867
         },
         {
           "title": "Parasite",
-          "year": 2019
+          "year": 2019,
+          "image": "https://image.tmdb.org/t/p/w780/hiKmpZMGZsrkA3cdce8a7Dpos1j.jpg",
+          "tmdb_id": 496243
         },
         {
           "title": "Everything Everywhere All at Once",
-          "year": 2022
+          "year": 2022,
+          "image": "https://image.tmdb.org/t/p/w780/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+          "tmdb_id": 545611
         },
         {
           "title": "La La Land",
-          "year": 2016
+          "year": 2016,
+          "image": "https://image.tmdb.org/t/p/w780/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
+          "tmdb_id": 313369
         }
       ],
       "answer": "La La Land",
       "reveal_text": "La La Land was read out as the winner by mistake. Moonlight was the real Best Picture.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/rVRtRE6HJ5xbdo5jd9aTT8tEVaF.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/2wmDyHz4gvF6m51IQZJnJzlLsnz.jpg",
+      "reveal_still": true
     },
     {
       "number": 6,
@@ -145,24 +190,33 @@
       "options": [
         {
           "title": "E.T. the Extra-Terrestrial",
-          "year": 1982
+          "year": 1982,
+          "image": "https://image.tmdb.org/t/p/w780/mXLVA0YL6tcXi6SJSuAh9ONXFj5.jpg",
+          "tmdb_id": 601
         },
         {
           "title": "Rain Man",
-          "year": 1988
+          "year": 1988,
+          "image": "https://image.tmdb.org/t/p/w780/b3tos7Tsd6lsTe52Nn4TMrEQg65.jpg",
+          "tmdb_id": 380
         },
         {
           "title": "Platoon",
-          "year": 1986
+          "year": 1986,
+          "image": "https://image.tmdb.org/t/p/w780/5hRvPi8z7XaGQJi1OZ3QKyJiAaA.jpg",
+          "tmdb_id": 792
         },
         {
           "title": "Out of Africa",
-          "year": 1985
+          "year": 1985,
+          "image": "https://image.tmdb.org/t/p/w780/5hCGJLTuRlD5WoscKhVPHVnD4gz.jpg",
+          "tmdb_id": 606
         }
       ],
       "answer": "E.T. the Extra-Terrestrial",
       "reveal_text": "E.T. lost Best Picture to Gandhi.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/nxjkgFpYaT8PtySODYGxcOFa6pS.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/1jVEONg10d7lJunwl9GAS6tUGkB.jpg",
+      "reveal_still": true
     },
     {
       "number": 7,
@@ -171,24 +225,33 @@
       "options": [
         {
           "title": "Million Dollar Baby",
-          "year": 2004
+          "year": 2004,
+          "image": "https://image.tmdb.org/t/p/w780/oGMomeS7bE43eN8SGJUaKvQnmud.jpg",
+          "tmdb_id": 70
         },
         {
           "title": "No Country for Old Men",
-          "year": 2007
+          "year": 2007,
+          "image": "https://image.tmdb.org/t/p/w780/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+          "tmdb_id": 6977
         },
         {
           "title": "The Lord of the Rings: The Return of the King",
-          "year": 2003
+          "year": 2003,
+          "image": "https://image.tmdb.org/t/p/w780/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+          "tmdb_id": 122
         },
         {
           "title": "Inception",
-          "year": 2010
+          "year": 2010,
+          "image": "https://image.tmdb.org/t/p/w780/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+          "tmdb_id": 27205
         }
       ],
       "answer": "Inception",
       "reveal_text": "Inception was nominated, but The King's Speech won Best Picture.",
-      "reveal_image": "https://image.tmdb.org/t/p/w500/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/ii8QGacT3MXESqBckQlyrATY0lT.jpg",
+      "reveal_still": true
     },
     {
       "number": 8,
@@ -197,24 +260,33 @@
       "options": [
         {
           "title": "Driving Miss Daisy",
-          "year": 1989
+          "year": 1989,
+          "image": "https://image.tmdb.org/t/p/w780/4XC0HwRNOvub6xksENsOl68zHOn.jpg",
+          "tmdb_id": 403
         },
         {
           "title": "Kramer vs. Kramer",
-          "year": 1979
+          "year": 1979,
+          "image": "https://image.tmdb.org/t/p/w780/9pUh1fC8TqVtYPeKpdfNyVK0qnn.jpg",
+          "tmdb_id": 12102
         },
         {
           "title": "Dead Poets Society",
-          "year": 1989
+          "year": 1989,
+          "image": "https://image.tmdb.org/t/p/w780/lFIXZpwwlF9hg8NM3RazaIJDuaj.jpg",
+          "tmdb_id": 207
         },
         {
           "title": "One Flew Over the Cuckoo's Nest",
-          "year": 1975
+          "year": 1975,
+          "image": "https://image.tmdb.org/t/p/w780/vMylmakO2K9cZexNUze8wa9muJp.jpg",
+          "tmdb_id": 510
         }
       ],
       "answer": "Dead Poets Society",
       "reveal_text": "Dead Poets Society was nominated the same year Driving Miss Daisy won.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/hpzQHv8cA7j2Dn2CphOFYmllXzj.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/8Lt9ljQ5IruNXtci03Hm7VcDZKe.jpg",
+      "reveal_still": true
     }
   ],
   "sources": [

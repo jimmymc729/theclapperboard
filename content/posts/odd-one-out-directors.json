@@ -15,24 +15,33 @@
       "options": [
         {
           "title": "Memento",
-          "year": 2000
+          "year": 2000,
+          "image": "https://image.tmdb.org/t/p/w780/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg",
+          "tmdb_id": 77
         },
         {
           "title": "The Prestige",
-          "year": 2006
+          "year": 2006,
+          "image": "https://image.tmdb.org/t/p/w780/qc9zR02j2apoEwMdptMYBoAFYUC.jpg",
+          "tmdb_id": 1124
         },
         {
           "title": "Arrival",
-          "year": 2016
+          "year": 2016,
+          "image": "https://image.tmdb.org/t/p/w780/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+          "tmdb_id": 329865
         },
         {
           "title": "Interstellar",
-          "year": 2014
+          "year": 2014,
+          "image": "https://image.tmdb.org/t/p/w780/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+          "tmdb_id": 157336
         }
       ],
       "answer": "Arrival",
       "reveal_text": "Arrival is Denis Villeneuve's. Memento, The Prestige and Interstellar are all Nolan.",
-      "reveal_image": "https://image.tmdb.org/t/p/w500/ygBWtUkOpUXmrpMNULAUPhtY2eT.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/r8FD6CC3GgjWaGVkZh00AcedfpA.jpg",
+      "reveal_still": true
     },
     {
       "number": 2,
@@ -41,24 +50,33 @@
       "options": [
         {
           "title": "Poltergeist",
-          "year": 1982
+          "year": 1982,
+          "image": "https://image.tmdb.org/t/p/w780/IDjiEj9R4VKB8lPVfxODdjhr44.jpg",
+          "tmdb_id": 609
         },
         {
           "title": "Jaws",
-          "year": 1975
+          "year": 1975,
+          "image": "https://image.tmdb.org/t/p/w780/i1yf91svRHX45l9BXL8rVFzLoPH.jpg",
+          "tmdb_id": 578
         },
         {
           "title": "Hook",
-          "year": 1991
+          "year": 1991,
+          "image": "https://image.tmdb.org/t/p/w780/39OxcFZjX4uc6vYzexUh5qXghxE.jpg",
+          "tmdb_id": 879
         },
         {
           "title": "Minority Report",
-          "year": 2002
+          "year": 2002,
+          "image": "https://image.tmdb.org/t/p/w780/PrMb3oeEluauy0q9ZO5xL33A6C.jpg",
+          "tmdb_id": 180
         }
       ],
       "answer": "Poltergeist",
       "reveal_text": "Tobe Hooper directed Poltergeist. Spielberg co-wrote and produced it, and people still argue about how much he steered the set.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/bvkPno6U02lLyvPWCnmibq4eIaN.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/3BFeScweA1ULn9yCrdteb57RBVu.jpg",
+      "reveal_still": true
     },
     {
       "number": 3,
@@ -67,24 +85,33 @@
       "options": [
         {
           "title": "The Abyss",
-          "year": 1989
+          "year": 1989,
+          "image": "https://image.tmdb.org/t/p/w780/mW6XzxelLY8T2oW2NjciG9LpZT5.jpg",
+          "tmdb_id": 2756
         },
         {
           "title": "True Lies",
-          "year": 1994
+          "year": 1994,
+          "image": "https://image.tmdb.org/t/p/w780/jRZ3joUcg8YDCQYl4Tog5xhY6wk.jpg",
+          "tmdb_id": 36955
         },
         {
           "title": "Aliens",
-          "year": 1986
+          "year": 1986,
+          "image": "https://image.tmdb.org/t/p/w780/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
+          "tmdb_id": 679
         },
         {
           "title": "Predator",
-          "year": 1987
+          "year": 1987,
+          "image": "https://image.tmdb.org/t/p/w780/YL3GPOiDcNraIJOVDCZsoOBoDy.jpg",
+          "tmdb_id": 106
         }
       ],
       "answer": "Predator",
       "reveal_text": "Predator is John McTiernan's. The Abyss, True Lies and Aliens are all Cameron.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/x6aNbv9hCgBolIbnwlocwzhS9Eq.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/otkJlfjB7zJ5h34FEIfemenMbCy.jpg",
+      "reveal_still": true
     },
     {
       "number": 4,
@@ -93,24 +120,33 @@
       "options": [
         {
           "title": "Reservoir Dogs",
-          "year": 1992
+          "year": 1992,
+          "image": "https://image.tmdb.org/t/p/w780/jwt159hXWA9Q5xpBo8hWb3zwLi7.jpg",
+          "tmdb_id": 500
         },
         {
           "title": "Snatch",
-          "year": 2000
+          "year": 2000,
+          "image": "https://image.tmdb.org/t/p/w780/32V4uHVRU2fbDsQl1dsYsZm3uba.jpg",
+          "tmdb_id": 107
         },
         {
           "title": "Jackie Brown",
-          "year": 1997
+          "year": 1997,
+          "image": "https://image.tmdb.org/t/p/w780/gvaeY5kz3wHrMU6xLdnybziwYXw.jpg",
+          "tmdb_id": 184
         },
         {
           "title": "The Hateful Eight",
-          "year": 2015
+          "year": 2015,
+          "image": "https://image.tmdb.org/t/p/w780/7gfDVfaw0VaIkUGiEH13o3TIC7A.jpg",
+          "tmdb_id": 273248
         }
       ],
       "answer": "Snatch",
       "reveal_text": "Snatch is Guy Ritchie's. Easy to mix up: fast talk, criminals, lots of swearing.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/zky54sJji2fFfP9wihhxi4IPwgB.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/gTghF8ardwJ48XLHkiapWk3ZmSo.jpg",
+      "reveal_still": true
     },
     {
       "number": 5,
@@ -119,24 +155,33 @@
       "options": [
         {
           "title": "Alien",
-          "year": 1979
+          "year": 1979,
+          "image": "https://image.tmdb.org/t/p/w780/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+          "tmdb_id": 348
         },
         {
           "title": "Gladiator",
-          "year": 2000
+          "year": 2000,
+          "image": "https://image.tmdb.org/t/p/w780/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
+          "tmdb_id": 98
         },
         {
           "title": "The Fifth Element",
-          "year": 1997
+          "year": 1997,
+          "image": "https://image.tmdb.org/t/p/w780/jW21PoKwqs79wk6bfiYezox63mK.jpg",
+          "tmdb_id": 18
         },
         {
           "title": "Black Hawk Down",
-          "year": 2001
+          "year": 2001,
+          "image": "https://image.tmdb.org/t/p/w780/7jaNOECZG8uS1tlq69HsY5xY8P9.jpg",
+          "tmdb_id": 855
         }
       ],
       "answer": "The Fifth Element",
       "reveal_text": "The Fifth Element is Luc Besson's. Alien, Gladiator and Black Hawk Down are all Scott.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/bx1W729hyWQqNQoiq9LsX30FBf.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/dwN0kPGrLbFRxyL3F3J3t4ShQx.jpg",
+      "reveal_still": true
     },
     {
       "number": 6,
@@ -145,24 +190,33 @@
       "options": [
         {
           "title": "Rear Window",
-          "year": 1954
+          "year": 1954,
+          "image": "https://image.tmdb.org/t/p/w780/5bN06p5OwRUEqcfrtNs5egV16yb.jpg",
+          "tmdb_id": 567
         },
         {
           "title": "Vertigo",
-          "year": 1958
+          "year": 1958,
+          "image": "https://image.tmdb.org/t/p/w780/rtVwkTqllcmyY4TVOycgVBHppWf.jpg",
+          "tmdb_id": 426
         },
         {
           "title": "Psycho",
-          "year": 1960
+          "year": 1960,
+          "image": "https://image.tmdb.org/t/p/w780/mufF1aYvwdpKerhq5R1YrVcbJLY.jpg",
+          "tmdb_id": 539
         },
         {
           "title": "Rosemary's Baby",
-          "year": 1968
+          "year": 1968,
+          "image": "https://image.tmdb.org/t/p/w780/4ILk2YBFRtwc7hj9eOH5pNystiU.jpg",
+          "tmdb_id": 805
         }
       ],
       "answer": "Rosemary's Baby",
       "reveal_text": "Rosemary's Baby is Roman Polanski's. It feels like Hitchcock, which is why it's here.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/qszuXKhzYR24oRpsmh7eZaPbvL8.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/hE5KpQDUtT0uIJBeO4HUNKLpqeB.jpg",
+      "reveal_still": true
     },
     {
       "number": 7,
@@ -171,24 +225,33 @@
       "options": [
         {
           "title": "Napoleon Dynamite",
-          "year": 2004
+          "year": 2004,
+          "image": "https://image.tmdb.org/t/p/w780/jrXKwUYxNLa7Dv7TPHToQ4mVmlF.jpg",
+          "tmdb_id": 8193
         },
         {
           "title": "Rushmore",
-          "year": 1998
+          "year": 1998,
+          "image": "https://image.tmdb.org/t/p/w780/m6AI69LyhJu4o7auQNTmjyMHBVT.jpg",
+          "tmdb_id": 11545
         },
         {
           "title": "Moonrise Kingdom",
-          "year": 2012
+          "year": 2012,
+          "image": "https://image.tmdb.org/t/p/w780/nv0WuVVLR3D5FYiJCJUQue7qjd3.jpg",
+          "tmdb_id": 83666
         },
         {
           "title": "Isle of Dogs",
-          "year": 2018
+          "year": 2018,
+          "image": "https://image.tmdb.org/t/p/w780/jB5zHG1eHh0OC1S61itXNApZlLD.jpg",
+          "tmdb_id": 399174
         }
       ],
       "answer": "Napoleon Dynamite",
       "reveal_text": "Napoleon Dynamite is Jared Hess's. The deadpan and the symmetry fool a lot of people.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/sUGwd2X3G5VJcgc2vju7BPTEcI2.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/cSAJHnggYFnGxqO5wsIHd7stgct.jpg",
+      "reveal_still": true
     },
     {
       "number": 8,
@@ -197,24 +260,33 @@
       "options": [
         {
           "title": "Fargo",
-          "year": 1996
+          "year": 1996,
+          "image": "https://image.tmdb.org/t/p/w780/747dgDfL5d8esobk7h4odaOFhUq.jpg",
+          "tmdb_id": 275
         },
         {
           "title": "There Will Be Blood",
-          "year": 2007
+          "year": 2007,
+          "image": "https://image.tmdb.org/t/p/w780/9UAKA6ceZi6TgQwTAAMt7DWwYPI.jpg",
+          "tmdb_id": 7345
         },
         {
           "title": "Raising Arizona",
-          "year": 1987
+          "year": 1987,
+          "image": "https://image.tmdb.org/t/p/w780/oSFshBf9Wrv5UcmZYAmy28BwSSh.jpg",
+          "tmdb_id": 378
         },
         {
           "title": "No Country for Old Men",
-          "year": 2007
+          "year": 2007,
+          "image": "https://image.tmdb.org/t/p/w780/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+          "tmdb_id": 6977
         }
       ],
       "answer": "There Will Be Blood",
       "reveal_text": "There Will Be Blood is Paul Thomas Anderson's. It went up against No Country for Old Men for Best Picture, and the Coens won.",
-      "reveal_image": "https://image.tmdb.org/t/p/w780/3aqBWOTG7PIJQS6Ij0Vz6JQCdeQ.jpg"
+      "reveal_image": "https://image.tmdb.org/t/p/w780/e3a2oUaGdbz8cS1PTOkAPTqsJ9G.jpg",
+      "reveal_still": true
     }
   ],
   "sources": [],
