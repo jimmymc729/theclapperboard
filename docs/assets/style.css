@@ -2798,3 +2798,4 @@ a.quiz-retake-btn {
   .hero-slate-info span:first-child { display: none; }
   .hero-pick-title { font-size: 1.02rem; }
 }
+.hero-pick-label { white-space: normal; }
