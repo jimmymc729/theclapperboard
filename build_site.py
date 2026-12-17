@@ -263,6 +263,73 @@ def pretty_date(iso: str) -> str:
         return iso or ""
 
 
+BOX_OFFICE_PATH = Path(__file__).resolve().parent / "content" / "box_office.json"
+BOX_OFFICE_MAX_AGE_DAYS = 10
+# Posts written before a film came out ("most anticipated", "coming soon")
+# read wrong once it's in cinemas, so they never fill the box office slot.
+PREVIEW_POST_RE = re.compile(r"upcoming|coming|anticipated|arriving|worth the wait|worth the hype|preview", re.I)
+
+
+def load_box_office() -> dict:
+    """content/box_office.json, written by scripts/box_office.py from the
+    daily writing task's research: the latest US box office top 5, each
+    with its top-billed cast. Missing, unreadable or older than
+    BOX_OFFICE_MAX_AGE_DAYS means "no data" and the slate falls back."""
+    try:
+        box = json.loads(BOX_OFFICE_PATH.read_text())
+        age = (datetime.now().date() - datetime.strptime(box["updated"], "%Y-%m-%d").date()).days
+        return box if age <= BOX_OFFICE_MAX_AGE_DAYS and box.get("movies") else {}
+    except (OSError, ValueError, KeyError):
+        return {}
+
+
+def _post_text_parts(p: dict) -> tuple:
+    body = [p.get("intro", "")]
+    for i in p.get("items") or []:
+        body += [i.get("heading", ""), i.get("text", ""), i.get("reveal_title", ""), i.get("reveal_text", "")]
+    if p.get("quiz"):
+        body += [r.get("name", "") + " " + r.get("description", "") for r in p["quiz"].get("results", [])]
+    return p.get("title", ""), p.get("dek", ""), " ".join(body)
+
+
+def box_office_pick(posts: list, box: dict, exclude: set):
+    """The best post about a film in the box office top 5 or one of its
+    stars: (post, movie) or (None, None). Goes down the chart in order and
+    takes the first film with a strong match (the film or a star named in
+    the post's title or dek, or the film's full title in the body), so the
+    No. 1 film wins whenever anything on the site is about it."""
+    def has(name, text):
+        return bool(name) and re.search(r"(?<![\w])" + re.escape(name) + r"(?![\w])", text, re.I) is not None
+    for movie in (box.get("movies") or [])[:5]:
+        title = movie.get("title", "")
+        names = [title]
+        if ":" in title and len(title.split(":")[0].split()) >= 2:
+            names.append(title.split(":")[0].strip())   # "The Hunger Games"
+        if ":" in title and len(title.split(":", 1)[1].split()) >= 3:
+            names.append(title.split(":", 1)[1].strip())  # "Sunrise on the Reaping"
+        single_word = len(title.split()) == 1           # "Ebenezer": too common for the body
+        cast = movie.get("cast") or []
+        best, best_score = None, 0
+        for p in posts:
+            if p["slug"] in exclude or p.get("category") == "Flickle" or p.get("flickle_answer"):
+                continue
+            if PREVIEW_POST_RE.search(p.get("title", "") + " " + p["slug"]):
+                continue
+            t, d, b = _post_text_parts(p)
+            score = 0
+            for n in names:
+                score = max(score, 10 if has(n, t) else 6 if has(n, d) else (0 if single_word else 6 if has(n, b) else 0))
+            for c in cast:
+                score += 8 if has(c, t) else 4 if has(c, d) else 0
+            if p.get("category") != "Games":
+                score += 1
+            if score > best_score:
+                best, best_score = p, score
+        if best is not None and best_score >= 6:
+            return best, movie
+    return None, None
+
+
 def read_minutes(p: dict) -> int:
     text_blob = " ".join([
         p.get("dek", ""),
@@ -1000,12 +1067,19 @@ def render_home(posts, trailers: list, engagement: dict) -> str:
     # post of the last 30 days that isn't already in the four cards below
     # (those are the newest posts), so the top of the page points somewhere
     # new. Falls back to the next newest article when there's no data.
+    # First choice: a post about a film at the top of this week's box
+    # office, or one of its stars (box_office_pick). Otherwise the
+    # most-read post of the month.
     def _pickable(q):
         return q.get("category") != "Flickle" and not q.get("flickle_answer")
-    ranked = [q for q in trending_order(rest, engagement) if _pickable(q)]
-    scored = [q for q in ranked if (engagement.get(q["slug"]) or {}).get("score", 0) > 0]
-    slate_pick = (scored or [q for q in rest if _pickable(q)] or [None])[0]
-    pick_label = "Most read this month" if scored else "Worth your time"
+    slate_pick, bo_movie = box_office_pick(posts, load_box_office(), trending_slugs)
+    if slate_pick:
+        pick_label = f"No. {bo_movie.get('rank', 1)} at the box office: {bo_movie.get('title', '')}"
+    else:
+        ranked = [q for q in trending_order(rest, engagement) if _pickable(q)]
+        scored = [q for q in ranked if (engagement.get(q["slug"]) or {}).get("score", 0) > 0]
+        slate_pick = (scored or [q for q in rest if _pickable(q)] or [None])[0]
+        pick_label = "Most read this month" if scored else "Worth your time"
     pick_html = (f'<a class="hero-pick" href="{root}posts/{esc(slate_pick["slug"])}/index.html">'
                  f'<span class="hero-pick-label">{pick_label}</span>'
                  f'<span class="hero-pick-title">{esc(slate_pick["title"])} <span aria-hidden="true">→</span></span></a>'
