@@ -1350,11 +1350,15 @@ def build_special_game(slug: str, draft: dict):
     for it in draft["items"]:
         name, year = _title_year(it["answer"])
         art = tmdb_movie_art(name, year)
-        # Years are only in the draft so the checks can test them: they
-        # would give the answer away on a this-or-that button.
+        # Each option keeps its year so scripts/game_stills.py can match the
+        # right film for its button still. render_pick_item never prints
+        # the year (it would give a this-or-that answer away).
         clean = {k: it[k] for k in ("number", "pick", "question", "reveal_text") if k in it}
         clean["answer"] = name
-        clean["options"] = [{"title": _title_year(o)[0]} for o in it["options"]]
+        clean["options"] = []
+        for o in it["options"]:
+            t, y = _title_year(o)
+            clean["options"].append({"title": t, "year": int(y)} if y else {"title": t})
         if art["backdrop"] or art["poster"]:
             clean["reveal_image"] = art["backdrop"] or art["poster"]
         items.append(clean)
