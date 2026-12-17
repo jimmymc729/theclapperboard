@@ -1,0 +1,57 @@
+{
+  "slug": "guess-the-animated-movie-from-a-zoomed-poster",
+  "title": "Name 8 Disney Animated Classics From a Tiny Piece of the Poster",
+  "dek": "Each poster starts zoomed in tight. How little of it do you need?",
+  "category": "Games",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T12:10:34.088466+00:00",
+  "cover_image": "https://image.tmdb.org/t/p/w500/hUJ0UvQ5tgE2Z9WpfuduVSdiCiU.jpg",
+  "poster_guess": {
+    "intro": "Each poster starts zoomed in tight. Guess wrong and it pulls back a little. Guess right and your score locks in. Eight Disney and Pixar favourites, from 1991 to 2017.",
+    "movies": [
+      {
+        "title": "Beauty and the Beast",
+        "poster": "https://image.tmdb.org/t/p/w500/hUJ0UvQ5tgE2Z9WpfuduVSdiCiU.jpg"
+      },
+      {
+        "title": "Aladdin",
+        "poster": "https://image.tmdb.org/t/p/w500/eLFfl7vS8dkeG1hKp5mwbm37V83.jpg"
+      },
+      {
+        "title": "The Lion King",
+        "poster": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg"
+      },
+      {
+        "title": "Toy Story",
+        "poster": "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg"
+      },
+      {
+        "title": "Finding Nemo",
+        "poster": "https://image.tmdb.org/t/p/w500/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg"
+      },
+      {
+        "title": "Frozen",
+        "poster": "https://image.tmdb.org/t/p/w500/itAKcobTYGpYT8Phwjd8c9hleTo.jpg"
+      },
+      {
+        "title": "Moana",
+        "poster": "https://image.tmdb.org/t/p/w500/m5MDZOIFEFlxGiLuAzWzFSsWcye.jpg"
+      },
+      {
+        "title": "Coco",
+        "poster": "https://image.tmdb.org/t/p/w500/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Box Office Mojo",
+      "url": "https://www.boxofficemojo.com/"
+    },
+    {
+      "title": "TMDB movie posters",
+      "url": "https://www.themoviedb.org/"
+    }
+  ],
+  "related": []
+}
