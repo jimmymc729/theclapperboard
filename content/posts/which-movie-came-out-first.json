@@ -14,10 +14,12 @@
       "question": "Which came out first?",
       "options": [
         {
-          "title": "Grease"
+          "title": "Grease",
+          "year": 1978
         },
         {
-          "title": "Star Wars"
+          "title": "Star Wars",
+          "year": 1977
         }
       ],
       "answer": "Star Wars",
@@ -30,10 +32,12 @@
       "question": "Which came out first?",
       "options": [
         {
-          "title": "Willy Wonka & the Chocolate Factory"
+          "title": "Willy Wonka & the Chocolate Factory",
+          "year": 1971
         },
         {
-          "title": "The Godfather"
+          "title": "The Godfather",
+          "year": 1972
         }
       ],
       "answer": "Willy Wonka & the Chocolate Factory",
@@ -46,10 +50,12 @@
       "question": "Which came out first?",
       "options": [
         {
-          "title": "Back to the Future"
+          "title": "Back to the Future",
+          "year": 1985
         },
         {
-          "title": "The Terminator"
+          "title": "The Terminator",
+          "year": 1984
         }
       ],
       "answer": "The Terminator",
@@ -62,10 +68,12 @@
       "question": "Which came out first?",
       "options": [
         {
-          "title": "Titanic"
+          "title": "Titanic",
+          "year": 1997
         },
         {
-          "title": "The Matrix"
+          "title": "The Matrix",
+          "year": 1999
         }
       ],
       "answer": "Titanic",
@@ -78,10 +86,12 @@
       "question": "Which came out first?",
       "options": [
         {
-          "title": "Shrek"
+          "title": "Shrek",
+          "year": 2001
         },
         {
-          "title": "Gladiator"
+          "title": "Gladiator",
+          "year": 2000
         }
       ],
       "answer": "Gladiator",
@@ -94,10 +104,12 @@
       "question": "Which came out first?",
       "options": [
         {
-          "title": "Jurassic Park"
+          "title": "Jurassic Park",
+          "year": 1993
         },
         {
-          "title": "Toy Story"
+          "title": "Toy Story",
+          "year": 1995
         }
       ],
       "answer": "Jurassic Park",
@@ -110,10 +122,12 @@
       "question": "Which came out first?",
       "options": [
         {
-          "title": "Mean Girls"
+          "title": "Mean Girls",
+          "year": 2004
         },
         {
-          "title": "Legally Blonde"
+          "title": "Legally Blonde",
+          "year": 2001
         }
       ],
       "answer": "Legally Blonde",
@@ -126,10 +140,12 @@
       "question": "Which came out first?",
       "options": [
         {
-          "title": "The Wizard of Oz"
+          "title": "The Wizard of Oz",
+          "year": 1939
         },
         {
-          "title": "Casablanca"
+          "title": "Casablanca",
+          "year": 1942
         }
       ],
       "answer": "The Wizard of Oz",
@@ -142,10 +158,12 @@
       "question": "Which came out first?",
       "options": [
         {
-          "title": "Mrs. Doubtfire"
+          "title": "Mrs. Doubtfire",
+          "year": 1993
         },
         {
-          "title": "Home Alone"
+          "title": "Home Alone",
+          "year": 1990
         }
       ],
       "answer": "Home Alone",
@@ -158,10 +176,12 @@
       "question": "Which came out first?",
       "options": [
         {
-          "title": "E.T. the Extra-Terrestrial"
+          "title": "E.T. the Extra-Terrestrial",
+          "year": 1982
         },
         {
-          "title": "Ghostbusters"
+          "title": "Ghostbusters",
+          "year": 1984
         }
       ],
       "answer": "E.T. the Extra-Terrestrial",
