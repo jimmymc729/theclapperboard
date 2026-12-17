@@ -24,7 +24,7 @@
       "finish_rate": null
     },
     "poster": {
-      "games": 1,
+      "games": 2,
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -1365,6 +1365,17 @@
     "guess-coen-brothers-movie-3-emoji": {
       "format": "emoji",
       "title": "Eight Coen Brothers Movies In Three Emoji. The Dude Abides. Do You?",
+      "views": 0,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": null,
+      "finish_rate": null
+    },
+    "guess-the-animated-movie-from-a-zoomed-poster": {
+      "format": "poster",
+      "title": "Name 8 Disney Animated Classics From a Tiny Piece of the Poster",
       "views": 0,
       "starts": 0,
       "finishes": 0,

@@ -1,4 +1,20 @@
 {
+ "2026-12-16": {
+  "title": "Maleficent",
+  "year": 2014,
+  "director": "Robert Stromberg",
+  "cast": [
+   "Angelina Jolie",
+   "Elle Fanning"
+  ],
+  "genres": [
+   "Fantasy",
+   "Adventure",
+   "Action"
+  ],
+  "runtime": 97,
+  "studio": "Walt Disney Pictures"
+ },
  "2026-12-15": {
   "title": "Stepmom",
   "year": 1998,
@@ -454,21 +470,5 @@
   ],
   "runtime": 194,
   "studio": "Paramount Pictures"
- },
- "2026-11-16": {
-  "title": "The Avengers",
-  "year": 2012,
-  "director": "Joss Whedon",
-  "cast": [
-   "Robert Downey Jr.",
-   "Chris Evans"
-  ],
-  "genres": [
-   "Science Fiction",
-   "Action",
-   "Adventure"
-  ],
-  "runtime": 143,
-  "studio": "Marvel Studios"
  }
 }
