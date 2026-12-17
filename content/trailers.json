@@ -779,7 +779,7 @@
     "id": 1306322,
     "title": "Spaceballs: The New One",
     "release_date": "2027-04-23",
-    "poster": "https://image.tmdb.org/t/p/w500/xwwWL9qkjeTuxF3CfFtwY5UStIv.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/2Aexrr55eKl75kf4SHzx0mYFEli.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/iXNIjG6blR7YvJoJJAvbBrO4ZXh.jpg",
     "overview": "Forty years after the events of the first Spaceballs, the galaxy is once again under threat. A threat so evil, so unstoppable, so completely lacking in any original ideas, that it has vowed to bring back the past... every last bit of it. With Lone Starr in hiding, Queen Vespa on the throne, and the Schwartz stretched thinner than a franchise releasing TV episodes theatrically, the only hope for the galaxy is Vespa's undisciplined son, Prince Starburst, and a mysterious Palace advisor named Destiny. Together, they must find Lone Starr, Yogurt, and any other iconic legacy characters fans are demanding before they discover the hard way that, while some threats you can fight, the reboot is not one of them.",
     "theatrical": true,
@@ -857,6 +857,32 @@
       }
     ],
     "popularity": 33.38,
+    "original_language": "en"
+  },
+  {
+    "id": 1241052,
+    "title": "Mouse",
+    "release_date": "2026-11-06",
+    "poster": "https://image.tmdb.org/t/p/w500/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg",
+    "overview": "When an introverted high-schooler's life is suddenly upended at the start of the summer, she forms unexpected bonds while navigating the fraught, fragile, and often funny stages of grief.",
+    "theatrical": true,
+    "trailer_published": "2026-12-07T11:36:30.000Z",
+    "videos": [
+      {
+        "key": "pk6UusrLwaM",
+        "name": "MOUSE | OFFICIAL TRAILER | IN CINEMAS JANUARY 29 | Altitude Films",
+        "type": "Trailer",
+        "published_at": "2026-12-07T11:36:30.000Z"
+      },
+      {
+        "key": "sfvh4VZsFuY",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-01T16:01:00.000Z"
+      }
+    ],
+    "popularity": 8.71,
     "original_language": "en"
   },
   {
@@ -1061,38 +1087,6 @@
       }
     ],
     "popularity": 10.06,
-    "original_language": "en"
-  },
-  {
-    "id": 1642568,
-    "title": "The Last Temptation of Becky",
-    "release_date": "2026-11-04",
-    "poster": "https://image.tmdb.org/t/p/w500/nzSx9jiInWGWumMV1n1qyRqrpbq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/4IyYpwIUAkWE3CiUEg2YItc4mIv.jpg",
-    "overview": "Now working as a field agent for the CIA, Becky is sent undercover to Poland to infiltrate a family of innkeepers running a tourist venture at The Wolf's Lair, Hitler's WWII bunker. After learning that the father, Wilhelm Reuss, is on a mission to bring about the Fourth Reich, Becky takes matters into her own hands.",
-    "theatrical": true,
-    "trailer_published": "2026-12-03T18:06:46.000Z",
-    "videos": [
-      {
-        "key": "Fkqf-6S5V1Q",
-        "name": "UK Trailer",
-        "type": "Trailer",
-        "published_at": "2026-12-03T18:06:46.000Z"
-      },
-      {
-        "key": "aQrxHLuqJCk",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-07T03:34:02.000Z"
-      },
-      {
-        "key": "66_WEbhSuyo",
-        "name": "\u201cIntroducing Wilhelm\u201d First Look",
-        "type": "Teaser",
-        "published_at": "2026-09-29T19:36:14.000Z"
-      }
-    ],
-    "popularity": 5.39,
     "original_language": "en"
   },
   {
@@ -1333,7 +1327,7 @@
     "id": 1417668,
     "title": "Star Wars: Starfighter",
     "release_date": "2027-05-28",
-    "poster": "https://image.tmdb.org/t/p/w500/1YgSWj8f6URLs3gcAV1ThmvHMgt.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/oVjiUAsIQ4WZ9W6p7ElnXneoho3.jpg",
     "overview": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
     "theatrical": true,
