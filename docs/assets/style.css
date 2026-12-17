@@ -2753,3 +2753,48 @@ a.quiz-retake-btn {
   .pick-choices { grid-template-columns: repeat(2, 1fr); }
   .pick-choices:not(.pick-two) .pick-choice.pick-has-img img { aspect-ratio: 3 / 4; }
 }
+
+/* Homepage slate, slim version: info strip + one live headline link
+   (render_home's slate_pick) instead of a big fixed tagline. */
+.hero { padding: 10px 16px 12px; }
+.hero-slate-info { padding-bottom: 8px; margin-bottom: 8px; gap: 6px 18px; }
+.hero-pick {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  color: var(--text);
+  text-decoration: none;
+}
+.hero-pick-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+  white-space: nowrap;
+}
+.hero-pick-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.1rem;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+.hero-pick:hover .hero-pick-title { text-decoration: underline; text-underline-offset: 3px; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Small trending cards: game covers show only the glyph (the label and
+   count don't fit and were overlapping the clapper stripe). */
+.trending-item-image .mystery-count { display: none; }
+.trending-item-image .mystery-cover { padding: 14px 6px 6px; }
+.trending-item-image .mystery-emoji { font-size: 1.8rem; }
+.trending-item-image .mystery-quote { font-size: 2.4rem; }
+@media (max-width: 480px) {
+  .hero-slate-info span:first-child { display: none; }
+  .hero-pick-title { font-size: 1.02rem; }
+}
