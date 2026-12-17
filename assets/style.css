@@ -2835,9 +2835,9 @@ a.quiz-retake-btn {
 .mini-arrow { flex: 0 0 36px; height: 40px; border: 0; background: none; font-size: 1.8rem; line-height: 1; cursor: pointer; color: var(--text);
   touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 .mini-board { width: 100%; }
-.mini-grid { display: grid; grid-template-columns: repeat(5, 1fr); width: 100%; aspect-ratio: 1 / 1; border: 3px solid var(--text);
+.mini-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(5, minmax(0, 1fr)); width: 100%; aspect-ratio: 1 / 1; border: 3px solid var(--text);
   background: var(--text); gap: 2px; border-radius: 6px; overflow: hidden; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
-.mini-cell { position: relative; background: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer;
+.mini-cell { position: relative; min-width: 0; min-height: 0; overflow: hidden; background: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer;
   -webkit-tap-highlight-color: transparent; transition: background .12s; }
 .mini-block { background: var(--text); cursor: default; }
 .mini-num { position: absolute; top: 3px; left: 5px; font-size: clamp(.6rem, 2.6vw, .8rem); font-weight: 700; color: #333; }
