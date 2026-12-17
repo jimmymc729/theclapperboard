@@ -2743,15 +2743,35 @@ a.quiz-retake-btn {
 }
 .pick-choice img {
   width: 100%;
-  aspect-ratio: 2 / 3;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
   border-radius: 10px;
   display: block;
+  background: var(--bg-sunken);
 }
+.pick-choice.pick-has-img span { padding: 0 4px; }
+.pick-choice.clue-correct img, .pick-choice.clue-wrong img { opacity: .92; }
 .pick-two .pick-choice span { font-size: 1rem; }
 @media (max-width: 420px) {
-  .pick-choices { grid-template-columns: repeat(2, 1fr); }
-  .pick-choices:not(.pick-two) .pick-choice.pick-has-img img { aspect-ratio: 3 / 4; }
+  .pick-choices { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .pick-choice.pick-has-img { padding: 6px 6px 10px; gap: 6px; }
+  .pick-choice.pick-has-img span { font-size: .88rem; }
+  .pick-two .pick-choice.pick-has-img span { font-size: .95rem; }
+}
+@media (min-width: 760px) {
+  .pick-choices:not(.pick-two) { grid-template-columns: repeat(4, 1fr); }
+  .pick-two .pick-choice img { aspect-ratio: 2 / 1; max-height: 250px; }
+}
+/* Round number sits on the top edge of the question card, centred,
+   instead of floating in the narrow text column above an empty gap. */
+.pick-item { padding: 40px 0; }
+.pick-item .list-item-text { max-width: none; margin: 0 0 -23px; text-align: center; position: relative; z-index: 1; }
+.pick-item .list-item-number { margin-bottom: 0; }
+.pick-item .pick-question { padding-top: 30px; }
+@media (max-width: 600px) {
+  .pick-item { padding: 32px 0; }
+  .pick-item .list-item-text { margin-bottom: -20px; }
+  .pick-item .pick-question { font-size: 1.15rem; padding: 26px 14px 16px; }
 }
 
 /* Homepage slate, slim version: info strip + one live headline link
