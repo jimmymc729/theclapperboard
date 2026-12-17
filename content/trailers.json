@@ -1342,26 +1342,6 @@
     "original_language": "en"
   },
   {
-    "id": 701244,
-    "title": "The Take",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9kBIW4o8xE137IE6XbLdnxXlgTn.jpg",
-    "overview": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
-    "theatrical": true,
-    "trailer_published": "2026-12-01T14:00:00.000Z",
-    "videos": [
-      {
-        "key": "XR0zx5NUu-I",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-12-01T14:00:00.000Z"
-      }
-    ],
-    "popularity": 4.96,
-    "original_language": "en"
-  },
-  {
     "id": 1623160,
     "title": "Proxies",
     "release_date": "2026-12-11",
@@ -3767,6 +3747,26 @@
       }
     ],
     "popularity": 22.37,
+    "original_language": "en"
+  },
+  {
+    "id": 1647603,
+    "title": "Ghost Market",
+    "release_date": "2028-03-10",
+    "poster": "https://image.tmdb.org/t/p/w500/yrArRw51BQMIy1y1z3w1XURA7V7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/knZ9BM4H6tqCU29au61kkYPMwVk.jpg",
+    "overview": "Hidden away in a remote location on Oahu's North Shore is 'Ono Market, a plate lunch shop that serves lost spirits, stuck between life and death. The living have never set foot in this place - until a food-loving, would-be content creator named Kyle blunders in, eats a mixed plate for the dead, and accidentally turns himself into a half-ghost. To get back to normal, he'll have to deal with paranormal deliveries, long hours in a haunted kitchen, and scariest of all... his own family.",
+    "theatrical": true,
+    "trailer_published": "2026-08-15T03:04:26.000Z",
+    "videos": [
+      {
+        "key": "4PRdb3-0AyA",
+        "name": "Ghost Market, arriving in Spring 2028!",
+        "type": "Teaser",
+        "published_at": "2026-08-15T03:04:26.000Z"
+      }
+    ],
+    "popularity": 0.98,
     "original_language": "en"
   },
   {
