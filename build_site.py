@@ -996,14 +996,29 @@ def render_home(posts, trailers: list, engagement: dict) -> str:
     # The hero doubles as a movie slate: a ruled "slate info" strip (PROD /
     # SCENE / TAKE / DATE, the same fields printed on a real clapperboard)
     # sits above the headline, with TAKE standing in for the live post count.
+    # The slate's headline is a live pick, not a fixed tagline: the most-read
+    # post of the last 30 days that isn't already in the four cards below
+    # (those are the newest posts), so the top of the page points somewhere
+    # new. Falls back to the next newest article when there's no data.
+    def _pickable(q):
+        return q.get("category") != "Flickle" and not q.get("flickle_answer")
+    ranked = [q for q in trending_order(rest, engagement) if _pickable(q)]
+    scored = [q for q in ranked if (engagement.get(q["slug"]) or {}).get("score", 0) > 0]
+    slate_pick = (scored or [q for q in rest if _pickable(q)] or [None])[0]
+    pick_label = "Most read this month" if scored else "Worth your time"
+    pick_html = (f'<a class="hero-pick" href="{root}posts/{esc(slate_pick["slug"])}/index.html">'
+                 f'<span class="hero-pick-label">{pick_label}</span>'
+                 f'<span class="hero-pick-title">{esc(slate_pick["title"])} <span aria-hidden="true">→</span></span></a>'
+                 if slate_pick else "")
     body = f"""  <section class="hero">
+    <h1 class="sr-only">{esc(SITE['name'])}: {esc(SITE['tagline'])}</h1>
     <div class="hero-slate-info">
       <span>PROD <strong>{esc(SITE['name'])}</strong></span>
-      <span>SCENE <strong>Home</strong></span>
+      <span>SCENE <strong>Today</strong></span>
       <span>TAKE <strong>{len(posts):02d}</strong></span>
       <span>DATE <strong>{today}</strong></span>
     </div>
-    <h1>{esc(SITE['tagline'])}</h1>
+    {pick_html}
   </section>
 
 {today_strip(posts, root)}
