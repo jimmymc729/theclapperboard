@@ -14,16 +14,20 @@
       "question": "Three of these won Best Picture. Which one didn't?",
       "options": [
         {
-          "title": "The Godfather"
+          "title": "The Godfather",
+          "year": 1972
         },
         {
-          "title": "Jaws"
+          "title": "Jaws",
+          "year": 1975
         },
         {
-          "title": "Forrest Gump"
+          "title": "Forrest Gump",
+          "year": 1994
         },
         {
-          "title": "Titanic"
+          "title": "Titanic",
+          "year": 1997
         }
       ],
       "answer": "Jaws",
@@ -36,16 +40,20 @@
       "question": "Three of these won Best Picture. Which one didn't?",
       "options": [
         {
-          "title": "Gladiator"
+          "title": "Gladiator",
+          "year": 2000
         },
         {
-          "title": "The Departed"
+          "title": "The Departed",
+          "year": 2006
         },
         {
-          "title": "Saving Private Ryan"
+          "title": "Saving Private Ryan",
+          "year": 1998
         },
         {
-          "title": "Chicago"
+          "title": "Chicago",
+          "year": 2002
         }
       ],
       "answer": "Saving Private Ryan",
@@ -58,16 +66,20 @@
       "question": "Three of these won Best Picture. Which one didn't?",
       "options": [
         {
-          "title": "Pulp Fiction"
+          "title": "Pulp Fiction",
+          "year": 1994
         },
         {
-          "title": "Schindler's List"
+          "title": "Schindler's List",
+          "year": 1993
         },
         {
-          "title": "The Silence of the Lambs"
+          "title": "The Silence of the Lambs",
+          "year": 1991
         },
         {
-          "title": "Unforgiven"
+          "title": "Unforgiven",
+          "year": 1992
         }
       ],
       "answer": "Pulp Fiction",
@@ -80,16 +92,20 @@
       "question": "Three of these won Best Picture. Which one didn't?",
       "options": [
         {
-          "title": "Casablanca"
+          "title": "Casablanca",
+          "year": 1942
         },
         {
-          "title": "The Sound of Music"
+          "title": "The Sound of Music",
+          "year": 1965
         },
         {
-          "title": "The Wizard of Oz"
+          "title": "The Wizard of Oz",
+          "year": 1939
         },
         {
-          "title": "West Side Story"
+          "title": "West Side Story",
+          "year": 1961
         }
       ],
       "answer": "The Wizard of Oz",
@@ -102,16 +118,20 @@
       "question": "Three of these won Best Picture. Which one didn't?",
       "options": [
         {
-          "title": "Moonlight"
+          "title": "Moonlight",
+          "year": 2016
         },
         {
-          "title": "Parasite"
+          "title": "Parasite",
+          "year": 2019
         },
         {
-          "title": "Everything Everywhere All at Once"
+          "title": "Everything Everywhere All at Once",
+          "year": 2022
         },
         {
-          "title": "La La Land"
+          "title": "La La Land",
+          "year": 2016
         }
       ],
       "answer": "La La Land",
@@ -124,16 +144,20 @@
       "question": "Three of these won Best Picture. Which one didn't?",
       "options": [
         {
-          "title": "E.T. the Extra-Terrestrial"
+          "title": "E.T. the Extra-Terrestrial",
+          "year": 1982
         },
         {
-          "title": "Rain Man"
+          "title": "Rain Man",
+          "year": 1988
         },
         {
-          "title": "Platoon"
+          "title": "Platoon",
+          "year": 1986
         },
         {
-          "title": "Out of Africa"
+          "title": "Out of Africa",
+          "year": 1985
         }
       ],
       "answer": "E.T. the Extra-Terrestrial",
@@ -146,16 +170,20 @@
       "question": "Three of these won Best Picture. Which one didn't?",
       "options": [
         {
-          "title": "Million Dollar Baby"
+          "title": "Million Dollar Baby",
+          "year": 2004
         },
         {
-          "title": "No Country for Old Men"
+          "title": "No Country for Old Men",
+          "year": 2007
         },
         {
-          "title": "The Lord of the Rings: The Return of the King"
+          "title": "The Lord of the Rings: The Return of the King",
+          "year": 2003
         },
         {
-          "title": "Inception"
+          "title": "Inception",
+          "year": 2010
         }
       ],
       "answer": "Inception",
@@ -168,16 +196,20 @@
       "question": "Three of these won Best Picture. Which one didn't?",
       "options": [
         {
-          "title": "Driving Miss Daisy"
+          "title": "Driving Miss Daisy",
+          "year": 1989
         },
         {
-          "title": "Kramer vs. Kramer"
+          "title": "Kramer vs. Kramer",
+          "year": 1979
         },
         {
-          "title": "Dead Poets Society"
+          "title": "Dead Poets Society",
+          "year": 1989
         },
         {
-          "title": "One Flew Over the Cuckoo's Nest"
+          "title": "One Flew Over the Cuckoo's Nest",
+          "year": 1975
         }
       ],
       "answer": "Dead Poets Society",
