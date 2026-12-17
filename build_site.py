@@ -27,7 +27,7 @@ import json
 import random
 import re
 import shutil
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from urllib.parse import quote
 
@@ -612,6 +612,7 @@ def base_page(title: str, description: str, canonical_path: str, body: str, root
       <div class="wrap category-nav">
         <a href="{root}posts/index.html">All Posts</a>
         {"".join(f'<a href="{root}posts/{slug}/index.html">{esc(CATEGORY_EMOJI.get(cat, ""))} {esc(cat)}</a>' for cat, slug in CATEGORY_SLUGS.items())}
+        <a href="{root}mini/index.html">🧩 The Mini</a>
         <a href="{root}flickle-hints-today/index.html">💡 Flickle Hints</a>
         <a href="{root}series/index.html">📚 Series</a>
         {f'<a href="{root}trailers/index.html">🎥 Trailers</a>' if HAS_TRAILERS else ""}
@@ -1011,6 +1012,7 @@ def today_strip(posts, root: str) -> str:
                 f'<b>🆕 New today</b><span>{new_n} new post{"s" if new_n != 1 else ""} →</span></a>') if new_n else ""
     return f"""  <section class="today-strip">
     <a class="today-card today-hints" href="{root}flickle-hints-today/index.html"><b>💡 Stuck on today's Flickle?</b><span>Spoiler-free hints, one at a time →</span></a>
+    <a class="today-card today-mini" href="{root}mini/index.html"><b>🧩 Today's Mini</b><span>A 5×5 movie crossword →</span></a>
     {ans_html}
     {new_html}
   </section>"""
@@ -1320,6 +1322,80 @@ def render_flickle_hints_page(hints: dict, answer_slugs: dict) -> str:
         f"Flickle Hints Today: Spoiler-Free Clues | {SITE['name']}",
         "Spoiler-free hints for today's Flickle, the daily movie guessing game. Open them one at a time, from gentle to almost a giveaway.",
         "/flickle-hints-today/", body, root)
+
+
+MINIS_DIR = Path(__file__).parent / "content" / "minis"
+
+
+def load_minis() -> dict:
+    """content/minis/<date>.json, made with scripts/crossword.py."""
+    out = {}
+    for f in sorted(MINIS_DIR.glob("*.json")) if MINIS_DIR.exists() else []:
+        try:
+            m = json.loads(f.read_text())
+            out[m["date"]] = {k: m[k] for k in ("grid", "across", "down")}
+        except (OSError, ValueError, KeyError):
+            continue
+    return out
+
+
+def render_mini_page(minis: dict) -> str:
+    """The daily mini crossword. Every puzzle up to a week ahead sits in the
+    page (base64, so search snippets don't show answers); assets/mini.js
+    picks the one for the reader's own date, as Flickle does."""
+    import base64
+    root = "../"
+    upto = (datetime.now() + timedelta(days=7)).strftime("%Y-%m-%d")
+    keep = {d: m for d, m in minis.items() if d <= upto}
+    blob = base64.b64encode(json.dumps({"puzzles": keep}, ensure_ascii=False).encode("utf-8")).decode("ascii")
+    body = f"""  <section class="mini" id="mini-game">
+    <div class="mini-head">
+      <h1 class="mini-title">🧩 The Mini</h1>
+      <span class="mini-meta"><span id="mini-date">Today</span> · <span class="mini-time" id="mini-time">0:00</span></span>
+    </div>
+    <div class="mini-play">
+      <div class="mini-main">
+        <div class="mini-clue-bar" id="mini-clue-bar">
+          <button type="button" class="mini-arrow" id="mini-prev" aria-label="Previous clue">‹</button>
+          <span class="mini-clue-n"></span>
+          <span class="mini-clue-text" id="mini-clue-text"></span>
+          <button type="button" class="mini-arrow" id="mini-next" aria-label="Next clue">›</button>
+        </div>
+        <div class="mini-board"></div>
+        <p class="mini-msg" id="mini-msg" aria-live="polite"></p>
+        <div class="mini-done" id="mini-done" hidden>
+          <p class="mini-done-title" id="mini-done-title"></p>
+          <p class="mini-done-streak" id="mini-done-streak"></p>
+          <div class="mini-done-ctas">
+            <button type="button" class="mini-share" id="mini-share">Share my time</button>
+            <a class="mini-flickle" {flickle_attrs("mini-done", "after-mini")}>Next: today's {esc(SITE['flickle_name'])} →</a>
+          </div>
+          <p class="mini-tomorrow">A new mini comes out every day at midnight.</p>
+        </div>
+        <div class="mini-kb" id="mini-kb" aria-label="Keyboard"></div>
+        <div class="mini-tools">
+          <button type="button" id="mini-check">Check</button>
+          <button type="button" id="mini-reveal">Reveal</button>
+        </div>
+      </div>
+      <div class="mini-lists">
+        <div><h2>Across</h2><ol id="mini-list-across"></ol></div>
+        <div><h2>Down</h2><ol id="mini-list-down"></ol></div>
+      </div>
+    </div>
+    <details class="mini-more">
+      <summary>Past minis</summary>
+      <ol class="mini-archive" id="mini-archive"></ol>
+    </details>
+    <p class="mini-about">A 5×5 crossword with movie clues, new every day. Tap a square, tap again to switch between across and down.</p>
+  </section>
+  <script type="application/json" id="mini-data">{blob}</script>
+  <script src="{root}assets/mini.js?v={ASSET_VERSION}"></script>
+"""
+    return base_page(
+        f"The Mini: A Daily 5x5 Movie Crossword | {SITE['name']}",
+        "A quick daily crossword with movie clues. Five by five, a minute or two, new every day at midnight.",
+        "/mini/", body, root)
 
 
 def render_flickle_archive_page(archive: dict, answer_slugs: dict) -> str:
@@ -2383,6 +2459,12 @@ def main():
         adir.mkdir(exist_ok=True)
         (adir / "index.html").write_text(render_flickle_archive_page(archive, answer_slugs))
 
+    minis = load_minis()
+    if minis:
+        mdir = OUT_DIR / "mini"
+        mdir.mkdir(exist_ok=True)
+        (mdir / "index.html").write_text(render_mini_page(minis))
+
     sdir = OUT_DIR / "series"
     sdir.mkdir(exist_ok=True)
     (sdir / "index.html").write_text(render_series_index(posts))
@@ -2408,6 +2490,8 @@ def main():
     dated.append(("/flickle-hints-today/", today))
     if archive:
         dated.append(("/flickle-answers/", max(archive)))
+    if minis:
+        dated.append(("/mini/", today))
     dated.append(("/series/", newest))
     dated += [(f"/series/{ser[0]}/", newest) for ser in SERIES]
     if trailers:
