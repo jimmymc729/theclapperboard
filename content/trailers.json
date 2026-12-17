@@ -1,5 +1,119 @@
 [
   {
+    "id": 1260649,
+    "title": "Jumanji: Open World",
+    "release_date": "2026-12-25",
+    "poster": "https://image.tmdb.org/t/p/w500/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+    "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its chaos into our world.",
+    "theatrical": true,
+    "trailer_published": "2026-12-17T17:10:38.000Z",
+    "videos": [
+      {
+        "key": "SLiWA0DIMQw",
+        "name": "Final Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-17T17:10:38.000Z"
+      },
+      {
+        "key": "nIw1O3zvOfE",
+        "name": "New Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-28T13:00:39.000Z"
+      },
+      {
+        "key": "zhApeaHMvfs",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-07-29T00:59:43.000Z"
+      },
+      {
+        "key": "JsRp3wQLLSQ",
+        "name": "Get ready to experience adventure on a whole new level!",
+        "type": "Teaser",
+        "published_at": "2026-12-12T10:30:10.000Z"
+      }
+    ],
+    "popularity": 30.93,
+    "original_language": "en"
+  },
+  {
+    "id": 1300926,
+    "title": "The Angry Birds Movie 3",
+    "release_date": "2026-12-23",
+    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
+    "theatrical": true,
+    "trailer_published": "2026-12-17T10:29:21.000Z",
+    "videos": [
+      {
+        "key": "FjYzudbOzlY",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-11-04T13:59:35.000Z"
+      },
+      {
+        "key": "a9DB_aUMzME",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-29T13:00:01.000Z"
+      },
+      {
+        "key": "pvapyGaiBR4",
+        "name": "Check off the list!",
+        "type": "Teaser",
+        "published_at": "2026-12-17T10:29:21.000Z"
+      },
+      {
+        "key": "vC53Edthf2M",
+        "name": "Comedy All-Star Cast",
+        "type": "Teaser",
+        "published_at": "2026-12-17T10:00:08.000Z"
+      }
+    ],
+    "popularity": 23.34,
+    "original_language": "en"
+  },
+  {
+    "id": 911916,
+    "title": "Spider-Man: Beyond the Spider-Verse",
+    "release_date": "2027-06-18",
+    "poster": "https://image.tmdb.org/t/p/w500/jsMslDmt9Epo7Psq1JQph6Wukm3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7tT2w75p69nll5PvALpWFCYx5dU.jpg",
+    "overview": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
+    "theatrical": true,
+    "trailer_published": "2026-12-17T04:59:15.000Z",
+    "videos": [
+      {
+        "key": "pDFKv81BxFU",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-07T08:01:15.000Z"
+      },
+      {
+        "key": "XfoUcZpzOFg",
+        "name": "Official Trailer (IMAX 1.43:1)",
+        "type": "Trailer",
+        "published_at": "2026-12-07T08:01:12.000Z"
+      },
+      {
+        "key": "DQj_jLonmMo",
+        "name": "Thank You for helping the trailer break records with 550 M+ views",
+        "type": "Teaser",
+        "published_at": "2026-12-17T04:59:15.000Z"
+      },
+      {
+        "key": "ngJNVurxa7Y",
+        "name": "Location Found",
+        "type": "Teaser",
+        "published_at": "2026-12-04T21:06:50.000Z"
+      }
+    ],
+    "popularity": 17.5,
+    "original_language": "en"
+  },
+  {
     "id": 1003596,
     "title": "Avengers: Doomsday",
     "release_date": "2026-12-18",
@@ -73,44 +187,6 @@
       }
     ],
     "popularity": 9.12,
-    "original_language": "en"
-  },
-  {
-    "id": 1300926,
-    "title": "The Angry Birds Movie 3",
-    "release_date": "2026-12-23",
-    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
-    "theatrical": true,
-    "trailer_published": "2026-12-16T10:52:20.000Z",
-    "videos": [
-      {
-        "key": "FjYzudbOzlY",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-11-04T13:59:35.000Z"
-      },
-      {
-        "key": "a9DB_aUMzME",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-06-29T13:00:01.000Z"
-      },
-      {
-        "key": "IEo3_mRsj0s",
-        "name": "\"Guess Who?\"",
-        "type": "Teaser",
-        "published_at": "2026-12-16T10:52:20.000Z"
-      },
-      {
-        "key": "EjT0RNPT54A",
-        "name": "Your Whole Feed in One Movie!",
-        "type": "Teaser",
-        "published_at": "2026-12-16T04:00:10.000Z"
-      }
-    ],
-    "popularity": 23.34,
     "original_language": "en"
   },
   {
@@ -291,44 +367,6 @@
       }
     ],
     "popularity": 358.38,
-    "original_language": "en"
-  },
-  {
-    "id": 1260649,
-    "title": "Jumanji: Open World",
-    "release_date": "2026-12-25",
-    "poster": "https://image.tmdb.org/t/p/w500/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
-    "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its chaos into our world.",
-    "theatrical": true,
-    "trailer_published": "2026-12-12T10:30:10.000Z",
-    "videos": [
-      {
-        "key": "nIw1O3zvOfE",
-        "name": "New Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-28T13:00:39.000Z"
-      },
-      {
-        "key": "zhApeaHMvfs",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-07-29T00:59:43.000Z"
-      },
-      {
-        "key": "JsRp3wQLLSQ",
-        "name": "Get ready to experience adventure on a whole new level!",
-        "type": "Teaser",
-        "published_at": "2026-12-12T10:30:10.000Z"
-      },
-      {
-        "key": "JOn7rxAqGJY",
-        "name": "florida man\u2026 amirite",
-        "type": "Teaser",
-        "published_at": "2026-12-11T11:32:13.000Z"
-      }
-    ],
-    "popularity": 30.93,
     "original_language": "en"
   },
   {
@@ -924,38 +962,6 @@
     "original_language": "en"
   },
   {
-    "id": 911916,
-    "title": "Spider-Man: Beyond the Spider-Verse",
-    "release_date": "2027-06-18",
-    "poster": "https://image.tmdb.org/t/p/w500/jsMslDmt9Epo7Psq1JQph6Wukm3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/7tT2w75p69nll5PvALpWFCYx5dU.jpg",
-    "overview": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
-    "theatrical": true,
-    "trailer_published": "2026-12-07T08:01:15.000Z",
-    "videos": [
-      {
-        "key": "pDFKv81BxFU",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-12-07T08:01:15.000Z"
-      },
-      {
-        "key": "XfoUcZpzOFg",
-        "name": "Official Trailer (IMAX 1.43:1)",
-        "type": "Trailer",
-        "published_at": "2026-12-07T08:01:12.000Z"
-      },
-      {
-        "key": "ngJNVurxa7Y",
-        "name": "Location Found",
-        "type": "Teaser",
-        "published_at": "2026-12-04T21:06:50.000Z"
-      }
-    ],
-    "popularity": 17.5,
-    "original_language": "en"
-  },
-  {
     "id": 1078446,
     "title": "Violent Night 2",
     "release_date": "2026-12-04",
@@ -1050,44 +1056,6 @@
     ],
     "popularity": 11.07,
     "original_language": "te"
-  },
-  {
-    "id": 1397972,
-    "title": "Panic Carefully",
-    "release_date": "2027-04-09",
-    "poster": "https://image.tmdb.org/t/p/w500/lDUakE6o8tIjWfuu7QkqGGZNBi4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/6a0iDH5kuGyY6LtpFdotiWzChnf.jpg",
-    "overview": "Investigators and the FBI race to stop a horse-masked cyberterrorist who threatens the world population, ordering the system to be purged of elites who refuse to help the vulnerable.",
-    "theatrical": true,
-    "trailer_published": "2026-12-04T20:20:36.000Z",
-    "videos": [
-      {
-        "key": "sjLK-uc_axg",
-        "name": "Official Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-12-04T15:00:16.000Z"
-      },
-      {
-        "key": "Zbsk9cROa4o",
-        "name": "You've been warned.",
-        "type": "Teaser",
-        "published_at": "2026-12-04T20:20:36.000Z"
-      },
-      {
-        "key": "GewubUtvoKk",
-        "name": "Don\u2019t panic.",
-        "type": "Teaser",
-        "published_at": "2026-12-04T20:15:25.000Z"
-      },
-      {
-        "key": "zuqCotDWLGs",
-        "name": "What about that message?",
-        "type": "Teaser",
-        "published_at": "2026-12-04T20:10:01.000Z"
-      }
-    ],
-    "popularity": 4.68,
-    "original_language": "en"
   },
   {
     "id": 1643567,
@@ -1374,6 +1342,26 @@
     "original_language": "en"
   },
   {
+    "id": 701244,
+    "title": "The Take",
+    "release_date": "2027-01-15",
+    "poster": "https://image.tmdb.org/t/p/w500/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9kBIW4o8xE137IE6XbLdnxXlgTn.jpg",
+    "overview": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
+    "theatrical": true,
+    "trailer_published": "2026-12-01T14:00:00.000Z",
+    "videos": [
+      {
+        "key": "XR0zx5NUu-I",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-12-01T14:00:00.000Z"
+      }
+    ],
+    "popularity": 4.96,
+    "original_language": "en"
+  },
+  {
     "id": 1623160,
     "title": "Proxies",
     "release_date": "2026-12-11",
@@ -1464,31 +1452,11 @@
     "original_language": "en"
   },
   {
-    "id": 1503283,
-    "title": "Makkal Kaavalan",
-    "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/1eGwXKgRElxN1b80wK6qk6ddteg.jpg",
-    "overview": "Ambethkar is an honest trainee police officer who tries to do his job sincerely in a caste-divided region with warring factions, only to face hostility from within the system and locals as his fight for dignity turns him into an unintended protector of the people.",
-    "theatrical": false,
-    "trailer_published": "2026-11-30T15:39:20.000Z",
-    "videos": [
-      {
-        "key": "dd8HECibD_E",
-        "name": "Makkal Kaavalan \u2013 Official Tamil Movie Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-30T15:39:20.000Z"
-      }
-    ],
-    "popularity": 4.88,
-    "original_language": "ta"
-  },
-  {
     "id": 656908,
     "title": "Ramayana: Rise of a Legend",
     "release_date": "2026-11-05",
     "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
     "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
     "theatrical": true,
     "trailer_published": "2026-11-28T05:00:33.000Z",
@@ -1980,26 +1948,6 @@
     "original_language": "en"
   },
   {
-    "id": 1827673,
-    "title": "The Watchful Eyes",
-    "release_date": "2026-12-03",
-    "poster": "https://image.tmdb.org/t/p/w500/9WuNpIJwrm7F8C0wCxXzSPcAABM.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/4WQwg6LfqhH6vTQpgDIadPaKHrA.jpg",
-    "overview": "A young girl vanishes in the heart of Riyadh\u2026 and the search for her leads into a hidden world of addiction and drug trafficking.  A true story from the files of the Saudi Ministry of Interior.",
-    "theatrical": false,
-    "trailer_published": "2026-11-16T15:02:49.000Z",
-    "videos": [
-      {
-        "key": "-4L3lj8nCD4",
-        "name": "\u0627\u0644\u0625\u0639\u0644\u0627\u0646 \u0627\u0644\u062a\u0634\u0648\u064a\u0642\u064a \u0627\u0644\u0631\u0633\u0645\u064a \u0644\u0641\u064a\u0644\u0645 \u0627\u0644\u0639\u064a\u0648\u0646 \u0627\u0644\u0633\u0627\u0647\u0631\u0629 \u2013 \u0627\u0644\u0633\u0627\u0633 | \u0642\u0631\u064a\u0628\u064b\u0627 \u0641\u064a \u0627\u0644\u0633\u064a\u0646\u0645\u0627",
-        "type": "Teaser",
-        "published_at": "2026-11-16T15:02:49.000Z"
-      }
-    ],
-    "popularity": 4.56,
-    "original_language": "ar"
-  },
-  {
     "id": 1732479,
     "title": "14TH",
     "release_date": "2026-11-27",
@@ -2017,44 +1965,6 @@
       }
     ],
     "popularity": 6.48,
-    "original_language": "en"
-  },
-  {
-    "id": 1649403,
-    "title": "George Michael: The Faith Tour",
-    "release_date": "2026-12-11",
-    "poster": "https://image.tmdb.org/t/p/w500/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/7jPnBTbEB18yOoQcZm3ubPhn8Fd.jpg",
-    "overview": "A stunning delve into George Michael's 1988 Faith Tour, as shot live at the famous Palais Omnisports de Paris-Bercy. This exclusive footage, assembled from a 14-camera shoot captured on 35mm over two nights (30\u201331 May 1988), features the 24-year-old pop star at the height of his powers.",
-    "theatrical": true,
-    "trailer_published": "2026-11-16T12:05:16.000Z",
-    "videos": [
-      {
-        "key": "H_NwyHRY9yk",
-        "name": "Official US Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-01T14:07:17.000Z"
-      },
-      {
-        "key": "2KPlDjl2VJk",
-        "name": "Don't miss this feeling for yourself",
-        "type": "Teaser",
-        "published_at": "2026-11-16T12:05:16.000Z"
-      },
-      {
-        "key": "bm5Guw5HFcE",
-        "name": "Take us back to the 80s",
-        "type": "Teaser",
-        "published_at": "2026-11-11T10:05:04.000Z"
-      },
-      {
-        "key": "JuDdMKTWzNs",
-        "name": "POV: You're front row at The Faith Tour",
-        "type": "Teaser",
-        "published_at": "2026-10-28T18:04:42.000Z"
-      }
-    ],
-    "popularity": 4.81,
     "original_language": "en"
   },
   {
@@ -2456,26 +2366,6 @@
     "original_language": "en"
   },
   {
-    "id": 1723884,
-    "title": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
-    "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/x0aKCcBg68QE7iPIarMT6916zel.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/qsMSEZu00dtDPSylOPh2Bs7kZE9.jpg",
-    "overview": "When Plankton takes over the North Pole, SpongeBob, Mr. Krabs, and a group of misfits team up to save Christmas.",
-    "theatrical": false,
-    "trailer_published": "2026-11-06T17:35:14.000Z",
-    "videos": [
-      {
-        "key": "Vq5tZUUwATI",
-        "name": "Merry Christmas, Mr. Plankton Promo - November 27, 2026 (Nickelodeon U.S.)",
-        "type": "Trailer",
-        "published_at": "2026-11-06T17:35:14.000Z"
-      }
-    ],
-    "popularity": 4.93,
-    "original_language": "en"
-  },
-  {
     "id": 1457866,
     "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
     "release_date": "2026-11-25",
@@ -2606,6 +2496,44 @@
     "original_language": "en"
   },
   {
+    "id": 1538497,
+    "title": "Hexed",
+    "release_date": "2026-11-25",
+    "poster": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+    "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+    "theatrical": true,
+    "trailer_published": "2026-11-05T06:19:36.000Z",
+    "videos": [
+      {
+        "key": "9ke5KSOUl-U",
+        "name": "Foretold",
+        "type": "Trailer",
+        "published_at": "2026-11-05T06:19:36.000Z"
+      },
+      {
+        "key": "VS3AcRBa9c8",
+        "name": "Tickets on Sale Now",
+        "type": "Trailer",
+        "published_at": "2026-10-20T23:50:14.000Z"
+      },
+      {
+        "key": "KXO21xZdUaM",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-12T12:14:52.000Z"
+      },
+      {
+        "key": "mtC4sjABZNw",
+        "name": "Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-16T16:01:06.000Z"
+      }
+    ],
+    "popularity": 46.47,
+    "original_language": "en"
+  },
+  {
     "id": 1379486,
     "title": "Victorian Psycho",
     "release_date": "2026-11-13",
@@ -2661,26 +2589,6 @@
       }
     ],
     "popularity": 14.2,
-    "original_language": "en"
-  },
-  {
-    "id": 1780407,
-    "title": "Snoopy Presents: 12 Days of Snoopy",
-    "release_date": "2026-11-12",
-    "poster": "https://image.tmdb.org/t/p/w500/9wZAvvAZgwp2Lxbhjkp9N6HHJBm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
-    "overview": "Eager to get off Santa's naughty list, Snoopy goes all out to be the nicest beagle in town.",
-    "theatrical": false,
-    "trailer_published": "2026-11-04T13:59:51.000Z",
-    "videos": [
-      {
-        "key": "xUQh-Yj__bA",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-04T13:59:51.000Z"
-      }
-    ],
-    "popularity": 4.99,
     "original_language": "en"
   },
   {
@@ -2874,6 +2782,38 @@
     "original_language": "en"
   },
   {
+    "id": 1458300,
+    "title": "The Mosquito Bowl",
+    "release_date": "2026-10-30",
+    "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
+    "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+    "theatrical": true,
+    "trailer_published": "2026-10-27T18:30:00.000Z",
+    "videos": [
+      {
+        "key": "F6YDzPfjH4I",
+        "name": "Red Band Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-27T18:30:00.000Z"
+      },
+      {
+        "key": "CPFkLjHfKoc",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-12T12:00:00.000Z"
+      },
+      {
+        "key": "-rWIE3-SIOg",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-09-09T12:00:00.000Z"
+      }
+    ],
+    "popularity": 18.04,
+    "original_language": "en"
+  },
+  {
     "id": 1280115,
     "title": "Way of the Warrior Kid",
     "release_date": "2026-11-24",
@@ -2957,6 +2897,44 @@
       }
     ],
     "popularity": 3.74,
+    "original_language": "en"
+  },
+  {
+    "id": 1727734,
+    "title": "Ali G: Who Iz I?",
+    "release_date": "2026-10-23",
+    "poster": "https://image.tmdb.org/t/p/w500/uTyVxPeWX8Ai30IQoyDDQONNcq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/h7gas4rrcaSitLgF2ODry3Wz9KZ.jpg",
+    "overview": "After twenty years spent \"chillin', tokin' and bonin'\", Ali G is shocked to discover that his long-term girlfriend, Julie, is 8 months pregnant. Faced with an extra mouth to feed, he gets off his batty and heads to America to reclaim his former glory\u2026 but soon encounters adversaries who will ultimately threaten his and his child's very existence.",
+    "theatrical": true,
+    "trailer_published": "2026-10-23T16:22:34.000Z",
+    "videos": [
+      {
+        "key": "pV32AcPa-iA",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-10-09T13:00:04.000Z"
+      },
+      {
+        "key": "6t7C4qaHihE",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-08-25T13:00:10.000Z"
+      },
+      {
+        "key": "ANYUtxJ4Tzo",
+        "name": "Your next cinema trip is sorted",
+        "type": "Teaser",
+        "published_at": "2026-10-23T16:22:34.000Z"
+      },
+      {
+        "key": "BwwUmijcFJk",
+        "name": "We asked Ali G to read a standard content disclaimer. He had notes.",
+        "type": "Teaser",
+        "published_at": "2026-10-22T10:30:24.000Z"
+      }
+    ],
+    "popularity": 7.6,
     "original_language": "en"
   },
   {
@@ -3069,6 +3047,32 @@
       }
     ],
     "popularity": 5.37,
+    "original_language": "en"
+  },
+  {
+    "id": 1122220,
+    "title": "Blair Witch Project",
+    "release_date": "2027-09-24",
+    "poster": "https://image.tmdb.org/t/p/w500/1mi6QRfUaSoe9pTvSY4L9AHdazh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/3vvWLWzmBsjHxv8LfAdLiEMwHg0.jpg",
+    "overview": "A grieving family travels to the Black Hills Forest, where an attempt to say goodbye to their mother turns into something terrifying.",
+    "theatrical": true,
+    "trailer_published": "2026-10-15T14:00:02.000Z",
+    "videos": [
+      {
+        "key": "gLgocvY-9rE",
+        "name": "9.24.27",
+        "type": "Teaser",
+        "published_at": "2026-06-23T15:14:40.000Z"
+      },
+      {
+        "key": "H0iRttN6UI4",
+        "name": "The Blair Witch Project (2027 Movie) \u2013 Teaser Trailer | In Theaters 9.24",
+        "type": "Teaser",
+        "published_at": "2026-10-15T14:00:02.000Z"
+      }
+    ],
+    "popularity": 1.64,
     "original_language": "en"
   },
   {
@@ -3202,6 +3206,32 @@
     ],
     "popularity": 8.4,
     "original_language": "es"
+  },
+  {
+    "id": 1050981,
+    "title": "Being Heumann",
+    "release_date": "2026-11-06",
+    "poster": "https://image.tmdb.org/t/p/w500/ouGH1PS0xjDyfTQOhppn7QzJqQZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
+    "overview": "Scrappy, defiant, and done being treated like a burden, Judy Heumann turns her outrage into a revolution. In 1977, she and more than 100 disability rights protestors send a very loud message: The system is broken\u2014not us.",
+    "theatrical": true,
+    "trailer_published": "2026-10-12T16:00:00.000Z",
+    "videos": [
+      {
+        "key": "CQp2pUXLvJk",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-12T16:00:00.000Z"
+      },
+      {
+        "key": "9INUY8uKRyU",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-08-27T17:18:59.000Z"
+      }
+    ],
+    "popularity": 5.0,
+    "original_language": "en"
   },
   {
     "id": 1570488,
@@ -3383,26 +3413,6 @@
       }
     ],
     "popularity": 21.14,
-    "original_language": "en"
-  },
-  {
-    "id": 1630464,
-    "title": "Clarissa",
-    "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/nQefxlLdKtbyG5BG4buMB4khvhL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg",
-    "overview": "Across a single day in Lagos, Clarissa prepares to host a high society party at her home, as her complicated past begins to consume her, in the form of now-distant friends and loves from her youth. Simultaneously, Septimus, a young soldier, is haunted by his own memories of the horrors he has witnessed and endured. As perspectives traverse past and present, across the bourgeois and those too easily forgotten by society, a delicate portrait of contemporary Nigeria emerges.",
-    "theatrical": true,
-    "trailer_published": "2026-10-01T16:00:15.000Z",
-    "videos": [
-      {
-        "key": "sJAqmdXaM8U",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-01T16:00:15.000Z"
-      }
-    ],
-    "popularity": 4.44,
     "original_language": "en"
   },
   {
@@ -3806,6 +3816,26 @@
     "original_language": "en"
   },
   {
+    "id": 1629109,
+    "title": "Unholy Night",
+    "release_date": "2026-12-04",
+    "poster": "https://image.tmdb.org/t/p/w500/81ihdQpZDOfsKCQQrsGYLnGMkhu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/qkgrtXdYIdntZmrhz3JolhahXKF.jpg",
+    "overview": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
+    "theatrical": false,
+    "trailer_published": "2026-07-02T15:36:03.000Z",
+    "videos": [
+      {
+        "key": "NK6jh04qNyY",
+        "name": "Teaser",
+        "type": "Teaser",
+        "published_at": "2026-07-02T15:36:03.000Z"
+      }
+    ],
+    "popularity": 5.2,
+    "original_language": "en"
+  },
+  {
     "id": 421892,
     "title": "Shrek 5",
     "release_date": "2027-06-30",
@@ -3888,7 +3918,7 @@
     "title": "King",
     "release_date": "2026-12-24",
     "poster": "https://image.tmdb.org/t/p/w500/ig2wp3Z937gFbfW5UjKaazsZwXE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/4XwP2LfaO8Nk00yXqhVeEZOixBP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/2DAGsups1xaMtLAeEJR7dKytXwK.jpg",
     "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
     "theatrical": true,
     "trailer_published": "2025-11-02T06:00:59.000Z",
