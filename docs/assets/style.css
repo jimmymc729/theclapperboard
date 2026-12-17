@@ -2799,3 +2799,23 @@ a.quiz-retake-btn {
   .hero-pick-title { font-size: 1.02rem; }
 }
 .hero-pick-label { white-space: normal; }
+
+/* This-or-that and odd-one-out covers: a collage of the game's own stills. */
+.collage-cover { position: relative; display: grid; width: 100%; height: 100%; min-height: 100%; overflow: hidden; background: #15161b; }
+.post-card-image .collage-cover, .trending-item-image .collage-cover, .trending-hero-image .collage-cover, .post-cover .collage-cover { position: absolute; inset: 0; }
+.post-cover { position: relative; }
+.collage-cover img { width: 100%; height: 100%; object-fit: cover; display: block; min-height: 0; min-width: 0; }
+.collage-versus { grid-template-columns: 1fr 1fr; gap: 3px; }
+.collage-versus { gap: 0; }
+.collage-versus img:first-child { clip-path: polygon(0 0, 100% 0, 86% 100%, 0 100%); width: 114%; position: relative; z-index: 1; }
+.collage-versus img:nth-child(2) { width: 114%; margin-left: -14%; }
+.collage-odd { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 3px; }
+.collage-vs { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-6deg);
+  font-family: Poppins, sans-serif; font-weight: 900; font-size: clamp(1.2rem, 4vw, 2rem); letter-spacing: .02em;
+  color: #fff; background: #e8465b; border: 3px solid #fff; border-radius: 999px; padding: .2em .55em; box-shadow: 0 6px 18px rgba(0,0,0,.45); }
+.collage-tag { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-4deg); white-space: nowrap;
+  font-family: Poppins, sans-serif; font-weight: 900; font-size: clamp(.9rem, 3vw, 1.35rem); text-transform: uppercase;
+  color: #111; background: #ffc94d; border: 3px solid #111; border-radius: 10px; padding: .25em .7em; box-shadow: 0 6px 18px rgba(0,0,0,.45); }
+.post-card-compact .collage-vs, .trending-item-image .collage-vs { font-size: .9rem; border-width: 2px; }
+.post-card-compact .collage-tag, .trending-item-image .collage-tag { font-size: .7rem; border-width: 2px; }
+.collage-vs, .collage-tag { z-index: 2; }
