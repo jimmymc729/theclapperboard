@@ -65,7 +65,7 @@
     },
     "versus": {
       "games": 1,
-      "views": 2,
+      "views": 3,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -485,6 +485,17 @@
     "which-gary-oldman-character-are-you": {
       "format": "quiz",
       "title": "Sirius Black or Zorg? Which Gary Oldman Character Are You?",
+      "views": 3,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "which-movie-came-out-first": {
+      "format": "versus",
+      "title": "Which Came Out First? Ten Movie Pairs That Will Mess With Your Timeline",
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -969,17 +980,6 @@
     "which-keanu-reeves-character-are-you": {
       "format": "quiz",
       "title": "Which Keanu Reeves Character Are You? Saying Whoa Is Allowed",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "which-movie-came-out-first": {
-      "format": "versus",
-      "title": "Which Came Out First? Ten Movie Pairs That Will Mess With Your Timeline",
       "views": 2,
       "starts": 0,
       "finishes": 0,
