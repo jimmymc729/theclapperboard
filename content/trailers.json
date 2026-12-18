@@ -3,7 +3,7 @@
     "id": 1260649,
     "title": "Jumanji: Open World",
     "release_date": "2026-12-25",
-    "poster": "https://image.tmdb.org/t/p/w500/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
     "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its chaos into our world.",
     "theatrical": true,
@@ -35,6 +35,32 @@
       }
     ],
     "popularity": 36.41,
+    "original_language": "en"
+  },
+  {
+    "id": 1573054,
+    "title": "Play House",
+    "release_date": "2027-04-02",
+    "poster": "https://image.tmdb.org/t/p/w500/fXdWxbQkAP50WBfyjZ1dpfBKXy6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/adokp1PQlFPXc3uCNC7MHtZ6yNS.jpg",
+    "overview": "While renovating a dilapidated house to win back his ex, a man discovers VHS tapes of an unaired children\u2019s show that begins to invade his life and threaten his chance at reconciliation.",
+    "theatrical": true,
+    "trailer_published": "2026-12-17T16:00:01.000Z",
+    "videos": [
+      {
+        "key": "UYVF-4ZTXFw",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-17T16:00:01.000Z"
+      },
+      {
+        "key": "D5MeRXUd-Wo",
+        "name": "Teaser",
+        "type": "Teaser",
+        "published_at": "2026-12-16T16:00:38.000Z"
+      }
+    ],
+    "popularity": 5.25,
     "original_language": "en"
   },
   {
@@ -594,6 +620,32 @@
     "original_language": "en"
   },
   {
+    "id": 1842604,
+    "title": "the eternal sunshine diaries: the making of the tour",
+    "release_date": "2026-12-11",
+    "poster": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vyZFySUnPX2M4gZXyvhxdZYFwQi.jpg",
+    "overview": "The documentary follows Ariana Grande during the 30 days before the opening of her sold-out tour, capturing the intense preparations as she and her team work to bring the ambitious production to life. Alongside the tour preparations, Ariana is completing her eighth studio album, offering an intimate glimpse into her creative process during an important chapter of her career.",
+    "theatrical": false,
+    "trailer_published": "2026-12-10T16:00:31.000Z",
+    "videos": [
+      {
+        "key": "ba7ANPKU2ro",
+        "name": "the eternal sunshine diaries: the making of the tour | teaser",
+        "type": "Teaser",
+        "published_at": "2026-12-10T16:00:31.000Z"
+      },
+      {
+        "key": "IUJJ1FEQFE8",
+        "name": "the eternal sunshine tour: A Two-Part Event | Official Trailer | Peacock Original",
+        "type": "Trailer",
+        "published_at": "2026-12-01T16:00:09.000Z"
+      }
+    ],
+    "popularity": 5.36,
+    "original_language": "en"
+  },
+  {
     "id": 1313587,
     "title": "GROTESQQQUE",
     "release_date": "2026-12-03",
@@ -728,38 +780,6 @@
     ],
     "popularity": 13.85,
     "original_language": "ja"
-  },
-  {
-    "id": 1442761,
-    "title": "Slayground",
-    "release_date": "2027-01-29",
-    "poster": "https://image.tmdb.org/t/p/w500/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/lE9pX6hPaiwsKgomIHn4gFU150o.jpg",
-    "overview": "Scare-actor \"Metal Mike\" Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers with no memory of how they got there. As a state-wide manhunt closes in, he races to uncover the truth \u2014 even if the trail leads straight back to himself.",
-    "theatrical": true,
-    "trailer_published": "2026-12-09T13:45:14.000Z",
-    "videos": [
-      {
-        "key": "J1rximt1bEQ",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-12-09T13:45:14.000Z"
-      },
-      {
-        "key": "XsReYk7AqPg",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-10-20T13:00:34.000Z"
-      },
-      {
-        "key": "vQX4nA17MZE",
-        "name": "Official Promo",
-        "type": "Teaser",
-        "published_at": "2026-09-21T13:00:25.000Z"
-      }
-    ],
-    "popularity": 4.56,
-    "original_language": "en"
   },
   {
     "id": 1378760,
@@ -1192,6 +1212,38 @@
     "original_language": "en"
   },
   {
+    "id": 1642568,
+    "title": "The Last Temptation of Becky",
+    "release_date": "2026-11-04",
+    "poster": "https://image.tmdb.org/t/p/w500/nzSx9jiInWGWumMV1n1qyRqrpbq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4IyYpwIUAkWE3CiUEg2YItc4mIv.jpg",
+    "overview": "Now working as a field agent for the CIA, Becky is sent undercover to Poland to infiltrate a family of innkeepers running a tourist venture at The Wolf's Lair, Hitler's WWII bunker. After learning that the father, Wilhelm Reuss, is on a mission to bring about the Fourth Reich, Becky takes matters into her own hands.",
+    "theatrical": true,
+    "trailer_published": "2026-12-03T18:06:46.000Z",
+    "videos": [
+      {
+        "key": "Fkqf-6S5V1Q",
+        "name": "UK Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-03T18:06:46.000Z"
+      },
+      {
+        "key": "aQrxHLuqJCk",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-07T03:34:02.000Z"
+      },
+      {
+        "key": "66_WEbhSuyo",
+        "name": "\u201cIntroducing Wilhelm\u201d First Look",
+        "type": "Teaser",
+        "published_at": "2026-09-29T19:36:14.000Z"
+      }
+    ],
+    "popularity": 5.38,
+    "original_language": "en"
+  },
+  {
     "id": 1419019,
     "title": "Dawn of Soengsang",
     "release_date": "2026-12-31",
@@ -1496,26 +1548,6 @@
     "original_language": "en"
   },
   {
-    "id": 1503283,
-    "title": "Makkal Kaavalan",
-    "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/1eGwXKgRElxN1b80wK6qk6ddteg.jpg",
-    "overview": "Ambethkar is an honest trainee police officer who tries to do his job sincerely in a caste-divided region with warring factions, only to face hostility from within the system and locals as his fight for dignity turns him into an unintended protector of the people.",
-    "theatrical": false,
-    "trailer_published": "2026-11-30T15:39:20.000Z",
-    "videos": [
-      {
-        "key": "dd8HECibD_E",
-        "name": "Makkal Kaavalan \u2013 Official Tamil Movie Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-30T15:39:20.000Z"
-      }
-    ],
-    "popularity": 4.55,
-    "original_language": "ta"
-  },
-  {
     "id": 656908,
     "title": "Ramayana: Rise of a Legend",
     "release_date": "2026-11-05",
@@ -1636,7 +1668,7 @@
     "title": "Paper Tiger",
     "release_date": "2026-11-13",
     "poster": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
     "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
     "theatrical": true,
     "trailer_published": "2026-11-24T19:31:46.000Z",
@@ -1914,64 +1946,6 @@
     "original_language": "fr"
   },
   {
-    "id": 1461490,
-    "title": "Hershey",
-    "release_date": "2026-11-25",
-    "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
-    "overview": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton\u2019s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America\u2019s children in need.",
-    "theatrical": true,
-    "trailer_published": "2026-11-18T18:00:10.000Z",
-    "videos": [
-      {
-        "key": "NsHJw58wWRg",
-        "name": "Final Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-02T17:00:06.000Z"
-      },
-      {
-        "key": "Dihu6iM__rI",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-06-29T16:43:24.000Z"
-      },
-      {
-        "key": "XGtQ_p5VgnU",
-        "name": "7 days. HERSHEY is almost here. Don\u2019t wait on tickets.",
-        "type": "Teaser",
-        "published_at": "2026-11-18T18:00:10.000Z"
-      },
-      {
-        "key": "Q92xVHFAtQY",
-        "name": "Two weeks until the love story behind one of America\u2019s most iconic names hits the big screen.",
-        "type": "Teaser",
-        "published_at": "2026-11-11T23:00:34.000Z"
-      }
-    ],
-    "popularity": 22.72,
-    "original_language": "en"
-  },
-  {
-    "id": 1817736,
-    "title": "Dasher",
-    "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
-    "overview": "Dasher is a 2026 Disney Jr. holiday special that tells the origin story of Santa's reindeer, focusing on a brave little doe named Dasher who escapes a traveling circus, helps Santa's sleigh, and eventually joins his team of reindeer.",
-    "theatrical": false,
-    "trailer_published": "2026-11-17T22:05:51.000Z",
-    "videos": [
-      {
-        "key": "duuHU_5hJkw",
-        "name": "Dasher - Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-17T22:05:51.000Z"
-      }
-    ],
-    "popularity": 6.55,
-    "original_language": "en"
-  },
-  {
     "id": 1827764,
     "title": "Family Guy The Peter Clause",
     "release_date": "2026-11-30",
@@ -2012,6 +1986,26 @@
     "original_language": "en"
   },
   {
+    "id": 1827673,
+    "title": "The Watchful Eyes",
+    "release_date": "2026-12-03",
+    "poster": "https://image.tmdb.org/t/p/w500/9WuNpIJwrm7F8C0wCxXzSPcAABM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4WQwg6LfqhH6vTQpgDIadPaKHrA.jpg",
+    "overview": "A young girl vanishes in the heart of Riyadh\u2026 and the search for her leads into a hidden world of addiction and drug trafficking.  A true story from the files of the Saudi Ministry of Interior.",
+    "theatrical": false,
+    "trailer_published": "2026-11-16T15:02:49.000Z",
+    "videos": [
+      {
+        "key": "-4L3lj8nCD4",
+        "name": "\u0627\u0644\u0625\u0639\u0644\u0627\u0646 \u0627\u0644\u062a\u0634\u0648\u064a\u0642\u064a \u0627\u0644\u0631\u0633\u0645\u064a \u0644\u0641\u064a\u0644\u0645 \u0627\u0644\u0639\u064a\u0648\u0646 \u0627\u0644\u0633\u0627\u0647\u0631\u0629 \u2013 \u0627\u0644\u0633\u0627\u0633 | \u0642\u0631\u064a\u0628\u064b\u0627 \u0641\u064a \u0627\u0644\u0633\u064a\u0646\u0645\u0627",
+        "type": "Teaser",
+        "published_at": "2026-11-16T15:02:49.000Z"
+      }
+    ],
+    "popularity": 4.88,
+    "original_language": "ar"
+  },
+  {
     "id": 1732479,
     "title": "14TH",
     "release_date": "2026-11-27",
@@ -2029,6 +2023,44 @@
       }
     ],
     "popularity": 5.65,
+    "original_language": "en"
+  },
+  {
+    "id": 1649403,
+    "title": "George Michael: The Faith Tour",
+    "release_date": "2026-12-11",
+    "poster": "https://image.tmdb.org/t/p/w500/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7jPnBTbEB18yOoQcZm3ubPhn8Fd.jpg",
+    "overview": "A stunning delve into George Michael's 1988 Faith Tour, as shot live at the famous Palais Omnisports de Paris-Bercy. This exclusive footage, assembled from a 14-camera shoot captured on 35mm over two nights (30\u201331 May 1988), features the 24-year-old pop star at the height of his powers.",
+    "theatrical": true,
+    "trailer_published": "2026-11-16T12:05:16.000Z",
+    "videos": [
+      {
+        "key": "H_NwyHRY9yk",
+        "name": "Official US Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-01T14:07:17.000Z"
+      },
+      {
+        "key": "2KPlDjl2VJk",
+        "name": "Don't miss this feeling for yourself",
+        "type": "Teaser",
+        "published_at": "2026-11-16T12:05:16.000Z"
+      },
+      {
+        "key": "bm5Guw5HFcE",
+        "name": "Take us back to the 80s",
+        "type": "Teaser",
+        "published_at": "2026-11-11T10:05:04.000Z"
+      },
+      {
+        "key": "JuDdMKTWzNs",
+        "name": "POV: You're front row at The Faith Tour",
+        "type": "Teaser",
+        "published_at": "2026-10-28T18:04:42.000Z"
+      }
+    ],
+    "popularity": 4.93,
     "original_language": "en"
   },
   {
@@ -2082,6 +2114,44 @@
     ],
     "popularity": 11.59,
     "original_language": "te"
+  },
+  {
+    "id": 1198746,
+    "title": "Above the Below",
+    "release_date": "2026-12-04",
+    "poster": "https://image.tmdb.org/t/p/w500/f9muAWuy6QOX6aLtX4la2alQr6n.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/iQyfEtvOlBYH4jGVDsdkVdTK8sN.jpg",
+    "overview": "Three astronauts survive a violently destructive re-entry, only to discover their landing capsule is sinking into the uncharted depths of the ocean. Completely cut off from the world, they must battle both the sea and their isolation to survive.",
+    "theatrical": true,
+    "trailer_published": "2026-11-12T19:30:24.000Z",
+    "videos": [
+      {
+        "key": "uO4wsV7HEUY",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-20T16:00:03.000Z"
+      },
+      {
+        "key": "eORV0V34vyk",
+        "name": "Prepare to be breathless.",
+        "type": "Teaser",
+        "published_at": "2026-11-12T19:30:24.000Z"
+      },
+      {
+        "key": "EVU7iCsBEJ0",
+        "name": "No breath is deep enough for this.",
+        "type": "Teaser",
+        "published_at": "2026-11-10T18:00:35.000Z"
+      },
+      {
+        "key": "ysHfWzpvgSc",
+        "name": "Could you survive?",
+        "type": "Teaser",
+        "published_at": "2026-11-04T19:00:04.000Z"
+      }
+    ],
+    "popularity": 5.12,
+    "original_language": "en"
   },
   {
     "id": 1497464,
@@ -2160,26 +2230,6 @@
     ],
     "popularity": 7.49,
     "original_language": "en"
-  },
-  {
-    "id": 1209723,
-    "title": "Yeh Prem Mol Liya",
-    "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/f2XKJttm518cZMeUmOlC3cCZf0E.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/kd4EaL8CuXNFDUcSVBEhWmOP6tr.jpg",
-    "overview": "A heartfelt romantic family drama about two best friends whose close bond slowly turns into love. But one lie creates misunderstandings and conflicts, putting their relationship and family bonds to the test. The story explores love, sacrifice, understanding and the importance of family.",
-    "theatrical": false,
-    "trailer_published": "2026-11-12T06:59:32.000Z",
-    "videos": [
-      {
-        "key": "yTSDTmdLb0k",
-        "name": "Bulaye Chhathi Maa| Yeh Prem Mol Liya | Ayushmann, Sharvari, Sooraj |Himesh | Manoj | Shreya |Keshav",
-        "type": "Trailer",
-        "published_at": "2026-11-12T06:59:32.000Z"
-      }
-    ],
-    "popularity": 7.06,
-    "original_language": "hi"
   },
   {
     "id": 1625106,
@@ -2482,26 +2532,6 @@
     "original_language": "en"
   },
   {
-    "id": 1379537,
-    "title": "The Gallerist",
-    "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
-    "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
-    "theatrical": true,
-    "trailer_published": "2026-11-05T16:00:15.000Z",
-    "videos": [
-      {
-        "key": "2ZW9QDB_PHA",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-05T16:00:15.000Z"
-      }
-    ],
-    "popularity": 22.77,
-    "original_language": "en"
-  },
-  {
     "id": 1690098,
     "title": "Sidelined 3: End Game",
     "release_date": "2026-11-26",
@@ -2678,6 +2708,26 @@
     "original_language": "tl"
   },
   {
+    "id": 1715686,
+    "title": "Mickey's Home Alone",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
+    "overview": "Looking forward to spending Christmas at home, Mickey's plans take a turn when Minnie surprises him and the gang with tickets to spend Christmas at a world-famous Ice Palace. In the morning rush to make it out the door, Mickey and Pluto are left behind and home alone. They find themselves protecting their home from two feisty villains, a raccoon and a weasel, who are after their Christmas dinner, while Minnie and the gang desperately try to make their way back home.",
+    "theatrical": false,
+    "trailer_published": "2026-11-03T16:30:34.000Z",
+    "videos": [
+      {
+        "key": "EtAQ-tzZI4E",
+        "name": "Special Trailer - Mickey and Pluto are Home Alone!",
+        "type": "Trailer",
+        "published_at": "2026-11-03T16:30:34.000Z"
+      }
+    ],
+    "popularity": 5.16,
+    "original_language": "en"
+  },
+  {
     "id": 1600653,
     "title": "The 12 Dates of Christmas",
     "release_date": "2026-11-06",
@@ -2802,6 +2852,32 @@
     "original_language": "id"
   },
   {
+    "id": 1518204,
+    "title": "Allen",
+    "release_date": "2026-11-12",
+    "poster": "https://image.tmdb.org/t/p/w500/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/51fGmBW7WjyJouP9TjIcxRpCUNk.jpg",
+    "overview": "20 years after his encounter with an alien, Petey never moved on. Now his old friend has returned, and the reason why is complicated \u2014 and unexpected.",
+    "theatrical": false,
+    "trailer_published": "2026-10-27T19:00:00.000Z",
+    "videos": [
+      {
+        "key": "P8G5Y25W3eA",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-27T19:00:00.000Z"
+      },
+      {
+        "key": "ptDdR2BMmsA",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-10-14T19:30:00.000Z"
+      }
+    ],
+    "popularity": 5.0,
+    "original_language": "en"
+  },
+  {
     "id": 1458300,
     "title": "The Mosquito Bowl",
     "release_date": "2026-10-30",
@@ -2917,44 +2993,6 @@
       }
     ],
     "popularity": 3.66,
-    "original_language": "en"
-  },
-  {
-    "id": 1727734,
-    "title": "Ali G: Who Iz I?",
-    "release_date": "2026-10-23",
-    "poster": "https://image.tmdb.org/t/p/w500/uTyVxPeWX8Ai30IQoyDDQONNcq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/h7gas4rrcaSitLgF2ODry3Wz9KZ.jpg",
-    "overview": "After twenty years spent \"chillin', tokin' and bonin'\", Ali G is shocked to discover that his long-term girlfriend, Julie, is 8 months pregnant. Faced with an extra mouth to feed, he gets off his batty and heads to America to reclaim his former glory\u2026 but soon encounters adversaries who will ultimately threaten his and his child's very existence.",
-    "theatrical": true,
-    "trailer_published": "2026-10-23T16:22:34.000Z",
-    "videos": [
-      {
-        "key": "pV32AcPa-iA",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-10-09T13:00:04.000Z"
-      },
-      {
-        "key": "6t7C4qaHihE",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-08-25T13:00:10.000Z"
-      },
-      {
-        "key": "ANYUtxJ4Tzo",
-        "name": "Your next cinema trip is sorted",
-        "type": "Teaser",
-        "published_at": "2026-10-23T16:22:34.000Z"
-      },
-      {
-        "key": "BwwUmijcFJk",
-        "name": "We asked Ali G to read a standard content disclaimer. He had notes.",
-        "type": "Teaser",
-        "published_at": "2026-10-22T10:30:24.000Z"
-      }
-    ],
-    "popularity": 7.01,
     "original_language": "en"
   },
   {
@@ -3188,46 +3226,6 @@
     "original_language": "en"
   },
   {
-    "id": 1421967,
-    "title": "Violette",
-    "release_date": "2026-12-09",
-    "poster": "https://image.tmdb.org/t/p/w500/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
-    "overview": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
-    "theatrical": false,
-    "trailer_published": "2026-10-13T12:52:34.000Z",
-    "videos": [
-      {
-        "key": "ibCmP-OqBdQ",
-        "name": "Official Teaser Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-10-13T12:52:34.000Z"
-      }
-    ],
-    "popularity": 6.61,
-    "original_language": "fr"
-  },
-  {
-    "id": 1506401,
-    "title": "The Child",
-    "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-    "overview": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial.",
-    "theatrical": false,
-    "trailer_published": "2026-10-13T10:00:00.000Z",
-    "videos": [
-      {
-        "key": "vsXs3Km6UDw",
-        "name": "Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-10-13T10:00:00.000Z"
-      }
-    ],
-    "popularity": 7.41,
-    "original_language": "es"
-  },
-  {
     "id": 1050981,
     "title": "Being Heumann",
     "release_date": "2026-11-06",
@@ -3332,26 +3330,6 @@
     "original_language": "en"
   },
   {
-    "id": 1767284,
-    "title": "Scorpion",
-    "release_date": "2026-11-26",
-    "poster": "https://image.tmdb.org/t/p/w500/dOO8M71ROj5V8gsC2O2gRt52YDV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/4HGguU2fNzhw3GRa1KQ6vGiHLWB.jpg",
-    "overview": "A teen\u2019s mistake exposes her father as Scorpion, a retired CIA assassin, forcing them on the run from his former mentor and the deadly operatives of The Zoo.",
-    "theatrical": false,
-    "trailer_published": "2026-10-11T03:25:16.000Z",
-    "videos": [
-      {
-        "key": "VJE5jMF0oFM",
-        "name": "Scorpion - Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-11T03:25:16.000Z"
-      }
-    ],
-    "popularity": 20.11,
-    "original_language": "en"
-  },
-  {
     "id": 1480276,
     "title": "Inherit",
     "release_date": "2026-11-19",
@@ -3433,6 +3411,26 @@
       }
     ],
     "popularity": 20.21,
+    "original_language": "en"
+  },
+  {
+    "id": 1630464,
+    "title": "Clarissa",
+    "release_date": "2026-12-18",
+    "poster": "https://image.tmdb.org/t/p/w500/nQefxlLdKtbyG5BG4buMB4khvhL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg",
+    "overview": "Across a single day in Lagos, Clarissa prepares to host a high society party at her home, as her complicated past begins to consume her, in the form of now-distant friends and loves from her youth. Simultaneously, Septimus, a young soldier, is haunted by his own memories of the horrors he has witnessed and endured. As perspectives traverse past and present, across the bourgeois and those too easily forgotten by society, a delicate portrait of contemporary Nigeria emerges.",
+    "theatrical": true,
+    "trailer_published": "2026-10-01T16:00:15.000Z",
+    "videos": [
+      {
+        "key": "sJAqmdXaM8U",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-01T16:00:15.000Z"
+      }
+    ],
+    "popularity": 5.27,
     "original_language": "en"
   },
   {
@@ -3676,6 +3674,26 @@
     ],
     "popularity": 3.05,
     "original_language": "ja"
+  },
+  {
+    "id": 1709585,
+    "title": "Djinn Wedding",
+    "release_date": "2026-11-06",
+    "poster": "https://image.tmdb.org/t/p/w500/becPKaTF5Ie7sPULH1dOT5HXj5T.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/fH9OLaT7XklOHNnWDVN3dRirbtX.jpg",
+    "overview": "When four estranged siblings reunite in their remote Anatolian village for their sister\u2019s wedding, long-buried memories begin to resurface. As the celebrations unfold, two of them are drawn back into the unbreakable bond they once shared. Family secrets slowly come to light, leading them on a journey through grief and the invisible ties between generations.",
+    "theatrical": false,
+    "trailer_published": "2026-09-10T08:53:49.000Z",
+    "videos": [
+      {
+        "key": "R07ae1wiPDU",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-10T08:53:49.000Z"
+      }
+    ],
+    "popularity": 4.97,
+    "original_language": "tr"
   },
   {
     "id": 1408207,
