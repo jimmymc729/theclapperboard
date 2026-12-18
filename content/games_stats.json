@@ -5,7 +5,7 @@
   "formats": {
     "emoji": {
       "games": 50,
-      "views": 131,
+      "views": 132,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -15,7 +15,7 @@
     },
     "quote": {
       "games": 37,
-      "views": 120,
+      "views": 121,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -122,7 +122,7 @@
     "guess-the-studio-ghibli-movie-from-3-emoji": {
       "format": "emoji",
       "title": "Ten Studio Ghibli Films In Three Emoji Each. Totoro Can't Help You.",
-      "views": 8,
+      "views": 9,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -397,6 +397,17 @@
     "guess-robin-williams-movie-from-emoji": {
       "format": "emoji",
       "title": "Eight Robin Williams Movies In Emoji. O Captain, How Many Can You Name?",
+      "views": 3,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "guess-the-2000s-movie-one-line": {
+      "format": "quote",
+      "title": "Eight 2000s Movie Lines You've Definitely Quoted. Can You Place Them?",
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -683,17 +694,6 @@
     "guess-tarantino-movie-from-emoji": {
       "format": "emoji",
       "title": "Eight Tarantino Movies, Three Emoji Each. Royale With Cheese Not Included.",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-the-2000s-movie-one-line": {
-      "format": "quote",
-      "title": "Eight 2000s Movie Lines You've Definitely Quoted. Can You Place Them?",
       "views": 2,
       "starts": 0,
       "finishes": 0,
