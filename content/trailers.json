@@ -156,7 +156,7 @@
     "title": "King",
     "release_date": "2026-12-24",
     "poster": "https://image.tmdb.org/t/p/w500/ig2wp3Z937gFbfW5UjKaazsZwXE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/2DAGsups1xaMtLAeEJR7dKytXwK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4XwP2LfaO8Nk00yXqhVeEZOixBP.jpg",
     "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
     "theatrical": true,
     "trailer_published": "2026-12-16T17:00:33.000Z",
@@ -239,7 +239,7 @@
     "id": 1340208,
     "title": "Kar\u014dshi",
     "release_date": "2027-02-05",
-    "poster": "https://image.tmdb.org/t/p/w500/xOwetUoCyca3yYlqZ5rlElgXiTV.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/baF6UbecAxa9bMfaPsqm3GWDeHW.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/9BV0sX13uzERMgamOFslyFD5Dqk.jpg",
     "overview": "In a near-future Manhattan, corporate loyalty and cultural tradition have reshaped everyday life. When a mysterious outsider infiltrates a powerful company after a worker's death, he exposes the violent system hidden beneath its polished surface.",
     "theatrical": true,
@@ -303,7 +303,7 @@
     "id": 1090869,
     "title": "The Lord of the Rings: The Hunt for Gollum",
     "release_date": "2027-12-17",
-    "poster": "https://image.tmdb.org/t/p/w500/aRtIVdlgVNtvcqFUnuhR3V1RQ7o.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/xXZdyOcQtCmivHyAY5OOdxDoWAs.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/utOHI8ahsSHVj4iDSTkfqUz4CMI.jpg",
     "overview": "Set between The Hobbit and The Lord of the Rings trilogies, Strider and Gandalf search for the corrupted Hobbit Gollum to learn more information about Bilbo Baggins' ring.",
     "theatrical": true,
@@ -837,6 +837,38 @@
       }
     ],
     "popularity": 12.23,
+    "original_language": "en"
+  },
+  {
+    "id": 1124006,
+    "title": "Lords of War",
+    "release_date": "2027-01-22",
+    "poster": "https://image.tmdb.org/t/p/w500/4hcXS1P9oZtchKgRfAOjDA2MyP1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/bi09GxFu3SezbZI35IRi9XOuxaK.jpg",
+    "overview": "Yuri Orlov, the world's most famous arms dealer, discovers that he has a son, Anton who is trying to outdo his father by raising an army of mercenaries to fight in America's Middle Eastern conflicts, triggering a father-son rivalry.",
+    "theatrical": true,
+    "trailer_published": "2026-12-08T15:54:25.000Z",
+    "videos": [
+      {
+        "key": "Bk4i7i-HsVk",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-08T15:54:25.000Z"
+      },
+      {
+        "key": "3HPNGrjd4fk",
+        "name": "Official Teaser #2",
+        "type": "Teaser",
+        "published_at": "2026-11-11T15:55:19.000Z"
+      },
+      {
+        "key": "6ANmtY7Xtwg",
+        "name": "Official Teaser #1",
+        "type": "Teaser",
+        "published_at": "2026-11-04T15:55:13.000Z"
+      }
+    ],
+    "popularity": 4.95,
     "original_language": "en"
   },
   {
@@ -1429,26 +1461,6 @@
       }
     ],
     "popularity": 16.12,
-    "original_language": "en"
-  },
-  {
-    "id": 701244,
-    "title": "The Take",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9kBIW4o8xE137IE6XbLdnxXlgTn.jpg",
-    "overview": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
-    "theatrical": true,
-    "trailer_published": "2026-12-01T14:00:00.000Z",
-    "videos": [
-      {
-        "key": "XR0zx5NUu-I",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-12-01T14:00:00.000Z"
-      }
-    ],
-    "popularity": 4.47,
     "original_language": "en"
   },
   {
@@ -2876,7 +2888,7 @@
     "title": "The Mosquito Bowl",
     "release_date": "2026-10-30",
     "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
     "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
     "theatrical": true,
     "trailer_published": "2026-10-27T18:30:00.000Z",
