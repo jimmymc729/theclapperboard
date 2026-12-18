@@ -5,7 +5,7 @@
   "formats": {
     "emoji": {
       "games": 50,
-      "views": 132,
+      "views": 133,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -15,7 +15,7 @@
     },
     "quote": {
       "games": 37,
-      "views": 121,
+      "views": 122,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -636,6 +636,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-brad-pitt-movies-from-3-emoji": {
+      "format": "emoji",
+      "title": "Ten Brad Pitt Movies In Emoji. Yes, You Can Talk About Fight Club.",
+      "views": 2,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "guess-horror-movie-killer-line": {
       "format": "quote",
       "title": "Nine Lines Horror Villains Said Out Loud. Which Movie Is Each From?",
@@ -815,6 +826,17 @@
     "guess-the-movie-samuel-l-jackson-line": {
       "format": "quote",
       "title": "Say It Again, Sam: Eight Samuel L. Jackson Lines To Place",
+      "views": 2,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "guess-the-movie-villain-quote": {
+      "format": "quote",
+      "title": "Eight Movie Villains, One Line Each. Name The Film They Ruined.",
       "views": 2,
       "starts": 0,
       "finishes": 0,
@@ -1054,17 +1076,6 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-brad-pitt-movies-from-3-emoji": {
-      "format": "emoji",
-      "title": "Ten Brad Pitt Movies In Emoji. Yes, You Can Talk About Fight Club.",
-      "views": 1,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "guess-coen-brothers-movie-3-emoji": {
       "format": "emoji",
       "title": "Eight Coen Brothers Movies In Three Emoji. The Dude Abides. Do You?",
@@ -1200,17 +1211,6 @@
     "guess-the-movie-tom-holland-zendaya": {
       "format": "emoji",
       "title": "Eight Tom Holland And Zendaya Movies In Three Emoji Each",
-      "views": 1,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-the-movie-villain-quote": {
-      "format": "quote",
-      "title": "Eight Movie Villains, One Line Each. Name The Film They Ruined.",
       "views": 1,
       "starts": 0,
       "finishes": 0,
