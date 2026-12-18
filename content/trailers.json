@@ -152,6 +152,32 @@
     "original_language": "en"
   },
   {
+    "id": 1145110,
+    "title": "King",
+    "release_date": "2026-12-24",
+    "poster": "https://image.tmdb.org/t/p/w500/ig2wp3Z937gFbfW5UjKaazsZwXE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/2DAGsups1xaMtLAeEJR7dKytXwK.jpg",
+    "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+    "theatrical": true,
+    "trailer_published": "2026-12-16T17:00:33.000Z",
+    "videos": [
+      {
+        "key": "6AEju7_sZxg",
+        "name": "KING Trailer | TIFF",
+        "type": "Trailer",
+        "published_at": "2026-12-16T17:00:33.000Z"
+      },
+      {
+        "key": "Uu2QK9Z9X5E",
+        "name": "Title Reveal [ENG SUB]",
+        "type": "Teaser",
+        "published_at": "2025-11-02T06:00:59.000Z"
+      }
+    ],
+    "popularity": 17.72,
+    "original_language": "hi"
+  },
+  {
     "id": 1372443,
     "title": "Mr. Irrelevant",
     "release_date": "2026-12-25",
@@ -3930,26 +3956,6 @@
     ],
     "popularity": 4.26,
     "original_language": "ja"
-  },
-  {
-    "id": 1145110,
-    "title": "King",
-    "release_date": "2026-12-24",
-    "poster": "https://image.tmdb.org/t/p/w500/ig2wp3Z937gFbfW5UjKaazsZwXE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/2DAGsups1xaMtLAeEJR7dKytXwK.jpg",
-    "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-    "theatrical": true,
-    "trailer_published": "2025-11-02T06:00:59.000Z",
-    "videos": [
-      {
-        "key": "Uu2QK9Z9X5E",
-        "name": "Title Reveal [ENG SUB]",
-        "type": "Teaser",
-        "published_at": "2025-11-02T06:00:59.000Z"
-      }
-    ],
-    "popularity": 17.72,
-    "original_language": "hi"
   },
   {
     "id": 532652,
