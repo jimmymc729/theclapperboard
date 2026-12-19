@@ -1,5 +1,81 @@
 [
   {
+    "id": 1300926,
+    "title": "The Angry Birds Movie 3",
+    "release_date": "2026-12-23",
+    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
+    "theatrical": true,
+    "trailer_published": "2026-12-18T22:00:24.000Z",
+    "videos": [
+      {
+        "key": "FjYzudbOzlY",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-11-04T13:59:35.000Z"
+      },
+      {
+        "key": "a9DB_aUMzME",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-29T13:00:01.000Z"
+      },
+      {
+        "key": "HCK_CwLoIXs",
+        "name": "Team Chuck vs. Team Sonic",
+        "type": "Teaser",
+        "published_at": "2026-12-18T22:00:24.000Z"
+      },
+      {
+        "key": "Fun8px30sa4",
+        "name": "Red-dy or not, here we come. Jason Sudeikis is Red in The Angry Birds Movie 3",
+        "type": "Teaser",
+        "published_at": "2026-12-17T14:58:45.000Z"
+      }
+    ],
+    "popularity": 25.05,
+    "original_language": "en"
+  },
+  {
+    "id": 1003596,
+    "title": "Avengers: Doomsday",
+    "release_date": "2026-12-18",
+    "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+    "theatrical": true,
+    "trailer_published": "2026-12-18T20:15:03.000Z",
+    "videos": [
+      {
+        "key": "Wb8Tq_HD4E8",
+        "name": "Final Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-23T14:00:01.000Z"
+      },
+      {
+        "key": "X1aFkAkFASk",
+        "name": "Special Look",
+        "type": "Trailer",
+        "published_at": "2026-08-15T04:06:21.000Z"
+      },
+      {
+        "key": "irVNGjRFZGk",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-07-20T13:00:20.000Z"
+      },
+      {
+        "key": "VGqKKe-68dE",
+        "name": "The countdown is over.",
+        "type": "Teaser",
+        "published_at": "2026-12-18T20:15:03.000Z"
+      }
+    ],
+    "popularity": 1742.71,
+    "original_language": "en"
+  },
+  {
     "id": 1306322,
     "title": "Spaceballs: The New One",
     "release_date": "2027-04-23",
@@ -96,44 +172,6 @@
     "original_language": "en"
   },
   {
-    "id": 1300926,
-    "title": "The Angry Birds Movie 3",
-    "release_date": "2026-12-23",
-    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
-    "theatrical": true,
-    "trailer_published": "2026-12-17T14:58:45.000Z",
-    "videos": [
-      {
-        "key": "FjYzudbOzlY",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-11-04T13:59:35.000Z"
-      },
-      {
-        "key": "a9DB_aUMzME",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-06-29T13:00:01.000Z"
-      },
-      {
-        "key": "Fun8px30sa4",
-        "name": "Red-dy or not, here we come. Jason Sudeikis is Red in The Angry Birds Movie 3",
-        "type": "Teaser",
-        "published_at": "2026-12-17T14:58:45.000Z"
-      },
-      {
-        "key": "pvapyGaiBR4",
-        "name": "Check off the list!",
-        "type": "Teaser",
-        "published_at": "2026-12-17T10:29:21.000Z"
-      }
-    ],
-    "popularity": 25.05,
-    "original_language": "en"
-  },
-  {
     "id": 911916,
     "title": "Spider-Man: Beyond the Spider-Verse",
     "release_date": "2027-06-18",
@@ -169,44 +207,6 @@
       }
     ],
     "popularity": 18.3,
-    "original_language": "en"
-  },
-  {
-    "id": 1003596,
-    "title": "Avengers: Doomsday",
-    "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "theatrical": true,
-    "trailer_published": "2026-12-16T22:45:02.000Z",
-    "videos": [
-      {
-        "key": "Wb8Tq_HD4E8",
-        "name": "Final Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-23T14:00:01.000Z"
-      },
-      {
-        "key": "X1aFkAkFASk",
-        "name": "Special Look",
-        "type": "Trailer",
-        "published_at": "2026-08-15T04:06:21.000Z"
-      },
-      {
-        "key": "irVNGjRFZGk",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-07-20T13:00:20.000Z"
-      },
-      {
-        "key": "cP49gfyqa3k",
-        "name": "A can't miss movie event on the big screen.",
-        "type": "Teaser",
-        "published_at": "2026-12-16T22:45:02.000Z"
-      }
-    ],
-    "popularity": 1742.71,
     "original_language": "en"
   },
   {
