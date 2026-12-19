@@ -1,4 +1,19 @@
 {
+ "2026-12-18": {
+  "title": "Hidden Figures",
+  "year": 2016,
+  "director": "Theodore Melfi",
+  "cast": [
+   "Taraji P. Henson",
+   "Octavia Spencer"
+  ],
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "runtime": 127,
+  "studio": "Fox 2000 Pictures"
+ },
  "2026-12-17": {
   "title": "V for Vendetta",
   "year": 2006,
@@ -456,20 +471,5 @@
   ],
   "runtime": 89,
   "studio": "EuropaCorp"
- },
- "2026-11-18": {
-  "title": "Indiana Jones and the Last Crusade",
-  "year": 1989,
-  "director": "Steven Spielberg",
-  "cast": [
-   "Harrison Ford",
-   "Sean Connery"
-  ],
-  "genres": [
-   "Adventure",
-   "Action"
-  ],
-  "runtime": 127,
-  "studio": "Paramount Pictures"
  }
 }

@@ -112,7 +112,7 @@
     "title": "Jumanji: Open World",
     "release_date": "2026-12-25",
     "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
     "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its chaos into our world.",
     "theatrical": true,
     "trailer_published": "2026-12-17T17:10:38.000Z",
@@ -214,7 +214,7 @@
     "title": "King",
     "release_date": "2026-12-24",
     "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/4XwP2LfaO8Nk00yXqhVeEZOixBP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/JiyZHUJ3svc7hz8JZYvHXfp5Yy.jpg",
     "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
     "theatrical": true,
     "trailer_published": "2026-12-16T17:00:33.000Z",
@@ -649,32 +649,6 @@
       }
     ],
     "popularity": 9.85,
-    "original_language": "en"
-  },
-  {
-    "id": 1842604,
-    "title": "the eternal sunshine diaries: the making of the tour",
-    "release_date": "2026-12-11",
-    "poster": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/vyZFySUnPX2M4gZXyvhxdZYFwQi.jpg",
-    "overview": "The documentary follows Ariana Grande during the 30 days before the opening of her sold-out tour, capturing the intense preparations as she and her team work to bring the ambitious production to life. Alongside the tour preparations, Ariana is completing her eighth studio album, offering an intimate glimpse into her creative process during an important chapter of her career.",
-    "theatrical": false,
-    "trailer_published": "2026-12-10T16:00:31.000Z",
-    "videos": [
-      {
-        "key": "ba7ANPKU2ro",
-        "name": "the eternal sunshine diaries: the making of the tour | teaser",
-        "type": "Teaser",
-        "published_at": "2026-12-10T16:00:31.000Z"
-      },
-      {
-        "key": "IUJJ1FEQFE8",
-        "name": "the eternal sunshine tour: A Two-Part Event | Official Trailer | Peacock Original",
-        "type": "Trailer",
-        "published_at": "2026-12-01T16:00:09.000Z"
-      }
-    ],
-    "popularity": 4.3,
     "original_language": "en"
   },
   {
@@ -1212,6 +1186,26 @@
     "original_language": "en"
   },
   {
+    "id": 1884240,
+    "title": "Doomsday Avengers",
+    "release_date": "2026-12-04",
+    "poster": "https://image.tmdb.org/t/p/w500/2ucAjMiy2EKeYot1Oe9JT0t7cvJ.jpg",
+    "backdrop": "",
+    "overview": "As an angry and vengeful Zeus threatens to destroy Earth, gods and goddesses from different pantheons are forced to put their differences aside, banning together to save the one place they all call home from the mightiest god in history.",
+    "theatrical": true,
+    "trailer_published": "2026-12-03T17:23:57.000Z",
+    "videos": [
+      {
+        "key": "BGKY_HvDdpI",
+        "name": "DOOMSDAY AVENGERS || Official Trailer || The Asylum Movie Channel",
+        "type": "Trailer",
+        "published_at": "2026-12-03T17:23:57.000Z"
+      }
+    ],
+    "popularity": 33.47,
+    "original_language": "en"
+  },
+  {
     "id": 1419019,
     "title": "Dawn of Soengsang",
     "release_date": "2026-12-31",
@@ -1580,6 +1574,32 @@
     "original_language": "en"
   },
   {
+    "id": 1822888,
+    "title": "The Chosen: The Three Kings",
+    "release_date": "2026-12-14",
+    "poster": "https://image.tmdb.org/t/p/w500/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/1QCc2KhQqv3VVUNC6HYCTN0LwG3.jpg",
+    "overview": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
+    "theatrical": false,
+    "trailer_published": "2026-11-27T14:00:39.000Z",
+    "videos": [
+      {
+        "key": "fHaJCW-BI4E",
+        "name": "The Chosen: The Three Kings Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-27T14:00:39.000Z"
+      },
+      {
+        "key": "t5CHJRKBYIA",
+        "name": "Premieres This December",
+        "type": "Teaser",
+        "published_at": "2026-11-09T21:24:50.000Z"
+      }
+    ],
+    "popularity": 13.14,
+    "original_language": "en"
+  },
+  {
     "id": 1562642,
     "title": "Ghost Soldier",
     "release_date": "2026-11-11",
@@ -1865,6 +1885,32 @@
       }
     ],
     "popularity": 92.59,
+    "original_language": "en"
+  },
+  {
+    "id": 1213643,
+    "title": "Killing Castro",
+    "release_date": "2026-12-11",
+    "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg",
+    "overview": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, all attempt to eliminate him by any means necessary.",
+    "theatrical": true,
+    "trailer_published": "2026-11-19T17:00:04.000Z",
+    "videos": [
+      {
+        "key": "cal1RfsmHUI",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-19T17:00:04.000Z"
+      },
+      {
+        "key": "QjQHkF_GyD8",
+        "name": "Teaser Trailer",
+        "type": "Teaser",
+        "published_at": "2026-11-12T17:00:01.000Z"
+      }
+    ],
+    "popularity": 10.18,
     "original_language": "en"
   },
   {
@@ -2658,26 +2704,6 @@
     "original_language": "tl"
   },
   {
-    "id": 1715686,
-    "title": "Mickey's Home Alone",
-    "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
-    "overview": "Looking forward to spending Christmas at home, Mickey's plans take a turn when Minnie surprises him and the gang with tickets to spend Christmas at a world-famous Ice Palace. In the morning rush to make it out the door, Mickey and Pluto are left behind and home alone. They find themselves protecting their home from two feisty villains, a raccoon and a weasel, who are after their Christmas dinner, while Minnie and the gang desperately try to make their way back home.",
-    "theatrical": false,
-    "trailer_published": "2026-11-03T16:30:34.000Z",
-    "videos": [
-      {
-        "key": "EtAQ-tzZI4E",
-        "name": "Special Trailer - Mickey and Pluto are Home Alone!",
-        "type": "Trailer",
-        "published_at": "2026-11-03T16:30:34.000Z"
-      }
-    ],
-    "popularity": 5.53,
-    "original_language": "en"
-  },
-  {
     "id": 1600653,
     "title": "The 12 Dates of Christmas",
     "release_date": "2026-11-06",
@@ -2972,26 +2998,6 @@
     "original_language": "es"
   },
   {
-    "id": 1615596,
-    "title": "Best Pancakes in the County",
-    "release_date": "2026-11-20",
-    "poster": "https://image.tmdb.org/t/p/w500/qHBwf1eAY5CJVywGHKQbE5Lpmit.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/J07IuhpnFtT4Ag7b2BXNauym3E.jpg",
-    "overview": "Over the course of one explosive night, a small-town diner becomes the epicenter of a deadly standoff involving rogue federal agents, a fast-talking con man with a dangerous past, and a waitress harboring secrets of her own.",
-    "theatrical": false,
-    "trailer_published": "2026-10-19T17:00:02.000Z",
-    "videos": [
-      {
-        "key": "JQsr_JLAiq0",
-        "name": "BEST PANCAKES IN THE COUNTY | Official Trailer | Feat. Nicolas Cage, Justin Long & Shelley Hennig",
-        "type": "Trailer",
-        "published_at": "2026-10-19T17:00:02.000Z"
-      }
-    ],
-    "popularity": 4.95,
-    "original_language": "en"
-  },
-  {
     "id": 1596275,
     "title": "Drive - The Pretenders",
     "release_date": "2026-10-28",
@@ -3193,7 +3199,7 @@
     "id": 1570488,
     "title": "A Dog's Perfect Christmas",
     "release_date": "2026-11-04",
-    "poster": "https://image.tmdb.org/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/6oDHMvftbOvaqL6q93hdm97gxL4.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
     "overview": "When a medical emergency pulls the Goss family apart, determined dog Winstead will do all he can to bring his humans back together before Christmas Eve.",
     "theatrical": false,
@@ -3358,7 +3364,7 @@
     "title": "The Cat in the Hat",
     "release_date": "2026-11-06",
     "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
     "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "theatrical": true,
     "trailer_published": "2026-10-01T16:00:22.000Z",
@@ -3481,7 +3487,7 @@
     "id": 1423577,
     "title": "Gremlins 3",
     "release_date": "2028-10-06",
-    "poster": "https://image.tmdb.org/t/p/w500/i23drDYlMobxkRLRstynrfVkPqL.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/hbPQPpTD5Dlf91eYh5Y7S9j4GKW.jpg",
     "backdrop": "",
     "overview": "The third installment in the franchise. Plot TBA.",
     "theatrical": true,
