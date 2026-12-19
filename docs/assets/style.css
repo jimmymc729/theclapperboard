@@ -303,8 +303,7 @@ a { color: inherit; }
   box-shadow: var(--shadow-lg, var(--shadow-md));
 }
 
-/* Real proof of the game (Tom Holland reacting + the actual clue-reveal
-   UI) instead of the card being pure text — see flickle_cta() in
+/* A mystery-poster picture of the game instead of the card being pure text — see flickle_cta() in
    build_site.py for the reasoning. Fixed aspect-ratio box + object-fit
    means the image always frames consistently even if a future promo
    asset has slightly different source dimensions. flex-shrink: 0 keeps it
@@ -2920,3 +2919,26 @@ a.quiz-retake-btn {
   .mini-clue-text { font-size: .95rem; }
 }
 .is-solved .mini-clue-bar { display: none; }
+
+/* Homepage slate that keeps changing (slate_items in build_site.py, the
+   rotation in script.js). Every headline gets the same height, so the
+   page below never moves when it changes. */
+.hero-pick { flex-direction: column; flex-wrap: nowrap; align-items: stretch; transition: opacity .28s ease, transform .28s ease; }
+.hero-pick.is-changing { opacity: 0; transform: translateY(6px); }
+.hero-pick-label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hero-pick-title { display: flex; align-items: baseline; gap: .35em; }
+.hero-pick-text { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.slate-pause {
+  margin-left: auto; padding: 0 2px; border: 0; background: none; cursor: pointer;
+  font: inherit; letter-spacing: inherit; text-transform: inherit; color: var(--text-muted);
+}
+.slate-pause:hover { color: var(--text); }
+@media (max-width: 480px) {
+  .hero-slate-info { gap: 6px 10px; position: relative; }
+  .slate-pause { position: absolute; right: 0; top: 0; }
+}
+@media (max-width: 900px) {
+  .hero-pick-title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; height: 3.9em; }
+  .hero-pick-text { white-space: normal; overflow: visible; }
+}
+@media (prefers-reduced-motion: reduce) { .hero-pick { transition: none; } }
