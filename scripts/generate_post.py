@@ -1457,7 +1457,7 @@ def from_draft_cli():
         post["flickle_answer"] = ans
         # Cover/social image without the movie in it, so a homepage card or
         # a shared link never gives the answer away before the hints.
-        post["cover_image"] = SITE_URL + "/assets/flickle-cta-promo.jpg"
+        post["cover_image"] = SITE_URL + "/assets/flickle-mystery.jpg"
         # The movie's poster is the right cover for an answer post.
         try:
             r = requests.get(f"{TMDB_BASE}/search/movie", params={

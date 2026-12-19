@@ -15,8 +15,8 @@ actor post to a film. It writes content/box_office.json.
 
     python scripts/box_office.py check
 
-prints which post the homepage slate would show, or that none fits, using
-the same box_office_pick() the build uses.
+prints which posts the homepage slate rotates in for the chart, or that none fits, using
+the same box_office_picks() the build uses.
 """
 import json
 import os
@@ -77,10 +77,10 @@ def check():
         print("No current box office data (missing or older than %d days)." % b.BOX_OFFICE_MAX_AGE_DAYS)
         return
     newest = {p["slug"] for p in posts[:4]}
-    p, m = b.box_office_pick(posts, box, newest)
-    if p:
+    picks = b.box_office_picks(posts, box, newest)
+    for p, m in picks:
         print(f"Slate shows: No. {m['rank']} {m['title']} -> {p['title']} ({p['slug']})")
-    else:
+    if not picks:
         print("No post fits any film in the box office top 5.")
 
 

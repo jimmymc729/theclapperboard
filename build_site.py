@@ -292,12 +292,12 @@ def _post_text_parts(p: dict) -> tuple:
     return p.get("title", ""), p.get("dek", ""), " ".join(body)
 
 
-def box_office_pick(posts: list, box: dict, exclude: set):
-    """The best post about a film in the box office top 5 or one of its
-    stars: (post, movie) or (None, None). Goes down the chart in order and
-    takes the first film with a strong match (the film or a star named in
-    the post's title or dek, or the film's full title in the body), so the
-    No. 1 film wins whenever anything on the site is about it."""
+def box_office_picks(posts: list, box: dict, exclude: set) -> list:
+    """The best post about each film in the box office top 5 or one of its
+    stars: [(post, movie), ...] in chart order, each post used once. Only
+    strong matches count (the film or a star named in the post's title or
+    dek, or the film's full title in the body)."""
+    picks, exclude = [], set(exclude)
     def has(name, text):
         return bool(name) and re.search(r"(?<![\w])" + re.escape(name) + r"(?![\w])", text, re.I) is not None
     for movie in (box.get("movies") or [])[:5]:
@@ -326,8 +326,72 @@ def box_office_pick(posts: list, box: dict, exclude: set):
             if score > best_score:
                 best, best_score = p, score
         if best is not None and best_score >= 6:
-            return best, movie
-    return None, None
+            picks.append((best, movie))
+            exclude.add(best["slug"])
+    return picks
+
+
+def slate_items(posts: list, rest: list, trailers: list, engagement: dict, root: str) -> list:
+    """Everything the homepage slate can show. The slate shows one at a
+    time: script.js picks one this reader hasn't seen yet on every visit,
+    then moves on to another every few seconds. The first item is what the
+    page shows before (or without) JavaScript.
+
+    `rest` is the posts that aren't already in the four cards below it.
+    Each item: kind (so two of a kind don't follow each other), label,
+    title, url, and for films not out yet `opens`, so the reader's own
+    clock works out "opens in 3 days"."""
+    items, used = [], set()
+
+    def add_post(p, kind, label):
+        if p["slug"] in used or p.get("category") == "Flickle" or p.get("flickle_answer"):
+            return False
+        if len(p["title"]) > 90:   # wouldn't fit the slate without being cut off
+            return False
+        used.add(p["slug"])
+        items.append({"kind": kind, "label": label, "title": p["title"],
+                      "url": f"{root}posts/{p['slug']}/index.html"})
+        return True
+
+    today = datetime.strptime(today_et(), "%Y-%m-%d").date()
+
+    def age(p):
+        try:
+            return (today - datetime.strptime((p.get("date") or "")[:10], "%Y-%m-%d").date()).days
+        except ValueError:
+            return 9999
+
+    top_slugs = {p["slug"] for p in posts} - {p["slug"] for p in rest}
+    for p, movie in box_office_picks(posts, load_box_office(), top_slugs):
+        add_post(p, "boxoffice", f"No. {movie.get('rank', 1)} at the box office: {movie.get('title', '')}")
+
+    for p in [q for q in rest if age(q) <= 7 and q.get("category") != "Games"][:8]:
+        add_post(p, "new", "New this week")
+
+    n = 0
+    for p in trending_order(rest, engagement):
+        if n >= 6 or (engagement.get(p["slug"]) or {}).get("score", 0) <= 0:
+            break
+        n += add_post(p, "popular", "Most read this month")
+
+    for t in homepage_trailer_shelf(trailers)[:8] if trailers else []:
+        item = {"kind": "trailer", "label": "Watch the trailer", "title": t["title"],
+                "url": f"{root}trailers/{slugify(t['title'])}/index.html"}
+        if t.get("theatrical", True) and t.get("release_date"):
+            item["opens"] = t["release_date"]
+        items.append(item)
+
+    # Games and older posts are drawn fresh each day, so the whole back
+    # catalogue gets its turn.
+    rng = random.Random(today.isoformat())
+    games = [q for q in rest if q.get("category") == "Games" and q["slug"] not in used]
+    for p in rng.sample(games, min(8, len(games))):
+        add_post(p, "game", "Take the quiz" if p.get("quiz") else "Play a round")
+    older = [q for q in rest if age(q) > 7 and q.get("category") not in ("Games", "Flickle")
+             and q["slug"] not in used and not PREVIEW_POST_RE.search(q["title"] + " " + q["slug"])]
+    for p in rng.sample(older, min(10, len(older))):
+        add_post(p, "archive", "From the archive")
+    return items
 
 
 def read_minutes(p: dict) -> int:
@@ -727,8 +791,8 @@ def flickle_cta(context: str = "", big: bool = False, placement: str = "inline",
     - the compact card shows a mini Flickle board drawn in HTML (two
       guesses with green/yellow/grey clue tiles), so a reader sees the
       mechanic instantly;
-    - the big end-of-post card keeps the promo photo (a real reaction +
-      the real game UI) with the same copy underneath.
+    - the big end-of-post card keeps a big mystery-poster picture with
+      the same copy underneath.
 
     The whole card is one link. `placement` and the chosen headline go
     into the UTM tags and the GA click event (see flickle_href)."""
@@ -745,7 +809,7 @@ def flickle_cta(context: str = "", big: bool = False, placement: str = "inline",
       <span class="flickle-cta-button">Play today's puzzle →</span>"""
 
     if big:
-        promo_url = f"{SITE['url']}/assets/flickle-cta-promo.jpg"
+        promo_url = f"{SITE['url']}/assets/flickle-mystery.jpg"
         return f"""    <a class="flickle-cta flickle-cta-big" {flickle_attrs(placement, variant)}>
       <div class="flickle-cta-image-wrap">
         <img class="flickle-cta-image" src="{promo_url}" alt="Flickle: every guess reveals new clues about today's mystery movie" loading="lazy">
@@ -1077,27 +1141,16 @@ def render_home(posts, trailers: list, engagement: dict) -> str:
     # The hero doubles as a movie slate: a ruled "slate info" strip (PROD /
     # SCENE / TAKE / DATE, the same fields printed on a real clapperboard)
     # sits above the headline, with TAKE standing in for the live post count.
-    # The slate's headline is a live pick, not a fixed tagline: the most-read
-    # post of the last 30 days that isn't already in the four cards below
-    # (those are the newest posts), so the top of the page points somewhere
-    # new. Falls back to the next newest article when there's no data.
-    # First choice: a post about a film at the top of this week's box
-    # office, or one of its stars (box_office_pick). Otherwise the
-    # most-read post of the month.
-    def _pickable(q):
-        return q.get("category") != "Flickle" and not q.get("flickle_answer")
-    slate_pick, bo_movie = box_office_pick(posts, load_box_office(), trending_slugs)
-    if slate_pick:
-        pick_label = f"No. {bo_movie.get('rank', 1)} at the box office: {bo_movie.get('title', '')}"
-    else:
-        ranked = [q for q in trending_order(rest, engagement) if _pickable(q)]
-        scored = [q for q in ranked if (engagement.get(q["slug"]) or {}).get("score", 0) > 0]
-        slate_pick = (scored or [q for q in rest if _pickable(q)] or [None])[0]
-        pick_label = "Most read this month" if scored else "Worth your time"
-    pick_html = (f'<a class="hero-pick" href="{root}posts/{esc(slate_pick["slug"])}/index.html">'
-                 f'<span class="hero-pick-label">{pick_label}</span>'
-                 f'<span class="hero-pick-title">{esc(slate_pick["title"])} <span aria-hidden="true">→</span></span></a>'
-                 if slate_pick else "")
+    # The slate's headline changes all the time: see slate_items().
+    slate = slate_items(posts, rest, trailers, engagement, root)
+    pick_html = ""
+    if slate:
+        first = slate[0]
+        slate_json = json.dumps(slate, ensure_ascii=False).replace("</", "<\\/")
+        pick_html = (f'<a class="hero-pick" id="slate-pick" href="{esc(first["url"])}">'
+                     f'<span class="hero-pick-label">{esc(first["label"])}</span>'
+                     f'<span class="hero-pick-title"><span class="hero-pick-text">{esc(first["title"])}</span> <span aria-hidden="true">→</span></span></a>\n'
+                     f'    <script type="application/json" id="slate-data">{slate_json}</script>')
     body = f"""  <section class="hero">
     <h1 class="sr-only">{esc(SITE['name'])}: {esc(SITE['tagline'])}</h1>
     <div class="hero-slate-info">
@@ -1105,6 +1158,7 @@ def render_home(posts, trailers: list, engagement: dict) -> str:
       <span>SCENE <strong>Today</strong></span>
       <span>TAKE <strong>{len(posts):02d}</strong></span>
       <span>DATE <strong>{today}</strong></span>
+      <button class="slate-pause" id="slate-pause" type="button" aria-label="Pause the headlines" hidden>❚❚</button>
     </div>
     {pick_html}
   </section>
