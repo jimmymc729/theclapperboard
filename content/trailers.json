@@ -172,6 +172,32 @@
     "original_language": "en"
   },
   {
+    "id": 1375156,
+    "title": "Udta Teer",
+    "release_date": "2026-10-23",
+    "poster": "https://image.tmdb.org/t/p/w500/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/kh8Fh3Dj77L3O0LHZeBrisH8jKv.jpg",
+    "overview": "An amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer.",
+    "theatrical": true,
+    "trailer_published": "2026-12-17T12:30:00.000Z",
+    "videos": [
+      {
+        "key": "_OoRiGvO02s",
+        "name": "Udta Teer | Official Trailer | Ayushmann Khurrana, Sara Ali Khan | Netflix India",
+        "type": "Trailer",
+        "published_at": "2026-12-17T12:30:00.000Z"
+      },
+      {
+        "key": "c9BTK0tKeLM",
+        "name": "Udta Teer - Official Trailer 2 | Ayushmann Khurrana & Sara Ali Khan | Akash A Kaushik | 23 October",
+        "type": "Trailer",
+        "published_at": "2026-10-13T09:00:04.000Z"
+      }
+    ],
+    "popularity": 10.92,
+    "original_language": "hi"
+  },
+  {
     "id": 911916,
     "title": "Spider-Man: Beyond the Spider-Verse",
     "release_date": "2027-06-18",
@@ -1226,38 +1252,6 @@
     "original_language": "en"
   },
   {
-    "id": 1419019,
-    "title": "Dawn of Soengsang",
-    "release_date": "2026-12-31",
-    "poster": "https://image.tmdb.org/t/p/w500/sOOxDsgDG8quEHXXf7iyFiA66YJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/fSloCoc1aZBhEi8Q1ehSkX0WPsq.jpg",
-    "overview": "In the era when the communists ruled the city, the red zone of the struggle for power, hid the evil legend of the forest, roaring and fanging, occupying the haunted land for hundreds of years.",
-    "theatrical": true,
-    "trailer_published": "2026-12-03T07:00:01.000Z",
-    "videos": [
-      {
-        "key": "JIhs4ubu4LM",
-        "name": "\u0e2a\u0e21\u0e34\u0e07\u0e17\u0e35\u0e48\u0e40\u0e2a\u0e34\u0e07\u0e2a\u0e32\u0e07 (Dawn Of Soengsang) - Official Trailer [Eng Sub]",
-        "type": "Trailer",
-        "published_at": "2026-12-03T07:00:01.000Z"
-      },
-      {
-        "key": "6UNNOXrHvAo",
-        "name": "\u0e2a\u0e21\u0e34\u0e07\u0e17\u0e35\u0e48\u0e40\u0e2a\u0e34\u0e07\u0e2a\u0e32\u0e07 (Dawn Of Soengsang) - Official Teaser [Eng Sub]",
-        "type": "Teaser",
-        "published_at": "2026-11-03T12:00:05.000Z"
-      },
-      {
-        "key": "anjaY0A92ks",
-        "name": "\u0e2a\u0e21\u0e34\u0e07\u0e17\u0e35\u0e48\u0e40\u0e2a\u0e34\u0e07\u0e2a\u0e32\u0e07 (Dawn Of Soengsang) - FIRST LOOK TEASER [Eng Sub]",
-        "type": "Teaser",
-        "published_at": "2026-09-15T12:00:17.000Z"
-      }
-    ],
-    "popularity": 4.45,
-    "original_language": "th"
-  },
-  {
     "id": 1075981,
     "title": "Visitation",
     "release_date": "2027-01-29",
@@ -1500,7 +1494,7 @@
   {
     "id": 1492198,
     "title": "Artificial",
-    "release_date": "2026-12-15",
+    "release_date": "2026-12-25",
     "poster": "https://image.tmdb.org/t/p/w500/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
     "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
@@ -2226,26 +2220,6 @@
     ],
     "popularity": 8.21,
     "original_language": "en"
-  },
-  {
-    "id": 1209723,
-    "title": "Yeh Prem Mol Liya",
-    "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/f2XKJttm518cZMeUmOlC3cCZf0E.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/kd4EaL8CuXNFDUcSVBEhWmOP6tr.jpg",
-    "overview": "A heartfelt romantic family drama about two best friends whose close bond slowly turns into love. But one lie creates misunderstandings and conflicts, putting their relationship and family bonds to the test. The story explores love, sacrifice, understanding and the importance of family.",
-    "theatrical": false,
-    "trailer_published": "2026-11-12T06:59:32.000Z",
-    "videos": [
-      {
-        "key": "yTSDTmdLb0k",
-        "name": "Bulaye Chhathi Maa| Yeh Prem Mol Liya | Ayushmann, Sharvari, Sooraj |Himesh | Manoj | Shreya |Keshav",
-        "type": "Trailer",
-        "published_at": "2026-11-12T06:59:32.000Z"
-      }
-    ],
-    "popularity": 6.56,
-    "original_language": "hi"
   },
   {
     "id": 1625106,
@@ -3018,6 +2992,26 @@
     "original_language": "es"
   },
   {
+    "id": 1615596,
+    "title": "Best Pancakes in the County",
+    "release_date": "2026-11-20",
+    "poster": "https://image.tmdb.org/t/p/w500/qHBwf1eAY5CJVywGHKQbE5Lpmit.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/J07IuhpnFtT4Ag7b2BXNauym3E.jpg",
+    "overview": "Over the course of one explosive night, a small-town diner becomes the epicenter of a deadly standoff involving rogue federal agents, a fast-talking con man with a dangerous past, and a waitress harboring secrets of her own.",
+    "theatrical": false,
+    "trailer_published": "2026-10-19T17:00:02.000Z",
+    "videos": [
+      {
+        "key": "JQsr_JLAiq0",
+        "name": "BEST PANCAKES IN THE COUNTY | Official Trailer | Feat. Nicolas Cage, Justin Long & Shelley Hennig",
+        "type": "Trailer",
+        "published_at": "2026-10-19T17:00:02.000Z"
+      }
+    ],
+    "popularity": 4.95,
+    "original_language": "en"
+  },
+  {
     "id": 1596275,
     "title": "Drive - The Pretenders",
     "release_date": "2026-10-28",
@@ -3174,26 +3168,6 @@
     ],
     "popularity": 28.51,
     "original_language": "en"
-  },
-  {
-    "id": 1421967,
-    "title": "Violette",
-    "release_date": "2026-12-09",
-    "poster": "https://image.tmdb.org/t/p/w500/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
-    "overview": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
-    "theatrical": false,
-    "trailer_published": "2026-10-13T12:52:34.000Z",
-    "videos": [
-      {
-        "key": "ibCmP-OqBdQ",
-        "name": "Official Teaser Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-10-13T12:52:34.000Z"
-      }
-    ],
-    "popularity": 5.78,
-    "original_language": "fr"
   },
   {
     "id": 1506401,
@@ -4000,5 +3974,25 @@
     ],
     "popularity": 12.44,
     "original_language": "te"
+  },
+  {
+    "id": 1880086,
+    "title": "I love my JCB 2 diggers in Action",
+    "release_date": "2026-12-16",
+    "poster": "https://image.tmdb.org/t/p/w500/3Nm2c7x5sMlEMBbgBdkOSU3gQjZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/8t3DAaOi99jZa0hcesiw6LUqeiM.jpg",
+    "overview": "IT S THE ACTION-PACKED WORLD OF JCB. I LOVE MY JCB  Join our diggers Jacey , his big sister Bea and their father Big Daddy as they go on an incredible JCB adventure. The team head off to the factory to see how a JCB is actually built! They also marvel at diggers at work on farms and building sites, in the quarries and on the roads.  I LOVE MY JCB 2 Get your dancing shoes on and join Jacey, Bea and Big Daddy on another JCB adventure! Meet Buddy , the first ever digger to dance, and get on site and help build a brand new factory. Come along and get muddy with Jacey and the gang as they explore the workings of this huge building site!  I LOVE MY JCB 3 Diggers are an essential part of a working farm and Jacey, Bea and Big Daddy learn all there is  The Complete Dancing Diggers show in full.",
+    "theatrical": false,
+    "trailer_published": "2020-10-28T11:46:27.000Z",
+    "videos": [
+      {
+        "key": "jwPPQWxw6UI",
+        "name": "i Love My Jcb 2 Diggers in Action",
+        "type": "Trailer",
+        "published_at": "2020-10-28T11:46:27.000Z"
+      }
+    ],
+    "popularity": 0.44,
+    "original_language": "en"
   }
 ]

@@ -5,7 +5,7 @@
   "formats": {
     "emoji": {
       "games": 50,
-      "views": 129,
+      "views": 130,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -240,6 +240,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-the-hitchcock-movie-from-3-emoji": {
+      "format": "emoji",
+      "title": "Eight Hitchcock Films In Three Emoji. The Birds Are The Giveaway.",
+      "views": 5,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "guess-the-movie-from-a-zendaya-quote": {
       "format": "quote",
       "title": "One Zendaya Line, Four Choices. Six Rounds To Prove You're A Fan.",
@@ -276,17 +287,6 @@
     "guess-the-gangster-movie-one-line": {
       "format": "quote",
       "title": "Ten Gangster Movie Lines. Say Hello To Your Score Card.",
-      "views": 4,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-the-hitchcock-movie-from-3-emoji": {
-      "format": "emoji",
-      "title": "Eight Hitchcock Films In Three Emoji. The Birds Are The Giveaway.",
       "views": 4,
       "starts": 0,
       "finishes": 0,
