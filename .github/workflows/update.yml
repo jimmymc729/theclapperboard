@@ -87,6 +87,12 @@ jobs:
         continue-on-error: true
         run: python scripts/flickle_hints.py
 
+      - name: Pick movies for the "Guess the movie!" picture
+        continue-on-error: true
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python scripts/mystery_movies.py
+
       - name: Build static HTML
         run: python build_site.py
 
@@ -94,7 +100,7 @@ jobs:
         run: |
           git config user.name "clapperboard-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add content/posts/ content/trailers.json content/engagement.json content/games_stats.json content/flickle_hints.json content/flickle_archive.json docs/ scripts/post_ideas.txt
+          git add content/posts/ content/trailers.json content/engagement.json content/games_stats.json content/flickle_hints.json content/flickle_archive.json content/mystery_movies.json docs/ scripts/post_ideas.txt
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
