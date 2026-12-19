@@ -481,11 +481,44 @@ def bare_title(t: str) -> str:
 GAME_SHARE_IMAGE = "assets/game-share.jpg"
 
 
-def cover_html(p, cls: str = "") -> str:
+MYSTERY_MOVIES_PATH = ROOT / "content" / "mystery_movies.json"
+MYSTERY_IMAGE = "assets/flickle-mystery.jpg"
+
+
+def mystery_poster_html() -> str:
+    """Flickle's picture, drawn in the page: a blurred movie poster with
+    that movie's real year, rating, genre and runtime around it. script.js
+    fills it with a different movie every time (from mystery-movies.json,
+    written by write_mystery_movies); without JavaScript it stays a plain
+    question mark. Shared links still use the finished MYSTERY_IMAGE."""
+    tiles = "".join(f'<span class="mp-tile mp-{k}"><small>{k}</small><b>?</b></span>'
+                    for k in ("year", "rating", "genre", "runtime"))
+    return (f'<div class="mp" role="img" aria-label="Guess the movie from a blurred poster and four facts">'
+            f'<span class="mp-head">Guess the <em>movie!</em></span>'
+            f'<span class="mp-poster"><span class="mp-q">?</span></span>{tiles}'
+            f'<span class="mp-logo"><i></i><i></i><i></i> Flickle</span></div>')
+
+
+def write_mystery_movies(out_dir: Path) -> None:
+    """The movies script.js can draw, without their titles: the answer
+    shouldn't be sitting in the page. content/mystery_movies.json has the
+    titles, and leaves out every upcoming Flickle answer."""
+    movies = json.loads(MYSTERY_MOVIES_PATH.read_text())
+    short = {"Science Fiction": "Sci-Fi"}
+    rows = [{"p": m["poster"], "y": m["year"], "r": m["rating"],
+             "g": short.get(m["genre"], m["genre"]), "t": m["runtime"]} for m in movies]
+    (out_dir / "assets" / "mystery-movies.json").write_text(json.dumps(rows, separators=(",", ":")))
+
+
+def cover_html(p, cls: str = "", page: bool = False) -> str:
     """The cover picture for a post card or post page. Clue games used to
     show a still from one of their own answers (79 of 92 did), which gave
     a clue away before anyone played. They get a drawn "mystery" card
     instead: the clue style, a big glyph, and how many movies are inside."""
+    # Not on the answer post's own page: another movie's facts right above
+    # the hints would read as hints for that day's answer.
+    if not page and (p.get("cover_image") or "").endswith(MYSTERY_IMAGE):
+        return mystery_poster_html()
     if not is_clue_game(p):
         return f'<img src="{esc(p["cover_image"])}" alt="{esc(p["title"])}" loading="lazy">'
     items = [it for it in p.get("items") or [] if is_clue_item(it)]
@@ -809,10 +842,9 @@ def flickle_cta(context: str = "", big: bool = False, placement: str = "inline",
       <span class="flickle-cta-button">Play today's puzzle →</span>"""
 
     if big:
-        promo_url = f"{SITE['url']}/assets/flickle-mystery.jpg"
         return f"""    <a class="flickle-cta flickle-cta-big" {flickle_attrs(placement, variant)}>
       <div class="flickle-cta-image-wrap">
-        <img class="flickle-cta-image" src="{promo_url}" alt="Flickle: every guess reveals new clues about today's mystery movie" loading="lazy">
+        {mystery_poster_html()}
       </div>
       <div class="flickle-cta-bottom-row">
         {text_and_button}
@@ -2386,7 +2418,7 @@ def render_post_page(p, posts_by_slug: dict) -> str:
       <p class="post-dek">{esc(p.get('dek', ''))}</p>
 {meta_line}
     </div>
-    <div class="post-cover">{cover_html(p)}</div>
+    <div class="post-cover">{cover_html(p, page=True)}</div>
     <div class="list-item-text">
 {share_row(canonical_path, p['title'])}
     </div>
@@ -2447,6 +2479,7 @@ def main():
     OUT_DIR.mkdir(parents=True)
 
     shutil.copytree(ASSETS_DIR, OUT_DIR / "assets")
+    write_mystery_movies(OUT_DIR)
 
     # docs/ is wiped and rebuilt from scratch on every run (including the
     # automated one that runs 3x/day), so GitHub Pages' custom-domain CNAME
