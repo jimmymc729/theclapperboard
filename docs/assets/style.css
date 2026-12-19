@@ -2942,3 +2942,45 @@ a.quiz-retake-btn {
   .hero-pick-text { white-space: normal; overflow: visible; }
 }
 @media (prefers-reduced-motion: reduce) { .hero-pick { transition: none; } }
+
+/* Flickle's mystery poster (mystery_poster_html in build_site.py). Sized in
+   container units, so it's the same picture on a thumbnail and a big card. */
+.flickle-cta-image-wrap { position: relative; }
+.mp {
+  position: absolute; inset: 0; overflow: hidden; container-type: size;
+  color: #fff; font-family: var(--font-display); text-align: center; line-height: 1.2;
+  background: radial-gradient(ellipse 75% 75% at 50% 58%, #7a3cf0 0, #3d1f8f 38%, #17102f 74%, #0b0818 100%);
+}
+.mp > * { position: absolute; left: 50%; }
+.mp-head {
+  top: 4.5cqmin; width: 100cqw; margin-left: -50cqw; white-space: nowrap;
+  font-weight: 900; font-size: 10.4cqmin; letter-spacing: -0.035em; text-shadow: 0 .7cqmin 0 rgba(0,0,0,.5);
+}
+.mp-head em { font-style: normal; color: #ffcb3d; }
+.mp-poster {
+  top: 20cqmin; width: 46cqmin; height: 69cqmin; margin-left: -23cqmin; box-sizing: border-box;
+  border: 1.2cqmin solid #fff; border-radius: 3cqmin; overflow: hidden;
+  box-shadow: 0 0 12cqmin rgba(255,184,74,.6), 0 4cqmin 8cqmin rgba(0,0,0,.6);
+  background: radial-gradient(circle at 50% 48%, #ffe9a6 0, #ff9d3c 24%, #d8335f 52%, #4a1766 80%, #1c0d3a);
+}
+.mp .mp-poster img, .post-card:hover .mp .mp-poster img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;
+  filter: blur(2.4cqmin) saturate(1.25); transform: scale(1.12);
+}
+.mp-q { position: absolute; inset: 0; font-weight: 900; font-size: 40cqmin; line-height: 66cqmin; text-shadow: 0 1.2cqmin 0 rgba(0,0,0,.4), 0 0 6cqmin rgba(0,0,0,.5); }
+.mp.has-movie .mp-q { font-size: 30cqmin; opacity: .92; }
+.mp-tile {
+  width: 27cqmin; height: 18.5cqmin; border-radius: 2.8cqmin; box-sizing: border-box; padding-top: 2.8cqmin;
+  box-shadow: inset 0 .4cqmin 0 rgba(255,255,255,.35), 0 2cqmin 4.5cqmin rgba(0,0,0,.6);
+}
+.mp-tile small { display: block; font-weight: 700; font-size: 3.5cqmin; letter-spacing: .06em; text-transform: uppercase; }
+.mp-tile b { display: block; font-weight: 900; font-size: 6.8cqmin; line-height: 1.3; letter-spacing: -0.03em; white-space: nowrap; }
+.mp-tile b.is-long { font-size: 4.5cqmin; line-height: 1.95; }
+.mp-year { top: 27cqmin; margin-left: -45cqmin; transform: rotate(-4deg); background: linear-gradient(#ffd75c, #eeb21f); color: #3a2700; }
+.mp-rating { top: 27cqmin; margin-left: 18cqmin; transform: rotate(4deg); background: linear-gradient(#6fd66a, #3fae48); color: #06280b; }
+.mp-genre { top: 61cqmin; margin-left: -45cqmin; transform: rotate(3deg); background: linear-gradient(#6fd66a, #3fae48); color: #06280b; }
+.mp-runtime { top: 61cqmin; margin-left: 18cqmin; transform: rotate(-3deg); background: linear-gradient(#59607a, #3d4259); }
+.mp-logo { top: 91.5cqmin; width: 60cqmin; margin-left: -30cqmin; font-weight: 800; font-size: 4.8cqmin; }
+.mp-logo i { display: inline-block; width: 3.3cqmin; height: 3.3cqmin; border-radius: .7cqmin; margin-right: .6cqmin; background: #ffcb3d; }
+.mp-logo i:nth-child(2) { background: #5ac85a; }
+.mp-logo i:nth-child(3) { background: #6a708c; }
