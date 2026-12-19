@@ -575,3 +575,91 @@ document.addEventListener("click", function (e) {
     trackEvent("flickle_bar_closed", {});
   });
 })();
+
+// Homepage slate: one headline at a time from the list in #slate-data.
+// Every visit opens on one this reader hasn't seen, then it changes every
+// few seconds. Seen headlines are remembered on the device until the whole
+// list has had a turn. It waits while the reader is pointing at it, while
+// the tab is in the background, and when paused; readers who ask for
+// reduced motion get a new headline per visit but no rotation.
+(function () {
+  var link = document.getElementById("slate-pick");
+  var data = document.getElementById("slate-data");
+  if (!link || !data) return;
+  var items;
+  try { items = JSON.parse(data.textContent); } catch (err) { return; }
+  if (!items || items.length < 2) return;
+
+  var KEY = "clapperboard-slate-seen";
+  var EVERY = 7000;
+  var label = link.querySelector(".hero-pick-label");
+  var title = link.querySelector(".hero-pick-text");
+  var button = document.getElementById("slate-pause");
+  var seen = [];
+  try { seen = JSON.parse(localStorage.getItem(KEY)) || []; } catch (err) {}
+  if (!Array.isArray(seen)) seen = [];
+  var current = null;
+
+  function pick() {
+    var fresh = items.filter(function (i) { return seen.indexOf(i.url) < 0; });
+    if (!fresh.length) {
+      seen = [];
+      fresh = items.filter(function (i) { return i !== current; });
+    }
+    var other = fresh.filter(function (i) { return !current || i.kind !== current.kind; });
+    var pool = other.length ? other : fresh;
+    return pool[Math.floor(Math.random() * pool.length)];
+  }
+
+  function labelFor(item) {
+    if (!item.opens) return item.label;
+    var d = item.opens.split("-");
+    var now = new Date();
+    var days = Math.round((new Date(+d[0], d[1] - 1, +d[2]) - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
+    if (days > 60 || isNaN(days)) return item.label;
+    if (days > 1) return "Opens in " + days + " days: watch the trailer";
+    if (days === 1) return "Opens tomorrow: watch the trailer";
+    if (days === 0) return "Opens today: watch the trailer";
+    return item.label;
+  }
+
+  function show(item) {
+    current = item;
+    link.href = item.url;
+    label.textContent = labelFor(item);
+    title.textContent = item.title;
+    seen.push(item.url);
+    try { localStorage.setItem(KEY, JSON.stringify(seen.slice(-200))); } catch (err) {}
+  }
+
+  show(pick());
+  link.addEventListener("click", function () {
+    trackEvent("slate_click", { slate_kind: current.kind, transport_type: "beacon" });
+  });
+
+  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var paused = false, held = false;
+  setInterval(function () {
+    if (paused || held || document.hidden) return;
+    link.classList.add("is-changing");
+    setTimeout(function () {
+      // A pointer that arrived mid-fade keeps the headline it aimed at.
+      if (!held) show(pick());
+      link.classList.remove("is-changing");
+    }, 280);
+  }, EVERY);
+  ["mouseenter", "focus", "touchstart"].forEach(function (n) {
+    link.addEventListener(n, function () { held = true; }, { passive: true });
+  });
+  ["mouseleave", "blur", "touchend", "touchcancel"].forEach(function (n) {
+    link.addEventListener(n, function () { held = false; }, { passive: true });
+  });
+  if (button) {
+    button.hidden = false;
+    button.addEventListener("click", function () {
+      paused = !paused;
+      button.textContent = paused ? "▶" : "❚❚";
+      button.setAttribute("aria-label", paused ? "Resume the headlines" : "Pause the headlines");
+    });
+  }
+})();
