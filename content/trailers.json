@@ -7,7 +7,7 @@
     "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
     "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
     "theatrical": true,
-    "trailer_published": "2026-12-18T22:00:24.000Z",
+    "trailer_published": "2026-12-19T05:00:19.000Z",
     "videos": [
       {
         "key": "FjYzudbOzlY",
@@ -22,16 +22,16 @@
         "published_at": "2026-06-29T13:00:01.000Z"
       },
       {
+        "key": "CHAAIgNXMII",
+        "name": "Funcle Time",
+        "type": "Teaser",
+        "published_at": "2026-12-19T05:00:19.000Z"
+      },
+      {
         "key": "HCK_CwLoIXs",
         "name": "Team Chuck vs. Team Sonic",
         "type": "Teaser",
         "published_at": "2026-12-18T22:00:24.000Z"
-      },
-      {
-        "key": "Fun8px30sa4",
-        "name": "Red-dy or not, here we come. Jason Sudeikis is Red in The Angry Birds Movie 3",
-        "type": "Teaser",
-        "published_at": "2026-12-17T14:58:45.000Z"
       }
     ],
     "popularity": 25.05,
@@ -1126,6 +1126,26 @@
     ],
     "popularity": 11.59,
     "original_language": "en"
+  },
+  {
+    "id": 1417487,
+    "title": "Chor Nikal Ke Bhaga 2",
+    "release_date": "2026-12-17",
+    "poster": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+    "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+    "theatrical": false,
+    "trailer_published": "2026-12-04T06:27:00.000Z",
+    "videos": [
+      {
+        "key": "-ETeqJjZlKs",
+        "name": "Chor Nikal Ke Bhaga 2 - Trailer | Yami Gautam | Sunny Kaushal | Sharad Kelkar | Shreya Chaudhry",
+        "type": "Trailer",
+        "published_at": "2026-12-04T06:27:00.000Z"
+      }
+    ],
+    "popularity": 42.43,
+    "original_language": "hi"
   },
   {
     "id": 1268053,
@@ -3980,25 +4000,5 @@
     ],
     "popularity": 12.44,
     "original_language": "te"
-  },
-  {
-    "id": 1880086,
-    "title": "I love my JCB 2 diggers in Action",
-    "release_date": "2026-12-16",
-    "poster": "https://image.tmdb.org/t/p/w500/3Nm2c7x5sMlEMBbgBdkOSU3gQjZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/8t3DAaOi99jZa0hcesiw6LUqeiM.jpg",
-    "overview": "IT S THE ACTION-PACKED WORLD OF JCB. I LOVE MY JCB  Join our diggers Jacey , his big sister Bea and their father Big Daddy as they go on an incredible JCB adventure. The team head off to the factory to see how a JCB is actually built! They also marvel at diggers at work on farms and building sites, in the quarries and on the roads.  I LOVE MY JCB 2 Get your dancing shoes on and join Jacey, Bea and Big Daddy on another JCB adventure! Meet Buddy , the first ever digger to dance, and get on site and help build a brand new factory. Come along and get muddy with Jacey and the gang as they explore the workings of this huge building site!  I LOVE MY JCB 3 Diggers are an essential part of a working farm and Jacey, Bea and Big Daddy learn all there is  The Complete Dancing Diggers show in full.",
-    "theatrical": false,
-    "trailer_published": "2020-10-28T11:46:27.000Z",
-    "videos": [
-      {
-        "key": "jwPPQWxw6UI",
-        "name": "i Love My Jcb 2 Diggers in Action",
-        "type": "Trailer",
-        "published_at": "2020-10-28T11:46:27.000Z"
-      }
-    ],
-    "popularity": 0.44,
-    "original_language": "en"
   }
 ]
