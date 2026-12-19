@@ -663,3 +663,60 @@ document.addEventListener("click", function (e) {
     });
   }
 })();
+
+// Flickle's mystery poster: every copy on the page gets its own movie, a
+// blurred poster with that movie's real facts, and each visit brings ones
+// this reader hasn't seen until the whole list has had a turn.
+(function () {
+  var cards = [].slice.call(document.querySelectorAll(".mp"));
+  var me = document.querySelector('script[src*="assets/script.js"]');
+  if (!cards.length || !me || !window.fetch) return;
+  var KEY = "clapperboard-mystery-seen";
+  var seen = [];
+  try { seen = JSON.parse(localStorage.getItem(KEY)) || []; } catch (err) {}
+  if (!Array.isArray(seen)) seen = [];
+
+  function fill(card, m) {
+    function set(k, v) {
+      var b = card.querySelector(".mp-" + k + " b");
+      b.textContent = v;
+      b.classList.toggle("is-long", String(v).length > 6);
+    }
+    var img = new Image();
+    img.alt = "";
+    img.onload = function () {
+      var frame = card.querySelector(".mp-poster");
+      frame.insertBefore(img, frame.firstChild);
+      set("year", m.y); set("rating", m.r); set("genre", m.g); set("runtime", m.t + "m");
+      card.classList.add("has-movie");
+      card.setAttribute("aria-label", "Guess the movie: " + m.y + ", rated " + m.r + ", " + m.g + ", " + m.t + " minutes");
+    };
+    img.src = "https://image.tmdb.org/t/p/w185" + m.p;
+  }
+
+  fetch(me.src.replace("script.js", "mystery-movies.json")).then(function (r) { return r.json(); }).then(function (all) {
+    var used = [];
+    function next() {
+      var fresh = all.filter(function (m) { return seen.indexOf(m.p) < 0 && used.indexOf(m.p) < 0; });
+      if (!fresh.length) {
+        seen = [];
+        fresh = all.filter(function (m) { return used.indexOf(m.p) < 0; });
+        if (!fresh.length) fresh = all;
+      }
+      var m = fresh[Math.floor(Math.random() * fresh.length)];
+      used.push(m.p); seen.push(m.p);
+      try { localStorage.setItem(KEY, JSON.stringify(seen.slice(-300))); } catch (err) {}
+      return m;
+    }
+    // Only cards the reader actually reaches use up a movie.
+    if (!("IntersectionObserver" in window)) { cards.forEach(function (c) { fill(c, next()); }); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        io.unobserve(e.target);
+        fill(e.target, next());
+      });
+    }, { rootMargin: "300px" });
+    cards.forEach(function (c) { io.observe(c); });
+  }).catch(function () {});
+})();
