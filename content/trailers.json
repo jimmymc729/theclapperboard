@@ -1,5 +1,43 @@
 [
   {
+    "id": 1170608,
+    "title": "Dune: Part Three",
+    "release_date": "2026-12-18",
+    "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+    "theatrical": true,
+    "trailer_published": "2026-12-19T17:00:03.000Z",
+    "videos": [
+      {
+        "key": "uJqaGLmZpGo",
+        "name": "Final Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-27T16:00:34.000Z"
+      },
+      {
+        "key": "NdvqHc56lE0",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-07-08T17:59:03.000Z"
+      },
+      {
+        "key": "3_9vCamtuPY",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-03-17T16:19:02.000Z"
+      },
+      {
+        "key": "rUHW3qSdP9M",
+        "name": "It\u2019s time to face what lies ahead.",
+        "type": "Teaser",
+        "published_at": "2026-12-19T17:00:03.000Z"
+      }
+    ],
+    "popularity": 406.92,
+    "original_language": "en"
+  },
+  {
     "id": 1300926,
     "title": "The Angry Birds Movie 3",
     "release_date": "2026-12-23",
@@ -7,7 +45,7 @@
     "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
     "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
     "theatrical": true,
-    "trailer_published": "2026-12-19T05:00:19.000Z",
+    "trailer_published": "2026-12-19T13:00:31.000Z",
     "videos": [
       {
         "key": "FjYzudbOzlY",
@@ -22,16 +60,16 @@
         "published_at": "2026-06-29T13:00:01.000Z"
       },
       {
+        "key": "VbmwvpgXM98",
+        "name": "Lost Dad Alert",
+        "type": "Teaser",
+        "published_at": "2026-12-19T13:00:31.000Z"
+      },
+      {
         "key": "CHAAIgNXMII",
         "name": "Funcle Time",
         "type": "Teaser",
         "published_at": "2026-12-19T05:00:19.000Z"
-      },
-      {
-        "key": "HCK_CwLoIXs",
-        "name": "Team Chuck vs. Team Sonic",
-        "type": "Teaser",
-        "published_at": "2026-12-18T22:00:24.000Z"
       }
     ],
     "popularity": 25.05,
@@ -111,7 +149,7 @@
     "id": 1260649,
     "title": "Jumanji: Open World",
     "release_date": "2026-12-25",
-    "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/qv0X60rC2SUWVvOkbgixpRoOSoq.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
     "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its chaos into our world.",
     "theatrical": true,
@@ -442,44 +480,6 @@
     "original_language": "en"
   },
   {
-    "id": 1170608,
-    "title": "Dune: Part Three",
-    "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-    "theatrical": true,
-    "trailer_published": "2026-12-12T15:57:28.000Z",
-    "videos": [
-      {
-        "key": "uJqaGLmZpGo",
-        "name": "Final Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-27T16:00:34.000Z"
-      },
-      {
-        "key": "NdvqHc56lE0",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-07-08T17:59:03.000Z"
-      },
-      {
-        "key": "3_9vCamtuPY",
-        "name": "Official Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-03-17T16:19:02.000Z"
-      },
-      {
-        "key": "vlByFhfoiQ0",
-        "name": "Fight for the future.",
-        "type": "Teaser",
-        "published_at": "2026-12-12T15:57:28.000Z"
-      }
-    ],
-    "popularity": 406.92,
-    "original_language": "en"
-  },
-  {
     "id": 891621,
     "title": "Wild Horse Nine",
     "release_date": "2026-11-06",
@@ -586,7 +586,7 @@
     "title": "The Hunger Games: Sunrise on the Reaping",
     "release_date": "2026-11-20",
     "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
     "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
     "theatrical": true,
     "trailer_published": "2026-12-10T20:00:04.000Z",
@@ -678,44 +678,6 @@
     "original_language": "en"
   },
   {
-    "id": 1313587,
-    "title": "GROTESQQQUE",
-    "release_date": "2026-12-03",
-    "poster": "https://image.tmdb.org/t/p/w500/tLiCExCaevA5t2mXwsW6qUfimVE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/mKUCCoBntwXt0WpSxoAhgFpV71b.jpg",
-    "overview": "An alien and a civil servant search for friends, girls clash in a wild battle royal and a vampire roams a dead world in this three-part anime anthology.",
-    "theatrical": true,
-    "trailer_published": "2026-12-10T14:00:00.000Z",
-    "videos": [
-      {
-        "key": "8jOO9ONJr3M",
-        "name": "Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-12-10T14:00:00.000Z"
-      },
-      {
-        "key": "XVfYl8orXHM",
-        "name": "NOCTURNE: NUIT GROTESQUE Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-11-29T18:00:16.000Z"
-      },
-      {
-        "key": "oaTnQWMupVo",
-        "name": "YOROSHIKU\u2605Girl Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-11-28T22:00:07.000Z"
-      },
-      {
-        "key": "NlnSu8OTkEk",
-        "name": "A(E)LIENS Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-11-28T01:00:08.000Z"
-      }
-    ],
-    "popularity": 5.39,
-    "original_language": "ja"
-  },
-  {
     "id": 1599230,
     "title": "Elsinore",
     "release_date": "2026-11-20",
@@ -771,7 +733,7 @@
     "id": 1718699,
     "title": "Not Alone",
     "release_date": "2027-04-16",
-    "poster": "https://image.tmdb.org/t/p/w500/rcTPOhSlqNd30fdVJPjfc6X6nx1.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/9HqA8Hxwd7KNs6ttYqRbXtYHLpv.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/pu9qQUWDfWdp50Cy6sz9Apd9K7P.jpg",
     "overview": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance\u2014only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
     "theatrical": true,
@@ -866,35 +828,35 @@
     "original_language": "en"
   },
   {
-    "id": 1124006,
-    "title": "Lords of War",
-    "release_date": "2027-01-22",
-    "poster": "https://image.tmdb.org/t/p/w500/4hcXS1P9oZtchKgRfAOjDA2MyP1.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/bi09GxFu3SezbZI35IRi9XOuxaK.jpg",
-    "overview": "Yuri Orlov, the world's most famous arms dealer, discovers that he has a son, Anton who is trying to outdo his father by raising an army of mercenaries to fight in America's Middle Eastern conflicts, triggering a father-son rivalry.",
-    "theatrical": true,
-    "trailer_published": "2026-12-08T15:54:25.000Z",
+    "id": 1393964,
+    "title": "After the Silence",
+    "release_date": "2026-12-18",
+    "poster": "https://image.tmdb.org/t/p/w500/uXH2VhnaCDdNYlTVMc99KECxA0h.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg",
+    "overview": "When his sister vanishes without a trace, a former true-crime podcaster returns to rural New England and finds himself locked in a dangerous game with a powerful man and drawn to a grieving widow who may be his only ally.",
+    "theatrical": false,
+    "trailer_published": "2026-12-07T22:47:30.000Z",
     "videos": [
       {
-        "key": "Bk4i7i-HsVk",
+        "key": "EV2qSXsLT-E",
         "name": "Official Trailer",
         "type": "Trailer",
-        "published_at": "2026-12-08T15:54:25.000Z"
+        "published_at": "2026-11-03T19:00:55.000Z"
       },
       {
-        "key": "3HPNGrjd4fk",
-        "name": "Official Teaser #2",
+        "key": "VlSFJt7a3yQ",
+        "name": "He won't stop until he finds her.",
         "type": "Teaser",
-        "published_at": "2026-11-11T15:55:19.000Z"
+        "published_at": "2026-12-07T22:47:30.000Z"
       },
       {
-        "key": "6ANmtY7Xtwg",
-        "name": "Official Teaser #1",
+        "key": "aS2Suthdwi0",
+        "name": "Watch Michael Marantz's AFTER THE SILENCE.",
         "type": "Teaser",
-        "published_at": "2026-11-04T15:55:13.000Z"
+        "published_at": "2026-12-03T18:35:43.000Z"
       }
     ],
-    "popularity": 4.85,
+    "popularity": 5.9,
     "original_language": "en"
   },
   {
@@ -1431,6 +1393,26 @@
       }
     ],
     "popularity": 14.23,
+    "original_language": "en"
+  },
+  {
+    "id": 701244,
+    "title": "The Take",
+    "release_date": "2027-01-15",
+    "poster": "https://image.tmdb.org/t/p/w500/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9kBIW4o8xE137IE6XbLdnxXlgTn.jpg",
+    "overview": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
+    "theatrical": true,
+    "trailer_published": "2026-12-01T14:00:00.000Z",
+    "videos": [
+      {
+        "key": "XR0zx5NUu-I",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-12-01T14:00:00.000Z"
+      }
+    ],
+    "popularity": 5.2,
     "original_language": "en"
   },
   {
@@ -2222,6 +2204,26 @@
     "original_language": "en"
   },
   {
+    "id": 1209723,
+    "title": "Yeh Prem Mol Liya",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/f2XKJttm518cZMeUmOlC3cCZf0E.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/kd4EaL8CuXNFDUcSVBEhWmOP6tr.jpg",
+    "overview": "A heartfelt romantic family drama about two best friends whose close bond slowly turns into love. But one lie creates misunderstandings and conflicts, putting their relationship and family bonds to the test. The story explores love, sacrifice, understanding and the importance of family.",
+    "theatrical": false,
+    "trailer_published": "2026-11-12T06:59:32.000Z",
+    "videos": [
+      {
+        "key": "yTSDTmdLb0k",
+        "name": "Bulaye Chhathi Maa| Yeh Prem Mol Liya | Ayushmann, Sharvari, Sooraj |Himesh | Manoj | Shreya |Keshav",
+        "type": "Trailer",
+        "published_at": "2026-11-12T06:59:32.000Z"
+      }
+    ],
+    "popularity": 6.56,
+    "original_language": "hi"
+  },
+  {
     "id": 1625106,
     "title": "Permafrost",
     "release_date": "2026-12-10",
@@ -2245,7 +2247,7 @@
     "id": 1824565,
     "title": "As Good As Dead 2",
     "release_date": "2026-12-11",
-    "poster": "https://image.tmdb.org/t/p/w500/fWm2ZjrXt2dFaHFV6RIZErO8tsy.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/vlhN5gYHz9u4VGzDr9jcaZ2Nde7.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/5M5QpyoKPooyw8FmcvzAXdCBlVY.jpg",
     "overview": "After his Mexico assassins fail to eliminate DEA Agent Bryant Powell (Michael Jai White), Sonny Kilbane (Tom Berenger) is put on the hit list by his deep state former partners. Bryant must now break his former enemy out of prison and get him to safety, so he can testify, with assassins hot on their tails both north and south of the border.",
     "theatrical": true,
@@ -2641,7 +2643,7 @@
     "id": 1519780,
     "title": "Diary of a Wimpy Kid Christmas: The Getaway",
     "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/yvlY5yqMKDZRbLe5XrCRi9dOAr3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg",
     "overview": "With the stress of the holidays fast approaching, the Heffley family\u2014to Greg's dismay\u2014makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
     "theatrical": false,
@@ -2655,26 +2657,6 @@
       }
     ],
     "popularity": 14.64,
-    "original_language": "en"
-  },
-  {
-    "id": 1780407,
-    "title": "Snoopy Presents: 12 Days of Snoopy",
-    "release_date": "2026-11-12",
-    "poster": "https://image.tmdb.org/t/p/w500/9wZAvvAZgwp2Lxbhjkp9N6HHJBm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
-    "overview": "Eager to get off Santa's naughty list, Snoopy goes all out to be the nicest beagle in town.",
-    "theatrical": false,
-    "trailer_published": "2026-11-04T13:59:51.000Z",
-    "videos": [
-      {
-        "key": "xUQh-Yj__bA",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-04T13:59:51.000Z"
-      }
-    ],
-    "popularity": 5.55,
     "original_language": "en"
   },
   {
@@ -2992,26 +2974,6 @@
     "original_language": "es"
   },
   {
-    "id": 1615596,
-    "title": "Best Pancakes in the County",
-    "release_date": "2026-11-20",
-    "poster": "https://image.tmdb.org/t/p/w500/qHBwf1eAY5CJVywGHKQbE5Lpmit.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/J07IuhpnFtT4Ag7b2BXNauym3E.jpg",
-    "overview": "Over the course of one explosive night, a small-town diner becomes the epicenter of a deadly standoff involving rogue federal agents, a fast-talking con man with a dangerous past, and a waitress harboring secrets of her own.",
-    "theatrical": false,
-    "trailer_published": "2026-10-19T17:00:02.000Z",
-    "videos": [
-      {
-        "key": "JQsr_JLAiq0",
-        "name": "BEST PANCAKES IN THE COUNTY | Official Trailer | Feat. Nicolas Cage, Justin Long & Shelley Hennig",
-        "type": "Trailer",
-        "published_at": "2026-10-19T17:00:02.000Z"
-      }
-    ],
-    "popularity": 4.95,
-    "original_language": "en"
-  },
-  {
     "id": 1596275,
     "title": "Drive - The Pretenders",
     "release_date": "2026-10-28",
@@ -3168,6 +3130,26 @@
     ],
     "popularity": 28.51,
     "original_language": "en"
+  },
+  {
+    "id": 1421967,
+    "title": "Violette",
+    "release_date": "2026-12-09",
+    "poster": "https://image.tmdb.org/t/p/w500/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
+    "overview": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
+    "theatrical": false,
+    "trailer_published": "2026-10-13T12:52:34.000Z",
+    "videos": [
+      {
+        "key": "ibCmP-OqBdQ",
+        "name": "Official Teaser Trailer [Subtitled]",
+        "type": "Trailer",
+        "published_at": "2026-10-13T12:52:34.000Z"
+      }
+    ],
+    "popularity": 5.78,
+    "original_language": "fr"
   },
   {
     "id": 1506401,
@@ -3528,7 +3510,7 @@
     "title": "La Gradiva",
     "release_date": "2026-12-18",
     "poster": "https://image.tmdb.org/t/p/w500/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/kt8bR6HCWto7MRzLy1J67OVeOpy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/afIh0heLLZ9Yne6zaxP8haQ9CRl.jpg",
     "overview": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
     "theatrical": true,
     "trailer_published": "2026-09-18T23:08:33.000Z",
@@ -3631,7 +3613,7 @@
     "id": 1473439,
     "title": "Bad Lieutenant: Tokyo",
     "release_date": "2027-03-05",
-    "poster": "https://image.tmdb.org/t/p/w500/kE4xwNN2aKLe8thnTH4EJbzc1JO.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/gGa1VwPGiYEhEx8fLBUb7uTMVzs.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/t935ImPiov88IxrFcMzfAtLfwmr.jpg",
     "overview": "A corrupt gambler in the Metropolitan Police Force finds himself thrown into a tangled case after an enigmatic FBI agent arrives in Tokyo to investigate the disappearance of a politician\u2019s daughter.",
     "theatrical": true,
