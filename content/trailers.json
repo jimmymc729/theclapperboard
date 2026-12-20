@@ -1,5 +1,43 @@
 [
   {
+    "id": 1300926,
+    "title": "The Angry Birds Movie 3",
+    "release_date": "2026-12-23",
+    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
+    "theatrical": true,
+    "trailer_published": "2026-12-19T22:00:06.000Z",
+    "videos": [
+      {
+        "key": "FjYzudbOzlY",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-11-04T13:59:35.000Z"
+      },
+      {
+        "key": "a9DB_aUMzME",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-29T13:00:01.000Z"
+      },
+      {
+        "key": "Kw4nnPOMBNw",
+        "name": "Let it Drop",
+        "type": "Teaser",
+        "published_at": "2026-12-19T22:00:06.000Z"
+      },
+      {
+        "key": "VbmwvpgXM98",
+        "name": "Lost Dad Alert",
+        "type": "Teaser",
+        "published_at": "2026-12-19T13:00:31.000Z"
+      }
+    ],
+    "popularity": 25.28,
+    "original_language": "en"
+  },
+  {
     "id": 1170608,
     "title": "Dune: Part Three",
     "release_date": "2026-12-18",
@@ -34,45 +72,7 @@
         "published_at": "2026-12-19T17:00:03.000Z"
       }
     ],
-    "popularity": 406.92,
-    "original_language": "en"
-  },
-  {
-    "id": 1300926,
-    "title": "The Angry Birds Movie 3",
-    "release_date": "2026-12-23",
-    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
-    "theatrical": true,
-    "trailer_published": "2026-12-19T13:00:31.000Z",
-    "videos": [
-      {
-        "key": "FjYzudbOzlY",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-11-04T13:59:35.000Z"
-      },
-      {
-        "key": "a9DB_aUMzME",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-06-29T13:00:01.000Z"
-      },
-      {
-        "key": "VbmwvpgXM98",
-        "name": "Lost Dad Alert",
-        "type": "Teaser",
-        "published_at": "2026-12-19T13:00:31.000Z"
-      },
-      {
-        "key": "CHAAIgNXMII",
-        "name": "Funcle Time",
-        "type": "Teaser",
-        "published_at": "2026-12-19T05:00:19.000Z"
-      }
-    ],
-    "popularity": 25.05,
+    "popularity": 414.77,
     "original_language": "en"
   },
   {
@@ -110,7 +110,7 @@
         "published_at": "2026-12-18T20:15:03.000Z"
       }
     ],
-    "popularity": 1742.71,
+    "popularity": 1780.7,
     "original_language": "en"
   },
   {
@@ -146,10 +146,68 @@
     "original_language": "en"
   },
   {
+    "id": 1214368,
+    "title": "Golmaal 5",
+    "release_date": "2027-01-08",
+    "poster": "https://image.tmdb.org/t/p/w500/zOrhIxX3sCENZLuLiHZIXruYZ0v.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/q1MAIU5EZPgd5qwVef0NmgNiI3y.jpg",
+    "overview": "After 20 years of laughter, chaos and unforgettable memories, the iconic Golmaal gang returns with a brand-new adventure.",
+    "theatrical": true,
+    "trailer_published": "2026-12-18T06:56:22.000Z",
+    "videos": [
+      {
+        "key": "lb8FebGKTIg",
+        "name": "Golmaal 5 | Official Trailer | Ajay, Arshad, Tusshar, Kunal, Shreyas, Sharman | Rohit Shetty | 8 Jan",
+        "type": "Trailer",
+        "published_at": "2026-12-18T06:56:22.000Z"
+      }
+    ],
+    "popularity": 11.06,
+    "original_language": "hi"
+  },
+  {
+    "id": 1425859,
+    "title": "Remain",
+    "release_date": "2027-02-05",
+    "poster": "https://image.tmdb.org/t/p/w500/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/v7kL3an4ornAOWOxZucZilfTDbR.jpg",
+    "overview": "When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
+    "theatrical": true,
+    "trailer_published": "2026-12-17T20:00:07.000Z",
+    "videos": [
+      {
+        "key": "Fso81Ypg9T4",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-16T20:00:07.000Z"
+      },
+      {
+        "key": "yHh_UCF1HrY",
+        "name": "Are you worried? You should be.",
+        "type": "Teaser",
+        "published_at": "2026-12-17T20:00:07.000Z"
+      },
+      {
+        "key": "E0jdGy43VaE",
+        "name": "She\u2019s hard to figure out.",
+        "type": "Teaser",
+        "published_at": "2026-12-11T17:00:18.000Z"
+      },
+      {
+        "key": "V7f0cMdPdCQ",
+        "name": "Close enough to touch.",
+        "type": "Teaser",
+        "published_at": "2026-11-16T23:00:05.000Z"
+      }
+    ],
+    "popularity": 6.31,
+    "original_language": "en"
+  },
+  {
     "id": 1260649,
     "title": "Jumanji: Open World",
     "release_date": "2026-12-25",
-    "poster": "https://image.tmdb.org/t/p/w500/qv0X60rC2SUWVvOkbgixpRoOSoq.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
     "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its chaos into our world.",
     "theatrical": true,
@@ -180,7 +238,7 @@
         "published_at": "2026-12-12T10:30:10.000Z"
       }
     ],
-    "popularity": 39.21,
+    "popularity": 41.54,
     "original_language": "en"
   },
   {
@@ -232,7 +290,7 @@
         "published_at": "2026-10-13T09:00:04.000Z"
       }
     ],
-    "popularity": 10.92,
+    "popularity": 11.99,
     "original_language": "hi"
   },
   {
@@ -270,7 +328,7 @@
         "published_at": "2026-12-04T21:06:50.000Z"
       }
     ],
-    "popularity": 18.3,
+    "popularity": 16.43,
     "original_language": "en"
   },
   {
@@ -296,7 +354,7 @@
         "published_at": "2025-11-02T06:00:59.000Z"
       }
     ],
-    "popularity": 17.22,
+    "popularity": 18.02,
     "original_language": "hi"
   },
   {
@@ -334,7 +392,7 @@
         "published_at": "2026-12-08T17:31:16.000Z"
       }
     ],
-    "popularity": 9.78,
+    "popularity": 9.73,
     "original_language": "en"
   },
   {
@@ -354,7 +412,7 @@
         "published_at": "2026-12-15T17:00:06.000Z"
       }
     ],
-    "popularity": 4.98,
+    "popularity": 4.67,
     "original_language": "en"
   },
   {
@@ -392,7 +450,7 @@
         "published_at": "2026-11-17T17:00:38.000Z"
       }
     ],
-    "popularity": 4.3,
+    "popularity": 4.87,
     "original_language": "en"
   },
   {
@@ -418,7 +476,7 @@
         "published_at": "2026-10-13T18:00:00.000Z"
       }
     ],
-    "popularity": 18.04,
+    "popularity": 17.37,
     "original_language": "en"
   },
   {
@@ -438,7 +496,7 @@
         "published_at": "2026-12-14T17:00:32.000Z"
       }
     ],
-    "popularity": 26.41,
+    "popularity": 24.91,
     "original_language": "en"
   },
   {
@@ -476,7 +534,7 @@
         "published_at": "2026-12-08T20:02:25.000Z"
       }
     ],
-    "popularity": 16.57,
+    "popularity": 15.1,
     "original_language": "en"
   },
   {
@@ -514,7 +572,7 @@
         "published_at": "2026-12-08T22:01:49.000Z"
       }
     ],
-    "popularity": 17.29,
+    "popularity": 16.86,
     "original_language": "en"
   },
   {
@@ -529,56 +587,12 @@
     "videos": [
       {
         "key": "qLAKmsEdNTw",
-        "name": "Sing: Holiday Dance-Off TRAILER \ud83c\udfa4 Netflix Family",
-        "type": "Trailer",
-        "published_at": "2026-12-11T22:00:30.000Z"
-      },
-      {
-        "key": "oY0enudBnTs",
         "name": "Trailer",
         "type": "Trailer",
-        "published_at": "2026-12-07T16:30:03.000Z"
+        "published_at": "2026-12-11T22:00:30.000Z"
       }
     ],
-    "popularity": 8.63,
-    "original_language": "en"
-  },
-  {
-    "id": 1425859,
-    "title": "Remain",
-    "release_date": "2027-02-05",
-    "poster": "https://image.tmdb.org/t/p/w500/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/v7kL3an4ornAOWOxZucZilfTDbR.jpg",
-    "overview": "When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
-    "theatrical": true,
-    "trailer_published": "2026-12-11T17:00:18.000Z",
-    "videos": [
-      {
-        "key": "Fso81Ypg9T4",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-16T20:00:07.000Z"
-      },
-      {
-        "key": "E0jdGy43VaE",
-        "name": "She\u2019s hard to figure out.",
-        "type": "Teaser",
-        "published_at": "2026-12-11T17:00:18.000Z"
-      },
-      {
-        "key": "V7f0cMdPdCQ",
-        "name": "Close enough to touch.",
-        "type": "Teaser",
-        "published_at": "2026-11-16T23:00:05.000Z"
-      },
-      {
-        "key": "h969bLwxgKc",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-09-08T16:00:36.000Z"
-      }
-    ],
-    "popularity": 6.42,
+    "popularity": 9.17,
     "original_language": "en"
   },
   {
@@ -616,7 +630,7 @@
         "published_at": "2026-12-10T20:00:04.000Z"
       }
     ],
-    "popularity": 140.43,
+    "popularity": 136.33,
     "original_language": "en"
   },
   {
@@ -654,7 +668,7 @@
         "published_at": "2026-03-19T13:00:23.000Z"
       }
     ],
-    "popularity": 25.03,
+    "popularity": 23.31,
     "original_language": "en"
   },
   {
@@ -674,7 +688,7 @@
         "published_at": "2026-12-10T16:02:15.000Z"
       }
     ],
-    "popularity": 9.85,
+    "popularity": 8.62,
     "original_language": "en"
   },
   {
@@ -706,7 +720,7 @@
         "published_at": "2026-09-28T15:00:01.000Z"
       }
     ],
-    "popularity": 9.51,
+    "popularity": 9.74,
     "original_language": "en"
   },
   {
@@ -716,7 +730,7 @@
     "poster": "https://image.tmdb.org/t/p/w500/cYIAw0BTVDUIebwfATETL9GMasC.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/zDPXfnRzpSjgQEYdTsDhrpGwrVm.jpg",
     "overview": "Where do all of those missing pieces go.",
-    "theatrical": true,
+    "theatrical": false,
     "trailer_published": "2026-12-09T17:00:12.000Z",
     "videos": [
       {
@@ -726,7 +740,7 @@
         "published_at": "2026-12-09T17:00:12.000Z"
       }
     ],
-    "popularity": 0.43,
+    "popularity": 0.77,
     "original_language": "en"
   },
   {
@@ -752,7 +766,7 @@
         "published_at": "2026-06-30T15:01:59.000Z"
       }
     ],
-    "popularity": 5.43,
+    "popularity": 4.9,
     "original_language": "en"
   },
   {
@@ -772,7 +786,7 @@
         "published_at": "2026-12-09T13:59:46.000Z"
       }
     ],
-    "popularity": 15.13,
+    "popularity": 15.07,
     "original_language": "ja"
   },
   {
@@ -824,7 +838,7 @@
         "published_at": "2025-05-09T16:00:12.000Z"
       }
     ],
-    "popularity": 11.6,
+    "popularity": 10.46,
     "original_language": "en"
   },
   {
@@ -856,7 +870,7 @@
         "published_at": "2026-12-03T18:35:43.000Z"
       }
     ],
-    "popularity": 5.9,
+    "popularity": 7.62,
     "original_language": "en"
   },
   {
@@ -876,7 +890,7 @@
         "published_at": "2026-12-07T17:00:28.000Z"
       }
     ],
-    "popularity": 6.56,
+    "popularity": 6.52,
     "original_language": "en"
   },
   {
@@ -914,7 +928,7 @@
         "published_at": "2026-12-06T16:00:10.000Z"
       }
     ],
-    "popularity": 30.84,
+    "popularity": 31.22,
     "original_language": "en"
   },
   {
@@ -940,7 +954,7 @@
         "published_at": "2026-09-01T16:01:00.000Z"
       }
     ],
-    "popularity": 9.47,
+    "popularity": 8.65,
     "original_language": "en"
   },
   {
@@ -978,7 +992,7 @@
         "published_at": "2026-11-04T14:00:36.000Z"
       }
     ],
-    "popularity": 14.66,
+    "popularity": 14.55,
     "original_language": "en"
   },
   {
@@ -1016,7 +1030,7 @@
         "published_at": "2026-12-04T12:02:28.000Z"
       }
     ],
-    "popularity": 26.68,
+    "popularity": 25.1,
     "original_language": "en"
   },
   {
@@ -1054,7 +1068,7 @@
         "published_at": "2026-12-05T14:00:02.000Z"
       }
     ],
-    "popularity": 43.64,
+    "popularity": 46.16,
     "original_language": "en"
   },
   {
@@ -1074,7 +1088,7 @@
         "published_at": "2026-12-05T11:30:04.000Z"
       }
     ],
-    "popularity": 12.37,
+    "popularity": 13.47,
     "original_language": "te"
   },
   {
@@ -1112,7 +1126,7 @@
         "published_at": "2026-11-06T14:03:15.000Z"
       }
     ],
-    "popularity": 11.59,
+    "popularity": 11.49,
     "original_language": "en"
   },
   {
@@ -1132,7 +1146,7 @@
         "published_at": "2026-12-04T06:27:00.000Z"
       }
     ],
-    "popularity": 42.43,
+    "popularity": 45.49,
     "original_language": "hi"
   },
   {
@@ -1158,7 +1172,7 @@
         "published_at": "2026-10-28T20:33:29.000Z"
       }
     ],
-    "popularity": 5.7,
+    "popularity": 5.52,
     "original_language": "en"
   },
   {
@@ -1190,7 +1204,7 @@
         "published_at": "2026-09-29T19:36:14.000Z"
       }
     ],
-    "popularity": 5.72,
+    "popularity": 6.47,
     "original_language": "en"
   },
   {
@@ -1210,7 +1224,7 @@
         "published_at": "2026-12-03T17:23:57.000Z"
       }
     ],
-    "popularity": 33.47,
+    "popularity": 19.54,
     "original_language": "en"
   },
   {
@@ -1230,7 +1244,7 @@
         "published_at": "2026-12-02T17:00:05.000Z"
       }
     ],
-    "popularity": 0.98,
+    "popularity": 1.11,
     "original_language": "en"
   },
   {
@@ -1250,7 +1264,7 @@
         "published_at": "2026-12-02T17:00:00.000Z"
       }
     ],
-    "popularity": 10.87,
+    "popularity": 10.57,
     "original_language": "en"
   },
   {
@@ -1288,7 +1302,7 @@
         "published_at": "2026-09-08T14:00:05.000Z"
       }
     ],
-    "popularity": 40.99,
+    "popularity": 38.66,
     "original_language": "ja"
   },
   {
@@ -1308,7 +1322,7 @@
         "published_at": "2026-12-02T10:30:00.000Z"
       }
     ],
-    "popularity": 46.28,
+    "popularity": 40.52,
     "original_language": "ta"
   },
   {
@@ -1340,7 +1354,7 @@
         "published_at": "2026-12-01T18:00:36.000Z"
       }
     ],
-    "popularity": 23.37,
+    "popularity": 22.3,
     "original_language": "en"
   },
   {
@@ -1366,7 +1380,7 @@
         "published_at": "2026-12-01T17:41:52.000Z"
       }
     ],
-    "popularity": 8.18,
+    "popularity": 7.96,
     "original_language": "en"
   },
   {
@@ -1392,27 +1406,7 @@
         "published_at": "2026-11-23T16:07:45.000Z"
       }
     ],
-    "popularity": 14.23,
-    "original_language": "en"
-  },
-  {
-    "id": 701244,
-    "title": "The Take",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9kBIW4o8xE137IE6XbLdnxXlgTn.jpg",
-    "overview": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
-    "theatrical": true,
-    "trailer_published": "2026-12-01T14:00:00.000Z",
-    "videos": [
-      {
-        "key": "XR0zx5NUu-I",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-12-01T14:00:00.000Z"
-      }
-    ],
-    "popularity": 5.2,
+    "popularity": 12.1,
     "original_language": "en"
   },
   {
@@ -1432,7 +1426,7 @@
         "published_at": "2026-12-01T10:00:00.000Z"
       }
     ],
-    "popularity": 168.87,
+    "popularity": 175.21,
     "original_language": "es"
   },
   {
@@ -1470,7 +1464,7 @@
         "published_at": "2026-11-30T19:02:32.000Z"
       }
     ],
-    "popularity": 8.08,
+    "popularity": 7.87,
     "original_language": "en"
   },
   {
@@ -1502,7 +1496,7 @@
         "published_at": "2026-09-08T15:00:25.000Z"
       }
     ],
-    "popularity": 11.99,
+    "popularity": 11.97,
     "original_language": "en"
   },
   {
@@ -1540,7 +1534,7 @@
         "published_at": "2026-11-21T16:15:12.000Z"
       }
     ],
-    "popularity": 105.07,
+    "popularity": 104.14,
     "original_language": "hi"
   },
   {
@@ -1566,7 +1560,7 @@
         "published_at": "2026-04-26T14:29:09.000Z"
       }
     ],
-    "popularity": 41.28,
+    "popularity": 40.65,
     "original_language": "en"
   },
   {
@@ -1592,7 +1586,7 @@
         "published_at": "2026-11-09T21:24:50.000Z"
       }
     ],
-    "popularity": 13.14,
+    "popularity": 13.66,
     "original_language": "en"
   },
   {
@@ -1624,7 +1618,7 @@
         "published_at": "2026-11-27T10:30:34.000Z"
       }
     ],
-    "popularity": 55.64,
+    "popularity": 53.07,
     "original_language": "en"
   },
   {
@@ -1644,7 +1638,7 @@
         "published_at": "2026-11-25T09:00:00.000Z"
       }
     ],
-    "popularity": 11.88,
+    "popularity": 12.01,
     "original_language": "en"
   },
   {
@@ -1676,7 +1670,7 @@
         "published_at": "2026-08-10T16:00:22.000Z"
       }
     ],
-    "popularity": 68.87,
+    "popularity": 70.98,
     "original_language": "en"
   },
   {
@@ -1714,7 +1708,7 @@
         "published_at": "2026-11-01T18:16:54.000Z"
       }
     ],
-    "popularity": 10.51,
+    "popularity": 9.87,
     "original_language": "en"
   },
   {
@@ -1734,7 +1728,7 @@
         "published_at": "2026-11-23T14:00:15.000Z"
       }
     ],
-    "popularity": 6.29,
+    "popularity": 6.59,
     "original_language": "en"
   },
   {
@@ -1766,7 +1760,7 @@
         "published_at": "2026-08-11T15:00:01.000Z"
       }
     ],
-    "popularity": 6.71,
+    "popularity": 6.53,
     "original_language": "en"
   },
   {
@@ -1804,7 +1798,7 @@
         "published_at": "2026-11-19T18:00:05.000Z"
       }
     ],
-    "popularity": 73.23,
+    "popularity": 68.69,
     "original_language": "en"
   },
   {
@@ -1842,7 +1836,7 @@
         "published_at": "2024-11-08T19:39:09.000Z"
       }
     ],
-    "popularity": 12.64,
+    "popularity": 12.04,
     "original_language": "en"
   },
   {
@@ -1880,7 +1874,7 @@
         "published_at": "2026-11-19T17:00:23.000Z"
       }
     ],
-    "popularity": 92.59,
+    "popularity": 96.2,
     "original_language": "en"
   },
   {
@@ -1906,7 +1900,7 @@
         "published_at": "2026-11-12T17:00:01.000Z"
       }
     ],
-    "popularity": 10.18,
+    "popularity": 15.89,
     "original_language": "en"
   },
   {
@@ -1932,7 +1926,7 @@
         "published_at": "2026-10-23T10:00:00.000Z"
       }
     ],
-    "popularity": 10.06,
+    "popularity": 9.34,
     "original_language": "id"
   },
   {
@@ -1952,7 +1946,7 @@
         "published_at": "2026-11-18T20:15:13.000Z"
       }
     ],
-    "popularity": 7.16,
+    "popularity": 6.92,
     "original_language": "fr"
   },
   {
@@ -1990,7 +1984,7 @@
         "published_at": "2026-11-11T23:00:34.000Z"
       }
     ],
-    "popularity": 21.21,
+    "popularity": 21.2,
     "original_language": "en"
   },
   {
@@ -2010,7 +2004,7 @@
         "published_at": "2026-11-17T22:05:51.000Z"
       }
     ],
-    "popularity": 6.54,
+    "popularity": 6.43,
     "original_language": "en"
   },
   {
@@ -2030,7 +2024,7 @@
         "published_at": "2026-11-16T18:30:33.000Z"
       }
     ],
-    "popularity": 6.35,
+    "popularity": 6.44,
     "original_language": "en"
   },
   {
@@ -2050,7 +2044,7 @@
         "published_at": "2026-11-16T16:00:01.000Z"
       }
     ],
-    "popularity": 36.09,
+    "popularity": 39.81,
     "original_language": "en"
   },
   {
@@ -2070,7 +2064,7 @@
         "published_at": "2026-11-16T14:30:00.000Z"
       }
     ],
-    "popularity": 5.85,
+    "popularity": 5.33,
     "original_language": "en"
   },
   {
@@ -2102,7 +2096,7 @@
         "published_at": "2026-10-01T10:00:05.000Z"
       }
     ],
-    "popularity": 57.99,
+    "popularity": 51.3,
     "original_language": "th"
   },
   {
@@ -2122,7 +2116,7 @@
         "published_at": "2026-11-13T08:29:34.000Z"
       }
     ],
-    "popularity": 10.07,
+    "popularity": 8.79,
     "original_language": "te"
   },
   {
@@ -2148,7 +2142,7 @@
         "published_at": "2026-06-11T16:01:48.000Z"
       }
     ],
-    "popularity": 8.85,
+    "popularity": 9.15,
     "original_language": "en"
   },
   {
@@ -2174,7 +2168,7 @@
         "published_at": "2026-09-23T13:00:02.000Z"
       }
     ],
-    "popularity": 89.34,
+    "popularity": 136.23,
     "original_language": "en"
   },
   {
@@ -2200,7 +2194,7 @@
         "published_at": "2026-07-28T13:00:12.000Z"
       }
     ],
-    "popularity": 8.21,
+    "popularity": 8.22,
     "original_language": "en"
   },
   {
@@ -2220,7 +2214,7 @@
         "published_at": "2026-11-12T06:59:32.000Z"
       }
     ],
-    "popularity": 6.56,
+    "popularity": 6.68,
     "original_language": "hi"
   },
   {
@@ -2240,7 +2234,7 @@
         "published_at": "2026-11-11T08:00:00.000Z"
       }
     ],
-    "popularity": 28.93,
+    "popularity": 22.6,
     "original_language": "sv"
   },
   {
@@ -2260,7 +2254,7 @@
         "published_at": "2026-11-10T17:00:08.000Z"
       }
     ],
-    "popularity": 6.23,
+    "popularity": 6.8,
     "original_language": "en"
   },
   {
@@ -2280,7 +2274,7 @@
         "published_at": "2026-11-10T16:44:50.000Z"
       }
     ],
-    "popularity": 6.65,
+    "popularity": 6.74,
     "original_language": "en"
   },
   {
@@ -2300,7 +2294,7 @@
         "published_at": "2026-11-10T15:59:56.000Z"
       }
     ],
-    "popularity": 15.76,
+    "popularity": 14.71,
     "original_language": "en"
   },
   {
@@ -2326,7 +2320,7 @@
         "published_at": "2026-06-23T12:59:06.000Z"
       }
     ],
-    "popularity": 18.76,
+    "popularity": 18.95,
     "original_language": "en"
   },
   {
@@ -2352,7 +2346,7 @@
         "published_at": "2026-09-02T13:00:31.000Z"
       }
     ],
-    "popularity": 16.07,
+    "popularity": 12.17,
     "original_language": "en"
   },
   {
@@ -2378,7 +2372,7 @@
         "published_at": "2026-11-09T16:00:33.000Z"
       }
     ],
-    "popularity": 3.78,
+    "popularity": 3.85,
     "original_language": "en"
   },
   {
@@ -2404,7 +2398,7 @@
         "published_at": "2026-11-04T09:00:07.000Z"
       }
     ],
-    "popularity": 12.68,
+    "popularity": 11.7,
     "original_language": "id"
   },
   {
@@ -2430,7 +2424,7 @@
         "published_at": "2026-11-08T00:25:08.000Z"
       }
     ],
-    "popularity": 13.32,
+    "popularity": 13.59,
     "original_language": "en"
   },
   {
@@ -2462,7 +2456,7 @@
         "published_at": "2026-08-26T20:55:34.000Z"
       }
     ],
-    "popularity": 24.56,
+    "popularity": 23.75,
     "original_language": "en"
   },
   {
@@ -2500,7 +2494,7 @@
         "published_at": "2026-10-30T18:00:05.000Z"
       }
     ],
-    "popularity": 19.2,
+    "popularity": 18.68,
     "original_language": "en"
   },
   {
@@ -2520,7 +2514,7 @@
         "published_at": "2026-11-05T16:00:15.000Z"
       }
     ],
-    "popularity": 20.2,
+    "popularity": 18.64,
     "original_language": "en"
   },
   {
@@ -2540,7 +2534,7 @@
         "published_at": "2026-11-05T15:01:39.000Z"
       }
     ],
-    "popularity": 7.0,
+    "popularity": 6.71,
     "original_language": "en"
   },
   {
@@ -2560,7 +2554,7 @@
         "published_at": "2026-11-05T15:00:00.000Z"
       }
     ],
-    "popularity": 141.27,
+    "popularity": 116.53,
     "original_language": "en"
   },
   {
@@ -2598,7 +2592,7 @@
         "published_at": "2026-06-16T16:01:06.000Z"
       }
     ],
-    "popularity": 42.27,
+    "popularity": 40.53,
     "original_language": "en"
   },
   {
@@ -2636,7 +2630,7 @@
         "published_at": "2026-05-21T12:01:22.000Z"
       }
     ],
-    "popularity": 33.42,
+    "popularity": 33.49,
     "original_language": "en"
   },
   {
@@ -2656,7 +2650,7 @@
         "published_at": "2026-11-04T17:05:16.000Z"
       }
     ],
-    "popularity": 14.64,
+    "popularity": 15.17,
     "original_language": "en"
   },
   {
@@ -2676,7 +2670,7 @@
         "published_at": "2026-11-04T11:23:26.000Z"
       }
     ],
-    "popularity": 11.61,
+    "popularity": 14.92,
     "original_language": "tl"
   },
   {
@@ -2696,7 +2690,7 @@
         "published_at": "2026-11-02T20:02:43.000Z"
       }
     ],
-    "popularity": 17.31,
+    "popularity": 17.46,
     "original_language": "en"
   },
   {
@@ -2722,7 +2716,7 @@
         "published_at": "2026-09-30T12:59:50.000Z"
       }
     ],
-    "popularity": 62.9,
+    "popularity": 59.5,
     "original_language": "en"
   },
   {
@@ -2742,7 +2736,7 @@
         "published_at": "2026-10-30T16:00:04.000Z"
       }
     ],
-    "popularity": 17.1,
+    "popularity": 16.7,
     "original_language": "fr"
   },
   {
@@ -2762,7 +2756,7 @@
         "published_at": "2026-10-29T03:00:00.000Z"
       }
     ],
-    "popularity": 19.22,
+    "popularity": 18.93,
     "original_language": "id"
   },
   {
@@ -2794,7 +2788,7 @@
         "published_at": "2026-09-09T12:00:00.000Z"
       }
     ],
-    "popularity": 17.21,
+    "popularity": 16.23,
     "original_language": "en"
   },
   {
@@ -2814,7 +2808,7 @@
         "published_at": "2026-10-27T12:59:55.000Z"
       }
     ],
-    "popularity": 15.02,
+    "popularity": 14.08,
     "original_language": "en"
   },
   {
@@ -2834,7 +2828,7 @@
         "published_at": "2026-10-26T23:00:00.000Z"
       }
     ],
-    "popularity": 11.15,
+    "popularity": 9.21,
     "original_language": "ja"
   },
   {
@@ -2854,7 +2848,7 @@
         "published_at": "2026-10-26T10:35:04.000Z"
       }
     ],
-    "popularity": 8.96,
+    "popularity": 8.98,
     "original_language": "te"
   },
   {
@@ -2880,7 +2874,7 @@
         "published_at": "2026-09-24T15:05:06.000Z"
       }
     ],
-    "popularity": 3.64,
+    "popularity": 3.38,
     "original_language": "en"
   },
   {
@@ -2918,7 +2912,7 @@
         "published_at": "2026-10-22T10:30:24.000Z"
       }
     ],
-    "popularity": 7.03,
+    "popularity": 8.21,
     "original_language": "en"
   },
   {
@@ -2950,7 +2944,7 @@
         "published_at": "2026-09-07T08:34:38.000Z"
       }
     ],
-    "popularity": 11.75,
+    "popularity": 11.83,
     "original_language": "fr"
   },
   {
@@ -2970,7 +2964,7 @@
         "published_at": "2026-10-20T14:00:12.000Z"
       }
     ],
-    "popularity": 8.86,
+    "popularity": 8.89,
     "original_language": "es"
   },
   {
@@ -2990,7 +2984,7 @@
         "published_at": "2026-10-19T13:00:31.000Z"
       }
     ],
-    "popularity": 13.47,
+    "popularity": 12.87,
     "original_language": "de"
   },
   {
@@ -3010,7 +3004,7 @@
         "published_at": "2026-10-16T14:00:00.000Z"
       }
     ],
-    "popularity": 5.56,
+    "popularity": 5.58,
     "original_language": "en"
   },
   {
@@ -3036,7 +3030,7 @@
         "published_at": "2026-10-15T14:00:02.000Z"
       }
     ],
-    "popularity": 1.91,
+    "popularity": 1.79,
     "original_language": "en"
   },
   {
@@ -3056,7 +3050,7 @@
         "published_at": "2026-10-15T14:00:00.000Z"
       }
     ],
-    "popularity": 19.5,
+    "popularity": 19.47,
     "original_language": "en"
   },
   {
@@ -3082,7 +3076,7 @@
         "published_at": "2026-09-17T13:00:02.000Z"
       }
     ],
-    "popularity": 31.86,
+    "popularity": 31.06,
     "original_language": "en"
   },
   {
@@ -3108,7 +3102,7 @@
         "published_at": "2026-02-03T13:39:22.000Z"
       }
     ],
-    "popularity": 6.74,
+    "popularity": 6.58,
     "original_language": "hi"
   },
   {
@@ -3128,7 +3122,7 @@
         "published_at": "2026-10-14T14:00:00.000Z"
       }
     ],
-    "popularity": 28.51,
+    "popularity": 28.93,
     "original_language": "en"
   },
   {
@@ -3148,7 +3142,7 @@
         "published_at": "2026-10-13T12:52:34.000Z"
       }
     ],
-    "popularity": 5.78,
+    "popularity": 6.95,
     "original_language": "fr"
   },
   {
@@ -3168,7 +3162,7 @@
         "published_at": "2026-10-13T10:00:00.000Z"
       }
     ],
-    "popularity": 7.98,
+    "popularity": 7.3,
     "original_language": "es"
   },
   {
@@ -3188,7 +3182,7 @@
         "published_at": "2026-10-12T14:00:00.000Z"
       }
     ],
-    "popularity": 21.09,
+    "popularity": 21.64,
     "original_language": "en"
   },
   {
@@ -3208,7 +3202,7 @@
         "published_at": "2026-10-12T04:45:14.000Z"
       }
     ],
-    "popularity": 5.86,
+    "popularity": 6.95,
     "original_language": "tl"
   },
   {
@@ -3246,7 +3240,7 @@
         "published_at": "2026-08-22T00:00:18.000Z"
       }
     ],
-    "popularity": 26.3,
+    "popularity": 23.51,
     "original_language": "en"
   },
   {
@@ -3266,7 +3260,7 @@
         "published_at": "2026-10-11T03:25:16.000Z"
       }
     ],
-    "popularity": 20.9,
+    "popularity": 21.36,
     "original_language": "en"
   },
   {
@@ -3286,7 +3280,7 @@
         "published_at": "2026-10-09T22:31:45.000Z"
       }
     ],
-    "popularity": 6.74,
+    "popularity": 7.0,
     "original_language": "en"
   },
   {
@@ -3312,7 +3306,7 @@
         "published_at": "2026-08-05T10:00:04.000Z"
       }
     ],
-    "popularity": 56.33,
+    "popularity": 59.72,
     "original_language": "th"
   },
   {
@@ -3332,7 +3326,7 @@
         "published_at": "2026-10-06T13:00:00.000Z"
       }
     ],
-    "popularity": 9.82,
+    "popularity": 9.31,
     "original_language": "en"
   },
   {
@@ -3370,7 +3364,7 @@
         "published_at": "2025-07-01T16:00:29.000Z"
       }
     ],
-    "popularity": 22.16,
+    "popularity": 33.75,
     "original_language": "en"
   },
   {
@@ -3390,7 +3384,7 @@
         "published_at": "2026-10-01T16:00:15.000Z"
       }
     ],
-    "popularity": 5.74,
+    "popularity": 5.82,
     "original_language": "en"
   },
   {
@@ -3410,7 +3404,7 @@
         "published_at": "2026-09-30T13:00:00.000Z"
       }
     ],
-    "popularity": 7.16,
+    "popularity": 6.93,
     "original_language": "es"
   },
   {
@@ -3430,7 +3424,7 @@
         "published_at": "2026-09-25T13:00:03.000Z"
       }
     ],
-    "popularity": 3.24,
+    "popularity": 3.09,
     "original_language": "en"
   },
   {
@@ -3456,7 +3450,7 @@
         "published_at": "2025-12-26T02:41:22.000Z"
       }
     ],
-    "popularity": 7.79,
+    "popularity": 8.06,
     "original_language": "en"
   },
   {
@@ -3476,7 +3470,7 @@
         "published_at": "2026-09-24T00:14:03.000Z"
       }
     ],
-    "popularity": 2.13,
+    "popularity": 2.03,
     "original_language": "en"
   },
   {
@@ -3502,7 +3496,7 @@
         "published_at": "2026-06-23T19:30:27.000Z"
       }
     ],
-    "popularity": 64.46,
+    "popularity": 78.53,
     "original_language": "en"
   },
   {
@@ -3522,14 +3516,14 @@
         "published_at": "2026-09-18T23:08:33.000Z"
       }
     ],
-    "popularity": 6.66,
+    "popularity": 7.66,
     "original_language": "fr"
   },
   {
     "id": 1437511,
     "title": "How to Rob a Bank",
     "release_date": "2026-11-13",
-    "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/8sMzu56Nok5WlEXCRdflEgshYQO.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
     "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
     "theatrical": true,
@@ -3560,7 +3554,7 @@
         "published_at": "2026-06-02T13:00:02.000Z"
       }
     ],
-    "popularity": 56.94,
+    "popularity": 49.92,
     "original_language": "en"
   },
   {
@@ -3580,7 +3574,7 @@
         "published_at": "2026-09-14T23:39:54.000Z"
       }
     ],
-    "popularity": 2.95,
+    "popularity": 2.72,
     "original_language": "en"
   },
   {
@@ -3606,7 +3600,7 @@
         "published_at": "2026-09-03T16:11:01.000Z"
       }
     ],
-    "popularity": 4.37,
+    "popularity": 4.73,
     "original_language": "en"
   },
   {
@@ -3632,7 +3626,7 @@
         "published_at": "2026-08-03T21:00:20.000Z"
       }
     ],
-    "popularity": 3.03,
+    "popularity": 3.15,
     "original_language": "ja"
   },
   {
@@ -3664,7 +3658,7 @@
         "published_at": "2025-04-02T15:56:07.000Z"
       }
     ],
-    "popularity": 33.52,
+    "popularity": 33.72,
     "original_language": "en"
   },
   {
@@ -3684,7 +3678,7 @@
         "published_at": "2026-08-29T17:18:15.000Z"
       }
     ],
-    "popularity": 2.17,
+    "popularity": 2.15,
     "original_language": "en"
   },
   {
@@ -3704,7 +3698,7 @@
         "published_at": "2026-08-27T05:12:31.000Z"
       }
     ],
-    "popularity": 7.22,
+    "popularity": 7.06,
     "original_language": "es"
   },
   {
@@ -3724,7 +3718,7 @@
         "published_at": "2026-08-26T16:30:01.000Z"
       }
     ],
-    "popularity": 18.45,
+    "popularity": 16.82,
     "original_language": "en"
   },
   {
@@ -3744,7 +3738,7 @@
         "published_at": "2026-08-19T12:07:41.000Z"
       }
     ],
-    "popularity": 18.24,
+    "popularity": 16.34,
     "original_language": "en"
   },
   {
@@ -3764,7 +3758,7 @@
         "published_at": "2026-08-15T03:04:26.000Z"
       }
     ],
-    "popularity": 1.02,
+    "popularity": 0.84,
     "original_language": "en"
   },
   {
@@ -3784,7 +3778,7 @@
         "published_at": "2026-07-15T17:00:06.000Z"
       }
     ],
-    "popularity": 19.98,
+    "popularity": 18.4,
     "original_language": "en"
   },
   {
@@ -3810,7 +3804,7 @@
         "published_at": "2025-12-07T03:34:37.000Z"
       }
     ],
-    "popularity": 8.48,
+    "popularity": 8.28,
     "original_language": "en"
   },
   {
@@ -3830,7 +3824,7 @@
         "published_at": "2026-07-02T15:36:03.000Z"
       }
     ],
-    "popularity": 7.71,
+    "popularity": 7.55,
     "original_language": "en"
   },
   {
@@ -3862,7 +3856,7 @@
         "published_at": "2024-07-12T17:30:01.000Z"
       }
     ],
-    "popularity": 10.82,
+    "popularity": 10.55,
     "original_language": "en"
   },
   {
@@ -3888,7 +3882,7 @@
         "published_at": "2026-02-21T17:00:28.000Z"
       }
     ],
-    "popularity": 1.19,
+    "popularity": 1.38,
     "original_language": "en"
   },
   {
@@ -3914,7 +3908,7 @@
         "published_at": "2025-05-15T17:00:52.000Z"
       }
     ],
-    "popularity": 3.92,
+    "popularity": 3.91,
     "original_language": "en"
   },
   {
@@ -3934,7 +3928,7 @@
         "published_at": "2025-08-05T21:02:26.000Z"
       }
     ],
-    "popularity": 1.06,
+    "popularity": 1.13,
     "original_language": "en"
   },
   {
@@ -3954,7 +3948,7 @@
         "published_at": "2025-06-29T05:37:01.000Z"
       }
     ],
-    "popularity": 12.44,
+    "popularity": 12.24,
     "original_language": "te"
   },
   {
@@ -3974,7 +3968,7 @@
         "published_at": "2020-10-28T11:46:27.000Z"
       }
     ],
-    "popularity": 0.44,
+    "popularity": 0.47,
     "original_language": "en"
   }
 ]

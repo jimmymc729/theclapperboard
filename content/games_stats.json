@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "days": 30,
   "tracking_since": "2026-12-17",
   "formats": {
     "emoji": {
       "games": 50,
-      "views": 132,
+      "views": 126,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -15,7 +15,7 @@
     },
     "quote": {
       "games": 37,
-      "views": 124,
+      "views": 118,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -55,7 +55,7 @@
     },
     "quiz": {
       "games": 36,
-      "views": 56,
+      "views": 47,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -78,7 +78,7 @@
     "guess-the-war-movie-one-line": {
       "format": "quote",
       "title": "Nine War Movie Lines. Which Film Did Each One Come From?",
-      "views": 18,
+      "views": 16,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -152,17 +152,6 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-matt-damon-movie-from-one-line": {
-      "format": "quote",
-      "title": "Ten Matt Damon Lines. How Many Can You Place?",
-      "views": 7,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "guess-the-pixar-movie-3-emoji": {
       "format": "emoji",
       "title": "Name The Pixar Movie From Three Emoji. Toy Story Is The Easy One.",
@@ -185,9 +174,9 @@
       "start_rate": 0.143,
       "finish_rate": 0.0
     },
-    "guess-the-rom-com-from-its-most-famous-line": {
+    "guess-the-matt-damon-movie-from-one-line": {
       "format": "quote",
-      "title": "Nine Rom-Com Lines You Can Recite. Can You Place Every One?",
+      "title": "Ten Matt Damon Lines. How Many Can You Place?",
       "views": 6,
       "starts": 0,
       "finishes": 0,
@@ -196,21 +185,10 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-christopher-nolan-movie-3-emoji": {
-      "format": "emoji",
-      "title": "Eight Nolan Films In Three Emoji. Try Not To Overthink Tenet.",
-      "views": 5,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-disney-animated-movie-3-emoji": {
-      "format": "emoji",
-      "title": "Ten Disney Animated Classics In Emoji, From Snow White To Moana",
-      "views": 5,
+    "guess-the-rom-com-from-its-most-famous-line": {
+      "format": "quote",
+      "title": "Nine Rom-Com Lines You Can Recite. Can You Place Every One?",
+      "views": 6,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -229,9 +207,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-spielberg-movie-3-emoji": {
+    "guess-the-dc-movie-3-emoji": {
       "format": "emoji",
-      "title": "Ten Spielberg Movies In Three Emoji. You're Gonna Need A Bigger Brain.",
+      "title": "Eight DC Movies In Three Emoji. From Gotham To Atlantis.",
       "views": 5,
       "starts": 0,
       "finishes": 0,
@@ -251,9 +229,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-movie-from-a-zendaya-quote": {
+    "guess-the-movie-from-famous-quote-2": {
       "format": "quote",
-      "title": "One Zendaya Line, Four Choices. Six Rounds To Prove You're A Fan.",
+      "title": "Eight More Famous Movie Quotes. Round Two Is Where It Gets Real.",
       "views": 5,
       "starts": 0,
       "finishes": 0,
@@ -273,9 +251,20 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-dc-movie-3-emoji": {
+    "guess-disney-animated-movie-3-emoji": {
       "format": "emoji",
-      "title": "Eight DC Movies In Three Emoji. From Gotham To Atlantis.",
+      "title": "Ten Disney Animated Classics In Emoji, From Snow White To Moana",
+      "views": 4,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "guess-spielberg-movie-3-emoji": {
+      "format": "emoji",
+      "title": "Ten Spielberg Movies In Three Emoji. You're Gonna Need A Bigger Brain.",
       "views": 4,
       "starts": 0,
       "finishes": 0,
@@ -295,20 +284,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-movie-final-line": {
+    "guess-the-movie-from-a-zendaya-quote": {
       "format": "quote",
-      "title": "Nine Movies, Nine Last Lines. Name Them Before The Credits Roll.",
-      "views": 4,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-the-movie-from-famous-quote-2": {
-      "format": "quote",
-      "title": "Eight More Famous Movie Quotes. Round Two Is Where It Gets Real.",
+      "title": "One Zendaya Line, Four Choices. Six Rounds To Prove You're A Fan.",
       "views": 4,
       "starts": 0,
       "finishes": 0,
@@ -320,6 +298,17 @@
     "guess-the-movie-from-famous-quote": {
       "format": "quote",
       "title": "Eight Movie Quotes You've Heard A Thousand Times. Can You Place Them?",
+      "views": 4,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "guess-the-movie-from-its-opening-line": {
+      "format": "quote",
+      "title": "Name The Movie From Its First Line. Eight Openers, No Second Chances.",
       "views": 4,
       "starts": 0,
       "finishes": 0,
@@ -372,10 +361,10 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "which-dicaprio-role-are-you": {
-      "format": "quiz",
-      "title": "Jack Dawson or Jordan Belfort? Which DiCaprio Role Are You?",
-      "views": 4,
+    "guess-christmas-movie-from-3-emoji": {
+      "format": "emoji",
+      "title": "Eight Christmas Movies, Three Emoji Each. Die Hard Counts Here.",
+      "views": 3,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -383,9 +372,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-christmas-movie-from-3-emoji": {
+    "guess-christopher-nolan-movie-3-emoji": {
       "format": "emoji",
-      "title": "Eight Christmas Movies, Three Emoji Each. Die Hard Counts Here.",
+      "title": "Eight Nolan Films In Three Emoji. Try Not To Overthink Tenet.",
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -460,9 +449,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-movie-from-its-opening-line": {
+    "guess-the-movie-final-line": {
       "format": "quote",
-      "title": "Name The Movie From Its First Line. Eight Openers, No Second Chances.",
+      "title": "Nine Movies, Nine Last Lines. Name Them Before The Credits Roll.",
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -526,20 +515,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "which-emma-stone-character-are-you": {
+    "which-dicaprio-role-are-you": {
       "format": "quiz",
-      "title": "Mia, Cruella or Bella Baxter: Which Emma Stone Character Are You?",
-      "views": 3,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "which-steve-carell-character-are-you": {
-      "format": "quiz",
-      "title": "Michael Scott, Gru or Brick? Which Steve Carell Are You Deep Down?",
+      "title": "Jack Dawson or Jordan Belfort? Which DiCaprio Role Are You?",
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -614,17 +592,6 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-marvel-movies-3-emoji": {
-      "format": "emoji",
-      "title": "Ten MCU Movies In Three Emoji. Snap Your Fingers If You Get Them All.",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "guess-spielberg-movie-from-one-line": {
       "format": "quote",
       "title": "Nine Spielberg Lines, No Character Names. Name The Movie.",
@@ -647,31 +614,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-actor-from-their-breakout-role": {
-      "format": "quote",
-      "title": "Name The Star From The Role That Made Them. Six To Crack.",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "guess-the-best-picture-winner-from-3-emoji": {
       "format": "emoji",
       "title": "Eight Best Picture Winners In Three Emoji. The Academy Is Watching.",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-the-heist-movie-from-one-line": {
-      "format": "quote",
-      "title": "Eight Heist Movie Lines. Can You Pull Off A Perfect Score?",
       "views": 2,
       "starts": 0,
       "finishes": 0,
@@ -812,28 +757,6 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-wes-anderson-movie-3-emoji": {
-      "format": "emoji",
-      "title": "Three Emoji. One Wes Anderson Movie. Eight Rounds. Good Luck.",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "john-williams-scores-emoji-guessing-game": {
-      "format": "emoji",
-      "title": "Eight John Williams Scores In Three Emoji. Hum If It Helps.",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "lotr-hobbit-emoji-game": {
       "format": "emoji",
       "title": "All Six Middle-earth Movies In Three Emoji. A Real Tolkien Fan Clears The Lot.",
@@ -856,42 +779,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "which-anthony-hopkins-character-are-you": {
+    "which-emma-stone-character-are-you": {
       "format": "quiz",
-      "title": "A Cannibal, a King or a Pope: Which Anthony Hopkins Character Are You?",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "which-christian-bale-character-are-you": {
-      "format": "quiz",
-      "title": "Batman, Bateman or Burry? Which Christian Bale Character Are You?",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "which-gary-oldman-character-are-you": {
-      "format": "quiz",
-      "title": "Sirius Black or Zorg? Which Gary Oldman Character Are You?",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "which-jack-nicholson-character-are-you": {
-      "format": "quiz",
-      "title": "Which Jack Nicholson Character Lives Inside You? Here's Johnny.",
+      "title": "Mia, Cruella or Bella Baxter: Which Emma Stone Character Are You?",
       "views": 2,
       "starts": 0,
       "finishes": 0,
@@ -922,6 +812,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "which-robert-de-niro-character-are-you": {
+      "format": "quiz",
+      "title": "Travis Bickle or Jack Byrnes? Which Robert De Niro Are You?",
+      "views": 2,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "which-samuel-l-jackson-character-are-you": {
       "format": "quiz",
       "title": "Jules, Nick Fury or Mace Windu? Which Samuel L. Jackson Are You?",
@@ -933,9 +834,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "which-sandra-bullock-character-are-you": {
+    "which-steve-carell-character-are-you": {
       "format": "quiz",
-      "title": "Which Sandra Bullock Character Would You Be When It All Goes Wrong?",
+      "title": "Michael Scott, Gru or Brick? Which Steve Carell Are You Deep Down?",
       "views": 2,
       "starts": 0,
       "finishes": 0,
@@ -958,17 +859,6 @@
     "which-tom-cruise-character-are-you": {
       "format": "quiz",
       "title": "Ethan Hunt, Maverick or Les Grossman? Which Tom Cruise Are You?",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "which-will-smith-character-are-you": {
-      "format": "quiz",
-      "title": "Agent J, Hitch or the Last Man in New York? Which Will Smith Are You?",
       "views": 2,
       "starts": 0,
       "finishes": 0,
@@ -1043,6 +933,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-marvel-movies-3-emoji": {
+      "format": "emoji",
+      "title": "Ten MCU Movies In Three Emoji. Snap Your Fingers If You Get Them All.",
+      "views": 1,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "guess-matt-damon-movie-from-3-emoji": {
       "format": "emoji",
       "title": "Nine Matt Damon Movies, Three Emoji Each. How Many Can You Place?",
@@ -1087,6 +988,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-the-actor-from-their-breakout-role": {
+      "format": "quote",
+      "title": "Name The Star From The Role That Made Them. Six To Crack.",
+      "views": 1,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "guess-the-courtroom-drama-one-line": {
       "format": "quote",
       "title": "Order In The Court: Eight Courtroom Lines, Eight Movies To Name",
@@ -1101,6 +1013,17 @@
     "guess-the-director-from-their-signature-style": {
       "format": "quote",
       "title": "Six Directors, Described Only By Their Habits. Who's Who?",
+      "views": 1,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "guess-the-heist-movie-from-one-line": {
+      "format": "quote",
+      "title": "Eight Heist Movie Lines. Can You Pull Off A Perfect Score?",
       "views": 1,
       "starts": 0,
       "finishes": 0,
@@ -1219,9 +1142,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-tom-hardy-movie-one-line": {
-      "format": "quote",
-      "title": "Eight Tom Hardy Lines. Can You Place Them All, Mumbles Included?",
+    "guess-villeneuve-movie-emoji": {
+      "format": "emoji",
+      "title": "Denis Villeneuve's Films In Three Emoji Each. Sandworms Included.",
       "views": 1,
       "starts": 0,
       "finishes": 0,
@@ -1230,9 +1153,31 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-villeneuve-movie-emoji": {
+    "guess-wes-anderson-movie-3-emoji": {
       "format": "emoji",
-      "title": "Denis Villeneuve's Films In Three Emoji Each. Sandworms Included.",
+      "title": "Three Emoji. One Wes Anderson Movie. Eight Rounds. Good Luck.",
+      "views": 1,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "john-williams-scores-emoji-guessing-game": {
+      "format": "emoji",
+      "title": "Eight John Williams Scores In Three Emoji. Hum If It Helps.",
+      "views": 1,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "which-anthony-hopkins-character-are-you": {
+      "format": "quiz",
+      "title": "A Cannibal, a King or a Pope: Which Anthony Hopkins Character Are You?",
       "views": 1,
       "starts": 0,
       "finishes": 0,
@@ -1252,9 +1197,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "which-ben-stiller-character-are-you": {
+    "which-bill-murray-character-are-you": {
       "format": "quiz",
-      "title": "Zoolander or Walter Mitty? Which Ben Stiller Character Are You?",
+      "title": "Which Bill Murray Character Are You? Ghostbuster, Weatherman or Worse?",
       "views": 1,
       "starts": 0,
       "finishes": 0,
@@ -1263,9 +1208,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "which-bill-murray-character-are-you": {
+    "which-christian-bale-character-are-you": {
       "format": "quiz",
-      "title": "Which Bill Murray Character Are You? Ghostbuster, Weatherman or Worse?",
+      "title": "Batman, Bateman or Burry? Which Christian Bale Character Are You?",
       "views": 1,
       "starts": 0,
       "finishes": 0,
@@ -1307,6 +1252,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "which-gary-oldman-character-are-you": {
+      "format": "quiz",
+      "title": "Sirius Black or Zorg? Which Gary Oldman Character Are You?",
+      "views": 1,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "which-harrison-ford-character-are-you": {
       "format": "quiz",
       "title": "Indy, Han or Deckard? Which Harrison Ford Character Are You?",
@@ -1321,6 +1277,17 @@
     "which-iconic-movie-character-are-you": {
       "format": "quiz",
       "title": "Hermione, Ferris or The Dude? Which Classic Movie Character Are You?",
+      "views": 1,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "which-jack-nicholson-character-are-you": {
+      "format": "quiz",
+      "title": "Which Jack Nicholson Character Lives Inside You? Here's Johnny.",
       "views": 1,
       "starts": 0,
       "finishes": 0,
@@ -1362,9 +1329,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "which-robert-de-niro-character-are-you": {
+    "which-sam-neill-character-are-you": {
       "format": "quiz",
-      "title": "Travis Bickle or Jack Byrnes? Which Robert De Niro Are You?",
+      "title": "Dinosaur Expert or Antichrist? Find Your Sam Neill Character",
       "views": 1,
       "starts": 0,
       "finishes": 0,
@@ -1373,9 +1340,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "which-sam-neill-character-are-you": {
+    "which-sandra-bullock-character-are-you": {
       "format": "quiz",
-      "title": "Dinosaur Expert or Antichrist? Find Your Sam Neill Character",
+      "title": "Which Sandra Bullock Character Would You Be When It All Goes Wrong?",
       "views": 1,
       "starts": 0,
       "finishes": 0,
@@ -1398,6 +1365,17 @@
     "which-tom-hanks-character-are-you": {
       "format": "quiz",
       "title": "Which Tom Hanks Character Would You Be When Disaster Hits?",
+      "views": 1,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "which-will-smith-character-are-you": {
+      "format": "quiz",
+      "title": "Agent J, Hitch or the Last Man in New York? Which Will Smith Are You?",
       "views": 1,
       "starts": 0,
       "finishes": 0,
@@ -1442,6 +1420,28 @@
     "guess-the-jason-statham-movie-from-3-emoji": {
       "format": "emoji",
       "title": "Eight Jason Statham Movies In Emoji. Bald, Angry, Easy?",
+      "views": 0,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": null,
+      "finish_rate": null
+    },
+    "guess-tom-hardy-movie-one-line": {
+      "format": "quote",
+      "title": "Eight Tom Hardy Lines. Can You Place Them All, Mumbles Included?",
+      "views": 0,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": null,
+      "finish_rate": null
+    },
+    "which-ben-stiller-character-are-you": {
+      "format": "quiz",
+      "title": "Zoolander or Walter Mitty? Which Ben Stiller Character Are You?",
       "views": 0,
       "starts": 0,
       "finishes": 0,
