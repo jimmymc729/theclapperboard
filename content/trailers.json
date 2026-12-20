@@ -28,10 +28,10 @@
         "published_at": "2026-12-19T22:00:06.000Z"
       },
       {
-        "key": "VbmwvpgXM98",
-        "name": "Lost Dad Alert",
+        "key": "-LiDbVW1ohg",
+        "name": "Still time to get those presents delivered",
         "type": "Teaser",
-        "published_at": "2026-12-19T13:00:31.000Z"
+        "published_at": "2026-12-19T19:00:37.000Z"
       }
     ],
     "popularity": 25.28,
@@ -80,7 +80,7 @@
     "title": "Avengers: Doomsday",
     "release_date": "2026-12-18",
     "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "theatrical": true,
     "trailer_published": "2026-12-18T20:15:03.000Z",
@@ -457,8 +457,8 @@
     "id": 1090869,
     "title": "The Lord of the Rings: The Hunt for Gollum",
     "release_date": "2027-12-17",
-    "poster": "https://image.tmdb.org/t/p/w500/xXZdyOcQtCmivHyAY5OOdxDoWAs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/utOHI8ahsSHVj4iDSTkfqUz4CMI.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/aRtIVdlgVNtvcqFUnuhR3V1RQ7o.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/w3JaHAP4Wo0oSIeYJgOKydSByee.jpg",
     "overview": "Set between The Hobbit and The Lord of the Rings trilogies, Strider and Gandalf search for the corrupted Hobbit Gollum to learn more information about Bilbo Baggins' ring.",
     "theatrical": true,
     "trailer_published": "2026-12-14T17:00:32.000Z",
@@ -666,6 +666,44 @@
     "original_language": "en"
   },
   {
+    "id": 1313587,
+    "title": "GROTESQQQUE",
+    "release_date": "2026-12-03",
+    "poster": "https://image.tmdb.org/t/p/w500/tLiCExCaevA5t2mXwsW6qUfimVE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/mKUCCoBntwXt0WpSxoAhgFpV71b.jpg",
+    "overview": "An alien and a civil servant search for friends, girls clash in a wild battle royal and a vampire roams a dead world in this three-part anime anthology.",
+    "theatrical": true,
+    "trailer_published": "2026-12-10T14:00:00.000Z",
+    "videos": [
+      {
+        "key": "8jOO9ONJr3M",
+        "name": "Official Trailer [Subtitled]",
+        "type": "Trailer",
+        "published_at": "2026-12-10T14:00:00.000Z"
+      },
+      {
+        "key": "XVfYl8orXHM",
+        "name": "NOCTURNE: NUIT GROTESQUE Official Trailer [Subtitled]",
+        "type": "Trailer",
+        "published_at": "2026-11-29T18:00:16.000Z"
+      },
+      {
+        "key": "oaTnQWMupVo",
+        "name": "YOROSHIKU\u2605Girl Official Trailer [Subtitled]",
+        "type": "Trailer",
+        "published_at": "2026-11-28T22:00:07.000Z"
+      },
+      {
+        "key": "NlnSu8OTkEk",
+        "name": "A(E)LIENS Official Trailer [Subtitled]",
+        "type": "Trailer",
+        "published_at": "2026-11-28T01:00:08.000Z"
+      }
+    ],
+    "popularity": 5.33,
+    "original_language": "ja"
+  },
+  {
     "id": 1599230,
     "title": "Elsinore",
     "release_date": "2026-11-20",
@@ -698,23 +736,29 @@
     "original_language": "en"
   },
   {
-    "id": 1873097,
-    "title": "Puzzling",
-    "release_date": "2026-12-09",
-    "poster": "https://image.tmdb.org/t/p/w500/cYIAw0BTVDUIebwfATETL9GMasC.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/zDPXfnRzpSjgQEYdTsDhrpGwrVm.jpg",
-    "overview": "Where do all of those missing pieces go.",
-    "theatrical": false,
-    "trailer_published": "2026-12-09T17:00:12.000Z",
+    "id": 1718699,
+    "title": "Not Alone",
+    "release_date": "2027-04-16",
+    "poster": "https://image.tmdb.org/t/p/w500/9HqA8Hxwd7KNs6ttYqRbXtYHLpv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/pu9qQUWDfWdp50Cy6sz9Apd9K7P.jpg",
+    "overview": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance\u2014only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
+    "theatrical": true,
+    "trailer_published": "2026-12-09T15:58:32.000Z",
     "videos": [
       {
-        "key": "hpi1kETCvcI",
-        "name": "Pixar Artist Short: Puzzling (Full Film)",
+        "key": "XP4GCk7IcuY",
+        "name": "Official Trailer",
         "type": "Trailer",
-        "published_at": "2026-12-09T17:00:12.000Z"
+        "published_at": "2026-12-09T15:58:32.000Z"
+      },
+      {
+        "key": "wtUdmUTNbO4",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-30T15:01:59.000Z"
       }
     ],
-    "popularity": 0.77,
+    "popularity": 4.9,
     "original_language": "en"
   },
   {
@@ -819,38 +863,6 @@
       }
     ],
     "popularity": 10.46,
-    "original_language": "en"
-  },
-  {
-    "id": 1393964,
-    "title": "After the Silence",
-    "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/uXH2VhnaCDdNYlTVMc99KECxA0h.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg",
-    "overview": "When his sister vanishes without a trace, a former true-crime podcaster returns to rural New England and finds himself locked in a dangerous game with a powerful man and drawn to a grieving widow who may be his only ally.",
-    "theatrical": false,
-    "trailer_published": "2026-12-07T22:47:30.000Z",
-    "videos": [
-      {
-        "key": "EV2qSXsLT-E",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-03T19:00:55.000Z"
-      },
-      {
-        "key": "VlSFJt7a3yQ",
-        "name": "He won't stop until he finds her.",
-        "type": "Teaser",
-        "published_at": "2026-12-07T22:47:30.000Z"
-      },
-      {
-        "key": "aS2Suthdwi0",
-        "name": "Watch Michael Marantz's AFTER THE SILENCE.",
-        "type": "Teaser",
-        "published_at": "2026-12-03T18:35:43.000Z"
-      }
-    ],
-    "popularity": 7.62,
     "original_language": "en"
   },
   {
@@ -2636,6 +2648,26 @@
     "original_language": "en"
   },
   {
+    "id": 1780407,
+    "title": "Snoopy Presents: 12 Days of Snoopy",
+    "release_date": "2026-11-12",
+    "poster": "https://image.tmdb.org/t/p/w500/9wZAvvAZgwp2Lxbhjkp9N6HHJBm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
+    "overview": "Eager to get off Santa's naughty list, Snoopy goes all out to be the nicest beagle in town.",
+    "theatrical": false,
+    "trailer_published": "2026-11-04T13:59:51.000Z",
+    "videos": [
+      {
+        "key": "xUQh-Yj__bA",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-04T13:59:51.000Z"
+      }
+    ],
+    "popularity": 5.96,
+    "original_language": "en"
+  },
+  {
     "id": 1820666,
     "title": "Labas Pasok",
     "release_date": "2026-11-13",
@@ -2654,6 +2686,26 @@
     ],
     "popularity": 14.92,
     "original_language": "tl"
+  },
+  {
+    "id": 1715686,
+    "title": "Mickey's Home Alone",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
+    "overview": "Looking forward to spending Christmas at home, Mickey's plans take a turn when Minnie surprises him and the gang with tickets to spend Christmas at a world-famous Ice Palace. In the morning rush to make it out the door, Mickey and Pluto are left behind and home alone. They find themselves protecting their home from two feisty villains, a raccoon and a weasel, who are after their Christmas dinner, while Minnie and the gang desperately try to make their way back home.",
+    "theatrical": false,
+    "trailer_published": "2026-11-03T16:30:34.000Z",
+    "videos": [
+      {
+        "key": "EtAQ-tzZI4E",
+        "name": "Special Trailer - Mickey and Pluto are Home Alone!",
+        "type": "Trailer",
+        "published_at": "2026-11-03T16:30:34.000Z"
+      }
+    ],
+    "popularity": 5.94,
+    "original_language": "en"
   },
   {
     "id": 1600653,
@@ -3108,26 +3160,6 @@
     "original_language": "en"
   },
   {
-    "id": 1421967,
-    "title": "Violette",
-    "release_date": "2026-12-09",
-    "poster": "https://image.tmdb.org/t/p/w500/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
-    "overview": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
-    "theatrical": false,
-    "trailer_published": "2026-10-13T12:52:34.000Z",
-    "videos": [
-      {
-        "key": "ibCmP-OqBdQ",
-        "name": "Official Teaser Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-10-13T12:52:34.000Z"
-      }
-    ],
-    "popularity": 6.95,
-    "original_language": "fr"
-  },
-  {
     "id": 1570488,
     "title": "A Dog's Perfect Christmas",
     "release_date": "2026-11-04",
@@ -3146,26 +3178,6 @@
     ],
     "popularity": 21.64,
     "original_language": "en"
-  },
-  {
-    "id": 1727549,
-    "title": "Haunted Carnival",
-    "release_date": "2026-12-25",
-    "poster": "https://image.tmdb.org/t/p/w500/aqDl3kIe4hKadA53kzND8HKCcSr.jpg",
-    "backdrop": "",
-    "overview": "As the carnival turns into a death trap, the guests must survive challenges while carnival freaks hunt every single one of them.",
-    "theatrical": true,
-    "trailer_published": "2026-10-12T04:45:14.000Z",
-    "videos": [
-      {
-        "key": "Tp5lPQd02A8",
-        "name": "HAUNTED CARNIVAL Official Teaser | #MMFF2026 | THIS CHRISTMAS IN CINEMAS NATIONWIDE",
-        "type": "Teaser",
-        "published_at": "2026-10-12T04:45:14.000Z"
-      }
-    ],
-    "popularity": 6.95,
-    "original_language": "tl"
   },
   {
     "id": 858035,
