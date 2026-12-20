@@ -149,7 +149,7 @@
     "id": 1214368,
     "title": "Golmaal 5",
     "release_date": "2027-01-08",
-    "poster": "https://image.tmdb.org/t/p/w500/zOrhIxX3sCENZLuLiHZIXruYZ0v.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/1fNetrLm7U0gGqa7ywQhCAk6erv.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/q1MAIU5EZPgd5qwVef0NmgNiI3y.jpg",
     "overview": "After 20 years of laughter, chaos and unforgettable memories, the iconic Golmaal gang returns with a brand-new adventure.",
     "theatrical": true,
@@ -330,32 +330,6 @@
     ],
     "popularity": 16.43,
     "original_language": "en"
-  },
-  {
-    "id": 1145110,
-    "title": "King",
-    "release_date": "2026-12-24",
-    "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/JiyZHUJ3svc7hz8JZYvHXfp5Yy.jpg",
-    "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-    "theatrical": true,
-    "trailer_published": "2026-12-16T17:00:33.000Z",
-    "videos": [
-      {
-        "key": "6AEju7_sZxg",
-        "name": "KING Trailer | TIFF",
-        "type": "Trailer",
-        "published_at": "2026-12-16T17:00:33.000Z"
-      },
-      {
-        "key": "Uu2QK9Z9X5E",
-        "name": "Title Reveal [ENG SUB]",
-        "type": "Teaser",
-        "published_at": "2025-11-02T06:00:59.000Z"
-      }
-    ],
-    "popularity": 18.02,
-    "original_language": "hi"
   },
   {
     "id": 1372443,
@@ -744,32 +718,6 @@
     "original_language": "en"
   },
   {
-    "id": 1718699,
-    "title": "Not Alone",
-    "release_date": "2027-04-16",
-    "poster": "https://image.tmdb.org/t/p/w500/9HqA8Hxwd7KNs6ttYqRbXtYHLpv.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/pu9qQUWDfWdp50Cy6sz9Apd9K7P.jpg",
-    "overview": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance\u2014only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
-    "theatrical": true,
-    "trailer_published": "2026-12-09T15:58:32.000Z",
-    "videos": [
-      {
-        "key": "XP4GCk7IcuY",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-12-09T15:58:32.000Z"
-      },
-      {
-        "key": "wtUdmUTNbO4",
-        "name": "Official Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-06-30T15:01:59.000Z"
-      }
-    ],
-    "popularity": 4.9,
-    "original_language": "en"
-  },
-  {
     "id": 1566920,
     "title": "The Apothecary Diaries: The Late Lady's Treasure",
     "release_date": "2027-03-26",
@@ -788,6 +736,38 @@
     ],
     "popularity": 15.07,
     "original_language": "ja"
+  },
+  {
+    "id": 1442761,
+    "title": "Slayground",
+    "release_date": "2027-01-29",
+    "poster": "https://image.tmdb.org/t/p/w500/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/lE9pX6hPaiwsKgomIHn4gFU150o.jpg",
+    "overview": "Scare-actor \"Metal Mike\" Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers with no memory of how they got there. As a state-wide manhunt closes in, he races to uncover the truth \u2014 even if the trail leads straight back to himself.",
+    "theatrical": true,
+    "trailer_published": "2026-12-09T13:45:14.000Z",
+    "videos": [
+      {
+        "key": "J1rximt1bEQ",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-09T13:45:14.000Z"
+      },
+      {
+        "key": "XsReYk7AqPg",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-10-20T13:00:34.000Z"
+      },
+      {
+        "key": "vQX4nA17MZE",
+        "name": "Official Promo",
+        "type": "Teaser",
+        "published_at": "2026-09-21T13:00:25.000Z"
+      }
+    ],
+    "popularity": 5.57,
+    "original_language": "en"
   },
   {
     "id": 1378760,
@@ -1208,6 +1188,26 @@
     "original_language": "en"
   },
   {
+    "id": 1859842,
+    "title": "Gary Gulman: Grandiloquent",
+    "release_date": "2026-12-18",
+    "poster": "https://image.tmdb.org/t/p/w500/4TWZGrwEQJggoeIPMOpBG70TniD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/i7nb7CE5ubne1BY5h17l4UROEri.jpg",
+    "overview": "In his third HBO comedy special, Gary Gulman explores why he feels most comfortable in a room with thousands of strangers laughing at him.",
+    "theatrical": false,
+    "trailer_published": "2026-12-03T18:00:36.000Z",
+    "videos": [
+      {
+        "key": "5ylCn3z4Gy4",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-03T18:00:36.000Z"
+      }
+    ],
+    "popularity": 15.53,
+    "original_language": "en"
+  },
+  {
     "id": 1884240,
     "title": "Doomsday Avengers",
     "release_date": "2026-12-04",
@@ -1225,6 +1225,32 @@
       }
     ],
     "popularity": 19.54,
+    "original_language": "en"
+  },
+  {
+    "id": 1520592,
+    "title": "River",
+    "release_date": "2027-01-15",
+    "poster": "https://image.tmdb.org/t/p/w500/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/6wg1yoSjhPZCTuTCJDYg97aB5Ar.jpg",
+    "overview": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
+    "theatrical": true,
+    "trailer_published": "2026-12-03T16:00:40.000Z",
+    "videos": [
+      {
+        "key": "KsIH4VIRoB4",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-12-03T16:00:40.000Z"
+      },
+      {
+        "key": "ox8lEnsxDag",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-12T15:00:02.000Z"
+      }
+    ],
+    "popularity": 5.55,
     "original_language": "en"
   },
   {
@@ -1358,32 +1384,6 @@
     "original_language": "en"
   },
   {
-    "id": 1287520,
-    "title": "November 1963",
-    "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/aJdGySccVwjH0F4QMbNziOnIukZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/mFg8dG2mDA4MIHJ0Leu2FZvMCGJ.jpg",
-    "overview": "Through the eyes of mob boss Sam Giancana's brother, Pepe, an alleged conspiracy unfolds linking the Kennedy family's ties to organized crime with the assassination of President John F. Kennedy.",
-    "theatrical": true,
-    "trailer_published": "2026-12-01T17:41:52.000Z",
-    "videos": [
-      {
-        "key": "WCAR-SGbR24",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-15T20:06:31.000Z"
-      },
-      {
-        "key": "A4E4mek37_o",
-        "name": "The Mob",
-        "type": "Teaser",
-        "published_at": "2026-12-01T17:41:52.000Z"
-      }
-    ],
-    "popularity": 7.96,
-    "original_language": "en"
-  },
-  {
     "id": 1841136,
     "title": "the eternal sunshine tour",
     "release_date": "2026-12-12",
@@ -1410,6 +1410,26 @@
     "original_language": "en"
   },
   {
+    "id": 701244,
+    "title": "The Take",
+    "release_date": "2027-01-15",
+    "poster": "https://image.tmdb.org/t/p/w500/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9kBIW4o8xE137IE6XbLdnxXlgTn.jpg",
+    "overview": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
+    "theatrical": true,
+    "trailer_published": "2026-12-01T14:00:00.000Z",
+    "videos": [
+      {
+        "key": "XR0zx5NUu-I",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-12-01T14:00:00.000Z"
+      }
+    ],
+    "popularity": 5.35,
+    "original_language": "en"
+  },
+  {
     "id": 1623160,
     "title": "Proxies",
     "release_date": "2026-12-11",
@@ -1428,44 +1448,6 @@
     ],
     "popularity": 175.21,
     "original_language": "es"
-  },
-  {
-    "id": 1417668,
-    "title": "Star Wars: Starfighter",
-    "release_date": "2027-05-28",
-    "poster": "https://image.tmdb.org/t/p/w500/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/oVjiUAsIQ4WZ9W6p7ElnXneoho3.jpg",
-    "overview": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
-    "theatrical": true,
-    "trailer_published": "2026-11-30T21:00:38.000Z",
-    "videos": [
-      {
-        "key": "-2--8j4JRcI",
-        "name": "Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-30T17:00:00.000Z"
-      },
-      {
-        "key": "Qjpb2BKi8Qc",
-        "name": "Star Wars Action",
-        "type": "Teaser",
-        "published_at": "2026-11-30T21:00:38.000Z"
-      },
-      {
-        "key": "KzT4xWuQtc8",
-        "name": "Crash Course with Destiny",
-        "type": "Teaser",
-        "published_at": "2026-11-30T20:07:23.000Z"
-      },
-      {
-        "key": "AiQ_5qzxVf0",
-        "name": "Come On, Fellas",
-        "type": "Teaser",
-        "published_at": "2026-11-30T19:02:32.000Z"
-      }
-    ],
-    "popularity": 7.87,
-    "original_language": "en"
   },
   {
     "id": 1492198,
@@ -1568,7 +1550,7 @@
     "title": "The Chosen: The Three Kings",
     "release_date": "2026-12-14",
     "poster": "https://image.tmdb.org/t/p/w500/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/1QCc2KhQqv3VVUNC6HYCTN0LwG3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
     "overview": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
     "theatrical": false,
     "trailer_published": "2026-11-27T14:00:39.000Z",
@@ -3146,26 +3128,6 @@
     "original_language": "fr"
   },
   {
-    "id": 1506401,
-    "title": "The Child",
-    "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-    "overview": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial.",
-    "theatrical": false,
-    "trailer_published": "2026-10-13T10:00:00.000Z",
-    "videos": [
-      {
-        "key": "vsXs3Km6UDw",
-        "name": "Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-10-13T10:00:00.000Z"
-      }
-    ],
-    "popularity": 7.3,
-    "original_language": "es"
-  },
-  {
     "id": 1570488,
     "title": "A Dog's Perfect Christmas",
     "release_date": "2026-11-04",
@@ -3628,6 +3590,26 @@
     ],
     "popularity": 3.15,
     "original_language": "ja"
+  },
+  {
+    "id": 1709585,
+    "title": "Djinn Wedding",
+    "release_date": "2026-11-06",
+    "poster": "https://image.tmdb.org/t/p/w500/becPKaTF5Ie7sPULH1dOT5HXj5T.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/fH9OLaT7XklOHNnWDVN3dRirbtX.jpg",
+    "overview": "When four estranged siblings reunite in their remote Anatolian village for their sister\u2019s wedding, long-buried memories begin to resurface. As the celebrations unfold, two of them are drawn back into the unbreakable bond they once shared. Family secrets slowly come to light, leading them on a journey through grief and the invisible ties between generations.",
+    "theatrical": false,
+    "trailer_published": "2026-09-10T08:53:49.000Z",
+    "videos": [
+      {
+        "key": "R07ae1wiPDU",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-10T08:53:49.000Z"
+      }
+    ],
+    "popularity": 5.39,
+    "original_language": "tr"
   },
   {
     "id": 1408207,
