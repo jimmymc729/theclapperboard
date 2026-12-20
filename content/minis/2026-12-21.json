@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-21",
+  "grid": [
+    "#CARS",
+    "HAVOC",
+    "OMEGA",
+    "SERUM",
+    "TOTE#"
+  ],
+  "across": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 1,
+      "answer": "CARS",
+      "clue": "Pixar film starring Lightning McQueen"
+    },
+    {
+      "n": 5,
+      "row": 1,
+      "col": 0,
+      "answer": "HAVOC",
+      "clue": "Mayhem a movie villain wreaks"
+    },
+    {
+      "n": 6,
+      "row": 2,
+      "col": 0,
+      "answer": "OMEGA",
+      "clue": "Watch brand on James Bond's wrist"
+    },
+    {
+      "n": 7,
+      "row": 3,
+      "col": 0,
+      "answer": "SERUM",
+      "clue": "Super-soldier ___ that made Steve Rogers Captain America"
+    },
+    {
+      "n": 8,
+      "row": 4,
+      "col": 0,
+      "answer": "TOTE",
+      "clue": "Carry, as a heavy bag"
+    }
+  ],
+  "down": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 1,
+      "answer": "CAMEO",
+      "clue": "Brief star turn, like Stan Lee's in Marvel films"
+    },
+    {
+      "n": 2,
+      "row": 0,
+      "col": 2,
+      "answer": "AVERT",
+      "clue": "Prevent, as a disaster"
+    },
+    {
+      "n": 3,
+      "row": 0,
+      "col": 3,
+      "answer": "ROGUE",
+      "clue": "'___ One: A Star Wars Story' (2016)"
+    },
+    {
+      "n": 4,
+      "row": 0,
+      "col": 4,
+      "answer": "SCAM",
+      "clue": "Swindle, as in 'American Hustle'"
+    },
+    {
+      "n": 5,
+      "row": 1,
+      "col": 0,
+      "answer": "HOST",
+      "clue": "Emcee of the Oscars"
+    }
+  ]
+}
