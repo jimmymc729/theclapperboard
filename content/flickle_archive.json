@@ -1,4 +1,20 @@
 {
+ "2026-12-19": {
+  "title": "Skyfall",
+  "year": 2012,
+  "director": "Sam Mendes",
+  "cast": [
+   "Daniel Craig",
+   "Judi Dench"
+  ],
+  "genres": [
+   "Action",
+   "Adventure",
+   "Thriller"
+  ],
+  "runtime": 143,
+  "studio": "Columbia Pictures"
+ },
  "2026-12-18": {
   "title": "Hidden Figures",
   "year": 2016,
@@ -456,20 +472,5 @@
   ],
   "runtime": 126,
   "studio": "Gaumont"
- },
- "2026-11-19": {
-  "title": "Lucy",
-  "year": 2014,
-  "director": "Luc Besson",
-  "cast": [
-   "Scarlett Johansson",
-   "Morgan Freeman"
-  ],
-  "genres": [
-   "Action",
-   "Science Fiction"
-  ],
-  "runtime": 89,
-  "studio": "EuropaCorp"
  }
 }
