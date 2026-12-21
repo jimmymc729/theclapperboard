@@ -7,7 +7,7 @@
     "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
     "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
     "theatrical": true,
-    "trailer_published": "2026-12-21T07:00:08.000Z",
+    "trailer_published": "2026-12-21T16:42:00.000Z",
     "videos": [
       {
         "key": "FjYzudbOzlY",
@@ -22,19 +22,127 @@
         "published_at": "2026-06-29T13:00:01.000Z"
       },
       {
-        "key": "xsSM_pEgrrQ",
-        "name": "This Party Is Just Getting Started",
+        "key": "D9HQfesZzuI",
+        "name": "Get Your Tickets Now",
         "type": "Teaser",
-        "published_at": "2026-12-21T07:00:08.000Z"
+        "published_at": "2026-12-21T16:42:00.000Z"
       },
       {
-        "key": "I9MymtFcXHA",
-        "name": "Its Race Time",
+        "key": "z3Mh3oDS48g",
+        "name": "Too Much Paprika",
         "type": "Teaser",
-        "published_at": "2026-12-20T16:00:14.000Z"
+        "published_at": "2026-12-21T13:00:06.000Z"
       }
     ],
     "popularity": 27.95,
+    "original_language": "en"
+  },
+  {
+    "id": 1213643,
+    "title": "Killing Castro",
+    "release_date": "2026-12-11",
+    "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg",
+    "overview": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, all attempt to eliminate him by any means necessary.",
+    "theatrical": true,
+    "trailer_published": "2026-12-21T15:03:53.000Z",
+    "videos": [
+      {
+        "key": "cal1RfsmHUI",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-19T17:00:04.000Z"
+      },
+      {
+        "key": "itXAqq--G88",
+        "name": "\"he loves the limelight.\"",
+        "type": "Teaser",
+        "published_at": "2026-12-21T15:03:53.000Z"
+      },
+      {
+        "key": "QjQHkF_GyD8",
+        "name": "Teaser Trailer",
+        "type": "Teaser",
+        "published_at": "2026-11-12T17:00:01.000Z"
+      }
+    ],
+    "popularity": 15.01,
+    "original_language": "en"
+  },
+  {
+    "id": 1440769,
+    "title": "The Beekeeper 2",
+    "release_date": "2027-01-15",
+    "poster": "https://image.tmdb.org/t/p/w500/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
+    "overview": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
+    "theatrical": true,
+    "trailer_published": "2026-12-21T13:00:38.000Z",
+    "videos": [
+      {
+        "key": "5HK3wimDxBI",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-15T14:44:46.000Z"
+      },
+      {
+        "key": "QCqkLWe8yck",
+        "name": "Ready for action is an understatement.",
+        "type": "Teaser",
+        "published_at": "2026-12-21T13:00:38.000Z"
+      },
+      {
+        "key": "U49wk4ysH9U",
+        "name": "Adam Clay\u2019s Wrapped is also full of hits...",
+        "type": "Teaser",
+        "published_at": "2026-12-07T11:29:20.000Z"
+      },
+      {
+        "key": "teIDMUDFslQ",
+        "name": "Statham \ud83e\udd1d Irons",
+        "type": "Teaser",
+        "published_at": "2026-11-10T13:00:19.000Z"
+      }
+    ],
+    "popularity": 15.11,
+    "original_language": "en"
+  },
+  {
+    "id": 1532610,
+    "title": "INK",
+    "release_date": "2026-12-11",
+    "poster": "https://image.tmdb.org/t/p/w500/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+    "overview": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+    "theatrical": true,
+    "trailer_published": "2026-12-21T09:57:42.000Z",
+    "videos": [
+      {
+        "key": "-IK_cCkRqfU",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-10T14:00:06.000Z"
+      },
+      {
+        "key": "eokBqEFiVHs",
+        "name": "Official Netflix Teaser",
+        "type": "Trailer",
+        "published_at": "2026-09-02T13:30:00.000Z"
+      },
+      {
+        "key": "_LE1L4Huyys",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-02T13:00:31.000Z"
+      },
+      {
+        "key": "75Zr27tLjSw",
+        "name": "Owning the narrative.",
+        "type": "Teaser",
+        "published_at": "2026-12-21T09:57:42.000Z"
+      }
+    ],
+    "popularity": 10.57,
     "original_language": "en"
   },
   {
@@ -131,6 +239,44 @@
       }
     ],
     "popularity": 429.73,
+    "original_language": "en"
+  },
+  {
+    "id": 1421903,
+    "title": "Werwulf",
+    "release_date": "2026-12-25",
+    "poster": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+    "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+    "theatrical": true,
+    "trailer_published": "2026-12-18T16:47:02.000Z",
+    "videos": [
+      {
+        "key": "CL1EFACsWag",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-09-26T15:00:07.000Z"
+      },
+      {
+        "key": "cmjpadVj-Vk",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-29T12:00:12.000Z"
+      },
+      {
+        "key": "csmQLalfX4Q",
+        "name": "In one week, witness the darkness of WERWULF.",
+        "type": "Teaser",
+        "published_at": "2026-12-18T16:47:02.000Z"
+      },
+      {
+        "key": "SEcponM1ppg",
+        "name": "Prepare for a journey through hell.",
+        "type": "Teaser",
+        "published_at": "2026-12-14T14:45:04.000Z"
+      }
+    ],
+    "popularity": 24.15,
     "original_language": "en"
   },
   {
@@ -816,6 +962,44 @@
     "original_language": "ja"
   },
   {
+    "id": 791523,
+    "title": "Wildwood",
+    "release_date": "2026-10-23",
+    "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+    "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+    "theatrical": true,
+    "trailer_published": "2026-12-08T17:00:13.000Z",
+    "videos": [
+      {
+        "key": "bJQGtSeLPII",
+        "name": "Final Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-16T12:30:01.000Z"
+      },
+      {
+        "key": "dtr5JL1zkiM",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-08-19T12:30:06.000Z"
+      },
+      {
+        "key": "POneS8h1jyU",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-05-13T12:29:57.000Z"
+      },
+      {
+        "key": "U4Y2NcrxCT8",
+        "name": "Watch At Home Now",
+        "type": "Teaser",
+        "published_at": "2026-12-08T17:00:13.000Z"
+      }
+    ],
+    "popularity": 65.17,
+    "original_language": "en"
+  },
+  {
     "id": 1378760,
     "title": "Painter",
     "release_date": "2027-01-15",
@@ -981,44 +1165,6 @@
       }
     ],
     "popularity": 8.59,
-    "original_language": "en"
-  },
-  {
-    "id": 1440769,
-    "title": "The Beekeeper 2",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
-    "overview": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
-    "theatrical": true,
-    "trailer_published": "2026-12-07T11:29:20.000Z",
-    "videos": [
-      {
-        "key": "5HK3wimDxBI",
-        "name": "Official Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-15T14:44:46.000Z"
-      },
-      {
-        "key": "U49wk4ysH9U",
-        "name": "Adam Clay\u2019s Wrapped is also full of hits...",
-        "type": "Teaser",
-        "published_at": "2026-12-07T11:29:20.000Z"
-      },
-      {
-        "key": "teIDMUDFslQ",
-        "name": "Statham \ud83e\udd1d Irons",
-        "type": "Teaser",
-        "published_at": "2026-11-10T13:00:19.000Z"
-      },
-      {
-        "key": "S7OOWTXcrRk",
-        "name": "It's heating up.",
-        "type": "Teaser",
-        "published_at": "2026-11-04T14:00:36.000Z"
-      }
-    ],
-    "popularity": 15.11,
     "original_language": "en"
   },
   {
@@ -1338,38 +1484,6 @@
     ],
     "popularity": 37.12,
     "original_language": "ta"
-  },
-  {
-    "id": 1421903,
-    "title": "Werwulf",
-    "release_date": "2026-12-25",
-    "poster": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-    "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-    "theatrical": true,
-    "trailer_published": "2026-12-01T18:00:36.000Z",
-    "videos": [
-      {
-        "key": "CL1EFACsWag",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-09-26T15:00:07.000Z"
-      },
-      {
-        "key": "cmjpadVj-Vk",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-06-29T12:00:12.000Z"
-      },
-      {
-        "key": "Q9yT68NytpA",
-        "name": "One more moon... Get your tickets for WERWULF now.",
-        "type": "Teaser",
-        "published_at": "2026-12-01T18:00:36.000Z"
-      }
-    ],
-    "popularity": 24.15,
-    "original_language": "en"
   },
   {
     "id": 1287520,
@@ -1804,44 +1918,6 @@
     "original_language": "en"
   },
   {
-    "id": 791523,
-    "title": "Wildwood",
-    "release_date": "2026-10-23",
-    "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-    "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-    "theatrical": true,
-    "trailer_published": "2026-11-19T18:00:05.000Z",
-    "videos": [
-      {
-        "key": "bJQGtSeLPII",
-        "name": "Final Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-16T12:30:01.000Z"
-      },
-      {
-        "key": "dtr5JL1zkiM",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-08-19T12:30:06.000Z"
-      },
-      {
-        "key": "POneS8h1jyU",
-        "name": "Official Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-05-13T12:29:57.000Z"
-      },
-      {
-        "key": "WUt70UreN0o",
-        "name": "Coffee Shop ASMR",
-        "type": "Teaser",
-        "published_at": "2026-11-19T18:00:05.000Z"
-      }
-    ],
-    "popularity": 65.17,
-    "original_language": "en"
-  },
-  {
     "id": 1384758,
     "title": "Ice Age: Boiling Point",
     "release_date": "2027-02-05",
@@ -1915,32 +1991,6 @@
       }
     ],
     "popularity": 97.84,
-    "original_language": "en"
-  },
-  {
-    "id": 1213643,
-    "title": "Killing Castro",
-    "release_date": "2026-12-11",
-    "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg",
-    "overview": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, all attempt to eliminate him by any means necessary.",
-    "theatrical": true,
-    "trailer_published": "2026-11-19T17:00:04.000Z",
-    "videos": [
-      {
-        "key": "cal1RfsmHUI",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-19T17:00:04.000Z"
-      },
-      {
-        "key": "QjQHkF_GyD8",
-        "name": "Teaser Trailer",
-        "type": "Teaser",
-        "published_at": "2026-11-12T17:00:01.000Z"
-      }
-    ],
-    "popularity": 15.01,
     "original_language": "en"
   },
   {
@@ -2341,32 +2391,6 @@
       }
     ],
     "popularity": 18.29,
-    "original_language": "en"
-  },
-  {
-    "id": 1532610,
-    "title": "INK",
-    "release_date": "2026-12-11",
-    "poster": "https://image.tmdb.org/t/p/w500/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
-    "overview": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
-    "theatrical": true,
-    "trailer_published": "2026-11-10T14:00:06.000Z",
-    "videos": [
-      {
-        "key": "-IK_cCkRqfU",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-10T14:00:06.000Z"
-      },
-      {
-        "key": "_LE1L4Huyys",
-        "name": "Official Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-02T13:00:31.000Z"
-      }
-    ],
-    "popularity": 10.57,
     "original_language": "en"
   },
   {
@@ -3237,7 +3261,7 @@
     "id": 1297467,
     "title": "The Exorcist: Martyrs",
     "release_date": "2027-03-12",
-    "poster": "https://image.tmdb.org/t/p/w500/nituVk6sSSyOk1Q3SWjs5DmefVU.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/po4sBLwLy5gFmJaVWumsOf3KU5a.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/sxQeWzikY9ybw2VRhPXcPz2ng76.jpg",
     "overview": "Thirteen years ago, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him.",
     "theatrical": true,
@@ -3534,6 +3558,32 @@
     "original_language": "en"
   },
   {
+    "id": 1473439,
+    "title": "Bad Lieutenant: Tokyo",
+    "release_date": "2027-03-05",
+    "poster": "https://image.tmdb.org/t/p/w500/gGa1VwPGiYEhEx8fLBUb7uTMVzs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/t935ImPiov88IxrFcMzfAtLfwmr.jpg",
+    "overview": "A corrupt gambler in the Metropolitan Police Force finds himself thrown into a tangled case after an enigmatic FBI agent arrives in Tokyo to investigate the disappearance of a politician\u2019s daughter.",
+    "theatrical": true,
+    "trailer_published": "2026-09-14T13:00:31.000Z",
+    "videos": [
+      {
+        "key": "WMjGxEqK9lQ",
+        "name": "Official Japanese Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-14T13:00:31.000Z"
+      },
+      {
+        "key": "brkTgfdmztk",
+        "name": "Official Teaser Trailer",
+        "type": "Teaser",
+        "published_at": "2026-08-03T21:00:20.000Z"
+      }
+    ],
+    "popularity": 2.87,
+    "original_language": "ja"
+  },
+  {
     "id": 1709585,
     "title": "Djinn Wedding",
     "release_date": "2026-11-06",
@@ -3808,26 +3858,6 @@
     ],
     "popularity": 1.07,
     "original_language": "en"
-  },
-  {
-    "id": 1695893,
-    "title": "Mobile Suit Gundam SEED FREEDOM ZERO",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/b3jkbA0cmpMQxxNh5bKrKNpq8Y8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/z6HZ6lLu37UEz6cYmbD3dF1Wo7Z.jpg",
-    "overview": "After the collapse of the Destiny Plan proposed by Dullindal, Cagalli has been working to bring about a peaceful new order by establishing a global peace monitoring agency called COMPS (pronounced \"Compass\"). In C.E.74, the great war is over but Shinn has yet to decide what course he should follow. When a mobile suit that survived many past battlefields is stolen from COMPS's temporary base on Onogoro Island, Shinn and his comrades once again throw themselves into battle.",
-    "theatrical": true,
-    "trailer_published": "2026-05-15T09:30:02.000Z",
-    "videos": [
-      {
-        "key": "3ciyh9S5fEI",
-        "name": "Coming to theaters in Japan",
-        "type": "Teaser",
-        "published_at": "2026-05-15T09:30:02.000Z"
-      }
-    ],
-    "popularity": 5.65,
-    "original_language": "ja"
   },
   {
     "id": 1466230,
