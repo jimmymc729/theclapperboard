@@ -7,7 +7,7 @@
     "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
     "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
     "theatrical": true,
-    "trailer_published": "2026-12-20T16:00:14.000Z",
+    "trailer_published": "2026-12-21T07:00:08.000Z",
     "videos": [
       {
         "key": "FjYzudbOzlY",
@@ -22,19 +22,39 @@
         "published_at": "2026-06-29T13:00:01.000Z"
       },
       {
+        "key": "xsSM_pEgrrQ",
+        "name": "This Party Is Just Getting Started",
+        "type": "Teaser",
+        "published_at": "2026-12-21T07:00:08.000Z"
+      },
+      {
         "key": "I9MymtFcXHA",
         "name": "Its Race Time",
         "type": "Teaser",
         "published_at": "2026-12-20T16:00:14.000Z"
-      },
-      {
-        "key": "Kw4nnPOMBNw",
-        "name": "Let it Drop",
-        "type": "Teaser",
-        "published_at": "2026-12-19T22:00:06.000Z"
       }
     ],
     "popularity": 27.95,
+    "original_language": "en"
+  },
+  {
+    "id": 1773266,
+    "title": "Barking All the Way",
+    "release_date": "2026-12-19",
+    "poster": "https://image.tmdb.org/t/p/w500/kPXPyz0SR419i4z7ow22PcPrxPp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4DSr16mAvrqkAcjFEv0CC9BiRwt.jpg",
+    "overview": "When a workaholic realtor returns home for Christmas, a mischievous dog brings her closer to her high school sweetheart, prompting her to reconsider her career ambitions.",
+    "theatrical": false,
+    "trailer_published": "2026-12-20T20:00:17.000Z",
+    "videos": [
+      {
+        "key": "xiTb_YvABYs",
+        "name": "Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-20T20:00:17.000Z"
+      }
+    ],
+    "popularity": 9.43,
     "original_language": "en"
   },
   {
@@ -342,7 +362,7 @@
     "title": "King",
     "release_date": "2026-12-24",
     "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/fpuW1P1myNIM4uRfyfgS8JEfLbi.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/tInyP783MTHruydmJMSo7mfag1U.jpg",
     "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
     "theatrical": true,
     "trailer_published": "2026-12-16T17:00:33.000Z",
@@ -483,6 +503,32 @@
       }
     ],
     "popularity": 18.34,
+    "original_language": "en"
+  },
+  {
+    "id": 1692422,
+    "title": "Rain Catcher",
+    "release_date": "2026-12-18",
+    "poster": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/zdeAOUIVg5fKrk973ywx3sZQQpX.jpg",
+    "overview": "In rainy, nocturnal London, photographer Miles obsessively captures unforgiving, morbid portraits of oblivious strangers. When not selling them, he shares them online as 'Rain Catcher'. But soon he notices something unsettling: a mysterious woman watching him and photographing him\u2014turning the lens back on Miles. As her gaze closes in, his world fractures\u2014his work is sabotaged, his name defamed, his loved ones endangered. Consumed by paranoia, he spirals into a dark, delirious obsession to uncover the truth behind her motives. Based on the 2018 short film of the same name.",
+    "theatrical": true,
+    "trailer_published": "2026-12-15T00:23:15.000Z",
+    "videos": [
+      {
+        "key": "SAhwKKe6M98",
+        "name": "The Watcher Trailer #1 (2026)",
+        "type": "Trailer",
+        "published_at": "2026-12-15T00:23:15.000Z"
+      },
+      {
+        "key": "P4A9U-Tejc4",
+        "name": "RAIN CATCHER - Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-30T15:25:23.000Z"
+      }
+    ],
+    "popularity": 10.69,
     "original_language": "en"
   },
   {
@@ -768,38 +814,6 @@
     ],
     "popularity": 13.01,
     "original_language": "ja"
-  },
-  {
-    "id": 1442761,
-    "title": "Slayground",
-    "release_date": "2027-01-29",
-    "poster": "https://image.tmdb.org/t/p/w500/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/lE9pX6hPaiwsKgomIHn4gFU150o.jpg",
-    "overview": "Scare-actor \"Metal Mike\" Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers with no memory of how they got there. As a state-wide manhunt closes in, he races to uncover the truth \u2014 even if the trail leads straight back to himself.",
-    "theatrical": true,
-    "trailer_published": "2026-12-09T13:45:14.000Z",
-    "videos": [
-      {
-        "key": "J1rximt1bEQ",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-12-09T13:45:14.000Z"
-      },
-      {
-        "key": "XsReYk7AqPg",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-10-20T13:00:34.000Z"
-      },
-      {
-        "key": "vQX4nA17MZE",
-        "name": "Official Promo",
-        "type": "Teaser",
-        "published_at": "2026-09-21T13:00:25.000Z"
-      }
-    ],
-    "popularity": 4.96,
-    "original_language": "en"
   },
   {
     "id": 1378760,
@@ -1188,38 +1202,6 @@
     "original_language": "en"
   },
   {
-    "id": 1642568,
-    "title": "The Last Temptation of Becky",
-    "release_date": "2026-11-04",
-    "poster": "https://image.tmdb.org/t/p/w500/nzSx9jiInWGWumMV1n1qyRqrpbq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/4IyYpwIUAkWE3CiUEg2YItc4mIv.jpg",
-    "overview": "Now working as a field agent for the CIA, Becky is sent undercover to Poland to infiltrate a family of innkeepers running a tourist venture at The Wolf's Lair, Hitler's WWII bunker. After learning that the father, Wilhelm Reuss, is on a mission to bring about the Fourth Reich, Becky takes matters into her own hands.",
-    "theatrical": true,
-    "trailer_published": "2026-12-03T18:06:46.000Z",
-    "videos": [
-      {
-        "key": "Fkqf-6S5V1Q",
-        "name": "UK Trailer",
-        "type": "Trailer",
-        "published_at": "2026-12-03T18:06:46.000Z"
-      },
-      {
-        "key": "aQrxHLuqJCk",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-07T03:34:02.000Z"
-      },
-      {
-        "key": "66_WEbhSuyo",
-        "name": "\u201cIntroducing Wilhelm\u201d First Look",
-        "type": "Teaser",
-        "published_at": "2026-09-29T19:36:14.000Z"
-      }
-    ],
-    "popularity": 6.29,
-    "original_language": "en"
-  },
-  {
     "id": 1859842,
     "title": "Gary Gulman: Grandiloquent",
     "release_date": "2026-12-18",
@@ -1257,32 +1239,6 @@
       }
     ],
     "popularity": 19.69,
-    "original_language": "en"
-  },
-  {
-    "id": 1520592,
-    "title": "River",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/6wg1yoSjhPZCTuTCJDYg97aB5Ar.jpg",
-    "overview": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
-    "theatrical": true,
-    "trailer_published": "2026-12-03T16:00:40.000Z",
-    "videos": [
-      {
-        "key": "KsIH4VIRoB4",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-12-03T16:00:40.000Z"
-      },
-      {
-        "key": "ox8lEnsxDag",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-12T15:00:02.000Z"
-      }
-    ],
-    "popularity": 5.1,
     "original_language": "en"
   },
   {
@@ -1625,7 +1581,7 @@
     "id": 1822888,
     "title": "The Chosen: The Three Kings",
     "release_date": "2026-12-14",
-    "poster": "https://image.tmdb.org/t/p/w500/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
     "overview": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
     "theatrical": false,
@@ -1683,7 +1639,7 @@
     "id": 1780021,
     "title": "Another Disaster Holiday",
     "release_date": "2026-12-16",
-    "poster": "https://image.tmdb.org/t/p/w500/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
     "overview": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
     "theatrical": false,
@@ -2758,26 +2714,6 @@
     "original_language": "tl"
   },
   {
-    "id": 1715686,
-    "title": "Mickey's Home Alone",
-    "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
-    "overview": "Looking forward to spending Christmas at home, Mickey's plans take a turn when Minnie surprises him and the gang with tickets to spend Christmas at a world-famous Ice Palace. In the morning rush to make it out the door, Mickey and Pluto are left behind and home alone. They find themselves protecting their home from two feisty villains, a raccoon and a weasel, who are after their Christmas dinner, while Minnie and the gang desperately try to make their way back home.",
-    "theatrical": false,
-    "trailer_published": "2026-11-03T16:30:34.000Z",
-    "videos": [
-      {
-        "key": "EtAQ-tzZI4E",
-        "name": "Special Trailer - Mickey and Pluto are Home Alone!",
-        "type": "Trailer",
-        "published_at": "2026-11-03T16:30:34.000Z"
-      }
-    ],
-    "popularity": 5.67,
-    "original_language": "en"
-  },
-  {
     "id": 1600653,
     "title": "The 12 Dates of Christmas",
     "release_date": "2026-11-06",
@@ -3017,6 +2953,26 @@
       }
     ],
     "popularity": 7.8,
+    "original_language": "en"
+  },
+  {
+    "id": 1644213,
+    "title": "Buried Secrets",
+    "release_date": "2027-02-09",
+    "poster": "https://image.tmdb.org/t/p/w500/qgaAkOMs0ZRdCyJrfsTVRQDo5Db.jpg",
+    "backdrop": "",
+    "overview": "\\When a girl goes missing on a treasure hunt, her sister and a group of friends assemble to locate her and find the buried treasure. But what they end up discovering is a centuries old Demon with sinister plans of his own.",
+    "theatrical": true,
+    "trailer_published": "2026-10-20T16:59:42.000Z",
+    "videos": [
+      {
+        "key": "v2lJ9Naxr8Q",
+        "name": "Buried Secrets | Official Trailer | Full Moon Features",
+        "type": "Trailer",
+        "published_at": "2026-10-20T16:59:42.000Z"
+      }
+    ],
+    "popularity": 5.67,
     "original_language": "en"
   },
   {
@@ -3382,26 +3338,6 @@
     "original_language": "en"
   },
   {
-    "id": 1630464,
-    "title": "Clarissa",
-    "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/nQefxlLdKtbyG5BG4buMB4khvhL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg",
-    "overview": "Across a single day in Lagos, Clarissa prepares to host a high society party at her home, as her complicated past begins to consume her, in the form of now-distant friends and loves from her youth. Simultaneously, Septimus, a young soldier, is haunted by his own memories of the horrors he has witnessed and endured. As perspectives traverse past and present, across the bourgeois and those too easily forgotten by society, a delicate portrait of contemporary Nigeria emerges.",
-    "theatrical": true,
-    "trailer_published": "2026-10-01T16:00:15.000Z",
-    "videos": [
-      {
-        "key": "sJAqmdXaM8U",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-01T16:00:15.000Z"
-      }
-    ],
-    "popularity": 5.91,
-    "original_language": "en"
-  },
-  {
     "id": 1571955,
     "title": "Collision Course",
     "release_date": "2026-10-30",
@@ -3598,30 +3534,24 @@
     "original_language": "en"
   },
   {
-    "id": 1473439,
-    "title": "Bad Lieutenant: Tokyo",
-    "release_date": "2027-03-05",
-    "poster": "https://image.tmdb.org/t/p/w500/gGa1VwPGiYEhEx8fLBUb7uTMVzs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/t935ImPiov88IxrFcMzfAtLfwmr.jpg",
-    "overview": "A corrupt gambler in the Metropolitan Police Force finds himself thrown into a tangled case after an enigmatic FBI agent arrives in Tokyo to investigate the disappearance of a politician\u2019s daughter.",
-    "theatrical": true,
-    "trailer_published": "2026-09-14T13:00:31.000Z",
+    "id": 1709585,
+    "title": "Djinn Wedding",
+    "release_date": "2026-11-06",
+    "poster": "https://image.tmdb.org/t/p/w500/becPKaTF5Ie7sPULH1dOT5HXj5T.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/fH9OLaT7XklOHNnWDVN3dRirbtX.jpg",
+    "overview": "When four estranged siblings reunite in their remote Anatolian village for their sister\u2019s wedding, long-buried memories begin to resurface. As the celebrations unfold, two of them are drawn back into the unbreakable bond they once shared. Family secrets slowly come to light, leading them on a journey through grief and the invisible ties between generations.",
+    "theatrical": false,
+    "trailer_published": "2026-09-10T08:53:49.000Z",
     "videos": [
       {
-        "key": "WMjGxEqK9lQ",
-        "name": "Official Japanese Trailer",
+        "key": "R07ae1wiPDU",
+        "name": "Official Trailer",
         "type": "Trailer",
-        "published_at": "2026-09-14T13:00:31.000Z"
-      },
-      {
-        "key": "brkTgfdmztk",
-        "name": "Official Teaser Trailer",
-        "type": "Teaser",
-        "published_at": "2026-08-03T21:00:20.000Z"
+        "published_at": "2026-09-10T08:53:49.000Z"
       }
     ],
-    "popularity": 2.87,
-    "original_language": "ja"
+    "popularity": 6.83,
+    "original_language": "tr"
   },
   {
     "id": 1408207,
@@ -3878,6 +3808,52 @@
     ],
     "popularity": 1.07,
     "original_language": "en"
+  },
+  {
+    "id": 1695893,
+    "title": "Mobile Suit Gundam SEED FREEDOM ZERO",
+    "release_date": "2027-01-15",
+    "poster": "https://image.tmdb.org/t/p/w500/b3jkbA0cmpMQxxNh5bKrKNpq8Y8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/z6HZ6lLu37UEz6cYmbD3dF1Wo7Z.jpg",
+    "overview": "After the collapse of the Destiny Plan proposed by Dullindal, Cagalli has been working to bring about a peaceful new order by establishing a global peace monitoring agency called COMPS (pronounced \"Compass\"). In C.E.74, the great war is over but Shinn has yet to decide what course he should follow. When a mobile suit that survived many past battlefields is stolen from COMPS's temporary base on Onogoro Island, Shinn and his comrades once again throw themselves into battle.",
+    "theatrical": true,
+    "trailer_published": "2026-05-15T09:30:02.000Z",
+    "videos": [
+      {
+        "key": "3ciyh9S5fEI",
+        "name": "Coming to theaters in Japan",
+        "type": "Teaser",
+        "published_at": "2026-05-15T09:30:02.000Z"
+      }
+    ],
+    "popularity": 5.65,
+    "original_language": "ja"
+  },
+  {
+    "id": 1466230,
+    "title": "Dante",
+    "release_date": "2027-02-03",
+    "poster": "https://image.tmdb.org/t/p/w500/h8HJcS2o1hYVOvxQ8sJsFk0nUOx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/t0j0cdNS2WQMxeVKpEsM4t9srCZ.jpg",
+    "overview": "10 million euros go missing and the prime suspect is forced to flee and ends up in the city dump. In the search for the truth, two heads clash \u2013 but what price friendship?",
+    "theatrical": true,
+    "trailer_published": "2026-04-28T22:00:06.000Z",
+    "videos": [
+      {
+        "key": "p9bUu1Uhhf0",
+        "name": "DANTE - Official trailer - International premiere at Annecy Filmfestival 2026!",
+        "type": "Trailer",
+        "published_at": "2026-04-28T22:00:06.000Z"
+      },
+      {
+        "key": "8kLwZ50-BtI",
+        "name": "BUFF 2026 - Dante Trailer",
+        "type": "Trailer",
+        "published_at": "2026-01-30T10:43:21.000Z"
+      }
+    ],
+    "popularity": 6.36,
+    "original_language": "sv"
   },
   {
     "id": 532652,
