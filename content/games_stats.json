@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "days": 30,
   "tracking_since": "2026-12-17",
   "formats": {
     "emoji": {
       "games": 50,
-      "views": 142,
+      "views": 144,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -15,7 +15,7 @@
     },
     "quote": {
       "games": 37,
-      "views": 126,
+      "views": 130,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -152,17 +152,6 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-dreamworks-movie-3-emoji": {
-      "format": "emoji",
-      "title": "Nine DreamWorks Movies In Three Emoji. Shrek Is The Easy One.",
-      "views": 7,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "guess-the-pixar-movie-3-emoji": {
       "format": "emoji",
       "title": "Name The Pixar Movie From Three Emoji. Toy Story Is The Easy One.",
@@ -240,9 +229,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-hitchcock-movie-from-3-emoji": {
+    "guess-the-dreamworks-movie-3-emoji": {
       "format": "emoji",
-      "title": "Eight Hitchcock Films In Three Emoji. The Birds Are The Giveaway.",
+      "title": "Nine DreamWorks Movies In Three Emoji. Shrek Is The Easy One.",
       "views": 5,
       "starts": 0,
       "finishes": 0,
@@ -251,9 +240,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-movie-from-famous-quote-2": {
-      "format": "quote",
-      "title": "Eight More Famous Movie Quotes. Round Two Is Where It Gets Real.",
+    "guess-the-hitchcock-movie-from-3-emoji": {
+      "format": "emoji",
+      "title": "Eight Hitchcock Films In Three Emoji. The Birds Are The Giveaway.",
       "views": 5,
       "starts": 0,
       "finishes": 0,
@@ -284,9 +273,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-denzel-washington-movies-3-emoji": {
+    "guess-spielberg-movie-3-emoji": {
       "format": "emoji",
-      "title": "Ten Denzel Movies In Three Emoji. Training Day Is Your Warm-Up.",
+      "title": "Ten Spielberg Movies In Three Emoji. You're Gonna Need A Bigger Brain.",
       "views": 4,
       "starts": 0,
       "finishes": 0,
@@ -295,9 +284,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-spielberg-movie-3-emoji": {
-      "format": "emoji",
-      "title": "Ten Spielberg Movies In Three Emoji. You're Gonna Need A Bigger Brain.",
+    "guess-the-action-movie-from-one-line": {
+      "format": "quote",
+      "title": "Eight Action Movie Lines. Name The Film Before Something Explodes.",
       "views": 4,
       "starts": 0,
       "finishes": 0,
@@ -320,6 +309,17 @@
     "guess-the-movie-from-a-zendaya-quote": {
       "format": "quote",
       "title": "One Zendaya Line, Four Choices. Six Rounds To Prove You're A Fan.",
+      "views": 4,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "guess-the-movie-from-famous-quote-2": {
+      "format": "quote",
+      "title": "Eight More Famous Movie Quotes. Round Two Is Where It Gets Real.",
       "views": 4,
       "starts": 0,
       "finishes": 0,
@@ -372,6 +372,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-the-superhero-movie-one-line": {
+      "format": "quote",
+      "title": "Ten Superhero Lines. Zero Character Names. Good Luck.",
+      "views": 4,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "guess-the-video-game-movie-3-emoji": {
       "format": "emoji",
       "title": "Eight Video Game Movies In Three Emoji. Press Start.",
@@ -387,6 +398,39 @@
       "format": "odd",
       "title": "Odd One Out: Eight Directors, Four Movies Each. Find The Imposter",
       "views": 4,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "will-smith-career-emoji": {
+      "format": "emoji",
+      "title": "Eight Will Smith Movies In Three Emoji. Gettin' Jiggy Is Optional.",
+      "views": 4,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "guess-brad-pitt-movies-from-3-emoji": {
+      "format": "emoji",
+      "title": "Ten Brad Pitt Movies In Emoji. Yes, You Can Talk About Fight Club.",
+      "views": 3,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "guess-denzel-washington-movies-3-emoji": {
+      "format": "emoji",
+      "title": "Ten Denzel Movies In Three Emoji. Training Day Is Your Warm-Up.",
+      "views": 3,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -460,9 +504,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-action-movie-from-one-line": {
+    "guess-the-80s-movie-one-line": {
       "format": "quote",
-      "title": "Eight Action Movie Lines. Name The Film Before Something Explodes.",
+      "title": "Nine 80s Movie Lines. Name The Film Before Doc Brown Hits 88.",
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -559,17 +603,6 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-superhero-movie-one-line": {
-      "format": "quote",
-      "title": "Ten Superhero Lines. Zero Character Names. Good Luck.",
-      "views": 3,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "rocky-franchise-emoji-game": {
       "format": "emoji",
       "title": "Six Rocky Movies, Three Emoji Each. Go The Distance.",
@@ -592,9 +625,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "which-cate-blanchett-character-are-you": {
+    "which-dicaprio-role-are-you": {
       "format": "quiz",
-      "title": "Queen, Goddess or T\u00e1r: Which Cate Blanchett Character Are You?",
+      "title": "Jack Dawson or Jordan Belfort? Which DiCaprio Role Are You?",
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -603,9 +636,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "which-dicaprio-role-are-you": {
+    "which-tom-cruise-character-are-you": {
       "format": "quiz",
-      "title": "Jack Dawson or Jordan Belfort? Which DiCaprio Role Are You?",
+      "title": "Ethan Hunt, Maverick or Les Grossman? Which Tom Cruise Are You?",
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -625,31 +658,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "will-smith-career-emoji": {
-      "format": "emoji",
-      "title": "Eight Will Smith Movies In Three Emoji. Gettin' Jiggy Is Optional.",
-      "views": 3,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "guess-animated-movie-iconic-line": {
       "format": "quote",
       "title": "Ten Animated Movie Lines. Name The Film Without Seeing A Single Frame.",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-brad-pitt-movies-from-3-emoji": {
-      "format": "emoji",
-      "title": "Ten Brad Pitt Movies In Emoji. Yes, You Can Talk About Fight Club.",
       "views": 2,
       "starts": 0,
       "finishes": 0,
@@ -680,6 +691,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-james-cameron-movie-3-emoji": {
+      "format": "emoji",
+      "title": "Eight James Cameron Movies In Three Emoji. Mind The Iceberg.",
+      "views": 2,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "guess-jim-carrey-movie-from-3-emoji": {
       "format": "emoji",
       "title": "Ten Jim Carrey Movies From Three Emoji. Somebody Stop Him.",
@@ -694,6 +716,17 @@
     "guess-keanu-reeves-movie-from-3-emoji": {
       "format": "emoji",
       "title": "Whoa. Eight Keanu Reeves Movies In Three Emoji Each.",
+      "views": 2,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "guess-marvel-movies-3-emoji": {
+      "format": "emoji",
+      "title": "Ten MCU Movies In Three Emoji. Snap Your Fingers If You Get Them All.",
       "views": 2,
       "starts": 0,
       "finishes": 0,
@@ -724,9 +757,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-80s-movie-one-line": {
+    "guess-the-courtroom-drama-one-line": {
       "format": "quote",
-      "title": "Nine 80s Movie Lines. Name The Film Before Doc Brown Hits 88.",
+      "title": "Order In The Court: Eight Courtroom Lines, Eight Movies To Name",
       "views": 2,
       "starts": 0,
       "finishes": 0,
@@ -735,9 +768,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-courtroom-drama-one-line": {
+    "guess-the-director-from-their-signature-style": {
       "format": "quote",
-      "title": "Order In The Court: Eight Courtroom Lines, Eight Movies To Name",
+      "title": "Six Directors, Described Only By Their Habits. Who's Who?",
       "views": 2,
       "starts": 0,
       "finishes": 0,
@@ -771,6 +804,17 @@
     "guess-the-movie-from-one-emoji": {
       "format": "emoji",
       "title": "Name The Movie From Three Emoji. Jaws Is The Easy One.",
+      "views": 2,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "guess-the-movie-samuel-l-jackson-line": {
+      "format": "quote",
+      "title": "Say It Again, Sam: Eight Samuel L. Jackson Lines To Place",
       "views": 2,
       "starts": 0,
       "finishes": 0,
@@ -834,6 +878,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-villeneuve-movie-emoji": {
+      "format": "emoji",
+      "title": "Denis Villeneuve's Films In Three Emoji Each. Sandworms Included.",
+      "views": 2,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "john-williams-scores-emoji-guessing-game": {
       "format": "emoji",
       "title": "Eight John Williams Scores In Three Emoji. Hum If It Helps.",
@@ -848,6 +903,17 @@
     "lotr-hobbit-emoji-game": {
       "format": "emoji",
       "title": "All Six Middle-earth Movies In Three Emoji. A Real Tolkien Fan Clears The Lot.",
+      "views": 2,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "which-cate-blanchett-character-are-you": {
+      "format": "quiz",
+      "title": "Queen, Goddess or T\u00e1r: Which Cate Blanchett Character Are You?",
       "views": 2,
       "starts": 0,
       "finishes": 0,
@@ -966,17 +1032,6 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "which-tom-cruise-character-are-you": {
-      "format": "quiz",
-      "title": "Ethan Hunt, Maverick or Les Grossman? Which Tom Cruise Are You?",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "which-tom-hanks-character-are-you": {
       "format": "quiz",
       "title": "Which Tom Hanks Character Would You Be When Disaster Hits?",
@@ -1010,28 +1065,6 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-james-cameron-movie-3-emoji": {
-      "format": "emoji",
-      "title": "Eight James Cameron Movies In Three Emoji. Mind The Iceberg.",
-      "views": 1,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-marvel-movies-3-emoji": {
-      "format": "emoji",
-      "title": "Ten MCU Movies In Three Emoji. Snap Your Fingers If You Get Them All.",
-      "views": 1,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "guess-star-wars-movie-from-one-line": {
       "format": "quote",
       "title": "One Line From Nine Star Wars Films. Which Episode Is It?",
@@ -1057,17 +1090,6 @@
     "guess-the-actor-from-their-breakout-role": {
       "format": "quote",
       "title": "Name The Star From The Role That Made Them. Six To Crack.",
-      "views": 1,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-the-director-from-their-signature-style": {
-      "format": "quote",
-      "title": "Six Directors, Described Only By Their Habits. Who's Who?",
       "views": 1,
       "starts": 0,
       "finishes": 0,
@@ -1123,17 +1145,6 @@
     "guess-the-movie-musical-lyric-line": {
       "format": "quote",
       "title": "Eight Movie Musical Moments In One Line Each. Name The Film.",
-      "views": 1,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-the-movie-samuel-l-jackson-line": {
-      "format": "quote",
-      "title": "Say It Again, Sam: Eight Samuel L. Jackson Lines To Place",
       "views": 1,
       "starts": 0,
       "finishes": 0,
@@ -1222,17 +1233,6 @@
     "guess-tom-hardy-movie-one-line": {
       "format": "quote",
       "title": "Eight Tom Hardy Lines. Can You Place Them All, Mumbles Included?",
-      "views": 1,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-villeneuve-movie-emoji": {
-      "format": "emoji",
-      "title": "Denis Villeneuve's Films In Three Emoji Each. Sandworms Included.",
       "views": 1,
       "starts": 0,
       "finishes": 0,
