@@ -1,4 +1,20 @@
 {
+ "2026-12-20": {
+  "title": "Black Panther: Wakanda Forever",
+  "year": 2022,
+  "director": "Ryan Coogler",
+  "cast": [
+   "Letitia Wright",
+   "Tenoch Huerta Mejía"
+  ],
+  "genres": [
+   "Action",
+   "Adventure",
+   "Science Fiction"
+  ],
+  "runtime": 162,
+  "studio": "Marvel Studios"
+ },
  "2026-12-19": {
   "title": "Skyfall",
   "year": 2012,
@@ -456,21 +472,5 @@
   ],
   "runtime": 157,
   "studio": "Lord Miller"
- },
- "2026-11-20": {
-  "title": "The Fifth Element",
-  "year": 1997,
-  "director": "Luc Besson",
-  "cast": [
-   "Bruce Willis",
-   "Milla Jovovich"
-  ],
-  "genres": [
-   "Science Fiction",
-   "Action",
-   "Adventure"
-  ],
-  "runtime": 126,
-  "studio": "Gaumont"
  }
 }
