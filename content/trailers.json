@@ -38,6 +38,44 @@
     "original_language": "en"
   },
   {
+    "id": 1003596,
+    "title": "Avengers: Doomsday",
+    "release_date": "2026-12-18",
+    "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+    "theatrical": true,
+    "trailer_published": "2026-12-20T22:00:24.000Z",
+    "videos": [
+      {
+        "key": "Wb8Tq_HD4E8",
+        "name": "Final Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-23T14:00:01.000Z"
+      },
+      {
+        "key": "X1aFkAkFASk",
+        "name": "Special Look",
+        "type": "Trailer",
+        "published_at": "2026-08-15T04:06:21.000Z"
+      },
+      {
+        "key": "irVNGjRFZGk",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-07-20T13:00:20.000Z"
+      },
+      {
+        "key": "xe_5-NJqp_8",
+        "name": "Stronger and better together.",
+        "type": "Teaser",
+        "published_at": "2026-12-20T22:00:24.000Z"
+      }
+    ],
+    "popularity": 1801.81,
+    "original_language": "en"
+  },
+  {
     "id": 1773266,
     "title": "Barking All the Way",
     "release_date": "2026-12-19",
@@ -93,44 +131,6 @@
       }
     ],
     "popularity": 429.73,
-    "original_language": "en"
-  },
-  {
-    "id": 1003596,
-    "title": "Avengers: Doomsday",
-    "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "theatrical": true,
-    "trailer_published": "2026-12-18T20:15:03.000Z",
-    "videos": [
-      {
-        "key": "Wb8Tq_HD4E8",
-        "name": "Final Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-23T14:00:01.000Z"
-      },
-      {
-        "key": "X1aFkAkFASk",
-        "name": "Special Look",
-        "type": "Trailer",
-        "published_at": "2026-08-15T04:06:21.000Z"
-      },
-      {
-        "key": "irVNGjRFZGk",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-07-20T13:00:20.000Z"
-      },
-      {
-        "key": "VGqKKe-68dE",
-        "name": "The countdown is over.",
-        "type": "Teaser",
-        "published_at": "2026-12-18T20:15:03.000Z"
-      }
-    ],
-    "popularity": 1801.81,
     "original_language": "en"
   },
   {
