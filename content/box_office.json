@@ -1,25 +1,40 @@
 {
-  "updated": "2026-12-17",
-  "weekend": "Dec 11-13, 2026",
-  "source": "https://www.boxofficemojo.com/weekend/2026W50/",
+  "updated": "2026-12-21",
+  "weekend": "Dec 18-20, 2026",
+  "source": "https://www.boxofficemojo.com/weekend/2026W51/",
   "movies": [
     {
       "rank": 1,
-      "title": "Zero A.D.: The Birth of Christ",
+      "title": "Avengers: Doomsday",
       "year": 2026,
       "cast": [
-        "Deva Cassel",
-        "Jamie Ward",
-        "Jim Caviezel",
-        "Sam Worthington",
-        "Ben Mendelsohn",
-        "Gael García Bernal",
-        "James Oliver Wheatley",
-        "Yahya Mahayni"
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Paul Rudd",
+        "Anthony Mackie",
+        "Florence Pugh",
+        "Vanessa Kirby"
       ]
     },
     {
       "rank": 2,
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Jason Momoa",
+        "Florence Pugh",
+        "Rebecca Ferguson",
+        "Isaach de Bankolé",
+        "Charlotte Rampling",
+        "Anya Taylor-Joy"
+      ]
+    },
+    {
+      "rank": 3,
       "title": "The Hunger Games: Sunrise on the Reaping",
       "year": 2026,
       "cast": [
@@ -34,7 +49,22 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "title": "Zero A.D.: The Birth of Christ",
+      "year": 2026,
+      "cast": [
+        "Deva Cassel",
+        "Jamie Ward",
+        "Jim Caviezel",
+        "Sam Worthington",
+        "Ben Mendelsohn",
+        "Gael García Bernal",
+        "James Oliver Wheatley",
+        "Yahya Mahayni"
+      ]
+    },
+    {
+      "rank": 5,
       "title": "Focker In-Law",
       "year": 2026,
       "cast": [
@@ -46,36 +76,6 @@
         "Beanie Feldstein",
         "Eduardo Franco",
         "Owen Wilson"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Hexed",
-      "year": 2026,
-      "cast": [
-        "Hailee Steinfeld",
-        "Rashida Jones",
-        "Jodie Foster",
-        "Walton Goggins",
-        "Henry Winkler",
-        "Dan Stevens",
-        "Brett Gelman",
-        "Tracey Ullman"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Ebenezer",
-      "year": 2026,
-      "cast": [
-        "Johnny Depp",
-        "Rupert Grint",
-        "Daisy Ridley",
-        "Ian McKellen",
-        "Andrea Riseborough",
-        "Sam Claflin",
-        "Tramell Tillman",
-        "Arthur Conti"
       ]
     }
   ]

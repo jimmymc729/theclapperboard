@@ -1,0 +1,60 @@
+{
+  "slug": "guess-the-year-90s-movie-posters",
+  "title": "Guess the Year: Seven 90s Movie Posters, Can You Place Each One?",
+  "dek": "The 1990s packed in more blockbusters than anyone remembers in order. Put each poster in its year.",
+  "category": "Games",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T12:10:32.936410+00:00",
+  "cover_image": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+  "year_guess": {
+    "intro": "One decade, seven posters you have seen a hundred times. Pick the year each film came out. Closer than you think is the whole trick.",
+    "movies": [
+      {
+        "title": "Home Alone",
+        "year": 1990,
+        "image": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg"
+      },
+      {
+        "title": "Jurassic Park",
+        "year": 1993,
+        "image": "https://image.tmdb.org/t/p/w500/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg"
+      },
+      {
+        "title": "Pulp Fiction",
+        "year": 1994,
+        "image": "https://image.tmdb.org/t/p/w500/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg"
+      },
+      {
+        "title": "Toy Story",
+        "year": 1995,
+        "image": "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg"
+      },
+      {
+        "title": "Independence Day",
+        "year": 1996,
+        "image": "https://image.tmdb.org/t/p/w500/p0BPQGSPoSa8Ml0DAf2mB2kCU0R.jpg"
+      },
+      {
+        "title": "Titanic",
+        "year": 1997,
+        "image": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg"
+      },
+      {
+        "title": "The Matrix",
+        "year": 1999,
+        "image": "https://image.tmdb.org/t/p/w500/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Box Office Mojo: Yearly Box Office",
+      "url": "https://www.boxofficemojo.com/year/"
+    },
+    {
+      "title": "The Numbers: Movie Release Calendar",
+      "url": "https://www.the-numbers.com/movies/"
+    }
+  ],
+  "related": []
+}
