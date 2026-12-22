@@ -1,4 +1,20 @@
 {
+ "2026-12-21": {
+  "title": "Oblivion",
+  "year": 2013,
+  "director": "Joseph Kosinski",
+  "cast": [
+   "Tom Cruise",
+   "Morgan Freeman"
+  ],
+  "genres": [
+   "Action",
+   "Science Fiction",
+   "Adventure"
+  ],
+  "runtime": 124,
+  "studio": "Universal Pictures"
+ },
  "2026-12-20": {
   "title": "Black Panther: Wakanda Forever",
   "year": 2022,
@@ -457,20 +473,5 @@
   ],
   "runtime": 89,
   "studio": "Walt Disney Pictures"
- },
- "2026-11-21": {
-  "title": "Project Hail Mary",
-  "year": 2026,
-  "director": "Phil Lord and Christopher Miller",
-  "cast": [
-   "Ryan Gosling",
-   "Sandra Hüller"
-  ],
-  "genres": [
-   "Science Fiction",
-   "Adventure"
-  ],
-  "runtime": 157,
-  "studio": "Lord Miller"
  }
 }

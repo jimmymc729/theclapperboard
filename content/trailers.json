@@ -124,7 +124,7 @@
         "published_at": "2026-06-30T15:01:59.000Z"
       }
     ],
-    "popularity": 5.37,
+    "popularity": 7.06,
     "original_language": "en"
   },
   {
@@ -208,7 +208,7 @@
     "title": "Avengers: Doomsday",
     "release_date": "2026-12-18",
     "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "theatrical": true,
     "trailer_published": "2026-12-20T22:00:24.000Z",
@@ -258,7 +258,7 @@
         "published_at": "2026-12-20T20:00:17.000Z"
       }
     ],
-    "popularity": 9.43,
+    "popularity": 7.91,
     "original_language": "en"
   },
   {
@@ -886,7 +886,7 @@
         "published_at": "2026-12-11T22:00:30.000Z"
       }
     ],
-    "popularity": 9.52,
+    "popularity": 9.64,
     "original_language": "en"
   },
   {
@@ -1014,7 +1014,7 @@
         "published_at": "2026-09-28T15:00:01.000Z"
       }
     ],
-    "popularity": 8.94,
+    "popularity": 8.63,
     "original_language": "en"
   },
   {
@@ -1222,7 +1222,7 @@
         "published_at": "2026-09-01T16:01:00.000Z"
       }
     ],
-    "popularity": 8.59,
+    "popularity": 9.35,
     "original_language": "en"
   },
   {
@@ -1338,7 +1338,7 @@
         "published_at": "2026-12-04T06:27:00.000Z"
       }
     ],
-    "popularity": 46.9,
+    "popularity": 47.41,
     "original_language": "hi"
   },
   {
@@ -1440,29 +1440,43 @@
     "original_language": "en"
   },
   {
-    "id": 1520592,
-    "title": "River",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/6wg1yoSjhPZCTuTCJDYg97aB5Ar.jpg",
-    "overview": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
-    "theatrical": true,
-    "trailer_published": "2026-12-03T16:00:40.000Z",
+    "id": 1827575,
+    "title": "Untold: One Giant Upset",
+    "release_date": "2026-12-21",
+    "poster": "https://image.tmdb.org/t/p/w500/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/xKfmRlZxkoXzgCIZKMMnGj5zPiO.jpg",
+    "overview": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
+    "theatrical": false,
+    "trailer_published": "2026-12-03T14:00:00.000Z",
     "videos": [
       {
-        "key": "KsIH4VIRoB4",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-12-03T16:00:40.000Z"
-      },
-      {
-        "key": "ox8lEnsxDag",
+        "key": "z2GG7kWp5P8",
         "name": "Official Trailer",
         "type": "Trailer",
-        "published_at": "2026-10-12T15:00:02.000Z"
+        "published_at": "2026-12-03T14:00:00.000Z"
       }
     ],
-    "popularity": 5.76,
+    "popularity": 6.59,
+    "original_language": "en"
+  },
+  {
+    "id": 1075981,
+    "title": "Visitation",
+    "release_date": "2027-01-29",
+    "poster": "https://image.tmdb.org/t/p/w500/g8rTLIm36lKW47zc8WKijA4XcQG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/xxNbg2VvZqnJzzXsVbKMJpnY0MU.jpg",
+    "overview": "14-year-old Maria is sent to live with Catholic nuns as her mother is dying. Her arrival at the convent turns sinister when one of her caretakers becomes enamored with her for all the wrong reasons.",
+    "theatrical": true,
+    "trailer_published": "2026-12-02T17:00:05.000Z",
+    "videos": [
+      {
+        "key": "1X66GJm6ZmQ",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-02T17:00:05.000Z"
+      }
+    ],
+    "popularity": 1.14,
     "original_language": "en"
   },
   {
@@ -1650,7 +1664,7 @@
         "published_at": "2026-11-30T19:02:32.000Z"
       }
     ],
-    "popularity": 8.24,
+    "popularity": 8.06,
     "original_language": "en"
   },
   {
@@ -1808,32 +1822,6 @@
     "original_language": "en"
   },
   {
-    "id": 1820399,
-    "title": "Sindure Jatra",
-    "release_date": "2026-12-11",
-    "poster": "https://image.tmdb.org/t/p/w500/uUfC1zguhyCkMoktUsmzys3WnuS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/wTH32G8JyrlwbLgotmOibx3STjh.jpg",
-    "overview": "A gambler risks his marriage by staking his wife in a high-stakes game, only to lose her and face a painful struggle for redemption as he confronts his addiction, pride, and the consequences of his actions.",
-    "theatrical": true,
-    "trailer_published": "2026-11-26T07:10:06.000Z",
-    "videos": [
-      {
-        "key": "wyAn2hE5Fgw",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-26T07:10:06.000Z"
-      },
-      {
-        "key": "Ej3jZHbK5gU",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-11-18T10:15:11.000Z"
-      }
-    ],
-    "popularity": 7.09,
-    "original_language": "ne"
-  },
-  {
     "id": 1780021,
     "title": "Another Disaster Holiday",
     "release_date": "2026-12-16",
@@ -1946,7 +1934,7 @@
         "published_at": "2026-11-05T12:59:33.000Z"
       }
     ],
-    "popularity": 8.45,
+    "popularity": 7.28,
     "original_language": "en"
   },
   {
@@ -2074,7 +2062,7 @@
         "published_at": "2026-11-19T17:00:23.000Z"
       }
     ],
-    "popularity": 97.84,
+    "popularity": 94.18,
     "original_language": "en"
   },
   {
@@ -2322,7 +2310,7 @@
         "published_at": "2026-09-23T13:00:02.000Z"
       }
     ],
-    "popularity": 156.58,
+    "popularity": 177.13,
     "original_language": "en"
   },
   {
@@ -2976,8 +2964,28 @@
         "published_at": "2026-10-26T23:00:00.000Z"
       }
     ],
-    "popularity": 9.05,
+    "popularity": 7.9,
     "original_language": "ja"
+  },
+  {
+    "id": 1496785,
+    "title": "Aadarsha Kutumbam House No 47",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
+    "overview": "A tight-knit family faces an unexpected crisis that threatens their bond, forcing them to re-evaluate their values and fight to stay united.",
+    "theatrical": false,
+    "trailer_published": "2026-10-26T10:35:04.000Z",
+    "videos": [
+      {
+        "key": "Eih78UP3dag",
+        "name": "Aadarsha Kutumbam - #AK47 - Official Trailer | Venkatesh, Srinidhi Shetty | Trivikram | Thaman S",
+        "type": "Trailer",
+        "published_at": "2026-10-26T10:35:04.000Z"
+      }
+    ],
+    "popularity": 9.84,
+    "original_language": "te"
   },
   {
     "id": 1266643,
@@ -3022,7 +3030,7 @@
         "published_at": "2026-10-20T14:00:12.000Z"
       }
     ],
-    "popularity": 8.15,
+    "popularity": 8.09,
     "original_language": "es"
   },
   {
@@ -3044,26 +3052,6 @@
     ],
     "popularity": 11.83,
     "original_language": "de"
-  },
-  {
-    "id": 1559980,
-    "title": "The Gospel of Christmas",
-    "release_date": "2026-11-11",
-    "poster": "https://image.tmdb.org/t/p/w500/ihbN6lNDXKe6w9xE6IBFMVF2Rkr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg",
-    "overview": "A struggling pastor moves his family to a troubled New York neighborhood, where they must save a neglected church from foreclosure before Christmas.",
-    "theatrical": false,
-    "trailer_published": "2026-10-16T14:00:00.000Z",
-    "videos": [
-      {
-        "key": "lXh2rNl2wdQ",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-16T14:00:00.000Z"
-      }
-    ],
-    "popularity": 6.25,
-    "original_language": "en"
   },
   {
     "id": 1122220,
@@ -3088,7 +3076,7 @@
         "published_at": "2026-10-15T14:00:02.000Z"
       }
     ],
-    "popularity": 1.95,
+    "popularity": 2.46,
     "original_language": "en"
   },
   {
@@ -3306,7 +3294,7 @@
         "published_at": "2026-08-05T10:00:04.000Z"
       }
     ],
-    "popularity": 59.71,
+    "popularity": 55.9,
     "original_language": "th"
   },
   {
@@ -3326,7 +3314,7 @@
         "published_at": "2026-10-06T13:00:00.000Z"
       }
     ],
-    "popularity": 9.67,
+    "popularity": 9.44,
     "original_language": "en"
   },
   {
@@ -3364,7 +3352,7 @@
         "published_at": "2025-07-01T16:00:29.000Z"
       }
     ],
-    "popularity": 59.53,
+    "popularity": 73.11,
     "original_language": "en"
   },
   {
@@ -3450,14 +3438,14 @@
         "published_at": "2026-09-24T00:14:03.000Z"
       }
     ],
-    "popularity": 1.86,
+    "popularity": 1.93,
     "original_language": "en"
   },
   {
     "id": 1389765,
     "title": "Batman: Knightfall Part 2: Knightquest",
     "release_date": "2026-12-15",
-    "poster": "https://image.tmdb.org/t/p/w500/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/fCzWH8gImd5oAmT5d89fPw66IsA.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
     "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
     "theatrical": false,
@@ -3534,7 +3522,7 @@
         "published_at": "2026-09-14T23:39:54.000Z"
       }
     ],
-    "popularity": 2.66,
+    "popularity": 2.49,
     "original_language": "en"
   },
   {
@@ -3586,7 +3574,7 @@
         "published_at": "2026-08-03T21:00:20.000Z"
       }
     ],
-    "popularity": 2.87,
+    "popularity": 2.92,
     "original_language": "ja"
   },
   {
@@ -3934,7 +3922,7 @@
         "published_at": "2025-08-05T21:02:26.000Z"
       }
     ],
-    "popularity": 1.19,
+    "popularity": 1.24,
     "original_language": "en"
   },
   {
