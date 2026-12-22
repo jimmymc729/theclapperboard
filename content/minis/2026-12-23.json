@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-23",
+  "grid": [
+    "BIG##",
+    "ARID#",
+    "NOVEL",
+    "#NEMO",
+    "##SIT"
+  ],
+  "across": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 0,
+      "answer": "BIG",
+      "clue": "1988 Tom Hanks comedy about a boy in a man's body"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 0,
+      "answer": "ARID",
+      "clue": "Dry, like the desert in Lawrence of Arabia"
+    },
+    {
+      "n": 6,
+      "row": 2,
+      "col": 0,
+      "answer": "NOVEL",
+      "clue": "Book a movie is often adapted from"
+    },
+    {
+      "n": 8,
+      "row": 3,
+      "col": 1,
+      "answer": "NEMO",
+      "clue": "Finding ___ (2003 Pixar hit)"
+    },
+    {
+      "n": 9,
+      "row": 4,
+      "col": 2,
+      "answer": "SIT",
+      "clue": "Command given to a dog"
+    }
+  ],
+  "down": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 0,
+      "answer": "BAN",
+      "clue": "What a censor might do to a film"
+    },
+    {
+      "n": 2,
+      "row": 0,
+      "col": 1,
+      "answer": "IRON",
+      "clue": "___ Man (2008 Marvel film)"
+    },
+    {
+      "n": 3,
+      "row": 0,
+      "col": 2,
+      "answer": "GIVES",
+      "clue": "Hands over"
+    },
+    {
+      "n": 5,
+      "row": 1,
+      "col": 3,
+      "answer": "DEMI",
+      "clue": "Moore of Ghost"
+    },
+    {
+      "n": 7,
+      "row": 2,
+      "col": 4,
+      "answer": "LOT",
+      "clue": "Studio space where sets are built"
+    }
+  ]
+}
