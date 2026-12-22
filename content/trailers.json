@@ -7,7 +7,7 @@
     "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
     "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
     "theatrical": true,
-    "trailer_published": "2026-12-21T16:42:00.000Z",
+    "trailer_published": "2026-12-21T21:00:06.000Z",
     "videos": [
       {
         "key": "FjYzudbOzlY",
@@ -22,19 +22,19 @@
         "published_at": "2026-06-29T13:00:01.000Z"
       },
       {
+        "key": "R_nNJ36X5a8",
+        "name": "One Angry Family!",
+        "type": "Teaser",
+        "published_at": "2026-12-21T21:00:06.000Z"
+      },
+      {
         "key": "D9HQfesZzuI",
         "name": "Get Your Tickets Now",
         "type": "Teaser",
         "published_at": "2026-12-21T16:42:00.000Z"
-      },
-      {
-        "key": "z3Mh3oDS48g",
-        "name": "Too Much Paprika",
-        "type": "Teaser",
-        "published_at": "2026-12-21T13:00:06.000Z"
       }
     ],
-    "popularity": 27.95,
+    "popularity": 31.52,
     "original_language": "en"
   },
   {
@@ -60,7 +60,7 @@
         "published_at": "2026-10-09T22:31:45.000Z"
       }
     ],
-    "popularity": 7.43,
+    "popularity": 9.88,
     "original_language": "en"
   },
   {
@@ -92,7 +92,39 @@
         "published_at": "2026-11-12T17:00:01.000Z"
       }
     ],
-    "popularity": 15.01,
+    "popularity": 14.43,
+    "original_language": "en"
+  },
+  {
+    "id": 1718699,
+    "title": "Not Alone",
+    "release_date": "2027-04-16",
+    "poster": "https://image.tmdb.org/t/p/w500/9HqA8Hxwd7KNs6ttYqRbXtYHLpv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/pu9qQUWDfWdp50Cy6sz9Apd9K7P.jpg",
+    "overview": "While preparing for a revolutionary space launch, Joe, an introverted rocket mechanic, and Fran, a brilliant astro-botanist, spark an unexpected romance\u2014only for three runaway aliens to crash-land in Joe\u2019s home, looking for a ride back to the stars.",
+    "theatrical": true,
+    "trailer_published": "2026-12-21T15:00:10.000Z",
+    "videos": [
+      {
+        "key": "pBfsgvaLN0M",
+        "name": "Final Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-21T15:00:10.000Z"
+      },
+      {
+        "key": "XP4GCk7IcuY",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-09T15:58:32.000Z"
+      },
+      {
+        "key": "wtUdmUTNbO4",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-30T15:01:59.000Z"
+      }
+    ],
+    "popularity": 5.37,
     "original_language": "en"
   },
   {
@@ -130,7 +162,7 @@
         "published_at": "2026-11-10T13:00:19.000Z"
       }
     ],
-    "popularity": 15.11,
+    "popularity": 15.29,
     "original_language": "en"
   },
   {
@@ -168,7 +200,7 @@
         "published_at": "2026-12-21T09:57:42.000Z"
       }
     ],
-    "popularity": 10.57,
+    "popularity": 11.74,
     "original_language": "en"
   },
   {
@@ -176,7 +208,7 @@
     "title": "Avengers: Doomsday",
     "release_date": "2026-12-18",
     "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "theatrical": true,
     "trailer_published": "2026-12-20T22:00:24.000Z",
@@ -206,7 +238,7 @@
         "published_at": "2026-12-20T22:00:24.000Z"
       }
     ],
-    "popularity": 1801.81,
+    "popularity": 1651.35,
     "original_language": "en"
   },
   {
@@ -264,7 +296,7 @@
         "published_at": "2026-12-19T17:00:03.000Z"
       }
     ],
-    "popularity": 429.73,
+    "popularity": 400.51,
     "original_language": "en"
   },
   {
@@ -302,7 +334,7 @@
         "published_at": "2026-12-14T14:45:04.000Z"
       }
     ],
-    "popularity": 24.15,
+    "popularity": 25.74,
     "original_language": "en"
   },
   {
@@ -340,7 +372,45 @@
         "published_at": "2026-12-18T16:20:34.000Z"
       }
     ],
-    "popularity": 7.36,
+    "popularity": 7.07,
+    "original_language": "en"
+  },
+  {
+    "id": 1078446,
+    "title": "Violent Night 2",
+    "release_date": "2026-12-04",
+    "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+    "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he\u2019ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+    "theatrical": true,
+    "trailer_published": "2026-12-18T16:08:38.000Z",
+    "videos": [
+      {
+        "key": "FmM2giDwLAE",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-08-04T15:00:15.000Z"
+      },
+      {
+        "key": "QmoeocwAqOw",
+        "name": "The halls have been decked.",
+        "type": "Teaser",
+        "published_at": "2026-12-18T16:08:38.000Z"
+      },
+      {
+        "key": "1yOuq4aKuhs",
+        "name": "Shaking things up this Christmas.",
+        "type": "Teaser",
+        "published_at": "2026-12-15T17:33:59.000Z"
+      },
+      {
+        "key": "-7tEve3ocA8",
+        "name": "Unwrap the action.",
+        "type": "Teaser",
+        "published_at": "2026-12-13T12:00:39.000Z"
+      }
+    ],
+    "popularity": 24.4,
     "original_language": "en"
   },
   {
@@ -360,7 +430,7 @@
         "published_at": "2026-12-18T06:56:22.000Z"
       }
     ],
-    "popularity": 9.84,
+    "popularity": 11.19,
     "original_language": "hi"
   },
   {
@@ -398,7 +468,7 @@
         "published_at": "2026-11-16T23:00:05.000Z"
       }
     ],
-    "popularity": 6.81,
+    "popularity": 7.04,
     "original_language": "en"
   },
   {
@@ -462,7 +532,7 @@
         "published_at": "2026-12-16T16:00:38.000Z"
       }
     ],
-    "popularity": 6.21,
+    "popularity": 6.35,
     "original_language": "en"
   },
   {
@@ -610,7 +680,7 @@
         "published_at": "2026-12-15T17:00:06.000Z"
       }
     ],
-    "popularity": 4.41,
+    "popularity": 4.01,
     "original_language": "en"
   },
   {
@@ -648,7 +718,7 @@
         "published_at": "2026-11-17T17:00:38.000Z"
       }
     ],
-    "popularity": 4.29,
+    "popularity": 4.39,
     "original_language": "en"
   },
   {
@@ -700,7 +770,7 @@
         "published_at": "2026-06-30T15:25:23.000Z"
       }
     ],
-    "popularity": 10.69,
+    "popularity": 12.41,
     "original_language": "en"
   },
   {
@@ -720,7 +790,7 @@
         "published_at": "2026-12-14T17:00:32.000Z"
       }
     ],
-    "popularity": 22.73,
+    "popularity": 18.25,
     "original_language": "en"
   },
   {
@@ -758,7 +828,7 @@
         "published_at": "2026-12-08T20:02:25.000Z"
       }
     ],
-    "popularity": 14.38,
+    "popularity": 13.85,
     "original_language": "en"
   },
   {
@@ -854,7 +924,7 @@
         "published_at": "2026-12-10T20:00:04.000Z"
       }
     ],
-    "popularity": 131.11,
+    "popularity": 127.22,
     "original_language": "en"
   },
   {
@@ -912,7 +982,7 @@
         "published_at": "2026-12-10T16:02:15.000Z"
       }
     ],
-    "popularity": 7.93,
+    "popularity": 7.83,
     "original_language": "en"
   },
   {
@@ -964,7 +1034,7 @@
         "published_at": "2026-12-09T17:00:12.000Z"
       }
     ],
-    "popularity": 0.76,
+    "popularity": 1.0,
     "original_language": "en"
   },
   {
@@ -984,7 +1054,7 @@
         "published_at": "2026-12-09T13:59:46.000Z"
       }
     ],
-    "popularity": 13.01,
+    "popularity": 12.42,
     "original_language": "ja"
   },
   {
@@ -1036,7 +1106,7 @@
         "published_at": "2025-05-09T16:00:12.000Z"
       }
     ],
-    "popularity": 10.57,
+    "popularity": 10.05,
     "original_language": "en"
   },
   {
@@ -1088,7 +1158,7 @@
         "published_at": "2026-12-07T17:00:28.000Z"
       }
     ],
-    "popularity": 7.03,
+    "popularity": 7.0,
     "original_language": "en"
   },
   {
@@ -1156,44 +1226,6 @@
     "original_language": "en"
   },
   {
-    "id": 1078446,
-    "title": "Violent Night 2",
-    "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-    "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he\u2019ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-    "theatrical": true,
-    "trailer_published": "2026-12-06T12:00:36.000Z",
-    "videos": [
-      {
-        "key": "FmM2giDwLAE",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-08-04T15:00:15.000Z"
-      },
-      {
-        "key": "rnAi2_5h_N8",
-        "name": "Naughty never looked so festive",
-        "type": "Teaser",
-        "published_at": "2026-12-06T12:00:36.000Z"
-      },
-      {
-        "key": "DJbeTa3-olk",
-        "name": "Unwrap chaos this Christmas.",
-        "type": "Teaser",
-        "published_at": "2026-12-05T12:00:33.000Z"
-      },
-      {
-        "key": "BMe515JCwDc",
-        "name": "Last Words",
-        "type": "Teaser",
-        "published_at": "2026-12-04T12:02:28.000Z"
-      }
-    ],
-    "popularity": 24.35,
-    "original_language": "en"
-  },
-  {
     "id": 1567605,
     "title": "Ebenezer",
     "release_date": "2026-11-13",
@@ -1228,7 +1260,7 @@
         "published_at": "2026-12-05T14:00:02.000Z"
       }
     ],
-    "popularity": 50.42,
+    "popularity": 53.82,
     "original_language": "en"
   },
   {
@@ -1286,7 +1318,7 @@
         "published_at": "2026-11-06T14:03:15.000Z"
       }
     ],
-    "popularity": 13.28,
+    "popularity": 13.25,
     "original_language": "en"
   },
   {
@@ -1364,7 +1396,7 @@
         "published_at": "2026-09-29T19:36:14.000Z"
       }
     ],
-    "popularity": 6.29,
+    "popularity": 6.37,
     "original_language": "en"
   },
   {
@@ -1384,7 +1416,7 @@
         "published_at": "2026-12-03T18:00:36.000Z"
       }
     ],
-    "popularity": 11.67,
+    "popularity": 10.24,
     "original_language": "en"
   },
   {
@@ -1404,27 +1436,33 @@
         "published_at": "2026-12-03T17:23:57.000Z"
       }
     ],
-    "popularity": 19.69,
+    "popularity": 19.36,
     "original_language": "en"
   },
   {
-    "id": 1075981,
-    "title": "Visitation",
-    "release_date": "2027-01-29",
-    "poster": "https://image.tmdb.org/t/p/w500/g8rTLIm36lKW47zc8WKijA4XcQG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/xxNbg2VvZqnJzzXsVbKMJpnY0MU.jpg",
-    "overview": "14-year-old Maria is sent to live with Catholic nuns as her mother is dying. Her arrival at the convent turns sinister when one of her caretakers becomes enamored with her for all the wrong reasons.",
+    "id": 1520592,
+    "title": "River",
+    "release_date": "2027-01-15",
+    "poster": "https://image.tmdb.org/t/p/w500/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/6wg1yoSjhPZCTuTCJDYg97aB5Ar.jpg",
+    "overview": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
     "theatrical": true,
-    "trailer_published": "2026-12-02T17:00:05.000Z",
+    "trailer_published": "2026-12-03T16:00:40.000Z",
     "videos": [
       {
-        "key": "1X66GJm6ZmQ",
+        "key": "KsIH4VIRoB4",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-12-03T16:00:40.000Z"
+      },
+      {
+        "key": "ox8lEnsxDag",
         "name": "Official Trailer",
         "type": "Trailer",
-        "published_at": "2026-12-02T17:00:05.000Z"
+        "published_at": "2026-10-12T15:00:02.000Z"
       }
     ],
-    "popularity": 1.07,
+    "popularity": 5.76,
     "original_language": "en"
   },
   {
@@ -1444,7 +1482,7 @@
         "published_at": "2026-12-02T17:00:00.000Z"
       }
     ],
-    "popularity": 11.36,
+    "popularity": 10.7,
     "original_language": "en"
   },
   {
@@ -1502,7 +1540,7 @@
         "published_at": "2026-12-02T10:30:00.000Z"
       }
     ],
-    "popularity": 37.12,
+    "popularity": 32.75,
     "original_language": "ta"
   },
   {
@@ -1528,7 +1566,7 @@
         "published_at": "2026-12-01T17:41:52.000Z"
       }
     ],
-    "popularity": 8.07,
+    "popularity": 8.56,
     "original_language": "en"
   },
   {
@@ -1554,7 +1592,7 @@
         "published_at": "2026-11-23T16:07:45.000Z"
       }
     ],
-    "popularity": 11.92,
+    "popularity": 10.83,
     "original_language": "en"
   },
   {
@@ -1708,7 +1746,7 @@
         "published_at": "2026-04-26T14:29:09.000Z"
       }
     ],
-    "popularity": 38.74,
+    "popularity": 35.68,
     "original_language": "en"
   },
   {
@@ -1734,7 +1772,7 @@
         "published_at": "2026-11-09T21:24:50.000Z"
       }
     ],
-    "popularity": 16.45,
+    "popularity": 18.52,
     "original_language": "en"
   },
   {
@@ -1766,7 +1804,7 @@
         "published_at": "2026-11-27T10:30:34.000Z"
       }
     ],
-    "popularity": 51.34,
+    "popularity": 52.46,
     "original_language": "en"
   },
   {
@@ -1792,7 +1830,7 @@
         "published_at": "2026-11-18T10:15:11.000Z"
       }
     ],
-    "popularity": 6.05,
+    "popularity": 7.09,
     "original_language": "ne"
   },
   {
@@ -1812,7 +1850,7 @@
         "published_at": "2026-11-25T09:00:00.000Z"
       }
     ],
-    "popularity": 12.27,
+    "popularity": 11.85,
     "original_language": "en"
   },
   {
@@ -1882,7 +1920,7 @@
         "published_at": "2026-11-01T18:16:54.000Z"
       }
     ],
-    "popularity": 10.87,
+    "popularity": 10.72,
     "original_language": "en"
   },
   {
@@ -1960,7 +1998,7 @@
         "published_at": "2026-08-11T15:00:01.000Z"
       }
     ],
-    "popularity": 6.44,
+    "popularity": 7.15,
     "original_language": "en"
   },
   {
@@ -2082,7 +2120,7 @@
         "published_at": "2026-11-18T20:15:13.000Z"
       }
     ],
-    "popularity": 6.85,
+    "popularity": 7.15,
     "original_language": "fr"
   },
   {
@@ -2120,7 +2158,7 @@
         "published_at": "2026-11-11T23:00:34.000Z"
       }
     ],
-    "popularity": 20.86,
+    "popularity": 19.24,
     "original_language": "en"
   },
   {
@@ -2140,7 +2178,7 @@
         "published_at": "2026-11-17T22:05:51.000Z"
       }
     ],
-    "popularity": 6.32,
+    "popularity": 5.61,
     "original_language": "en"
   },
   {
@@ -2160,7 +2198,7 @@
         "published_at": "2026-11-16T18:30:33.000Z"
       }
     ],
-    "popularity": 6.76,
+    "popularity": 6.42,
     "original_language": "en"
   },
   {
@@ -2180,7 +2218,7 @@
         "published_at": "2026-11-16T16:00:01.000Z"
       }
     ],
-    "popularity": 44.77,
+    "popularity": 43.92,
     "original_language": "en"
   },
   {
@@ -2212,7 +2250,7 @@
         "published_at": "2026-10-01T10:00:05.000Z"
       }
     ],
-    "popularity": 43.31,
+    "popularity": 38.65,
     "original_language": "th"
   },
   {
@@ -2232,7 +2270,7 @@
         "published_at": "2026-11-13T08:29:34.000Z"
       }
     ],
-    "popularity": 7.39,
+    "popularity": 7.42,
     "original_language": "te"
   },
   {
@@ -2310,7 +2348,7 @@
         "published_at": "2026-07-28T13:00:12.000Z"
       }
     ],
-    "popularity": 7.72,
+    "popularity": 8.13,
     "original_language": "en"
   },
   {
@@ -2330,7 +2368,7 @@
         "published_at": "2026-11-12T06:59:32.000Z"
       }
     ],
-    "popularity": 6.49,
+    "popularity": 5.49,
     "original_language": "hi"
   },
   {
@@ -2370,7 +2408,7 @@
         "published_at": "2026-11-10T17:00:08.000Z"
       }
     ],
-    "popularity": 6.92,
+    "popularity": 7.28,
     "original_language": "en"
   },
   {
@@ -2390,7 +2428,7 @@
         "published_at": "2026-11-10T16:44:50.000Z"
       }
     ],
-    "popularity": 6.91,
+    "popularity": 7.2,
     "original_language": "en"
   },
   {
@@ -2462,7 +2500,7 @@
         "published_at": "2026-11-09T16:00:33.000Z"
       }
     ],
-    "popularity": 4.11,
+    "popularity": 4.37,
     "original_language": "en"
   },
   {
@@ -2514,7 +2552,7 @@
         "published_at": "2026-11-08T00:25:08.000Z"
       }
     ],
-    "popularity": 13.91,
+    "popularity": 14.24,
     "original_language": "en"
   },
   {
@@ -2546,7 +2584,7 @@
         "published_at": "2026-08-26T20:55:34.000Z"
       }
     ],
-    "popularity": 26.52,
+    "popularity": 26.9,
     "original_language": "en"
   },
   {
@@ -2584,7 +2622,7 @@
         "published_at": "2026-10-30T18:00:05.000Z"
       }
     ],
-    "popularity": 17.93,
+    "popularity": 18.54,
     "original_language": "en"
   },
   {
@@ -2624,7 +2662,7 @@
         "published_at": "2026-11-05T15:01:39.000Z"
       }
     ],
-    "popularity": 6.89,
+    "popularity": 10.17,
     "original_language": "en"
   },
   {
@@ -2682,7 +2720,7 @@
         "published_at": "2026-06-16T16:01:06.000Z"
       }
     ],
-    "popularity": 40.35,
+    "popularity": 38.44,
     "original_language": "en"
   },
   {
@@ -2740,7 +2778,7 @@
         "published_at": "2026-11-04T17:05:16.000Z"
       }
     ],
-    "popularity": 16.52,
+    "popularity": 14.57,
     "original_language": "en"
   },
   {
@@ -2760,7 +2798,7 @@
         "published_at": "2026-11-04T13:59:51.000Z"
       }
     ],
-    "popularity": 6.45,
+    "popularity": 6.26,
     "original_language": "en"
   },
   {
@@ -2780,7 +2818,7 @@
         "published_at": "2026-11-04T11:23:26.000Z"
       }
     ],
-    "popularity": 13.42,
+    "popularity": 12.99,
     "original_language": "tl"
   },
   {
@@ -2846,7 +2884,7 @@
         "published_at": "2026-10-30T16:00:04.000Z"
       }
     ],
-    "popularity": 17.28,
+    "popularity": 15.88,
     "original_language": "fr"
   },
   {
@@ -2898,7 +2936,7 @@
         "published_at": "2026-09-09T12:00:00.000Z"
       }
     ],
-    "popularity": 15.44,
+    "popularity": 14.35,
     "original_language": "en"
   },
   {
@@ -2918,7 +2956,7 @@
         "published_at": "2026-10-27T12:59:55.000Z"
       }
     ],
-    "popularity": 13.56,
+    "popularity": 13.07,
     "original_language": "en"
   },
   {
@@ -2940,26 +2978,6 @@
     ],
     "popularity": 9.05,
     "original_language": "ja"
-  },
-  {
-    "id": 1496785,
-    "title": "Aadarsha Kutumbam House No 47",
-    "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
-    "overview": "A tight-knit family faces an unexpected crisis that threatens their bond, forcing them to re-evaluate their values and fight to stay united.",
-    "theatrical": false,
-    "trailer_published": "2026-10-26T10:35:04.000Z",
-    "videos": [
-      {
-        "key": "Eih78UP3dag",
-        "name": "Aadarsha Kutumbam - #AK47 - Official Trailer | Venkatesh, Srinidhi Shetty | Trivikram | Thaman S",
-        "type": "Trailer",
-        "published_at": "2026-10-26T10:35:04.000Z"
-      }
-    ],
-    "popularity": 9.84,
-    "original_language": "te"
   },
   {
     "id": 1266643,
@@ -2985,26 +3003,6 @@
       }
     ],
     "popularity": 3.01,
-    "original_language": "en"
-  },
-  {
-    "id": 1644213,
-    "title": "Buried Secrets",
-    "release_date": "2027-02-09",
-    "poster": "https://image.tmdb.org/t/p/w500/qgaAkOMs0ZRdCyJrfsTVRQDo5Db.jpg",
-    "backdrop": "",
-    "overview": "\\When a girl goes missing on a treasure hunt, her sister and a group of friends assemble to locate her and find the buried treasure. But what they end up discovering is a centuries old Demon with sinister plans of his own.",
-    "theatrical": true,
-    "trailer_published": "2026-10-20T16:59:42.000Z",
-    "videos": [
-      {
-        "key": "v2lJ9Naxr8Q",
-        "name": "Buried Secrets | Official Trailer | Full Moon Features",
-        "type": "Trailer",
-        "published_at": "2026-10-20T16:59:42.000Z"
-      }
-    ],
-    "popularity": 5.67,
     "original_language": "en"
   },
   {
@@ -3044,8 +3042,28 @@
         "published_at": "2026-10-19T13:00:31.000Z"
       }
     ],
-    "popularity": 12.14,
+    "popularity": 11.83,
     "original_language": "de"
+  },
+  {
+    "id": 1559980,
+    "title": "The Gospel of Christmas",
+    "release_date": "2026-11-11",
+    "poster": "https://image.tmdb.org/t/p/w500/ihbN6lNDXKe6w9xE6IBFMVF2Rkr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg",
+    "overview": "A struggling pastor moves his family to a troubled New York neighborhood, where they must save a neglected church from foreclosure before Christmas.",
+    "theatrical": false,
+    "trailer_published": "2026-10-16T14:00:00.000Z",
+    "videos": [
+      {
+        "key": "lXh2rNl2wdQ",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-16T14:00:00.000Z"
+      }
+    ],
+    "popularity": 6.25,
+    "original_language": "en"
   },
   {
     "id": 1122220,
@@ -3090,7 +3108,7 @@
         "published_at": "2026-10-15T14:00:00.000Z"
       }
     ],
-    "popularity": 19.87,
+    "popularity": 16.72,
     "original_language": "en"
   },
   {
@@ -3116,7 +3134,7 @@
         "published_at": "2026-09-17T13:00:02.000Z"
       }
     ],
-    "popularity": 31.08,
+    "popularity": 30.52,
     "original_language": "en"
   },
   {
@@ -3142,7 +3160,7 @@
         "published_at": "2026-02-03T13:39:22.000Z"
       }
     ],
-    "popularity": 6.47,
+    "popularity": 6.13,
     "original_language": "hi"
   },
   {
@@ -3162,7 +3180,7 @@
         "published_at": "2026-10-14T14:00:00.000Z"
       }
     ],
-    "popularity": 28.71,
+    "popularity": 28.09,
     "original_language": "en"
   },
   {
@@ -3182,7 +3200,7 @@
         "published_at": "2026-10-13T12:52:34.000Z"
       }
     ],
-    "popularity": 6.42,
+    "popularity": 5.29,
     "original_language": "fr"
   },
   {
@@ -3222,7 +3240,7 @@
         "published_at": "2026-10-12T14:00:00.000Z"
       }
     ],
-    "popularity": 22.94,
+    "popularity": 22.64,
     "original_language": "en"
   },
   {
@@ -3262,7 +3280,7 @@
         "published_at": "2026-10-11T03:25:16.000Z"
       }
     ],
-    "popularity": 22.33,
+    "popularity": 19.38,
     "original_language": "en"
   },
   {
@@ -3366,7 +3384,7 @@
         "published_at": "2026-09-30T13:00:00.000Z"
       }
     ],
-    "popularity": 6.59,
+    "popularity": 6.31,
     "original_language": "es"
   },
   {
@@ -3386,7 +3404,7 @@
         "published_at": "2026-09-25T13:00:03.000Z"
       }
     ],
-    "popularity": 2.89,
+    "popularity": 3.08,
     "original_language": "en"
   },
   {
@@ -3496,7 +3514,7 @@
         "published_at": "2026-06-02T13:00:02.000Z"
       }
     ],
-    "popularity": 44.08,
+    "popularity": 38.73,
     "original_language": "en"
   },
   {
@@ -3588,7 +3606,7 @@
         "published_at": "2026-09-10T08:53:49.000Z"
       }
     ],
-    "popularity": 6.83,
+    "popularity": 7.16,
     "original_language": "tr"
   },
   {
@@ -3620,7 +3638,7 @@
         "published_at": "2025-04-02T15:56:07.000Z"
       }
     ],
-    "popularity": 33.33,
+    "popularity": 32.42,
     "original_language": "en"
   },
   {
@@ -3700,7 +3718,7 @@
         "published_at": "2026-08-19T12:07:41.000Z"
       }
     ],
-    "popularity": 16.03,
+    "popularity": 16.32,
     "original_language": "en"
   },
   {
@@ -3720,7 +3738,7 @@
         "published_at": "2026-08-15T03:04:26.000Z"
       }
     ],
-    "popularity": 0.83,
+    "popularity": 0.78,
     "original_language": "en"
   },
   {
@@ -3740,7 +3758,7 @@
         "published_at": "2026-07-15T17:00:06.000Z"
       }
     ],
-    "popularity": 18.12,
+    "popularity": 17.21,
     "original_language": "en"
   },
   {
@@ -3766,7 +3784,7 @@
         "published_at": "2025-12-07T03:34:37.000Z"
       }
     ],
-    "popularity": 7.58,
+    "popularity": 7.5,
     "original_language": "en"
   },
   {
@@ -3844,7 +3862,7 @@
         "published_at": "2026-02-21T17:00:28.000Z"
       }
     ],
-    "popularity": 1.07,
+    "popularity": 1.33,
     "original_language": "en"
   },
   {
@@ -3870,7 +3888,7 @@
         "published_at": "2026-01-30T10:43:21.000Z"
       }
     ],
-    "popularity": 6.36,
+    "popularity": 5.68,
     "original_language": "sv"
   },
   {
@@ -3896,7 +3914,7 @@
         "published_at": "2025-05-15T17:00:52.000Z"
       }
     ],
-    "popularity": 4.87,
+    "popularity": 4.56,
     "original_language": "en"
   },
   {
@@ -3956,7 +3974,7 @@
         "published_at": "2020-10-28T11:46:27.000Z"
       }
     ],
-    "popularity": 0.49,
+    "popularity": 0.53,
     "original_language": "en"
   }
 ]
