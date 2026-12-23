@@ -55,7 +55,7 @@
     },
     "quiz": {
       "games": 36,
-      "views": 40,
+      "views": 42,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -361,6 +361,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "which-dicaprio-role-are-you": {
+      "format": "quiz",
+      "title": "Jack Dawson or Jordan Belfort? Which DiCaprio Role Are You?",
+      "views": 4,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "will-smith-career-emoji": {
       "format": "emoji",
       "title": "Eight Will Smith Movies In Three Emoji. Gettin' Jiggy Is Optional.",
@@ -515,9 +526,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "which-dicaprio-role-are-you": {
+    "which-christopher-nolan-protagonist-are-you": {
       "format": "quiz",
-      "title": "Jack Dawson or Jordan Belfort? Which DiCaprio Role Are You?",
+      "title": "Cobb, Cooper or Leonard? Which Nolan Protagonist Are You?",
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -804,17 +815,6 @@
     "which-cate-blanchett-character-are-you": {
       "format": "quiz",
       "title": "Queen, Goddess or T\u00e1r: Which Cate Blanchett Character Are You?",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "which-christopher-nolan-protagonist-are-you": {
-      "format": "quiz",
-      "title": "Cobb, Cooper or Leonard? Which Nolan Protagonist Are You?",
       "views": 2,
       "starts": 0,
       "finishes": 0,

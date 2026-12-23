@@ -1,4 +1,20 @@
 {
+ "2026-12-22": {
+  "title": "Mr. & Mrs. Smith",
+  "year": 2005,
+  "director": "Doug Liman",
+  "cast": [
+   "Brad Pitt",
+   "Angelina Jolie"
+  ],
+  "genres": [
+   "Action",
+   "Comedy",
+   "Drama"
+  ],
+  "runtime": 120,
+  "studio": "Regency Enterprises"
+ },
  "2026-12-21": {
   "title": "Oblivion",
   "year": 2013,
@@ -457,21 +473,5 @@
   ],
   "runtime": 130,
   "studio": "Warner Bros. Pictures"
- },
- "2026-11-22": {
-  "title": "The Lion King",
-  "year": 1994,
-  "director": "Roger Allers and Rob Minkoff",
-  "cast": [
-   "Matthew Broderick",
-   "Moira Kelly"
-  ],
-  "genres": [
-   "Animation",
-   "Family",
-   "Drama"
-  ],
-  "runtime": 89,
-  "studio": "Walt Disney Pictures"
  }
 }
