@@ -38,6 +38,44 @@
     "original_language": "en"
   },
   {
+    "id": 1425859,
+    "title": "Remain",
+    "release_date": "2027-02-05",
+    "poster": "https://image.tmdb.org/t/p/w500/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/v7kL3an4ornAOWOxZucZilfTDbR.jpg",
+    "overview": "When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
+    "theatrical": true,
+    "trailer_published": "2026-12-22T18:00:04.000Z",
+    "videos": [
+      {
+        "key": "Fso81Ypg9T4",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-16T20:00:07.000Z"
+      },
+      {
+        "key": "5QnO32kzJfc",
+        "name": "A love story that leaves you guessing.",
+        "type": "Teaser",
+        "published_at": "2026-12-22T18:00:04.000Z"
+      },
+      {
+        "key": "yHh_UCF1HrY",
+        "name": "Are you worried? You should be.",
+        "type": "Teaser",
+        "published_at": "2026-12-17T20:00:07.000Z"
+      },
+      {
+        "key": "E0jdGy43VaE",
+        "name": "She\u2019s hard to figure out.",
+        "type": "Teaser",
+        "published_at": "2026-12-11T17:00:18.000Z"
+      }
+    ],
+    "popularity": 7.25,
+    "original_language": "en"
+  },
+  {
     "id": 1170608,
     "title": "Dune: Part Three",
     "release_date": "2026-12-18",
@@ -80,7 +118,7 @@
     "title": "The Legend of Zelda",
     "release_date": "2027-04-30",
     "poster": "https://image.tmdb.org/t/p/w500/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/gzbrMVQqpDjkAbuea8tTVpoBMjH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/rQZ8OYKeZFFMktP2t1vhfPd89cr.jpg",
     "overview": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
     "theatrical": true,
     "trailer_published": "2026-12-22T14:15:19.000Z",
@@ -460,44 +498,6 @@
     "original_language": "hi"
   },
   {
-    "id": 1425859,
-    "title": "Remain",
-    "release_date": "2027-02-05",
-    "poster": "https://image.tmdb.org/t/p/w500/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/v7kL3an4ornAOWOxZucZilfTDbR.jpg",
-    "overview": "When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
-    "theatrical": true,
-    "trailer_published": "2026-12-17T20:00:07.000Z",
-    "videos": [
-      {
-        "key": "Fso81Ypg9T4",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-16T20:00:07.000Z"
-      },
-      {
-        "key": "yHh_UCF1HrY",
-        "name": "Are you worried? You should be.",
-        "type": "Teaser",
-        "published_at": "2026-12-17T20:00:07.000Z"
-      },
-      {
-        "key": "E0jdGy43VaE",
-        "name": "She\u2019s hard to figure out.",
-        "type": "Teaser",
-        "published_at": "2026-12-11T17:00:18.000Z"
-      },
-      {
-        "key": "V7f0cMdPdCQ",
-        "name": "Close enough to touch.",
-        "type": "Teaser",
-        "published_at": "2026-11-16T23:00:05.000Z"
-      }
-    ],
-    "popularity": 7.25,
-    "original_language": "en"
-  },
-  {
     "id": 1260649,
     "title": "Jumanji: Open World",
     "release_date": "2026-12-25",
@@ -618,6 +618,32 @@
     ],
     "popularity": 19.87,
     "original_language": "hi"
+  },
+  {
+    "id": 1287365,
+    "title": "The Liberation",
+    "release_date": "2026-11-06",
+    "poster": "https://image.tmdb.org/t/p/w500/dZC9oWiakzwuh2Sce3Fdh9jz0mf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9hrTg5I0cH4kCtlEfdtsb9krxtS.jpg",
+    "overview": "Rita is entranced by the mesmeric Leader and renounces her family to embrace the world of the enigmatic Harmonia commune. Her daughters Ella and Jo put everything on the line to infiltrate the cult and bring their mother home. Yet, once immersed in the commune, they find themselves inexorably drawn into the Leader\u2019s labyrinthine web of psycho-spiritual manipulation.",
+    "theatrical": true,
+    "trailer_published": "2026-12-16T17:00:20.000Z",
+    "videos": [
+      {
+        "key": "eXcX529XiJE",
+        "name": "THE LIBERATION Trailer | TIFF",
+        "type": "Trailer",
+        "published_at": "2026-12-16T17:00:20.000Z"
+      },
+      {
+        "key": "L3FUDA_I-BQ",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-02T21:31:25.000Z"
+      }
+    ],
+    "popularity": 5.81,
+    "original_language": "en"
   },
   {
     "id": 1372443,
@@ -1006,24 +1032,36 @@
     "original_language": "en"
   },
   {
-    "id": 1566920,
-    "title": "The Apothecary Diaries: The Late Lady's Treasure",
-    "release_date": "2027-03-26",
-    "poster": "https://image.tmdb.org/t/p/w500/2EqHHvFwcJLG1cxJTTLwefO3dfT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/yOUg48i59CeX4Qd20ItYi8lTAW2.jpg",
-    "overview": "The emperor gives Jinshi an order: He must grant the final wish of a concubine who passed away five years ago by returning her to her homeland. In order to return her to her family, Jinshi examines the remains, only to discover that they're in pristine condition. To solve the mystery of the remains, Jinshi drags Maomao along on a journey to Binan-shu, the southern province ruled by the Bi clan. Maomao is excited to see herbs and medicines she has never seen before, but tensions are high in the area, as pirates are viciously trying to find the treasure their late leader hid away. On the day of the concubine's funeral, a huge incident occurs, triggering a chain of events that nobody could see coming.",
+    "id": 1442761,
+    "title": "Slayground",
+    "release_date": "2027-01-29",
+    "poster": "https://image.tmdb.org/t/p/w500/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/lE9pX6hPaiwsKgomIHn4gFU150o.jpg",
+    "overview": "Scare-actor \"Metal Mike\" Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers with no memory of how they got there. As a state-wide manhunt closes in, he races to uncover the truth \u2014 even if the trail leads straight back to himself.",
     "theatrical": true,
-    "trailer_published": "2026-12-09T13:59:46.000Z",
+    "trailer_published": "2026-12-09T13:45:14.000Z",
     "videos": [
       {
-        "key": "mHyNNFpttJE",
-        "name": "Official Trailer [Subtitled]",
+        "key": "J1rximt1bEQ",
+        "name": "Official Trailer",
         "type": "Trailer",
-        "published_at": "2026-12-09T13:59:46.000Z"
+        "published_at": "2026-12-09T13:45:14.000Z"
+      },
+      {
+        "key": "XsReYk7AqPg",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-10-20T13:00:34.000Z"
+      },
+      {
+        "key": "vQX4nA17MZE",
+        "name": "Official Promo",
+        "type": "Teaser",
+        "published_at": "2026-09-21T13:00:25.000Z"
       }
     ],
-    "popularity": 11.24,
-    "original_language": "ja"
+    "popularity": 4.97,
+    "original_language": "en"
   },
   {
     "id": 1378760,
@@ -1075,6 +1113,38 @@
       }
     ],
     "popularity": 9.83,
+    "original_language": "en"
+  },
+  {
+    "id": 1124006,
+    "title": "Lords of War",
+    "release_date": "2027-01-22",
+    "poster": "https://image.tmdb.org/t/p/w500/4hcXS1P9oZtchKgRfAOjDA2MyP1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/bi09GxFu3SezbZI35IRi9XOuxaK.jpg",
+    "overview": "Yuri Orlov, the world's most famous arms dealer, discovers that he has a son, Anton who is trying to outdo his father by raising an army of mercenaries to fight in America's Middle Eastern conflicts, triggering a father-son rivalry.",
+    "theatrical": true,
+    "trailer_published": "2026-12-08T15:54:25.000Z",
+    "videos": [
+      {
+        "key": "Bk4i7i-HsVk",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-08T15:54:25.000Z"
+      },
+      {
+        "key": "3HPNGrjd4fk",
+        "name": "Official Teaser #2",
+        "type": "Teaser",
+        "published_at": "2026-11-11T15:55:19.000Z"
+      },
+      {
+        "key": "6ANmtY7Xtwg",
+        "name": "Official Teaser #1",
+        "type": "Teaser",
+        "published_at": "2026-11-04T15:55:13.000Z"
+      }
+    ],
+    "popularity": 4.73,
     "original_language": "en"
   },
   {
@@ -1272,32 +1342,6 @@
     "original_language": "hi"
   },
   {
-    "id": 1268053,
-    "title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
-    "release_date": "2027-01-21",
-    "poster": "https://image.tmdb.org/t/p/w500/lLoL2xtH0STFTIBvmN0PGaQILyg.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/htMaNPQfNvtbOJf1VY0pliSHMqu.jpg",
-    "overview": "Fifteen years after Pooh, Tigger, and Rabbit are captured and turned into attractions for the sinister Woozles Circus, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother\u2019s disappearance to the circus, Momo and her best friend Billie take jobs inside the bizarre traveling show to uncover the truth.  Behind the bright lights and carnival magic, they discover a nightmare: the circus hides monstrous half-human creatures, violent secrets, and a trail of missing victims. As Pooh and the others struggle under cruel captivity, their bloodthirsty instincts begin to resurface, turning the carnival into a slaughterhouse.  Trapped inside a deadly world of twisted fairy tales and brutal horrors, Momo must unravel the connection between her mother and the circus before she and Billie become the next victims of the Woozles\u2019 terrifying show.",
-    "theatrical": true,
-    "trailer_published": "2026-12-04T03:00:36.000Z",
-    "videos": [
-      {
-        "key": "VpayIL-9kg4",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-12-04T03:00:36.000Z"
-      },
-      {
-        "key": "swcW56xOU3o",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-28T20:33:29.000Z"
-      }
-    ],
-    "popularity": 5.28,
-    "original_language": "en"
-  },
-  {
     "id": 1642568,
     "title": "The Last Temptation of Becky",
     "release_date": "2026-11-04",
@@ -1393,46 +1437,6 @@
       }
     ],
     "popularity": 5.91,
-    "original_language": "en"
-  },
-  {
-    "id": 1827575,
-    "title": "Untold: One Giant Upset",
-    "release_date": "2026-12-21",
-    "poster": "https://image.tmdb.org/t/p/w500/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/xKfmRlZxkoXzgCIZKMMnGj5zPiO.jpg",
-    "overview": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
-    "theatrical": false,
-    "trailer_published": "2026-12-03T14:00:00.000Z",
-    "videos": [
-      {
-        "key": "z2GG7kWp5P8",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-12-03T14:00:00.000Z"
-      }
-    ],
-    "popularity": 7.44,
-    "original_language": "en"
-  },
-  {
-    "id": 1075981,
-    "title": "Visitation",
-    "release_date": "2027-01-29",
-    "poster": "https://image.tmdb.org/t/p/w500/g8rTLIm36lKW47zc8WKijA4XcQG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/xxNbg2VvZqnJzzXsVbKMJpnY0MU.jpg",
-    "overview": "14-year-old Maria is sent to live with Catholic nuns as her mother is dying. Her arrival at the convent turns sinister when one of her caretakers becomes enamored with her for all the wrong reasons.",
-    "theatrical": true,
-    "trailer_published": "2026-12-02T17:00:05.000Z",
-    "videos": [
-      {
-        "key": "1X66GJm6ZmQ",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-12-02T17:00:05.000Z"
-      }
-    ],
-    "popularity": 0.95,
     "original_language": "en"
   },
   {
@@ -1563,26 +1567,6 @@
       }
     ],
     "popularity": 10.67,
-    "original_language": "en"
-  },
-  {
-    "id": 701244,
-    "title": "The Take",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9kBIW4o8xE137IE6XbLdnxXlgTn.jpg",
-    "overview": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
-    "theatrical": true,
-    "trailer_published": "2026-12-01T14:00:00.000Z",
-    "videos": [
-      {
-        "key": "XR0zx5NUu-I",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-12-01T14:00:00.000Z"
-      }
-    ],
-    "popularity": 5.55,
     "original_language": "en"
   },
   {
@@ -2531,7 +2515,7 @@
     "id": 1457866,
     "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
     "release_date": "2026-11-25",
-    "poster": "https://image.tmdb.org/t/p/w500/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
     "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
     "theatrical": true,
@@ -2751,26 +2735,6 @@
       }
     ],
     "popularity": 13.97,
-    "original_language": "en"
-  },
-  {
-    "id": 1780407,
-    "title": "Snoopy Presents: 12 Days of Snoopy",
-    "release_date": "2026-11-12",
-    "poster": "https://image.tmdb.org/t/p/w500/9wZAvvAZgwp2Lxbhjkp9N6HHJBm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
-    "overview": "Eager to get off Santa's naughty list, Snoopy goes all out to be the nicest beagle in town.",
-    "theatrical": false,
-    "trailer_published": "2026-11-04T13:59:51.000Z",
-    "videos": [
-      {
-        "key": "xUQh-Yj__bA",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-04T13:59:51.000Z"
-      }
-    ],
-    "popularity": 5.69,
     "original_language": "en"
   },
   {
@@ -3150,24 +3114,24 @@
     "original_language": "en"
   },
   {
-    "id": 1805774,
-    "title": "Hold On, Pain Ends",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/4MR4F9fusZ7Yi7V8XFX4bUJvtKh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/mm6H2AIv2w1CNtMSjx4jTXvtMzn.jpg",
-    "overview": "Ben Mayforth redefines adaptive climbing in his intense pursuit of 5.13.",
-    "theatrical": true,
-    "trailer_published": "2026-10-13T19:18:12.000Z",
+    "id": 1421967,
+    "title": "Violette",
+    "release_date": "2026-12-09",
+    "poster": "https://image.tmdb.org/t/p/w500/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
+    "overview": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
+    "theatrical": false,
+    "trailer_published": "2026-10-13T12:52:34.000Z",
     "videos": [
       {
-        "key": "KJ345dGPHJk",
-        "name": "Reel Rock 20 Official Trailer",
+        "key": "ibCmP-OqBdQ",
+        "name": "Official Teaser Trailer [Subtitled]",
         "type": "Trailer",
-        "published_at": "2026-10-13T19:18:12.000Z"
+        "published_at": "2026-10-13T12:52:34.000Z"
       }
     ],
-    "popularity": 5.17,
-    "original_language": "en"
+    "popularity": 6.5,
+    "original_language": "fr"
   },
   {
     "id": 1506401,
@@ -3208,26 +3172,6 @@
     ],
     "popularity": 22.07,
     "original_language": "en"
-  },
-  {
-    "id": 1727549,
-    "title": "Haunted Carnival",
-    "release_date": "2026-12-25",
-    "poster": "https://image.tmdb.org/t/p/w500/aqDl3kIe4hKadA53kzND8HKCcSr.jpg",
-    "backdrop": "",
-    "overview": "As the carnival turns into a death trap, the guests must survive challenges while carnival freaks hunt every single one of them.",
-    "theatrical": true,
-    "trailer_published": "2026-10-12T04:45:14.000Z",
-    "videos": [
-      {
-        "key": "Tp5lPQd02A8",
-        "name": "HAUNTED CARNIVAL Official Teaser | #MMFF2026 | THIS CHRISTMAS IN CINEMAS NATIONWIDE",
-        "type": "Teaser",
-        "published_at": "2026-10-12T04:45:14.000Z"
-      }
-    ],
-    "popularity": 5.44,
-    "original_language": "tl"
   },
   {
     "id": 1767284,
@@ -3296,6 +3240,26 @@
     "original_language": "en"
   },
   {
+    "id": 1870103,
+    "title": "Transfervindue",
+    "release_date": "2027-03-04",
+    "poster": "https://image.tmdb.org/t/p/w500/bbDE5YuXAFi1Rj0IA0q56cjx4VQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/k2C03ZKtLiMQmhQODxUdpgDxgSG.jpg",
+    "overview": "When the young DJ star Lea is diagnosed with incurable cancer, she retreats to the utopian hospice Magnolia, a sanctuary designed to relieve the dying of societal pressure and expectations from their loved ones. Seeking refuge from the pain of losing, Lea shuts out her family and forms a friendship with fellow young patient, Mikkel. But memories of her past keep pulling her back to the life she is trying to leave behind and in the brief window between life and death, Lea must find the strength to both love and let go",
+    "theatrical": true,
+    "trailer_published": "2026-10-06T08:00:02.000Z",
+    "videos": [
+      {
+        "key": "hya7_-MFiWU",
+        "name": "TRANSFERVINDUE trailer - biografpremiere 4. marts 2027",
+        "type": "Trailer",
+        "published_at": "2026-10-06T08:00:02.000Z"
+      }
+    ],
+    "popularity": 5.77,
+    "original_language": "da"
+  },
+  {
     "id": 1117898,
     "title": "The Cat in the Hat",
     "release_date": "2026-11-06",
@@ -3331,26 +3295,6 @@
       }
     ],
     "popularity": 80.19,
-    "original_language": "en"
-  },
-  {
-    "id": 1630464,
-    "title": "Clarissa",
-    "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/nQefxlLdKtbyG5BG4buMB4khvhL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg",
-    "overview": "Across a single day in Lagos, Clarissa prepares to host a high society party at her home, as her complicated past begins to consume her, in the form of now-distant friends and loves from her youth. Simultaneously, Septimus, a young soldier, is haunted by his own memories of the horrors he has witnessed and endured. As perspectives traverse past and present, across the bourgeois and those too easily forgotten by society, a delicate portrait of contemporary Nigeria emerges.",
-    "theatrical": true,
-    "trailer_published": "2026-10-01T16:00:15.000Z",
-    "videos": [
-      {
-        "key": "sJAqmdXaM8U",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-01T16:00:15.000Z"
-      }
-    ],
-    "popularity": 5.51,
     "original_language": "en"
   },
   {
@@ -3662,6 +3606,26 @@
     "original_language": "en"
   },
   {
+    "id": 1585239,
+    "title": "Club Kid",
+    "release_date": "2026-11-06",
+    "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
+    "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+    "theatrical": true,
+    "trailer_published": "2026-08-19T12:07:41.000Z",
+    "videos": [
+      {
+        "key": "guKEdb_iRXw",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-08-19T12:07:41.000Z"
+      }
+    ],
+    "popularity": 41.94,
+    "original_language": "en"
+  },
+  {
     "id": 1647603,
     "title": "Ghost Market",
     "release_date": "2028-03-10",
@@ -3768,6 +3732,26 @@
     "original_language": "en"
   },
   {
+    "id": 1000843,
+    "title": "Titanic Ocean",
+    "release_date": "2027-01-28",
+    "poster": "https://image.tmdb.org/t/p/w500/1tv0zJ5fPtvll6VX1dZLtLTP7dJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/nafaHRX4H386m7GXQYmt9wtDrFR.jpg",
+    "overview": "Kyoko, a young Japanese girl training to become a professional mermaid, is saved by her coach's mouth-to-mouth \"kiss of life\". Desire awakens within her, she finds her mermaid voice and discovers the devastating effects of her singing, which will lead her to face the other side of the world.",
+    "theatrical": true,
+    "trailer_published": "2026-06-23T16:12:12.000Z",
+    "videos": [
+      {
+        "key": "7rQnibjmPDc",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-23T16:12:12.000Z"
+      }
+    ],
+    "popularity": 4.69,
+    "original_language": "ja"
+  },
+  {
     "id": 421892,
     "title": "Shrek 5",
     "release_date": "2027-06-30",
@@ -3800,30 +3784,70 @@
     "original_language": "en"
   },
   {
-    "id": 1280608,
-    "title": "Evil Dead Wrath",
-    "release_date": "2028-04-07",
-    "poster": "https://image.tmdb.org/t/p/w500/r10fSbmxDipJG6VOyt9nkX3zEbx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/xkDrNYTcQgq6TFnx5mfQapMXmPA.jpg",
-    "overview": "Plot TBA. A prequel to the first film, set in 1972.",
+    "id": 645708,
+    "title": "Dragon",
+    "release_date": "2027-06-10",
+    "poster": "https://image.tmdb.org/t/p/w500/qKQEdXj8OFqMjj000RmlU7qQHWR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/t2hndJt7z8hg2UfUxqy6M1he3x7.jpg",
+    "overview": "Set in 1967 around International Opium Trade by Afghan Trading Company and Golden Trading Company",
     "theatrical": true,
-    "trailer_published": "2026-06-03T06:32:00.000Z",
+    "trailer_published": "2026-05-22T14:00:16.000Z",
     "videos": [
       {
-        "key": "kuo-9_g2KN0",
-        "name": "Evil Dead Wrath wraps filming",
+        "key": "FlOzIM7Yov4",
+        "name": "Dragon Glimpse - Telugu | NTR | Anil Kapoor | Rukmini Vasanth | Ravi Basrur | Prashanth Neel",
         "type": "Teaser",
-        "published_at": "2026-06-03T06:32:00.000Z"
-      },
-      {
-        "key": "LqeBxZZFx-M",
-        "name": "Evil Dead Wrath has begun its bloody production.",
-        "type": "Teaser",
-        "published_at": "2026-02-21T17:00:28.000Z"
+        "published_at": "2026-05-22T14:00:16.000Z"
       }
     ],
-    "popularity": 1.04,
-    "original_language": "en"
+    "popularity": 5.74,
+    "original_language": "te"
+  },
+  {
+    "id": 1695893,
+    "title": "Mobile Suit Gundam SEED FREEDOM ZERO",
+    "release_date": "2027-01-15",
+    "poster": "https://image.tmdb.org/t/p/w500/b3jkbA0cmpMQxxNh5bKrKNpq8Y8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/z6HZ6lLu37UEz6cYmbD3dF1Wo7Z.jpg",
+    "overview": "After the collapse of the Destiny Plan proposed by Dullindal, Cagalli has been working to bring about a peaceful new order by establishing a global peace monitoring agency called COMPS (pronounced \"Compass\"). In C.E.74, the great war is over but Shinn has yet to decide what course he should follow. When a mobile suit that survived many past battlefields is stolen from COMPS's temporary base on Onogoro Island, Shinn and his comrades once again throw themselves into battle.",
+    "theatrical": true,
+    "trailer_published": "2026-05-15T09:30:02.000Z",
+    "videos": [
+      {
+        "key": "3ciyh9S5fEI",
+        "name": "Coming to theaters in Japan",
+        "type": "Teaser",
+        "published_at": "2026-05-15T09:30:02.000Z"
+      }
+    ],
+    "popularity": 5.01,
+    "original_language": "ja"
+  },
+  {
+    "id": 1466230,
+    "title": "Dante",
+    "release_date": "2027-02-03",
+    "poster": "https://image.tmdb.org/t/p/w500/h8HJcS2o1hYVOvxQ8sJsFk0nUOx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/t0j0cdNS2WQMxeVKpEsM4t9srCZ.jpg",
+    "overview": "10 million euros go missing and the prime suspect is forced to flee and ends up in the city dump. In the search for the truth, two heads clash \u2013 but what price friendship?",
+    "theatrical": true,
+    "trailer_published": "2026-04-28T22:00:06.000Z",
+    "videos": [
+      {
+        "key": "p9bUu1Uhhf0",
+        "name": "DANTE - Official trailer - International premiere at Annecy Filmfestival 2026!",
+        "type": "Trailer",
+        "published_at": "2026-04-28T22:00:06.000Z"
+      },
+      {
+        "key": "8kLwZ50-BtI",
+        "name": "BUFF 2026 - Dante Trailer",
+        "type": "Trailer",
+        "published_at": "2026-01-30T10:43:21.000Z"
+      }
+    ],
+    "popularity": 5.42,
+    "original_language": "sv"
   },
   {
     "id": 532652,
