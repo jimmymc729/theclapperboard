@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-24",
+  "grid": [
+    "##LAW",
+    "#GALA",
+    "DOBBY",
+    "AREA#",
+    "MEL##"
+  ],
+  "across": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "LAW",
+      "clue": "Jude ___, Watson to Downey's Holmes in 2009"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "GALA",
+      "clue": "Fancy red carpet party, like the Met ___"
+    },
+    {
+      "n": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "DOBBY",
+      "clue": "Freed house-elf who gets a sock in Harry Potter"
+    },
+    {
+      "n": 6,
+      "row": 3,
+      "col": 0,
+      "answer": "AREA",
+      "clue": "Zone, as in '___ 51'"
+    },
+    {
+      "n": 7,
+      "row": 4,
+      "col": 0,
+      "answer": "MEL",
+      "clue": "Gibson who starred in and directed 'Braveheart'"
+    }
+  ],
+  "down": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "LABEL",
+      "clue": "Record company, or tag in a shirt collar"
+    },
+    {
+      "n": 2,
+      "row": 0,
+      "col": 3,
+      "answer": "ALBA",
+      "clue": "Jessica ___ of 'Fantastic Four' (2005)"
+    },
+    {
+      "n": 3,
+      "row": 0,
+      "col": 4,
+      "answer": "WAY",
+      "clue": "'Avatar: The ___ of Water'"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "GORE",
+      "clue": "Blood and ___ in a slasher flick"
+    },
+    {
+      "n": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "DAM",
+      "clue": "Beaver's building project"
+    }
+  ]
+}
