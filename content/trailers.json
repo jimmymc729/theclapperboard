@@ -1,5 +1,63 @@
 [
   {
+    "id": 1170608,
+    "title": "Dune: Part Three",
+    "release_date": "2026-12-18",
+    "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+    "theatrical": true,
+    "trailer_published": "2026-12-22T15:00:29.000Z",
+    "videos": [
+      {
+        "key": "uJqaGLmZpGo",
+        "name": "Final Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-27T16:00:34.000Z"
+      },
+      {
+        "key": "NdvqHc56lE0",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-07-08T17:59:03.000Z"
+      },
+      {
+        "key": "3_9vCamtuPY",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-03-17T16:19:02.000Z"
+      },
+      {
+        "key": "taN2eGogGWI",
+        "name": "Their path has always led to this.",
+        "type": "Teaser",
+        "published_at": "2026-12-22T15:00:29.000Z"
+      }
+    ],
+    "popularity": 400.51,
+    "original_language": "en"
+  },
+  {
+    "id": 1177369,
+    "title": "The Legend of Zelda",
+    "release_date": "2027-04-30",
+    "poster": "https://image.tmdb.org/t/p/w500/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/gzbrMVQqpDjkAbuea8tTVpoBMjH.jpg",
+    "overview": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
+    "theatrical": true,
+    "trailer_published": "2026-12-22T14:15:19.000Z",
+    "videos": [
+      {
+        "key": "yW3DHx51x-o",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-22T14:15:19.000Z"
+      }
+    ],
+    "popularity": 6.48,
+    "original_language": "en"
+  },
+  {
     "id": 1300926,
     "title": "The Angry Birds Movie 3",
     "release_date": "2026-12-23",
@@ -23,7 +81,7 @@
       },
       {
         "key": "Tov-0cFlR4E",
-        "name": "Tomorrow!! \ud83d\udc26\ud83d\udd25 The Angry Birds Movie 3 will be playing in cinemas!",
+        "name": "Tomorrow!! The Angry Birds Movie 3 will be playing in cinemas!",
         "type": "Teaser",
         "published_at": "2026-12-22T13:02:16.000Z"
       },
@@ -35,6 +93,44 @@
       }
     ],
     "popularity": 31.52,
+    "original_language": "en"
+  },
+  {
+    "id": 1440769,
+    "title": "The Beekeeper 2",
+    "release_date": "2027-01-15",
+    "poster": "https://image.tmdb.org/t/p/w500/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
+    "overview": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
+    "theatrical": true,
+    "trailer_published": "2026-12-22T11:11:45.000Z",
+    "videos": [
+      {
+        "key": "5HK3wimDxBI",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-15T14:44:46.000Z"
+      },
+      {
+        "key": "OCYt_o0BYRE",
+        "name": "The fight of the century.",
+        "type": "Teaser",
+        "published_at": "2026-12-22T11:11:45.000Z"
+      },
+      {
+        "key": "QCqkLWe8yck",
+        "name": "Ready for action is an understatement.",
+        "type": "Teaser",
+        "published_at": "2026-12-21T13:00:38.000Z"
+      },
+      {
+        "key": "U49wk4ysH9U",
+        "name": "Adam Clay\u2019s Wrapped is also full of hits...",
+        "type": "Teaser",
+        "published_at": "2026-12-07T11:29:20.000Z"
+      }
+    ],
+    "popularity": 15.29,
     "original_language": "en"
   },
   {
@@ -128,44 +224,6 @@
     "original_language": "en"
   },
   {
-    "id": 1440769,
-    "title": "The Beekeeper 2",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
-    "overview": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
-    "theatrical": true,
-    "trailer_published": "2026-12-21T13:00:38.000Z",
-    "videos": [
-      {
-        "key": "5HK3wimDxBI",
-        "name": "Official Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-15T14:44:46.000Z"
-      },
-      {
-        "key": "QCqkLWe8yck",
-        "name": "Ready for action is an understatement.",
-        "type": "Teaser",
-        "published_at": "2026-12-21T13:00:38.000Z"
-      },
-      {
-        "key": "U49wk4ysH9U",
-        "name": "Adam Clay\u2019s Wrapped is also full of hits...",
-        "type": "Teaser",
-        "published_at": "2026-12-07T11:29:20.000Z"
-      },
-      {
-        "key": "teIDMUDFslQ",
-        "name": "Statham \ud83e\udd1d Irons",
-        "type": "Teaser",
-        "published_at": "2026-11-10T13:00:19.000Z"
-      }
-    ],
-    "popularity": 15.29,
-    "original_language": "en"
-  },
-  {
     "id": 1532610,
     "title": "INK",
     "release_date": "2026-12-11",
@@ -207,7 +265,7 @@
     "id": 1003596,
     "title": "Avengers: Doomsday",
     "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "theatrical": true,
@@ -259,44 +317,6 @@
       }
     ],
     "popularity": 7.91,
-    "original_language": "en"
-  },
-  {
-    "id": 1170608,
-    "title": "Dune: Part Three",
-    "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-    "theatrical": true,
-    "trailer_published": "2026-12-19T17:00:03.000Z",
-    "videos": [
-      {
-        "key": "uJqaGLmZpGo",
-        "name": "Final Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-27T16:00:34.000Z"
-      },
-      {
-        "key": "NdvqHc56lE0",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-07-08T17:59:03.000Z"
-      },
-      {
-        "key": "3_9vCamtuPY",
-        "name": "Official Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-03-17T16:19:02.000Z"
-      },
-      {
-        "key": "rUHW3qSdP9M",
-        "name": "It\u2019s time to face what lies ahead.",
-        "type": "Teaser",
-        "published_at": "2026-12-19T17:00:03.000Z"
-      }
-    ],
-    "popularity": 400.51,
     "original_language": "en"
   },
   {
@@ -536,32 +556,6 @@
     "original_language": "en"
   },
   {
-    "id": 1375156,
-    "title": "Udta Teer",
-    "release_date": "2026-10-23",
-    "poster": "https://image.tmdb.org/t/p/w500/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/kh8Fh3Dj77L3O0LHZeBrisH8jKv.jpg",
-    "overview": "An amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer.",
-    "theatrical": true,
-    "trailer_published": "2026-12-17T12:30:00.000Z",
-    "videos": [
-      {
-        "key": "_OoRiGvO02s",
-        "name": "Udta Teer | Official Trailer | Ayushmann Khurrana, Sara Ali Khan | Netflix India",
-        "type": "Trailer",
-        "published_at": "2026-12-17T12:30:00.000Z"
-      },
-      {
-        "key": "c9BTK0tKeLM",
-        "name": "Udta Teer - Official Trailer 2 | Ayushmann Khurrana & Sara Ali Khan | Akash A Kaushik | 23 October",
-        "type": "Trailer",
-        "published_at": "2026-10-13T09:00:04.000Z"
-      }
-    ],
-    "popularity": 13.82,
-    "original_language": "hi"
-  },
-  {
     "id": 911916,
     "title": "Spider-Man: Beyond the Spider-Verse",
     "release_date": "2027-06-18",
@@ -612,14 +606,8 @@
       {
         "key": "6AEju7_sZxg",
         "name": "KING Trailer | TIFF",
-        "type": "Teaser",
+        "type": "Trailer",
         "published_at": "2026-12-16T17:00:33.000Z"
-      },
-      {
-        "key": "Uu2QK9Z9X5E",
-        "name": "Title Reveal [ENG SUB]",
-        "type": "Teaser",
-        "published_at": "2025-11-02T06:00:59.000Z"
       }
     ],
     "popularity": 19.4,
@@ -660,7 +648,7 @@
         "published_at": "2026-12-08T17:31:16.000Z"
       }
     ],
-    "popularity": 12.97,
+    "popularity": 13.22,
     "original_language": "en"
   },
   {
@@ -745,32 +733,6 @@
       }
     ],
     "popularity": 18.01,
-    "original_language": "en"
-  },
-  {
-    "id": 1692422,
-    "title": "Rain Catcher",
-    "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/mbgWglQKpgZVcbIGOy72x3yMfQH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/zdeAOUIVg5fKrk973ywx3sZQQpX.jpg",
-    "overview": "In rainy, nocturnal London, photographer Miles obsessively captures unforgiving, morbid portraits of oblivious strangers. When not selling them, he shares them online as 'Rain Catcher'. But soon he notices something unsettling: a mysterious woman watching him and photographing him\u2014turning the lens back on Miles. As her gaze closes in, his world fractures\u2014his work is sabotaged, his name defamed, his loved ones endangered. Consumed by paranoia, he spirals into a dark, delirious obsession to uncover the truth behind her motives. Based on the 2018 short film of the same name.",
-    "theatrical": true,
-    "trailer_published": "2026-12-15T00:23:15.000Z",
-    "videos": [
-      {
-        "key": "SAhwKKe6M98",
-        "name": "The Watcher Trailer #1 (2026)",
-        "type": "Trailer",
-        "published_at": "2026-12-15T00:23:15.000Z"
-      },
-      {
-        "key": "P4A9U-Tejc4",
-        "name": "RAIN CATCHER - Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-06-30T15:25:23.000Z"
-      }
-    ],
-    "popularity": 12.41,
     "original_language": "en"
   },
   {
@@ -866,7 +828,7 @@
         "published_at": "2026-12-08T22:01:49.000Z"
       }
     ],
-    "popularity": 16.92,
+    "popularity": 17.38,
     "original_language": "en"
   },
   {
@@ -1074,7 +1036,7 @@
         "published_at": "2026-12-08T17:00:09.000Z"
       }
     ],
-    "popularity": 2.6,
+    "popularity": 2.51,
     "original_language": "en"
   },
   {
@@ -1139,6 +1101,26 @@
       }
     ],
     "popularity": 8.9,
+    "original_language": "en"
+  },
+  {
+    "id": 1554353,
+    "title": "The Simpsons vs. the Future: The Movie",
+    "release_date": "2027-09-03",
+    "poster": "https://image.tmdb.org/t/p/w500/rgjhlRfSSPmAN8mtDROw3NZsn1K.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/moJRnabE13YGQRy5BPIdEOVMCb6.jpg",
+    "overview": "Twenty years after their big-screen debut, the Simpsons are back in theaters, and this time they\u2019re taking on their future selves.",
+    "theatrical": true,
+    "trailer_published": "2026-12-07T17:00:28.000Z",
+    "videos": [
+      {
+        "key": "mbkjiQ4JYnw",
+        "name": "The Simpsons will Return to Theaters",
+        "type": "Teaser",
+        "published_at": "2026-12-07T17:00:28.000Z"
+      }
+    ],
+    "popularity": 7.0,
     "original_language": "en"
   },
   {
@@ -1262,44 +1244,6 @@
     ],
     "popularity": 14.18,
     "original_language": "te"
-  },
-  {
-    "id": 1643567,
-    "title": "Ghosts: The Possession of Button House",
-    "release_date": "2026-10-23",
-    "poster": "https://image.tmdb.org/t/p/w500/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
-    "overview": "It's a matter of life and death for Alison, Mike, Mia and the Ghosts.",
-    "theatrical": false,
-    "trailer_published": "2026-12-04T17:26:57.000Z",
-    "videos": [
-      {
-        "key": "iLKGXt5JHKk",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-15T09:00:11.000Z"
-      },
-      {
-        "key": "enE6YJoy-n0",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-06-22T14:30:23.000Z"
-      },
-      {
-        "key": "q7cK4La6OZ8",
-        "name": "Ghosts: The Possession of Button House is available to watch at home on December 7th.",
-        "type": "Teaser",
-        "published_at": "2026-12-04T17:26:57.000Z"
-      },
-      {
-        "key": "eScEV48YjT8",
-        "name": "heading to the cinema this weekend? Julian would like a moment of your time.",
-        "type": "Teaser",
-        "published_at": "2026-11-06T14:03:15.000Z"
-      }
-    ],
-    "popularity": 13.25,
-    "original_language": "en"
   },
   {
     "id": 1417487,
@@ -1926,44 +1870,6 @@
     "original_language": "en"
   },
   {
-    "id": 1084409,
-    "title": "A Talent for Murder",
-    "release_date": "2026-10-23",
-    "poster": "https://image.tmdb.org/t/p/w500/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
-    "overview": "A young man travels from New York to Switzerland to try to persuade acclaimed thriller writer Patricia Highsmith to write one final installment of her Tom Ripley series, with his efforts gradually turning more sinister.",
-    "theatrical": true,
-    "trailer_published": "2026-11-24T18:00:26.000Z",
-    "videos": [
-      {
-        "key": "2AMYg6UmmjM",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-03T20:30:50.000Z"
-      },
-      {
-        "key": "IzFgGhFrx0o",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-08-28T16:13:18.000Z"
-      },
-      {
-        "key": "z6TwabAewUs",
-        "name": "Helen Mirren's Coldest Lines",
-        "type": "Teaser",
-        "published_at": "2026-11-24T18:00:26.000Z"
-      },
-      {
-        "key": "OIcwsuYcQ7Q",
-        "name": "In UK Cinemas November 20",
-        "type": "Teaser",
-        "published_at": "2026-11-01T18:16:54.000Z"
-      }
-    ],
-    "popularity": 10.72,
-    "original_language": "en"
-  },
-  {
     "id": 1370191,
     "title": "Tender Loving Care",
     "release_date": "2026-12-11",
@@ -2202,26 +2108,6 @@
     "original_language": "en"
   },
   {
-    "id": 1817736,
-    "title": "Dasher",
-    "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
-    "overview": "Dasher is a 2026 Disney Jr. holiday special that tells the origin story of Santa's reindeer, focusing on a brave little doe named Dasher who escapes a traveling circus, helps Santa's sleigh, and eventually joins his team of reindeer.",
-    "theatrical": false,
-    "trailer_published": "2026-11-17T22:05:51.000Z",
-    "videos": [
-      {
-        "key": "duuHU_5hJkw",
-        "name": "Dasher - Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-17T22:05:51.000Z"
-      }
-    ],
-    "popularity": 5.61,
-    "original_language": "en"
-  },
-  {
     "id": 1827764,
     "title": "Family Guy The Peter Clause",
     "release_date": "2026-11-30",
@@ -2292,6 +2178,26 @@
     ],
     "popularity": 38.65,
     "original_language": "th"
+  },
+  {
+    "id": 1844332,
+    "title": "Midheaven",
+    "release_date": "2026-12-01",
+    "poster": "https://image.tmdb.org/t/p/w500/pKMczJd0pBBQIt3jX7mw3kXnxg8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/bFlxJgzUDOBmMlzvt3Tn5ULDn7c.jpg",
+    "overview": "Elijah, predicts the end of the world for the third time, and his congregation waits once more. His daughter, Talitha, has stopped waiting. In secret, she runs Midheaven, an illegal simulation that lets people feel heaven, and lets her see her late mother again. As the promised day passes and the chairs empty, father and daughter are left grieving the same person, each with a different idea of heaven.",
+    "theatrical": false,
+    "trailer_published": "2026-11-13T21:03:00.000Z",
+    "videos": [
+      {
+        "key": "nH5mBLsj6rE",
+        "name": "JAFF21 Trailer | Midheaven Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-13T21:03:00.000Z"
+      }
+    ],
+    "popularity": 5.74,
+    "original_language": "id"
   },
   {
     "id": 1440539,
@@ -2390,26 +2296,6 @@
     ],
     "popularity": 8.13,
     "original_language": "en"
-  },
-  {
-    "id": 1209723,
-    "title": "Yeh Prem Mol Liya",
-    "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/f2XKJttm518cZMeUmOlC3cCZf0E.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/kd4EaL8CuXNFDUcSVBEhWmOP6tr.jpg",
-    "overview": "A heartfelt romantic family drama about two best friends whose close bond slowly turns into love. But one lie creates misunderstandings and conflicts, putting their relationship and family bonds to the test. The story explores love, sacrifice, understanding and the importance of family.",
-    "theatrical": false,
-    "trailer_published": "2026-11-12T06:59:32.000Z",
-    "videos": [
-      {
-        "key": "yTSDTmdLb0k",
-        "name": "Bulaye Chhathi Maa| Yeh Prem Mol Liya | Ayushmann, Sharvari, Sooraj |Himesh | Manoj | Shreya |Keshav",
-        "type": "Trailer",
-        "published_at": "2026-11-12T06:59:32.000Z"
-      }
-    ],
-    "popularity": 5.49,
-    "original_language": "hi"
   },
   {
     "id": 1625106,
@@ -2515,6 +2401,26 @@
       }
     ],
     "popularity": 19.22,
+    "original_language": "en"
+  },
+  {
+    "id": 1826761,
+    "title": "Bad Medicine",
+    "release_date": "2026-12-16",
+    "poster": "https://image.tmdb.org/t/p/w500/ubyaLDaTv5jt9SAmUFfBA7xJXgh.jpg",
+    "backdrop": "",
+    "overview": "Bad Medicine follows the trail of hard evidence while laying out a step-by-step expos\u00e9 of the tricks and tactics used to capture and control entire populations. Without understanding these methods we will remain vulnerable to future psychological operations.",
+    "theatrical": true,
+    "trailer_published": "2026-11-10T01:54:34.000Z",
+    "videos": [
+      {
+        "key": "IS6kvDygiDE",
+        "name": "Bad Medicine Movie Trailer Official",
+        "type": "Trailer",
+        "published_at": "2026-11-10T01:54:34.000Z"
+      }
+    ],
+    "popularity": 6.39,
     "original_language": "en"
   },
   {
@@ -3198,32 +3104,6 @@
     "original_language": "en"
   },
   {
-    "id": 1453407,
-    "title": "Gajab Raat",
-    "release_date": "2026-10-23",
-    "poster": "https://image.tmdb.org/t/p/w500/e4N7M52cBbyi24xLga8yI6yt1u1.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/8I4YFWgi9IZW4VUi398A0BqLnm.jpg",
-    "overview": "A corrupt, troubled cop's night spirals out of control when a reluctant act of mercy toward an injured girl pulls him into a deadly web of crime.",
-    "theatrical": false,
-    "trailer_published": "2026-10-15T05:30:17.000Z",
-    "videos": [
-      {
-        "key": "BwFuJbHNE4o",
-        "name": "Official Trailer [ENG SUB]",
-        "type": "Trailer",
-        "published_at": "2026-10-15T05:30:17.000Z"
-      },
-      {
-        "key": "1g7WGT3-rqc",
-        "name": "First Look",
-        "type": "Teaser",
-        "published_at": "2026-02-03T13:39:22.000Z"
-      }
-    ],
-    "popularity": 6.13,
-    "original_language": "hi"
-  },
-  {
     "id": 1551025,
     "title": "Guarding Stars",
     "release_date": "2026-11-18",
@@ -3244,24 +3124,24 @@
     "original_language": "en"
   },
   {
-    "id": 1421967,
-    "title": "Violette",
-    "release_date": "2026-12-09",
-    "poster": "https://image.tmdb.org/t/p/w500/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
-    "overview": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
-    "theatrical": false,
-    "trailer_published": "2026-10-13T12:52:34.000Z",
+    "id": 1805774,
+    "title": "Hold On, Pain Ends",
+    "release_date": "2027-01-15",
+    "poster": "https://image.tmdb.org/t/p/w500/4MR4F9fusZ7Yi7V8XFX4bUJvtKh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/mm6H2AIv2w1CNtMSjx4jTXvtMzn.jpg",
+    "overview": "Ben Mayforth redefines adaptive climbing in his intense pursuit of 5.13.",
+    "theatrical": true,
+    "trailer_published": "2026-10-13T19:18:12.000Z",
     "videos": [
       {
-        "key": "ibCmP-OqBdQ",
-        "name": "Official Teaser Trailer [Subtitled]",
+        "key": "KJ345dGPHJk",
+        "name": "Reel Rock 20 Official Trailer",
         "type": "Trailer",
-        "published_at": "2026-10-13T12:52:34.000Z"
+        "published_at": "2026-10-13T19:18:12.000Z"
       }
     ],
-    "popularity": 5.29,
-    "original_language": "fr"
+    "popularity": 5.78,
+    "original_language": "en"
   },
   {
     "id": 1506401,
@@ -3302,6 +3182,26 @@
     ],
     "popularity": 22.64,
     "original_language": "en"
+  },
+  {
+    "id": 1727549,
+    "title": "Haunted Carnival",
+    "release_date": "2026-12-25",
+    "poster": "https://image.tmdb.org/t/p/w500/aqDl3kIe4hKadA53kzND8HKCcSr.jpg",
+    "backdrop": "",
+    "overview": "As the carnival turns into a death trap, the guests must survive challenges while carnival freaks hunt every single one of them.",
+    "theatrical": true,
+    "trailer_published": "2026-10-12T04:45:14.000Z",
+    "videos": [
+      {
+        "key": "Tp5lPQd02A8",
+        "name": "HAUNTED CARNIVAL Official Teaser | #MMFF2026 | THIS CHRISTMAS IN CINEMAS NATIONWIDE",
+        "type": "Teaser",
+        "published_at": "2026-10-12T04:45:14.000Z"
+      }
+    ],
+    "popularity": 5.44,
+    "original_language": "tl"
   },
   {
     "id": 1767284,
@@ -3374,7 +3274,7 @@
     "title": "The Cat in the Hat",
     "release_date": "2026-11-06",
     "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
     "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "theatrical": true,
     "trailer_published": "2026-10-01T16:00:22.000Z",
@@ -3405,6 +3305,26 @@
       }
     ],
     "popularity": 73.11,
+    "original_language": "en"
+  },
+  {
+    "id": 1630464,
+    "title": "Clarissa",
+    "release_date": "2026-12-18",
+    "poster": "https://image.tmdb.org/t/p/w500/nQefxlLdKtbyG5BG4buMB4khvhL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg",
+    "overview": "Across a single day in Lagos, Clarissa prepares to host a high society party at her home, as her complicated past begins to consume her, in the form of now-distant friends and loves from her youth. Simultaneously, Septimus, a young soldier, is haunted by his own memories of the horrors he has witnessed and endured. As perspectives traverse past and present, across the bourgeois and those too easily forgotten by society, a delicate portrait of contemporary Nigeria emerges.",
+    "theatrical": true,
+    "trailer_published": "2026-10-01T16:00:15.000Z",
+    "videos": [
+      {
+        "key": "sJAqmdXaM8U",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-01T16:00:15.000Z"
+      }
+    ],
+    "popularity": 5.7,
     "original_language": "en"
   },
   {
@@ -3445,6 +3365,32 @@
       }
     ],
     "popularity": 3.08,
+    "original_language": "en"
+  },
+  {
+    "id": 1131943,
+    "title": "Madden",
+    "release_date": "2026-11-18",
+    "poster": "https://image.tmdb.org/t/p/w500/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
+    "overview": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis\u2014from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game.",
+    "theatrical": true,
+    "trailer_published": "2026-09-24T13:10:37.000Z",
+    "videos": [
+      {
+        "key": "xzh7HzLXXpk",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-24T13:10:37.000Z"
+      },
+      {
+        "key": "KjOL6n0F0T8",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2025-12-26T02:41:22.000Z"
+      }
+    ],
+    "popularity": 6.33,
     "original_language": "en"
   },
   {
@@ -3497,7 +3443,7 @@
     "id": 1437511,
     "title": "How to Rob a Bank",
     "release_date": "2026-11-13",
-    "poster": "https://image.tmdb.org/t/p/w500/8sMzu56Nok5WlEXCRdflEgshYQO.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
     "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
     "theatrical": true,
@@ -3574,7 +3520,7 @@
         "published_at": "2026-09-03T16:11:01.000Z"
       }
     ],
-    "popularity": 6.56,
+    "popularity": 5.65,
     "original_language": "en"
   },
   {
@@ -3650,6 +3596,26 @@
     "original_language": "en"
   },
   {
+    "id": 1747585,
+    "title": "La Gran Sangre: ojo x ojo",
+    "release_date": "2026-11-12",
+    "poster": "https://image.tmdb.org/t/p/w500/23HthTIgBSXV2lYpXMHt6bvNwRt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/lEEkKMw7jSHRtVtFnAz5yU2Qb6k.jpg",
+    "overview": "After two decades, Tony Blades, Mandril and El Drag\u00f3n are released from prison to confront a mafia controlling the R\u00edmac district. In a Lima plagued by extortion and contract killings, the iconic vigilante group returns without a shred of mercy, ready to fight crime by their own rules.",
+    "theatrical": false,
+    "trailer_published": "2026-08-27T05:12:31.000Z",
+    "videos": [
+      {
+        "key": "V05d2uRcW7A",
+        "name": "La Gran Sangre Ojo por Ojo / Tr\u00e1iler Oficial",
+        "type": "Trailer",
+        "published_at": "2026-08-27T05:12:31.000Z"
+      }
+    ],
+    "popularity": 6.53,
+    "original_language": "es"
+  },
+  {
     "id": 1496696,
     "title": "Breeder",
     "release_date": "2026-10-28",
@@ -3674,7 +3640,7 @@
     "title": "Club Kid",
     "release_date": "2026-11-06",
     "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
     "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
     "theatrical": true,
     "trailer_published": "2026-08-19T12:07:41.000Z",
@@ -3776,6 +3742,26 @@
     "original_language": "en"
   },
   {
+    "id": 1692422,
+    "title": "Rain Catcher",
+    "release_date": "2026-12-18",
+    "poster": "https://image.tmdb.org/t/p/w500/tgSweRSqm6TP9cLgiacT8UHtiOz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/eND0sgEgZJ2TlnL1txWMazMxqJf.jpg",
+    "overview": "In rainy, nocturnal London, photographer Miles obsessively captures unforgiving, morbid portraits of oblivious strangers. When not selling them, he shares them online as 'Rain Catcher'. But soon he notices something unsettling: a mysterious woman watching him and photographing him\u2014turning the lens back on Miles. As her gaze closes in, his world fractures\u2014his work is sabotaged, his name defamed, his loved ones endangered. Consumed by paranoia, he spirals into a dark, delirious obsession to uncover the truth behind her motives. Based on the 2018 short film of the same name.",
+    "theatrical": true,
+    "trailer_published": "2026-06-30T15:25:23.000Z",
+    "videos": [
+      {
+        "key": "P4A9U-Tejc4",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-30T15:25:23.000Z"
+      }
+    ],
+    "popularity": 12.41,
+    "original_language": "en"
+  },
+  {
     "id": 421892,
     "title": "Shrek 5",
     "release_date": "2027-06-30",
@@ -3804,7 +3790,7 @@
         "published_at": "2024-07-12T17:30:01.000Z"
       }
     ],
-    "popularity": 12.54,
+    "popularity": 13.03,
     "original_language": "en"
   },
   {
@@ -3832,52 +3818,6 @@
     ],
     "popularity": 1.33,
     "original_language": "en"
-  },
-  {
-    "id": 645708,
-    "title": "Dragon",
-    "release_date": "2027-06-10",
-    "poster": "https://image.tmdb.org/t/p/w500/qKQEdXj8OFqMjj000RmlU7qQHWR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/t2hndJt7z8hg2UfUxqy6M1he3x7.jpg",
-    "overview": "Set in 1967 around International Opium Trade by Afghan Trading Company and Golden Trading Company",
-    "theatrical": true,
-    "trailer_published": "2026-05-22T14:00:16.000Z",
-    "videos": [
-      {
-        "key": "FlOzIM7Yov4",
-        "name": "Dragon Glimpse - Telugu | NTR | Anil Kapoor | Rukmini Vasanth | Ravi Basrur | Prashanth Neel",
-        "type": "Teaser",
-        "published_at": "2026-05-22T14:00:16.000Z"
-      }
-    ],
-    "popularity": 5.42,
-    "original_language": "te"
-  },
-  {
-    "id": 1466230,
-    "title": "Dante",
-    "release_date": "2027-02-03",
-    "poster": "https://image.tmdb.org/t/p/w500/h8HJcS2o1hYVOvxQ8sJsFk0nUOx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/t0j0cdNS2WQMxeVKpEsM4t9srCZ.jpg",
-    "overview": "10 million euros go missing and the prime suspect is forced to flee and ends up in the city dump. In the search for the truth, two heads clash \u2013 but what price friendship?",
-    "theatrical": true,
-    "trailer_published": "2026-04-28T22:00:06.000Z",
-    "videos": [
-      {
-        "key": "p9bUu1Uhhf0",
-        "name": "DANTE - Official trailer - International premiere at Annecy Filmfestival 2026!",
-        "type": "Trailer",
-        "published_at": "2026-04-28T22:00:06.000Z"
-      },
-      {
-        "key": "8kLwZ50-BtI",
-        "name": "BUFF 2026 - Dante Trailer",
-        "type": "Trailer",
-        "published_at": "2026-01-30T10:43:21.000Z"
-      }
-    ],
-    "popularity": 5.68,
-    "original_language": "sv"
   },
   {
     "id": 532652,

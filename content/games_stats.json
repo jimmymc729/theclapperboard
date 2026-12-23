@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "days": 30,
   "tracking_since": "2026-12-17",
   "formats": {
     "emoji": {
       "games": 50,
-      "views": 148,
+      "views": 149,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -471,6 +471,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-marvel-movies-3-emoji": {
+      "format": "emoji",
+      "title": "Ten MCU Movies In Three Emoji. Snap Your Fingers If You Get Them All.",
+      "views": 3,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "guess-robin-williams-movie-from-emoji": {
       "format": "emoji",
       "title": "Eight Robin Williams Movies In Emoji. O Captain, How Many Can You Name?",
@@ -716,17 +727,6 @@
     "guess-keanu-reeves-movie-from-3-emoji": {
       "format": "emoji",
       "title": "Whoa. Eight Keanu Reeves Movies In Three Emoji Each.",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-marvel-movies-3-emoji": {
-      "format": "emoji",
-      "title": "Ten MCU Movies In Three Emoji. Snap Your Fingers If You Get Them All.",
       "views": 2,
       "starts": 0,
       "finishes": 0,
