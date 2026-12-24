@@ -4,8 +4,8 @@
   "tracking_since": "2026-12-17",
   "formats": {
     "emoji": {
-      "games": 50,
-      "views": 129,
+      "games": 51,
+      "views": 131,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -15,7 +15,7 @@
     },
     "quote": {
       "games": 37,
-      "views": 117,
+      "views": 119,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -45,17 +45,17 @@
     },
     "odd": {
       "games": 2,
-      "views": 14,
+      "views": 15,
       "starts": 1,
       "finishes": 0,
       "shares": 0,
       "next_clicks": 0,
-      "start_rate": 0.071,
+      "start_rate": 0.067,
       "finish_rate": 0.0
     },
     "quiz": {
       "games": 36,
-      "views": 36,
+      "views": 37,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -108,6 +108,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "which-didnt-win-best-picture": {
+      "format": "odd",
+      "title": "Which Of These Didn't Win Best Picture? Eight Rounds Of Oscar Traps",
+      "views": 9,
+      "starts": 1,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.111,
+      "finish_rate": 0.0
+    },
     "which-movie-came-out-first": {
       "format": "versus",
       "title": "Which Came Out First? Ten Movie Pairs That Will Mess With Your Timeline",
@@ -130,21 +141,10 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "which-didnt-win-best-picture": {
-      "format": "odd",
-      "title": "Which Of These Didn't Win Best Picture? Eight Rounds Of Oscar Traps",
-      "views": 8,
-      "starts": 1,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.125,
-      "finish_rate": 0.0
-    },
     "guess-christmas-movie-from-3-emoji": {
       "format": "emoji",
       "title": "Eight Christmas Movies, Three Emoji Each. Die Hard Counts Here.",
-      "views": 6,
+      "views": 7,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -155,7 +155,7 @@
     "guess-christmas-movie-one-line": {
       "format": "quote",
       "title": "Nine Christmas Movie Lines. Which Holiday Classic Said It?",
-      "views": 6,
+      "views": 7,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -221,7 +221,7 @@
     "guess-christopher-nolan-movie-3-emoji": {
       "format": "emoji",
       "title": "Eight Nolan Films In Three Emoji. Try Not To Overthink Tenet.",
-      "views": 4,
+      "views": 5,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -309,6 +309,17 @@
     "guess-the-movie-from-a-zendaya-quote": {
       "format": "quote",
       "title": "One Zendaya Line, Four Choices. Six Rounds To Prove You're A Fan.",
+      "views": 4,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "guess-the-movie-from-famous-quote-2": {
+      "format": "quote",
+      "title": "Eight More Famous Movie Quotes. Round Two Is Where It Gets Real.",
       "views": 4,
       "starts": 0,
       "finishes": 0,
@@ -408,17 +419,6 @@
     "guess-the-movie-final-line": {
       "format": "quote",
       "title": "Nine Movies, Nine Last Lines. Name Them Before The Credits Roll.",
-      "views": 3,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-the-movie-from-famous-quote-2": {
-      "format": "quote",
-      "title": "Eight More Famous Movie Quotes. Round Two Is Where It Gets Real.",
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -1241,6 +1241,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "which-nicolas-cage-character-are-you": {
+      "format": "quiz",
+      "title": "Which Nicolas Cage Character Are You? Zero Chill Required",
+      "views": 1,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "which-robert-de-niro-character-are-you": {
       "format": "quiz",
       "title": "Travis Bickle or Jack Byrnes? Which Robert De Niro Are You?",
@@ -1340,6 +1351,17 @@
       "start_rate": null,
       "finish_rate": null
     },
+    "guess-the-comedy-from-3-emoji": {
+      "format": "emoji",
+      "title": "Guess the Comedy From Three Emoji (8 Rounds)",
+      "views": 0,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": null,
+      "finish_rate": null
+    },
     "guess-the-heist-movie-from-one-line": {
       "format": "quote",
       "title": "Eight Heist Movie Lines. Can You Pull Off A Perfect Score?",
@@ -1431,17 +1453,6 @@
     "which-meryl-streep-character-are-you": {
       "format": "quiz",
       "title": "Miranda Priestly or Donna Sheridan? Find Your Meryl Streep Role",
-      "views": 0,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": null,
-      "finish_rate": null
-    },
-    "which-nicolas-cage-character-are-you": {
-      "format": "quiz",
-      "title": "Which Nicolas Cage Character Are You? Zero Chill Required",
       "views": 0,
       "starts": 0,
       "finishes": 0,

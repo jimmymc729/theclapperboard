@@ -1,4 +1,19 @@
 {
+ "2026-12-23": {
+  "title": "The Shining",
+  "year": 1980,
+  "director": "Stanley Kubrick",
+  "cast": [
+   "Jack Nicholson",
+   "Shelley Duvall"
+  ],
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "runtime": 144,
+  "studio": "Warner Bros. Pictures"
+ },
  "2026-12-22": {
   "title": "Mr. & Mrs. Smith",
   "year": 2005,
@@ -458,20 +473,5 @@
   ],
   "runtime": 87,
   "studio": "Regency Enterprises"
- },
- "2026-11-23": {
-  "title": "Harry Potter and the Deathly Hallows: Part 2",
-  "year": 2011,
-  "director": "David Yates",
-  "cast": [
-   "Daniel Radcliffe",
-   "Emma Watson"
-  ],
-  "genres": [
-   "Adventure",
-   "Fantasy"
-  ],
-  "runtime": 130,
-  "studio": "Warner Bros. Pictures"
  }
 }

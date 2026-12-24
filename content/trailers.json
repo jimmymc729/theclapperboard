@@ -400,7 +400,7 @@
         "published_at": "2026-12-20T20:00:17.000Z"
       }
     ],
-    "popularity": 7.84,
+    "popularity": 7.76,
     "original_language": "en"
   },
   {
@@ -660,32 +660,6 @@
     "original_language": "hi"
   },
   {
-    "id": 1287365,
-    "title": "The Liberation",
-    "release_date": "2026-11-06",
-    "poster": "https://image.tmdb.org/t/p/w500/dZC9oWiakzwuh2Sce3Fdh9jz0mf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9hrTg5I0cH4kCtlEfdtsb9krxtS.jpg",
-    "overview": "Rita is entranced by the mesmeric Leader and renounces her family to embrace the world of the enigmatic Harmonia commune. Her daughters Ella and Jo put everything on the line to infiltrate the cult and bring their mother home. Yet, once immersed in the commune, they find themselves inexorably drawn into the Leader\u2019s labyrinthine web of psycho-spiritual manipulation.",
-    "theatrical": true,
-    "trailer_published": "2026-12-16T17:00:20.000Z",
-    "videos": [
-      {
-        "key": "eXcX529XiJE",
-        "name": "THE LIBERATION Trailer | TIFF",
-        "type": "Trailer",
-        "published_at": "2026-12-16T17:00:20.000Z"
-      },
-      {
-        "key": "L3FUDA_I-BQ",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-02T21:31:25.000Z"
-      }
-    ],
-    "popularity": 5.75,
-    "original_language": "en"
-  },
-  {
     "id": 1372443,
     "title": "Mr. Irrelevant",
     "release_date": "2026-12-25",
@@ -901,6 +875,26 @@
       }
     ],
     "popularity": 17.51,
+    "original_language": "en"
+  },
+  {
+    "id": 1866031,
+    "title": "Sing: Holiday Dance-Off",
+    "release_date": "2026-12-09",
+    "poster": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/5tjugOHNlHX3JHew207GG044nsJ.jpg",
+    "overview": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
+    "theatrical": false,
+    "trailer_published": "2026-12-11T22:00:30.000Z",
+    "videos": [
+      {
+        "key": "qLAKmsEdNTw",
+        "name": "Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-11T22:00:30.000Z"
+      }
+    ],
+    "popularity": 9.13,
     "original_language": "en"
   },
   {
@@ -1126,7 +1120,7 @@
         "published_at": "2026-12-08T17:00:09.000Z"
       }
     ],
-    "popularity": 2.51,
+    "popularity": 2.69,
     "original_language": "en"
   },
   {
@@ -1190,7 +1184,7 @@
         "published_at": "2026-12-03T18:35:43.000Z"
       }
     ],
-    "popularity": 9.61,
+    "popularity": 10.68,
     "original_language": "en"
   },
   {
@@ -1274,7 +1268,7 @@
         "published_at": "2026-09-01T16:01:00.000Z"
       }
     ],
-    "popularity": 8.74,
+    "popularity": 12.74,
     "original_language": "en"
   },
   {
@@ -1404,7 +1398,7 @@
         "published_at": "2026-12-03T18:00:36.000Z"
       }
     ],
-    "popularity": 9.5,
+    "popularity": 9.14,
     "original_language": "en"
   },
   {
@@ -1510,7 +1504,7 @@
         "published_at": "2026-12-02T17:00:00.000Z"
       }
     ],
-    "popularity": 9.18,
+    "popularity": 7.47,
     "original_language": "en"
   },
   {
@@ -1594,7 +1588,7 @@
         "published_at": "2026-12-01T17:41:52.000Z"
       }
     ],
-    "popularity": 8.71,
+    "popularity": 9.36,
     "original_language": "en"
   },
   {
@@ -1624,26 +1618,6 @@
     "original_language": "en"
   },
   {
-    "id": 701244,
-    "title": "The Take",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9kBIW4o8xE137IE6XbLdnxXlgTn.jpg",
-    "overview": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
-    "theatrical": true,
-    "trailer_published": "2026-12-01T14:00:00.000Z",
-    "videos": [
-      {
-        "key": "XR0zx5NUu-I",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-12-01T14:00:00.000Z"
-      }
-    ],
-    "popularity": 5.55,
-    "original_language": "en"
-  },
-  {
     "id": 1623160,
     "title": "Proxies",
     "release_date": "2026-12-11",
@@ -1660,7 +1634,7 @@
         "published_at": "2026-12-01T10:00:00.000Z"
       }
     ],
-    "popularity": 198.35,
+    "popularity": 179.99,
     "original_language": "es"
   },
   {
@@ -1698,7 +1672,7 @@
         "published_at": "2026-11-30T19:02:32.000Z"
       }
     ],
-    "popularity": 8.61,
+    "popularity": 7.62,
     "original_language": "en"
   },
   {
@@ -1768,7 +1742,7 @@
         "published_at": "2026-11-21T16:15:12.000Z"
       }
     ],
-    "popularity": 103.42,
+    "popularity": 99.26,
     "original_language": "hi"
   },
   {
@@ -1878,7 +1852,7 @@
         "published_at": "2026-11-18T10:15:11.000Z"
       }
     ],
-    "popularity": 8.6,
+    "popularity": 9.06,
     "original_language": "ne"
   },
   {
@@ -1930,7 +1904,7 @@
         "published_at": "2026-08-10T16:00:22.000Z"
       }
     ],
-    "popularity": 56.24,
+    "popularity": 48.3,
     "original_language": "en"
   },
   {
@@ -2084,7 +2058,7 @@
         "published_at": "2026-11-19T17:00:23.000Z"
       }
     ],
-    "popularity": 83.54,
+    "popularity": 77.42,
     "original_language": "en"
   },
   {
@@ -2110,7 +2084,7 @@
         "published_at": "2026-10-23T10:00:00.000Z"
       }
     ],
-    "popularity": 8.43,
+    "popularity": 8.08,
     "original_language": "id"
   },
   {
@@ -2130,7 +2104,7 @@
         "published_at": "2026-11-18T20:15:13.000Z"
       }
     ],
-    "popularity": 7.88,
+    "popularity": 8.14,
     "original_language": "fr"
   },
   {
@@ -2352,7 +2326,7 @@
         "published_at": "2026-09-23T13:00:02.000Z"
       }
     ],
-    "popularity": 192.81,
+    "popularity": 193.95,
     "original_language": "en"
   },
   {
@@ -2485,26 +2459,6 @@
       }
     ],
     "popularity": 20.46,
-    "original_language": "en"
-  },
-  {
-    "id": 1826761,
-    "title": "Bad Medicine",
-    "release_date": "2026-12-16",
-    "poster": "https://image.tmdb.org/t/p/w500/ubyaLDaTv5jt9SAmUFfBA7xJXgh.jpg",
-    "backdrop": "",
-    "overview": "Bad Medicine follows the trail of hard evidence while laying out a step-by-step expos\u00e9 of the tricks and tactics used to capture and control entire populations. Without understanding these methods we will remain vulnerable to future psychological operations.",
-    "theatrical": true,
-    "trailer_published": "2026-11-10T01:54:34.000Z",
-    "videos": [
-      {
-        "key": "IS6kvDygiDE",
-        "name": "Bad Medicine Movie Trailer Official",
-        "type": "Trailer",
-        "published_at": "2026-11-10T01:54:34.000Z"
-      }
-    ],
-    "popularity": 5.03,
     "original_language": "en"
   },
   {
@@ -2712,7 +2666,7 @@
         "published_at": "2026-11-05T15:00:00.000Z"
       }
     ],
-    "popularity": 71.28,
+    "popularity": 63.13,
     "original_language": "en"
   },
   {
@@ -3006,7 +2960,7 @@
         "published_at": "2026-10-26T10:35:04.000Z"
       }
     ],
-    "popularity": 9.42,
+    "popularity": 8.09,
     "original_language": "te"
   },
   {
@@ -3026,7 +2980,7 @@
         "published_at": "2026-10-20T14:00:12.000Z"
       }
     ],
-    "popularity": 8.56,
+    "popularity": 8.37,
     "original_language": "es"
   },
   {
@@ -3092,7 +3046,7 @@
         "published_at": "2026-10-15T14:00:02.000Z"
       }
     ],
-    "popularity": 2.19,
+    "popularity": 2.15,
     "original_language": "en"
   },
   {
@@ -3198,7 +3152,7 @@
         "published_at": "2026-10-13T10:00:00.000Z"
       }
     ],
-    "popularity": 7.73,
+    "popularity": 7.43,
     "original_language": "es"
   },
   {
@@ -3264,7 +3218,7 @@
         "published_at": "2026-08-05T10:00:04.000Z"
       }
     ],
-    "popularity": 59.04,
+    "popularity": 74.44,
     "original_language": "th"
   },
   {
@@ -3284,7 +3238,7 @@
         "published_at": "2026-10-06T13:00:00.000Z"
       }
     ],
-    "popularity": 9.07,
+    "popularity": 8.86,
     "original_language": "en"
   },
   {
@@ -3342,7 +3296,7 @@
         "published_at": "2025-07-01T16:00:29.000Z"
       }
     ],
-    "popularity": 80.19,
+    "popularity": 81.24,
     "original_language": "en"
   },
   {
@@ -3364,6 +3318,26 @@
     ],
     "popularity": 6.85,
     "original_language": "es"
+  },
+  {
+    "id": 1425472,
+    "title": "The Rescue",
+    "release_date": "2027-01-29",
+    "poster": "https://image.tmdb.org/t/p/w500/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/jTcIjXXc7ZBYyvaojGYtKOsOl0H.jpg",
+    "overview": "A former rodeo cowboy takes matters into his own hands when his daughter is kidnapped for ransom. With her devoted dog by his side, he sets out to bring her home and will stop at nothing to find her.",
+    "theatrical": true,
+    "trailer_published": "2026-09-25T13:00:03.000Z",
+    "videos": [
+      {
+        "key": "nzNYomSd5Ls",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-25T13:00:03.000Z"
+      }
+    ],
+    "popularity": 2.96,
+    "original_language": "en"
   },
   {
     "id": 1266643,
@@ -3428,7 +3402,7 @@
         "published_at": "2026-09-24T00:14:03.000Z"
       }
     ],
-    "popularity": 2.02,
+    "popularity": 1.98,
     "original_language": "en"
   },
   {
@@ -3454,7 +3428,7 @@
         "published_at": "2026-06-23T19:30:27.000Z"
       }
     ],
-    "popularity": 58.7,
+    "popularity": 51.82,
     "original_language": "en"
   },
   {
@@ -3512,7 +3486,7 @@
         "published_at": "2026-09-14T23:39:54.000Z"
       }
     ],
-    "popularity": 2.12,
+    "popularity": 1.8,
     "original_language": "en"
   },
   {
@@ -3610,7 +3584,7 @@
         "published_at": "2026-08-29T17:18:15.000Z"
       }
     ],
-    "popularity": 2.55,
+    "popularity": 2.31,
     "original_language": "en"
   },
   {
@@ -3651,6 +3625,26 @@
       }
     ],
     "popularity": 14.02,
+    "original_language": "en"
+  },
+  {
+    "id": 1585239,
+    "title": "Club Kid",
+    "release_date": "2026-11-06",
+    "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
+    "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+    "theatrical": true,
+    "trailer_published": "2026-08-19T12:07:41.000Z",
+    "videos": [
+      {
+        "key": "guKEdb_iRXw",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-08-19T12:07:41.000Z"
+      }
+    ],
+    "popularity": 54.77,
     "original_language": "en"
   },
   {
@@ -3834,7 +3828,7 @@
         "published_at": "2026-05-22T14:00:16.000Z"
       }
     ],
-    "popularity": 5.74,
+    "popularity": 6.99,
     "original_language": "te"
   },
   {
