@@ -1,5 +1,43 @@
 [
   {
+    "id": 1300926,
+    "title": "The Angry Birds Movie 3",
+    "release_date": "2026-12-23",
+    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
+    "theatrical": true,
+    "trailer_published": "2026-12-24T10:00:35.000Z",
+    "videos": [
+      {
+        "key": "FjYzudbOzlY",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-11-04T13:59:35.000Z"
+      },
+      {
+        "key": "a9DB_aUMzME",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-29T13:00:01.000Z"
+      },
+      {
+        "key": "_SADe83vKik",
+        "name": "Two Tickets Please",
+        "type": "Teaser",
+        "published_at": "2026-12-24T10:00:35.000Z"
+      },
+      {
+        "key": "WfeIt2aKKk0",
+        "name": "You heard it from Salish Matter! It's TOMORROW!",
+        "type": "Teaser",
+        "published_at": "2026-12-22T21:00:07.000Z"
+      }
+    ],
+    "popularity": 42.82,
+    "original_language": "en"
+  },
+  {
     "id": 1718699,
     "title": "Not Alone",
     "release_date": "2027-04-16",
@@ -7,7 +45,7 @@
     "backdrop": "https://image.tmdb.org/t/p/w780/pu9qQUWDfWdp50Cy6sz9Apd9K7P.jpg",
     "overview": "While preparing for a revolutionary space launch, Joe, an introverted rocket mechanic, and Fran, a brilliant astro-botanist, spark an unexpected romance\u2014only for three runaway aliens to crash-land in Joe\u2019s home, looking for a ride back to the stars.",
     "theatrical": true,
-    "trailer_published": "2026-12-23T18:32:37.000Z",
+    "trailer_published": "2026-12-23T22:00:33.000Z",
     "videos": [
       {
         "key": "pBfsgvaLN0M",
@@ -28,10 +66,10 @@
         "published_at": "2026-06-30T15:01:59.000Z"
       },
       {
-        "key": "8r9F5x78fvE",
-        "name": "Joe can use all the help he can get.",
+        "key": "7fmQ0o7KZYs",
+        "name": "Allow us to introduce... the klebs!",
         "type": "Teaser",
-        "published_at": "2026-12-23T18:32:37.000Z"
+        "published_at": "2026-12-23T22:00:33.000Z"
       }
     ],
     "popularity": 7.49,
@@ -209,44 +247,6 @@
       }
     ],
     "popularity": 44.12,
-    "original_language": "en"
-  },
-  {
-    "id": 1300926,
-    "title": "The Angry Birds Movie 3",
-    "release_date": "2026-12-23",
-    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
-    "theatrical": true,
-    "trailer_published": "2026-12-22T13:02:16.000Z",
-    "videos": [
-      {
-        "key": "FjYzudbOzlY",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-11-04T13:59:35.000Z"
-      },
-      {
-        "key": "a9DB_aUMzME",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-06-29T13:00:01.000Z"
-      },
-      {
-        "key": "Tov-0cFlR4E",
-        "name": "Tomorrow!! The Angry Birds Movie 3 will be playing in cinemas!",
-        "type": "Teaser",
-        "published_at": "2026-12-22T13:02:16.000Z"
-      },
-      {
-        "key": "R_nNJ36X5a8",
-        "name": "One Angry Family!",
-        "type": "Teaser",
-        "published_at": "2026-12-21T21:00:06.000Z"
-      }
-    ],
-    "popularity": 42.82,
     "original_language": "en"
   },
   {
@@ -658,6 +658,32 @@
     ],
     "popularity": 23.46,
     "original_language": "hi"
+  },
+  {
+    "id": 1287365,
+    "title": "The Liberation",
+    "release_date": "2026-11-06",
+    "poster": "https://image.tmdb.org/t/p/w500/dZC9oWiakzwuh2Sce3Fdh9jz0mf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9hrTg5I0cH4kCtlEfdtsb9krxtS.jpg",
+    "overview": "Rita is entranced by the mesmeric Leader and renounces her family to embrace the world of the enigmatic Harmonia commune. Her daughters Ella and Jo put everything on the line to infiltrate the cult and bring their mother home. Yet, once immersed in the commune, they find themselves inexorably drawn into the Leader\u2019s labyrinthine web of psycho-spiritual manipulation.",
+    "theatrical": true,
+    "trailer_published": "2026-12-16T17:00:20.000Z",
+    "videos": [
+      {
+        "key": "eXcX529XiJE",
+        "name": "THE LIBERATION Trailer | TIFF",
+        "type": "Trailer",
+        "published_at": "2026-12-16T17:00:20.000Z"
+      },
+      {
+        "key": "L3FUDA_I-BQ",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-02T21:31:25.000Z"
+      }
+    ],
+    "popularity": 5.75,
+    "original_language": "en"
   },
   {
     "id": 1372443,
@@ -1156,6 +1182,38 @@
     "original_language": "en"
   },
   {
+    "id": 1124006,
+    "title": "Lords of War",
+    "release_date": "2027-01-22",
+    "poster": "https://image.tmdb.org/t/p/w500/4hcXS1P9oZtchKgRfAOjDA2MyP1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/bi09GxFu3SezbZI35IRi9XOuxaK.jpg",
+    "overview": "Yuri Orlov, the world's most famous arms dealer, discovers that he has a son, Anton who is trying to outdo his father by raising an army of mercenaries to fight in America's Middle Eastern conflicts, triggering a father-son rivalry.",
+    "theatrical": true,
+    "trailer_published": "2026-12-08T15:54:25.000Z",
+    "videos": [
+      {
+        "key": "Bk4i7i-HsVk",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-08T15:54:25.000Z"
+      },
+      {
+        "key": "3HPNGrjd4fk",
+        "name": "Official Teaser #2",
+        "type": "Teaser",
+        "published_at": "2026-11-11T15:55:19.000Z"
+      },
+      {
+        "key": "6ANmtY7Xtwg",
+        "name": "Official Teaser #1",
+        "type": "Teaser",
+        "published_at": "2026-11-04T15:55:13.000Z"
+      }
+    ],
+    "popularity": 4.88,
+    "original_language": "en"
+  },
+  {
     "id": 1393964,
     "title": "After the Silence",
     "release_date": "2026-12-18",
@@ -1350,6 +1408,32 @@
     "original_language": "hi"
   },
   {
+    "id": 1268053,
+    "title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
+    "release_date": "2027-01-21",
+    "poster": "https://image.tmdb.org/t/p/w500/lLoL2xtH0STFTIBvmN0PGaQILyg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/htMaNPQfNvtbOJf1VY0pliSHMqu.jpg",
+    "overview": "Fifteen years after Pooh, Tigger, and Rabbit are captured and turned into attractions for the sinister Woozles Circus, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother\u2019s disappearance to the circus, Momo and her best friend Billie take jobs inside the bizarre traveling show to uncover the truth.  Behind the bright lights and carnival magic, they discover a nightmare: the circus hides monstrous half-human creatures, violent secrets, and a trail of missing victims. As Pooh and the others struggle under cruel captivity, their bloodthirsty instincts begin to resurface, turning the carnival into a slaughterhouse.  Trapped inside a deadly world of twisted fairy tales and brutal horrors, Momo must unravel the connection between her mother and the circus before she and Billie become the next victims of the Woozles\u2019 terrifying show.",
+    "theatrical": true,
+    "trailer_published": "2026-12-04T03:00:36.000Z",
+    "videos": [
+      {
+        "key": "VpayIL-9kg4",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-04T03:00:36.000Z"
+      },
+      {
+        "key": "swcW56xOU3o",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-28T20:33:29.000Z"
+      }
+    ],
+    "popularity": 5.19,
+    "original_language": "en"
+  },
+  {
     "id": 1642568,
     "title": "The Last Temptation of Becky",
     "release_date": "2026-11-04",
@@ -1422,32 +1506,6 @@
     "original_language": "en"
   },
   {
-    "id": 1520592,
-    "title": "River",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/6wg1yoSjhPZCTuTCJDYg97aB5Ar.jpg",
-    "overview": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
-    "theatrical": true,
-    "trailer_published": "2026-12-03T16:00:40.000Z",
-    "videos": [
-      {
-        "key": "KsIH4VIRoB4",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-12-03T16:00:40.000Z"
-      },
-      {
-        "key": "ox8lEnsxDag",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-12T15:00:02.000Z"
-      }
-    ],
-    "popularity": 6.78,
-    "original_language": "en"
-  },
-  {
     "id": 1827575,
     "title": "Untold: One Giant Upset",
     "release_date": "2026-12-21",
@@ -1485,26 +1543,6 @@
       }
     ],
     "popularity": 1.01,
-    "original_language": "en"
-  },
-  {
-    "id": 1831555,
-    "title": "A Deadly Affair: The Pamela Smart Story",
-    "release_date": "2026-12-16",
-    "poster": "https://image.tmdb.org/t/p/w500/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
-    "overview": "When Pamela Smart's husband is murdered, her relationship with a teenage student becomes central to a case that grips the nation.",
-    "theatrical": false,
-    "trailer_published": "2026-12-02T17:00:00.000Z",
-    "videos": [
-      {
-        "key": "fdrO-2S84KI",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-12-02T17:00:00.000Z"
-      }
-    ],
-    "popularity": 7.47,
     "original_language": "en"
   },
   {
@@ -1618,6 +1656,26 @@
     "original_language": "en"
   },
   {
+    "id": 701244,
+    "title": "The Take",
+    "release_date": "2027-01-15",
+    "poster": "https://image.tmdb.org/t/p/w500/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9kBIW4o8xE137IE6XbLdnxXlgTn.jpg",
+    "overview": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
+    "theatrical": true,
+    "trailer_published": "2026-12-01T14:00:00.000Z",
+    "videos": [
+      {
+        "key": "XR0zx5NUu-I",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-12-01T14:00:00.000Z"
+      }
+    ],
+    "popularity": 5.33,
+    "original_language": "en"
+  },
+  {
     "id": 1623160,
     "title": "Proxies",
     "release_date": "2026-12-11",
@@ -1636,44 +1694,6 @@
     ],
     "popularity": 179.99,
     "original_language": "es"
-  },
-  {
-    "id": 1417668,
-    "title": "Star Wars: Starfighter",
-    "release_date": "2027-05-28",
-    "poster": "https://image.tmdb.org/t/p/w500/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/oVjiUAsIQ4WZ9W6p7ElnXneoho3.jpg",
-    "overview": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
-    "theatrical": true,
-    "trailer_published": "2026-11-30T21:00:38.000Z",
-    "videos": [
-      {
-        "key": "-2--8j4JRcI",
-        "name": "Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-30T17:00:00.000Z"
-      },
-      {
-        "key": "Qjpb2BKi8Qc",
-        "name": "Star Wars Action",
-        "type": "Teaser",
-        "published_at": "2026-11-30T21:00:38.000Z"
-      },
-      {
-        "key": "KzT4xWuQtc8",
-        "name": "Crash Course with Destiny",
-        "type": "Teaser",
-        "published_at": "2026-11-30T20:07:23.000Z"
-      },
-      {
-        "key": "AiQ_5qzxVf0",
-        "name": "Come On, Fellas",
-        "type": "Teaser",
-        "published_at": "2026-11-30T19:02:32.000Z"
-      }
-    ],
-    "popularity": 7.62,
-    "original_language": "en"
   },
   {
     "id": 1492198,
@@ -1706,6 +1726,32 @@
     ],
     "popularity": 15.31,
     "original_language": "en"
+  },
+  {
+    "id": 1838389,
+    "title": "Selfie",
+    "release_date": "2026-12-10",
+    "poster": "https://image.tmdb.org/t/p/w500/6X92bRk6CUyttwH49evWP08847a.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/c1N9WffOvTrhSA3WYctGULU3SAe.jpg",
+    "overview": "A lonely sound recordist captures a sarcastic ghost in a cemetery selfie. As they investigate the mystery of his death, the two develop a strange friendship that slowly turns into an unexpected love.",
+    "theatrical": false,
+    "trailer_published": "2026-11-28T12:31:39.000Z",
+    "videos": [
+      {
+        "key": "po-U1AfV2K4",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-28T12:31:39.000Z"
+      },
+      {
+        "key": "TfOV1AVVTXI",
+        "name": "Announcement",
+        "type": "Teaser",
+        "published_at": "2026-11-24T14:45:37.000Z"
+      }
+    ],
+    "popularity": 6.32,
+    "original_language": "bn"
   },
   {
     "id": 656908,
@@ -1908,29 +1954,29 @@
     "original_language": "en"
   },
   {
-    "id": 1370191,
-    "title": "Tender Loving Care",
+    "id": 1473784,
+    "title": "Bunker",
     "release_date": "2026-12-11",
-    "poster": "https://image.tmdb.org/t/p/w500/4QEeGzS06NwbzvqUWVdyKjsQCrK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
-    "overview": "A government child protection worker moves back in with her upbeat best friend, a social services officer struggling with daily hostility, while her aging parents worry about her happiness amid their own family crisis.",
+    "poster": "https://image.tmdb.org/t/p/w500/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/6wGVsj5R33KSSCiZpQy6akylJ0y.jpg",
+    "overview": "When an architect accepts a morally ambiguous project \u2014 building a survivalist bunker for a tech billionaire \u2014 his wife of 17 years begins to question their relationship.",
     "theatrical": true,
-    "trailer_published": "2026-11-23T20:15:09.000Z",
+    "trailer_published": "2026-11-24T11:00:13.000Z",
     "videos": [
       {
-        "key": "t-yPlxz2i3Y",
-        "name": "Trailer 2",
+        "key": "6Z-78xNh2KI",
+        "name": "UK Trailer",
         "type": "Trailer",
-        "published_at": "2026-11-23T20:15:09.000Z"
+        "published_at": "2026-11-24T11:00:13.000Z"
       },
       {
-        "key": "-CDgxJgiQY4",
-        "name": "Official Trailer",
+        "key": "fdkwGvMB5zQ",
+        "name": "Official US Trailer",
         "type": "Trailer",
-        "published_at": "2026-11-05T12:59:33.000Z"
+        "published_at": "2026-10-21T20:08:41.000Z"
       }
     ],
-    "popularity": 6.82,
+    "popularity": 5.85,
     "original_language": "en"
   },
   {
@@ -1951,38 +1997,6 @@
       }
     ],
     "popularity": 6.12,
-    "original_language": "en"
-  },
-  {
-    "id": 1299329,
-    "title": "Josephine",
-    "release_date": "2026-11-20",
-    "poster": "https://image.tmdb.org/t/p/w500/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
-    "overview": "After an eight-year-old girl witnesses a brutal assault, her trauma manifests in violent behaviour, straining her parents' relationship as they struggle to seek justice and restore a sense of safety.",
-    "theatrical": true,
-    "trailer_published": "2026-11-20T21:44:08.000Z",
-    "videos": [
-      {
-        "key": "d7NLG3IfowQ",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-14T16:00:01.000Z"
-      },
-      {
-        "key": "esMsU5a9o8o",
-        "name": "Channing Tatum, Gemma Chan & introducing Mason Reeves in JOSEPHINE.",
-        "type": "Teaser",
-        "published_at": "2026-11-20T21:44:08.000Z"
-      },
-      {
-        "key": "K32NPBLpqZI",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-08-11T15:00:01.000Z"
-      }
-    ],
-    "popularity": 6.86,
     "original_language": "en"
   },
   {
@@ -2238,26 +2252,6 @@
     "original_language": "th"
   },
   {
-    "id": 1844332,
-    "title": "Midheaven",
-    "release_date": "2026-12-01",
-    "poster": "https://image.tmdb.org/t/p/w500/pKMczJd0pBBQIt3jX7mw3kXnxg8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/bFlxJgzUDOBmMlzvt3Tn5ULDn7c.jpg",
-    "overview": "Elijah, predicts the end of the world for the third time, and his congregation waits once more. His daughter, Talitha, has stopped waiting. In secret, she runs Midheaven, an illegal simulation that lets people feel heaven, and lets her see her late mother again. As the promised day passes and the chairs empty, father and daughter are left grieving the same person, each with a different idea of heaven.",
-    "theatrical": false,
-    "trailer_published": "2026-11-13T21:03:00.000Z",
-    "videos": [
-      {
-        "key": "nH5mBLsj6rE",
-        "name": "JAFF21 Trailer | Midheaven Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-13T21:03:00.000Z"
-      }
-    ],
-    "popularity": 5.24,
-    "original_language": "id"
-  },
-  {
     "id": 1440539,
     "title": "Itllu Arjuna",
     "release_date": "2026-11-12",
@@ -2354,6 +2348,26 @@
     ],
     "popularity": 8.62,
     "original_language": "en"
+  },
+  {
+    "id": 1209723,
+    "title": "Yeh Prem Mol Liya",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/f2XKJttm518cZMeUmOlC3cCZf0E.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/kd4EaL8CuXNFDUcSVBEhWmOP6tr.jpg",
+    "overview": "A heartfelt romantic family drama about two best friends whose close bond slowly turns into love. But one lie creates misunderstandings and conflicts, putting their relationship and family bonds to the test. The story explores love, sacrifice, understanding and the importance of family.",
+    "theatrical": false,
+    "trailer_published": "2026-11-12T06:59:32.000Z",
+    "videos": [
+      {
+        "key": "yTSDTmdLb0k",
+        "name": "Bulaye Chhathi Maa| Yeh Prem Mol Liya | Ayushmann, Sharvari, Sooraj |Himesh | Manoj | Shreya |Keshav",
+        "type": "Trailer",
+        "published_at": "2026-11-12T06:59:32.000Z"
+      }
+    ],
+    "popularity": 6.17,
+    "original_language": "hi"
   },
   {
     "id": 1625106,
@@ -2786,6 +2800,26 @@
     "original_language": "tl"
   },
   {
+    "id": 1715686,
+    "title": "Mickey's Home Alone",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/pP46ZQ9o8ibKMmopr4cIBlIX9x9.jpg",
+    "overview": "Looking forward to spending Christmas at home, Mickey's plans take a turn when Minnie surprises him and the gang with tickets to spend Christmas at a world-famous Ice Palace. In the morning rush to make it out the door, Mickey and Pluto are left behind and home alone. They find themselves protecting their home from two feisty villains, a raccoon and a weasel, who are after their Christmas dinner, while Minnie and the gang desperately try to make their way back home.",
+    "theatrical": false,
+    "trailer_published": "2026-11-03T16:30:34.000Z",
+    "videos": [
+      {
+        "key": "EtAQ-tzZI4E",
+        "name": "Special Trailer - Mickey and Pluto are Home Alone!",
+        "type": "Trailer",
+        "published_at": "2026-11-03T16:30:34.000Z"
+      }
+    ],
+    "popularity": 5.64,
+    "original_language": "en"
+  },
+  {
     "id": 1600653,
     "title": "The 12 Dates of Christmas",
     "release_date": "2026-11-06",
@@ -2964,6 +2998,26 @@
     "original_language": "te"
   },
   {
+    "id": 1316999,
+    "title": "Tangles",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/aPhUs8mUaqyVwgYUI5Pk4kLch9k.jpg",
+    "overview": "A young San Francisco artist is forced to return to the conservative small town where her dysfunctional family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter they need.",
+    "theatrical": true,
+    "trailer_published": "2026-10-21T16:15:24.000Z",
+    "videos": [
+      {
+        "key": "mdGrH_f4wJw",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-21T16:15:24.000Z"
+      }
+    ],
+    "popularity": 5.86,
+    "original_language": "en"
+  },
+  {
     "id": 1568060,
     "title": "Perfect Liars",
     "release_date": "2026-11-20",
@@ -3116,24 +3170,24 @@
     "original_language": "en"
   },
   {
-    "id": 1421967,
-    "title": "Violette",
-    "release_date": "2026-12-09",
-    "poster": "https://image.tmdb.org/t/p/w500/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
-    "overview": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
-    "theatrical": false,
-    "trailer_published": "2026-10-13T12:52:34.000Z",
+    "id": 1804914,
+    "title": "Sending Spree",
+    "release_date": "2027-01-15",
+    "poster": "https://image.tmdb.org/t/p/w500/9ChBYzOgK7lkKZ8WJbOv0KFCqYy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/eRcnZm52TnCLTUdAxmr2giBGlEn.jpg",
+    "overview": "Michaela Kiersch goes on a global sending spree, becoming the first woman ever to climb both V15 boulders and 5.15 routes.",
+    "theatrical": true,
+    "trailer_published": "2026-10-13T19:18:12.000Z",
     "videos": [
       {
-        "key": "ibCmP-OqBdQ",
-        "name": "Official Teaser Trailer [Subtitled]",
+        "key": "KJ345dGPHJk",
+        "name": "Reel Rock 20 Official Trailer",
         "type": "Trailer",
-        "published_at": "2026-10-13T12:52:34.000Z"
+        "published_at": "2026-10-13T19:18:12.000Z"
       }
     ],
-    "popularity": 5.6,
-    "original_language": "fr"
+    "popularity": 6.41,
+    "original_language": "en"
   },
   {
     "id": 1506401,
@@ -3242,26 +3296,6 @@
     "original_language": "en"
   },
   {
-    "id": 1870103,
-    "title": "Transfervindue",
-    "release_date": "2027-03-04",
-    "poster": "https://image.tmdb.org/t/p/w500/bbDE5YuXAFi1Rj0IA0q56cjx4VQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/k2C03ZKtLiMQmhQODxUdpgDxgSG.jpg",
-    "overview": "When the young DJ star Lea is diagnosed with incurable cancer, she retreats to the utopian hospice Magnolia, a sanctuary designed to relieve the dying of societal pressure and expectations from their loved ones. Seeking refuge from the pain of losing, Lea shuts out her family and forms a friendship with fellow young patient, Mikkel. But memories of her past keep pulling her back to the life she is trying to leave behind and in the brief window between life and death, Lea must find the strength to both love and let go",
-    "theatrical": true,
-    "trailer_published": "2026-10-06T08:00:02.000Z",
-    "videos": [
-      {
-        "key": "hya7_-MFiWU",
-        "name": "TRANSFERVINDUE trailer - biografpremiere 4. marts 2027",
-        "type": "Trailer",
-        "published_at": "2026-10-06T08:00:02.000Z"
-      }
-    ],
-    "popularity": 4.87,
-    "original_language": "da"
-  },
-  {
     "id": 1117898,
     "title": "The Cat in the Hat",
     "release_date": "2026-11-06",
@@ -3298,26 +3332,6 @@
     ],
     "popularity": 81.24,
     "original_language": "en"
-  },
-  {
-    "id": 1571955,
-    "title": "Collision Course",
-    "release_date": "2026-10-30",
-    "poster": "https://image.tmdb.org/t/p/w500/s2eAK0uiODjlNUSIiOBwdp3at2u.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/uI3kWI7kGW5E0F8WduewgQYPt34.jpg",
-    "overview": "Spain, 2013. After robbing a bank, a getaway crash reveals the hidden side of each thief, exposing betrayals and lies that began long before the heist.",
-    "theatrical": false,
-    "trailer_published": "2026-09-30T13:00:00.000Z",
-    "videos": [
-      {
-        "key": "8hVLhaK619k",
-        "name": "Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-09-30T13:00:00.000Z"
-      }
-    ],
-    "popularity": 6.85,
-    "original_language": "es"
   },
   {
     "id": 1425472,
@@ -3810,26 +3824,6 @@
     ],
     "popularity": 1.08,
     "original_language": "en"
-  },
-  {
-    "id": 645708,
-    "title": "Dragon",
-    "release_date": "2027-06-10",
-    "poster": "https://image.tmdb.org/t/p/w500/qKQEdXj8OFqMjj000RmlU7qQHWR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/t2hndJt7z8hg2UfUxqy6M1he3x7.jpg",
-    "overview": "Set in 1967 around International Opium Trade by Afghan Trading Company and Golden Trading Company",
-    "theatrical": true,
-    "trailer_published": "2026-05-22T14:00:16.000Z",
-    "videos": [
-      {
-        "key": "FlOzIM7Yov4",
-        "name": "Dragon Glimpse - Telugu | NTR | Anil Kapoor | Rukmini Vasanth | Ravi Basrur | Prashanth Neel",
-        "type": "Teaser",
-        "published_at": "2026-05-22T14:00:16.000Z"
-      }
-    ],
-    "popularity": 6.99,
-    "original_language": "te"
   },
   {
     "id": 532652,
