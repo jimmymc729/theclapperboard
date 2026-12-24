@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-25",
+  "grid": [
+    "##BIG",
+    "#MENU",
+    "READY",
+    "ARMY#",
+    "YES##"
+  ],
+  "across": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "BIG",
+      "clue": "Tom Hanks comedy about a boy in a man's body (1988)"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "MENU",
+      "clue": "'The ___' (2022), Ralph Fiennes as a fine-dining chef"
+    },
+    {
+      "n": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "READY",
+      "clue": "Set, ___, go"
+    },
+    {
+      "n": 6,
+      "row": 3,
+      "col": 0,
+      "answer": "ARMY",
+      "clue": "'Dad's ___' is a British WWII sitcom, and a 2016 film"
+    },
+    {
+      "n": 7,
+      "row": 4,
+      "col": 0,
+      "answer": "YES",
+      "clue": "Opposite of no"
+    }
+  ],
+  "down": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "BEAMS",
+      "clue": "Rays of light from a projector"
+    },
+    {
+      "n": 2,
+      "row": 0,
+      "col": 3,
+      "answer": "INDY",
+      "clue": "Harrison Ford's whip-cracking hero, to his pals"
+    },
+    {
+      "n": 3,
+      "row": 0,
+      "col": 4,
+      "answer": "GUY",
+      "clue": "Director Ritchie's first name ('Snatch', 2000)"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "MERE",
+      "clue": "Nothing more than, as in a ___ trifle"
+    },
+    {
+      "n": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "RAY",
+      "clue": "Jamie Foxx played this musician, winning an Oscar (2004)"
+    }
+  ]
+}

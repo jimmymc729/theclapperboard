@@ -1,0 +1,86 @@
+{
+  "slug": "guess-the-comedy-from-3-emoji",
+  "title": "Guess the Comedy From Three Emoji (8 Rounds)",
+  "dek": "Eight comedies you have quoted at someone, each squeezed down to three emoji.",
+  "category": "Games",
+  "cover_image": "https://image.tmdb.org/t/p/w780/4W6RYDNe4OByNryOCvJprrutm9h.jpg",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T12:10:56.277344+00:00",
+  "items": [
+    {
+      "number": 1,
+      "emoji": "\ud83d\udc3f\ufe0f\u23f0\ud83d\udd01",
+      "reveal_title": "Groundhog Day (1993)",
+      "reveal_text": "\"Well, what if there is no tomorrow? There wasn't one today.\"",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/4W6RYDNe4OByNryOCvJprrutm9h.jpg",
+      "trailer_key": "_ADlbEQG_VA"
+    },
+    {
+      "number": 2,
+      "emoji": "\u2708\ufe0f\ud83d\udc1f\ud83c\udf5d",
+      "reveal_title": "Airplane! (1980)",
+      "reveal_text": "\"Surely you can't be serious.\" \"I am serious, and don't call me Shirley.\"",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/wQyvrsNSTzFVEGgarZbFkFyIciy.jpg",
+      "trailer_key": "HMnVs287AJ4"
+    },
+    {
+      "number": 3,
+      "emoji": "\ud83d\ude97\ud83c\udfa2\ud83d\udecb\ufe0f",
+      "reveal_title": "Ferris Bueller's Day Off (1986)",
+      "reveal_text": "\"Life moves pretty fast.\"",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/jehzP4JKiFzgTWIaASLFOJocJke.jpg",
+      "trailer_key": "0ZDbKhkLxTs"
+    },
+    {
+      "number": 4,
+      "emoji": "\u2694\ufe0f\ud83d\udc78\ud83e\uddcc",
+      "reveal_title": "The Princess Bride (1987)",
+      "reveal_text": "\"Inconceivable!\"",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/onACwa3TjpeaY7EVHSZZbeNkd2q.jpg",
+      "trailer_key": "KmXptjknRa8"
+    },
+    {
+      "number": 5,
+      "emoji": "\ud83c\udf80\ud83e\udd55\ud83e\uddd1\u200d\ud83c\udf93",
+      "reveal_title": "Mean Girls (2004)",
+      "reveal_text": "\"On Wednesdays we wear pink.\"",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/9qsYXNfV9UfLY9bipzV0pJByrjn.jpg",
+      "trailer_key": "EMzEmGfTuM4"
+    },
+    {
+      "number": 6,
+      "emoji": "\ud83d\udcfa\ud83c\udf99\ufe0f\ud83c\udf77",
+      "reveal_title": "Anchorman: The Legend of Ron Burgundy (2004)",
+      "reveal_text": "\"I'm kind of a big deal.\"",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/6DyYZe5WiUOnQ20EBEZCtUcLxdL.jpg",
+      "trailer_key": "-T3wnP91OnI"
+    },
+    {
+      "number": 7,
+      "emoji": "\ud83d\udc7b\ud83d\udeab\ud83d\ude92",
+      "reveal_title": "Ghostbusters (1984)",
+      "reveal_text": "\"Back off, man. I'm a scientist.\"",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/uUMiW6LbRyRWWPcglinQugBJWhF.jpg",
+      "trailer_key": "msq0hZSgZdM"
+    },
+    {
+      "number": 8,
+      "emoji": "\ud83e\udddd\ud83c\udf5d\ud83d\uddfd",
+      "reveal_title": "Elf (2003)",
+      "reveal_text": "\"The best way to spread Christmas cheer is singing loud for all to hear.\"",
+      "reveal_image": "https://image.tmdb.org/t/p/w780/lKkKaGnKdahSGPMOngMIGM1fNJN.jpg",
+      "trailer_key": "14o38xfHlXc"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AFI Catalog of Feature Films",
+      "url": "https://catalog.afi.com/"
+    },
+    {
+      "title": "Box Office Mojo",
+      "url": "https://www.boxofficemojo.com/"
+    }
+  ],
+  "related": []
+}
