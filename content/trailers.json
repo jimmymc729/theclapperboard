@@ -1,5 +1,43 @@
 [
   {
+    "id": 1300926,
+    "title": "The Angry Birds Movie 3",
+    "release_date": "2026-12-23",
+    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
+    "theatrical": true,
+    "trailer_published": "2026-12-24T21:00:11.000Z",
+    "videos": [
+      {
+        "key": "FjYzudbOzlY",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-11-04T13:59:35.000Z"
+      },
+      {
+        "key": "a9DB_aUMzME",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-29T13:00:01.000Z"
+      },
+      {
+        "key": "s4juc20KaWc",
+        "name": "MIGHT JUST BE THE FUNNIEST MOVIE OF ALL TIME!",
+        "type": "Teaser",
+        "published_at": "2026-12-24T21:00:11.000Z"
+      },
+      {
+        "key": "WfeIt2aKKk0",
+        "name": "You heard it from Salish Matter! It's TOMORROW!",
+        "type": "Teaser",
+        "published_at": "2026-12-22T21:00:07.000Z"
+      }
+    ],
+    "popularity": 47.36,
+    "original_language": "en"
+  },
+  {
     "id": 1718699,
     "title": "Not Alone",
     "release_date": "2027-04-16",
@@ -132,44 +170,6 @@
     ],
     "popularity": 6.42,
     "original_language": "th"
-  },
-  {
-    "id": 1300926,
-    "title": "The Angry Birds Movie 3",
-    "release_date": "2026-12-23",
-    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
-    "theatrical": true,
-    "trailer_published": "2026-12-24T10:00:35.000Z",
-    "videos": [
-      {
-        "key": "FjYzudbOzlY",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-11-04T13:59:35.000Z"
-      },
-      {
-        "key": "a9DB_aUMzME",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-06-29T13:00:01.000Z"
-      },
-      {
-        "key": "_SADe83vKik",
-        "name": "Two Tickets Please",
-        "type": "Teaser",
-        "published_at": "2026-12-24T10:00:35.000Z"
-      },
-      {
-        "key": "WfeIt2aKKk0",
-        "name": "You heard it from Salish Matter! It's TOMORROW!",
-        "type": "Teaser",
-        "published_at": "2026-12-22T21:00:07.000Z"
-      }
-    ],
-    "popularity": 47.36,
-    "original_language": "en"
   },
   {
     "id": 1532610,
@@ -514,7 +514,7 @@
         "published_at": "2026-12-18T16:20:34.000Z"
       }
     ],
-    "popularity": 6.57,
+    "popularity": 6.63,
     "original_language": "en"
   },
   {
@@ -572,7 +572,7 @@
         "published_at": "2026-12-18T09:00:00.000Z"
       }
     ],
-    "popularity": 2.0,
+    "popularity": 10.03,
     "original_language": "hi"
   },
   {
@@ -656,7 +656,7 @@
         "published_at": "2026-12-16T16:00:38.000Z"
       }
     ],
-    "popularity": 5.94,
+    "popularity": 4.76,
     "original_language": "en"
   },
   {
@@ -772,7 +772,7 @@
         "published_at": "2026-12-15T17:00:06.000Z"
       }
     ],
-    "popularity": 3.12,
+    "popularity": 3.38,
     "original_language": "en"
   },
   {
@@ -810,7 +810,7 @@
         "published_at": "2026-11-17T17:00:38.000Z"
       }
     ],
-    "popularity": 4.17,
+    "popularity": 3.69,
     "original_language": "en"
   },
   {
@@ -1048,39 +1048,7 @@
         "published_at": "2026-12-10T16:02:15.000Z"
       }
     ],
-    "popularity": 6.84,
-    "original_language": "en"
-  },
-  {
-    "id": 1599230,
-    "title": "Elsinore",
-    "release_date": "2026-11-20",
-    "poster": "https://image.tmdb.org/t/p/w500/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/AlUUcnCiPbZUcAKoiS7GyXN7y6Z.jpg",
-    "overview": "The true story of a gifted actor who faces his own mortality with courage, wit and grace, turning his greatest personal challenge into a source of strength and inspiration for those around him.",
-    "theatrical": true,
-    "trailer_published": "2026-12-10T10:00:39.000Z",
-    "videos": [
-      {
-        "key": "uXc8m8lFxqo",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-12-10T10:00:39.000Z"
-      },
-      {
-        "key": "TpNEh5vvAns",
-        "name": "International Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-07T09:00:05.000Z"
-      },
-      {
-        "key": "SzopCeFAWF0",
-        "name": "US Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-28T15:00:01.000Z"
-      }
-    ],
-    "popularity": 9.29,
+    "popularity": 6.37,
     "original_language": "en"
   },
   {
@@ -1294,7 +1262,7 @@
         "published_at": "2026-12-07T17:00:28.000Z"
       }
     ],
-    "popularity": 6.35,
+    "popularity": 5.89,
     "original_language": "en"
   },
   {
@@ -1494,7 +1462,7 @@
         "published_at": "2026-09-29T19:36:14.000Z"
       }
     ],
-    "popularity": 6.41,
+    "popularity": 6.76,
     "original_language": "en"
   },
   {
@@ -1535,6 +1503,32 @@
       }
     ],
     "popularity": 15.52,
+    "original_language": "en"
+  },
+  {
+    "id": 1520592,
+    "title": "River",
+    "release_date": "2027-01-15",
+    "poster": "https://image.tmdb.org/t/p/w500/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/6wg1yoSjhPZCTuTCJDYg97aB5Ar.jpg",
+    "overview": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
+    "theatrical": true,
+    "trailer_published": "2026-12-03T16:00:40.000Z",
+    "videos": [
+      {
+        "key": "KsIH4VIRoB4",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-12-03T16:00:40.000Z"
+      },
+      {
+        "key": "ox8lEnsxDag",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-12T15:00:02.000Z"
+      }
+    ],
+    "popularity": 6.71,
     "original_language": "en"
   },
   {
@@ -1840,7 +1834,7 @@
         "published_at": "2026-11-24T14:45:37.000Z"
       }
     ],
-    "popularity": 6.32,
+    "popularity": 6.84,
     "original_language": "bn"
   },
   {
@@ -2044,6 +2038,32 @@
     "original_language": "en"
   },
   {
+    "id": 1473784,
+    "title": "Bunker",
+    "release_date": "2026-12-11",
+    "poster": "https://image.tmdb.org/t/p/w500/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/6wGVsj5R33KSSCiZpQy6akylJ0y.jpg",
+    "overview": "When an architect accepts a morally ambiguous project \u2014 building a survivalist bunker for a tech billionaire \u2014 his wife of 17 years begins to question their relationship.",
+    "theatrical": true,
+    "trailer_published": "2026-11-24T11:00:13.000Z",
+    "videos": [
+      {
+        "key": "6Z-78xNh2KI",
+        "name": "UK Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-24T11:00:13.000Z"
+      },
+      {
+        "key": "fdkwGvMB5zQ",
+        "name": "Official US Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-21T20:08:41.000Z"
+      }
+    ],
+    "popularity": 6.49,
+    "original_language": "en"
+  },
+  {
     "id": 1370191,
     "title": "Tender Loving Care",
     "release_date": "2026-12-11",
@@ -2086,7 +2106,7 @@
         "published_at": "2026-11-23T14:00:15.000Z"
       }
     ],
-    "popularity": 6.12,
+    "popularity": 5.3,
     "original_language": "en"
   },
   {
@@ -2279,6 +2299,26 @@
       }
     ],
     "popularity": 11.66,
+    "original_language": "en"
+  },
+  {
+    "id": 1817736,
+    "title": "Dasher",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
+    "overview": "Dasher is a 2026 Disney Jr. holiday special that tells the origin story of Santa's reindeer, focusing on a brave little doe named Dasher who escapes a traveling circus, helps Santa's sleigh, and eventually joins his team of reindeer.",
+    "theatrical": false,
+    "trailer_published": "2026-11-17T22:05:51.000Z",
+    "videos": [
+      {
+        "key": "duuHU_5hJkw",
+        "name": "Dasher - Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-17T22:05:51.000Z"
+      }
+    ],
+    "popularity": 6.35,
     "original_language": "en"
   },
   {
@@ -2514,7 +2554,7 @@
         "published_at": "2026-11-09T16:00:33.000Z"
       }
     ],
-    "popularity": 4.29,
+    "popularity": 3.96,
     "original_language": "en"
   },
   {
@@ -2970,7 +3010,7 @@
         "published_at": "2026-10-26T23:00:00.000Z"
       }
     ],
-    "popularity": 6.56,
+    "popularity": 6.06,
     "original_language": "ja"
   },
   {
@@ -3050,7 +3090,7 @@
         "published_at": "2026-10-16T14:00:00.000Z"
       }
     ],
-    "popularity": 6.74,
+    "popularity": 6.5,
     "original_language": "en"
   },
   {
@@ -3076,7 +3116,7 @@
         "published_at": "2026-10-15T14:00:02.000Z"
       }
     ],
-    "popularity": 2.15,
+    "popularity": 2.12,
     "original_language": "en"
   },
   {
@@ -3162,27 +3202,7 @@
         "published_at": "2026-10-13T19:18:12.000Z"
       }
     ],
-    "popularity": 6.41,
-    "original_language": "en"
-  },
-  {
-    "id": 1805774,
-    "title": "Hold On, Pain Ends",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/4MR4F9fusZ7Yi7V8XFX4bUJvtKh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/mm6H2AIv2w1CNtMSjx4jTXvtMzn.jpg",
-    "overview": "Ben Mayforth redefines adaptive climbing in his intense pursuit of 5.13.",
-    "theatrical": true,
-    "trailer_published": "2026-10-13T19:18:12.000Z",
-    "videos": [
-      {
-        "key": "KJ345dGPHJk",
-        "name": "Reel Rock 20 Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-13T19:18:12.000Z"
-      }
-    ],
-    "popularity": 4.42,
+    "popularity": 7.17,
     "original_language": "en"
   },
   {
@@ -3386,7 +3406,7 @@
         "published_at": "2026-09-25T13:00:03.000Z"
       }
     ],
-    "popularity": 2.96,
+    "popularity": 3.07,
     "original_language": "en"
   },
   {
@@ -3426,33 +3446,7 @@
         "published_at": "2026-09-24T00:14:03.000Z"
       }
     ],
-    "popularity": 1.98,
-    "original_language": "en"
-  },
-  {
-    "id": 1389765,
-    "title": "Batman: Knightfall Part 2: Knightquest",
-    "release_date": "2026-12-15",
-    "poster": "https://image.tmdb.org/t/p/w500/fCzWH8gImd5oAmT5d89fPw66IsA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-    "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
-    "theatrical": false,
-    "trailer_published": "2026-09-19T21:30:14.000Z",
-    "videos": [
-      {
-        "key": "zG8TU7GTaoo",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-19T21:30:14.000Z"
-      },
-      {
-        "key": "9NApbwwm4aU",
-        "name": "Batman: Knightfall Trilogy - Bane vs Batman - Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-06-23T19:30:27.000Z"
-      }
-    ],
-    "popularity": 48.11,
+    "popularity": 2.26,
     "original_language": "en"
   },
   {
@@ -3510,7 +3504,7 @@
         "published_at": "2026-09-14T23:39:54.000Z"
       }
     ],
-    "popularity": 1.8,
+    "popularity": 1.84,
     "original_language": "en"
   },
   {
@@ -3556,7 +3550,7 @@
         "published_at": "2026-09-10T08:53:49.000Z"
       }
     ],
-    "popularity": 6.48,
+    "popularity": 5.72,
     "original_language": "tr"
   },
   {
@@ -3734,7 +3728,7 @@
         "published_at": "2025-12-07T03:34:37.000Z"
       }
     ],
-    "popularity": 6.62,
+    "popularity": 6.82,
     "original_language": "en"
   },
   {
@@ -3754,7 +3748,7 @@
         "published_at": "2026-07-02T15:36:03.000Z"
       }
     ],
-    "popularity": 6.71,
+    "popularity": 6.6,
     "original_language": "en"
   },
   {
@@ -3878,7 +3872,7 @@
         "published_at": "2025-05-15T17:00:52.000Z"
       }
     ],
-    "popularity": 4.12,
+    "popularity": 4.05,
     "original_language": "en"
   },
   {

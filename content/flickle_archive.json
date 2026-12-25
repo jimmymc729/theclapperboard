@@ -1,4 +1,20 @@
 {
+ "2026-12-24": {
+  "title": "Elf",
+  "year": 2003,
+  "director": "Jon Favreau",
+  "cast": [
+   "Will Ferrell",
+   "James Caan"
+  ],
+  "genres": [
+   "Comedy",
+   "Family",
+   "Fantasy"
+  ],
+  "runtime": 97,
+  "studio": "New Line Cinema"
+ },
  "2026-12-23": {
   "title": "The Shining",
   "year": 1980,
@@ -457,21 +473,5 @@
   ],
   "runtime": 130,
   "studio": "Warner Bros. Pictures"
- },
- "2026-11-24": {
-  "title": "Fantastic Mr. Fox",
-  "year": 2009,
-  "director": "Wes Anderson",
-  "cast": [
-   "George Clooney",
-   "Robin Hurlstone"
-  ],
-  "genres": [
-   "Adventure",
-   "Animation",
-   "Comedy"
-  ],
-  "runtime": 87,
-  "studio": "Regency Enterprises"
  }
 }
