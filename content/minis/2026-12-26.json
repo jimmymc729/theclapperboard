@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-26",
+  "grid": [
+    "#BIG#",
+    "TENET",
+    "OLDER",
+    "NOISY",
+    "#WEE#"
+  ],
+  "across": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 1,
+      "answer": "BIG",
+      "clue": "1988 Tom Hanks comedy about a boy in a grown man's body"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 0,
+      "answer": "TENET",
+      "clue": "2020 Nolan thriller with a palindrome title"
+    },
+    {
+      "n": 6,
+      "row": 2,
+      "col": 0,
+      "answer": "OLDER",
+      "clue": "Not as young as before"
+    },
+    {
+      "n": 7,
+      "row": 3,
+      "col": 0,
+      "answer": "NOISY",
+      "clue": "Loud and rowdy, like a packed multiplex"
+    },
+    {
+      "n": 8,
+      "row": 4,
+      "col": 1,
+      "answer": "WEE",
+      "clue": "Tiny, in Scotland"
+    }
+  ],
+  "down": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 1,
+      "answer": "BELOW",
+      "clue": "Under, as in ___-the-line film crew"
+    },
+    {
+      "n": 2,
+      "row": 0,
+      "col": 2,
+      "answer": "INDIE",
+      "clue": "Low-budget film made outside the big studios"
+    },
+    {
+      "n": 3,
+      "row": 0,
+      "col": 3,
+      "answer": "GEESE",
+      "clue": "Honking V-formation flyers"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 0,
+      "answer": "TON",
+      "clue": "2,000 pounds, or a heavy load"
+    },
+    {
+      "n": 5,
+      "row": 1,
+      "col": 4,
+      "answer": "TRY",
+      "clue": "Take a shot, like at an audition"
+    }
+  ]
+}
