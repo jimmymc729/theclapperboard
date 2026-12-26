@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-27",
+  "grid": [
+    "#CUT#",
+    "SONAR",
+    "ARISE",
+    "PATTY",
+    "#LEE#"
+  ],
+  "across": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 1,
+      "answer": "CUT",
+      "clue": "Director's call to stop filming: \"___!\""
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 0,
+      "answer": "SONAR",
+      "clue": "Ping-based tech in \"The Hunt for Red October\""
+    },
+    {
+      "n": 6,
+      "row": 2,
+      "col": 0,
+      "answer": "ARISE",
+      "clue": "Get up, as Sir Ian McKellen might command in \"Lord of the Rings\""
+    },
+    {
+      "n": 7,
+      "row": 3,
+      "col": 0,
+      "answer": "PATTY",
+      "clue": "Burger layer, or Krabby ___ in SpongeBob"
+    },
+    {
+      "n": 8,
+      "row": 4,
+      "col": 1,
+      "answer": "LEE",
+      "clue": "Director Spike or Ang"
+    }
+  ],
+  "down": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 1,
+      "answer": "CORAL",
+      "clue": "Nemo's home reef is built of it"
+    },
+    {
+      "n": 2,
+      "row": 0,
+      "col": 2,
+      "answer": "UNITE",
+      "clue": "Come together, like the heroes in \"The Avengers\""
+    },
+    {
+      "n": 3,
+      "row": 0,
+      "col": 3,
+      "answer": "TASTE",
+      "clue": "Ratatouille's Remy has an expert one"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 0,
+      "answer": "SAP",
+      "clue": "Tree fluid, or a sucker"
+    },
+    {
+      "n": 5,
+      "row": 1,
+      "col": 4,
+      "answer": "REY",
+      "clue": "Daisy Ridley's Star Wars hero"
+    }
+  ]
+}
