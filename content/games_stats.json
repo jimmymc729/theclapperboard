@@ -5,7 +5,7 @@
   "formats": {
     "emoji": {
       "games": 51,
-      "views": 122,
+      "views": 121,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -416,17 +416,6 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-movie-from-one-emoji-2": {
-      "format": "emoji",
-      "title": "Three Emoji, Eight Movies, Round Two. Home Alone Is Your Warm Up.",
-      "views": 3,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "guess-the-movie-meryl-streep-quote": {
       "format": "quote",
       "title": "Ten Meryl Streep Lines. Name The Movie Or Face Miranda Priestly.",
@@ -661,6 +650,17 @@
     "guess-the-movie-from-its-opening-line": {
       "format": "quote",
       "title": "Name The Movie From Its First Line. Eight Openers, No Second Chances.",
+      "views": 2,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "guess-the-movie-from-one-emoji-2": {
+      "format": "emoji",
+      "title": "Three Emoji, Eight Movies, Round Two. Home Alone Is Your Warm Up.",
       "views": 2,
       "starts": 0,
       "finishes": 0,
