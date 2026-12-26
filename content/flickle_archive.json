@@ -1,4 +1,19 @@
 {
+ "2026-12-25": {
+  "title": "Home Alone",
+  "year": 1990,
+  "director": "Chris Columbus",
+  "cast": [
+   "Macaulay Culkin",
+   "Joe Pesci"
+  ],
+  "genres": [
+   "Comedy",
+   "Family"
+  ],
+  "runtime": 103,
+  "studio": "20th Century Fox"
+ },
  "2026-12-24": {
   "title": "Elf",
   "year": 2003,
@@ -458,20 +473,5 @@
   ],
   "runtime": 108,
   "studio": "Focus Features"
- },
- "2026-11-25": {
-  "title": "Harry Potter and the Deathly Hallows: Part 2",
-  "year": 2011,
-  "director": "David Yates",
-  "cast": [
-   "Daniel Radcliffe",
-   "Emma Watson"
-  ],
-  "genres": [
-   "Adventure",
-   "Fantasy"
-  ],
-  "runtime": 130,
-  "studio": "Warner Bros. Pictures"
  }
 }

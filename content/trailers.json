@@ -34,7 +34,7 @@
         "published_at": "2026-12-22T21:00:07.000Z"
       }
     ],
-    "popularity": 47.36,
+    "popularity": 47.86,
     "original_language": "en"
   },
   {
@@ -72,7 +72,7 @@
         "published_at": "2026-12-24T19:00:13.000Z"
       }
     ],
-    "popularity": 7.59,
+    "popularity": 9.73,
     "original_language": "en"
   },
   {
@@ -302,7 +302,7 @@
         "published_at": "2026-12-11T17:00:18.000Z"
       }
     ],
-    "popularity": 7.95,
+    "popularity": 10.57,
     "original_language": "en"
   },
   {
@@ -634,6 +634,32 @@
     "original_language": "en"
   },
   {
+    "id": 1573054,
+    "title": "Play House",
+    "release_date": "2027-04-02",
+    "poster": "https://image.tmdb.org/t/p/w500/fXdWxbQkAP50WBfyjZ1dpfBKXy6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/adokp1PQlFPXc3uCNC7MHtZ6yNS.jpg",
+    "overview": "While renovating a dilapidated house to win back his ex, a man discovers VHS tapes of an unaired children\u2019s show that begins to invade his life and threaten his chance at reconciliation.",
+    "theatrical": true,
+    "trailer_published": "2026-12-17T16:00:01.000Z",
+    "videos": [
+      {
+        "key": "UYVF-4ZTXFw",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-17T16:00:01.000Z"
+      },
+      {
+        "key": "D5MeRXUd-Wo",
+        "name": "Teaser",
+        "type": "Teaser",
+        "published_at": "2026-12-16T16:00:38.000Z"
+      }
+    ],
+    "popularity": 4.91,
+    "original_language": "en"
+  },
+  {
     "id": 911916,
     "title": "Spider-Man: Beyond the Spider-Verse",
     "release_date": "2027-06-18",
@@ -675,7 +701,7 @@
     "id": 1145110,
     "title": "King",
     "release_date": "2026-12-23",
-    "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/jEE1mxDSEhTOK3E7U5jKldXAzY5.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/tInyP783MTHruydmJMSo7mfag1U.jpg",
     "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
     "theatrical": true,
@@ -746,7 +772,7 @@
         "published_at": "2026-12-15T17:00:06.000Z"
       }
     ],
-    "popularity": 3.38,
+    "popularity": 3.59,
     "original_language": "en"
   },
   {
@@ -784,7 +810,7 @@
         "published_at": "2026-11-17T17:00:38.000Z"
       }
     ],
-    "popularity": 3.69,
+    "popularity": 3.99,
     "original_language": "en"
   },
   {
@@ -1042,7 +1068,7 @@
         "published_at": "2026-12-10T16:02:15.000Z"
       }
     ],
-    "popularity": 6.37,
+    "popularity": 6.72,
     "original_language": "en"
   },
   {
@@ -1114,6 +1140,32 @@
     ],
     "popularity": 9.58,
     "original_language": "en"
+  },
+  {
+    "id": 1579433,
+    "title": "Mission: Cross 2",
+    "release_date": "2026-12-25",
+    "poster": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
+    "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+    "theatrical": false,
+    "trailer_published": "2026-12-10T00:00:00.000Z",
+    "videos": [
+      {
+        "key": "aDrr_NnPoAY",
+        "name": "Mission: Cross 2 | Official Trailer | Netflix [ENG SUB]",
+        "type": "Trailer",
+        "published_at": "2026-12-10T00:00:00.000Z"
+      },
+      {
+        "key": "VZ7k_XUDTpM",
+        "name": "Mission: Cross 2 | Official Teaser | Netflix [ENG SUB]",
+        "type": "Teaser",
+        "published_at": "2026-11-26T00:00:00.000Z"
+      }
+    ],
+    "popularity": 39.99,
+    "original_language": "ko"
   },
   {
     "id": 1873097,
@@ -1222,7 +1274,7 @@
         "published_at": "2026-09-21T13:00:25.000Z"
       }
     ],
-    "popularity": 5.44,
+    "popularity": 7.34,
     "original_language": "en"
   },
   {
@@ -1326,7 +1378,7 @@
         "published_at": "2026-12-07T17:00:28.000Z"
       }
     ],
-    "popularity": 5.89,
+    "popularity": 5.66,
     "original_language": "en"
   },
   {
@@ -1468,7 +1520,7 @@
         "published_at": "2026-12-04T06:27:00.000Z"
       }
     ],
-    "popularity": 40.05,
+    "popularity": 35.74,
     "original_language": "hi"
   },
   {
@@ -1494,39 +1546,7 @@
         "published_at": "2026-10-28T20:33:29.000Z"
       }
     ],
-    "popularity": 5.51,
-    "original_language": "en"
-  },
-  {
-    "id": 1642568,
-    "title": "The Last Temptation of Becky",
-    "release_date": "2026-11-04",
-    "poster": "https://image.tmdb.org/t/p/w500/nzSx9jiInWGWumMV1n1qyRqrpbq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/4IyYpwIUAkWE3CiUEg2YItc4mIv.jpg",
-    "overview": "Now working as a field agent for the CIA, Becky is sent undercover to Poland to infiltrate a family of innkeepers running a tourist venture at The Wolf's Lair, Hitler's WWII bunker. After learning that the father, Wilhelm Reuss, is on a mission to bring about the Fourth Reich, Becky takes matters into her own hands.",
-    "theatrical": true,
-    "trailer_published": "2026-12-03T18:06:46.000Z",
-    "videos": [
-      {
-        "key": "Fkqf-6S5V1Q",
-        "name": "UK Trailer",
-        "type": "Trailer",
-        "published_at": "2026-12-03T18:06:46.000Z"
-      },
-      {
-        "key": "aQrxHLuqJCk",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-07T03:34:02.000Z"
-      },
-      {
-        "key": "66_WEbhSuyo",
-        "name": "\u201cIntroducing Wilhelm\u201d First Look",
-        "type": "Teaser",
-        "published_at": "2026-09-29T19:36:14.000Z"
-      }
-    ],
-    "popularity": 6.37,
+    "popularity": 5.2,
     "original_language": "en"
   },
   {
@@ -1546,7 +1566,7 @@
         "published_at": "2026-12-03T18:00:36.000Z"
       }
     ],
-    "popularity": 7.94,
+    "popularity": 6.5,
     "original_language": "en"
   },
   {
@@ -1612,7 +1632,7 @@
         "published_at": "2026-12-03T14:00:00.000Z"
       }
     ],
-    "popularity": 7.4,
+    "popularity": 7.09,
     "original_language": "en"
   },
   {
@@ -1742,7 +1762,7 @@
         "published_at": "2026-12-02T10:30:00.000Z"
       }
     ],
-    "popularity": 29.2,
+    "popularity": 31.92,
     "original_language": "ta"
   },
   {
@@ -1814,7 +1834,7 @@
         "published_at": "2026-12-01T14:00:00.000Z"
       }
     ],
-    "popularity": 5.44,
+    "popularity": 6.84,
     "original_language": "en"
   },
   {
@@ -1872,7 +1892,7 @@
         "published_at": "2026-11-30T19:02:32.000Z"
       }
     ],
-    "popularity": 7.94,
+    "popularity": 9.71,
     "original_language": "en"
   },
   {
@@ -1994,7 +2014,7 @@
         "published_at": "2026-04-26T14:29:09.000Z"
       }
     ],
-    "popularity": 28.62,
+    "popularity": 29.89,
     "original_language": "en"
   },
   {
@@ -2188,7 +2208,7 @@
         "published_at": "2026-11-23T14:00:15.000Z"
       }
     ],
-    "popularity": 5.3,
+    "popularity": 5.06,
     "original_language": "en"
   },
   {
@@ -2220,7 +2240,7 @@
         "published_at": "2026-08-11T15:00:01.000Z"
       }
     ],
-    "popularity": 7.15,
+    "popularity": 9.36,
     "original_language": "en"
   },
   {
@@ -2296,7 +2316,7 @@
         "published_at": "2026-11-19T17:00:23.000Z"
       }
     ],
-    "popularity": 72.79,
+    "popularity": 70.58,
     "original_language": "en"
   },
   {
@@ -2324,6 +2344,26 @@
     ],
     "popularity": 7.8,
     "original_language": "id"
+  },
+  {
+    "id": 1084728,
+    "title": "Asterix: The Kingdom of Nubia",
+    "release_date": "2026-11-22",
+    "poster": "https://image.tmdb.org/t/p/w500/mxDsm7jKW1G7LNTtvp1C0ID9gN5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+    "overview": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
+    "theatrical": false,
+    "trailer_published": "2026-11-18T20:15:13.000Z",
+    "videos": [
+      {
+        "key": "JaRX_L9nlaQ",
+        "name": "ASTERIX: THE KINGDOM OF NUBIA - Official Trailer (2027) 4K",
+        "type": "Trailer",
+        "published_at": "2026-11-18T20:15:13.000Z"
+      }
+    ],
+    "popularity": 8.34,
+    "original_language": "fr"
   },
   {
     "id": 1461490,
@@ -2364,23 +2404,29 @@
     "original_language": "en"
   },
   {
-    "id": 1817736,
-    "title": "Dasher",
-    "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
-    "overview": "Dasher is a 2026 Disney Jr. holiday special that tells the origin story of Santa's reindeer, focusing on a brave little doe named Dasher who escapes a traveling circus, helps Santa's sleigh, and eventually joins his team of reindeer.",
+    "id": 1852057,
+    "title": "Love on a Plate",
+    "release_date": "2026-11-18",
+    "poster": "https://image.tmdb.org/t/p/w500/z8pHm8RZKsYDqIWTa7mj0rGLICr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/wL6qNn1plBjtGbYHr8nb6kqKn1G.jpg",
+    "overview": "A short film about food, love, community and finding ourselves.",
     "theatrical": false,
-    "trailer_published": "2026-11-17T22:05:51.000Z",
+    "trailer_published": "2026-11-18T17:30:13.000Z",
     "videos": [
       {
-        "key": "duuHU_5hJkw",
-        "name": "Dasher - Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-17T22:05:51.000Z"
+        "key": "NS4PnpnhW68",
+        "name": "Hungry for another Pixar Artist Short?",
+        "type": "Teaser",
+        "published_at": "2026-11-18T17:30:13.000Z"
+      },
+      {
+        "key": "kkNgkNZ-A78",
+        "name": "Coming Soon: A New Pixar Artist Short Film!",
+        "type": "Teaser",
+        "published_at": "2026-11-17T19:00:30.000Z"
       }
     ],
-    "popularity": 6.35,
+    "popularity": 0.37,
     "original_language": "en"
   },
   {
@@ -2400,7 +2446,7 @@
         "published_at": "2026-11-16T16:00:01.000Z"
       }
     ],
-    "popularity": 36.75,
+    "popularity": 42.94,
     "original_language": "en"
   },
   {
@@ -2432,7 +2478,7 @@
         "published_at": "2026-10-01T10:00:05.000Z"
       }
     ],
-    "popularity": 37.02,
+    "popularity": 35.87,
     "original_language": "th"
   },
   {
@@ -2452,34 +2498,8 @@
         "published_at": "2026-11-13T08:29:34.000Z"
       }
     ],
-    "popularity": 7.86,
+    "popularity": 6.56,
     "original_language": "te"
-  },
-  {
-    "id": 1497464,
-    "title": "Gatto",
-    "release_date": "2027-03-05",
-    "poster": "https://image.tmdb.org/t/p/w500/jNDWZ8hV7LHATIhaA3pDV5iWWcZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/etB2OT0nUknOAPZV7EgbEbt6HJh.jpg",
-    "overview": "After years of maneuvering the canal-ridden, superstitious city of Venice, Italy, a scrappy black cat named Nero begins to question whether he\u2019s lived the right lives. Indebted to Rocco, a ruthless local feline mob boss, Nero finds himself in a quandary and is forced to forge a truly unexpected friendship that may finally lead him to his purpose\u2014unless Venice gets the better of him first.",
-    "theatrical": true,
-    "trailer_published": "2026-11-12T17:00:37.000Z",
-    "videos": [
-      {
-        "key": "fq7Q-dtIZeM",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-12T17:00:37.000Z"
-      },
-      {
-        "key": "NIKfR_uF_d0",
-        "name": "Teaser Trailer",
-        "type": "Teaser",
-        "published_at": "2026-06-11T16:01:48.000Z"
-      }
-    ],
-    "popularity": 9.59,
-    "original_language": "en"
   },
   {
     "id": 940009,
@@ -2504,7 +2524,7 @@
         "published_at": "2026-09-23T13:00:02.000Z"
       }
     ],
-    "popularity": 192.26,
+    "popularity": 179.63,
     "original_language": "en"
   },
   {
@@ -2636,7 +2656,7 @@
         "published_at": "2026-11-09T16:00:33.000Z"
       }
     ],
-    "popularity": 3.96,
+    "popularity": 5.91,
     "original_language": "en"
   },
   {
@@ -2818,7 +2838,7 @@
         "published_at": "2026-11-05T15:00:00.000Z"
       }
     ],
-    "popularity": 58.65,
+    "popularity": 52.81,
     "original_language": "en"
   },
   {
@@ -2856,7 +2876,7 @@
         "published_at": "2026-06-16T16:01:06.000Z"
       }
     ],
-    "popularity": 38.79,
+    "popularity": 40.38,
     "original_language": "en"
   },
   {
@@ -3024,6 +3044,26 @@
     "original_language": "id"
   },
   {
+    "id": 1830303,
+    "title": "Driving Lesson",
+    "release_date": "2026-10-28",
+    "poster": "https://image.tmdb.org/t/p/w500/sR6X339AELwUfVulyqlmViM9Mqq.jpg",
+    "backdrop": "",
+    "overview": "Animated to one of life's special moments.",
+    "theatrical": false,
+    "trailer_published": "2026-10-28T16:05:20.000Z",
+    "videos": [
+      {
+        "key": "DsydDc3EnBQ",
+        "name": "Teaser",
+        "type": "Teaser",
+        "published_at": "2026-10-28T16:05:20.000Z"
+      }
+    ],
+    "popularity": 0.94,
+    "original_language": "en"
+  },
+  {
     "id": 1458300,
     "title": "The Mosquito Bowl",
     "release_date": "2026-10-30",
@@ -3112,7 +3152,7 @@
         "published_at": "2026-10-20T14:00:12.000Z"
       }
     ],
-    "popularity": 7.79,
+    "popularity": 7.92,
     "original_language": "es"
   },
   {
@@ -3204,7 +3244,7 @@
         "published_at": "2026-09-17T13:00:02.000Z"
       }
     ],
-    "popularity": 29.24,
+    "popularity": 28.3,
     "original_language": "en"
   },
   {
@@ -3224,7 +3264,7 @@
         "published_at": "2026-10-14T14:00:00.000Z"
       }
     ],
-    "popularity": 28.3,
+    "popularity": 31.1,
     "original_language": "en"
   },
   {
@@ -3244,7 +3284,7 @@
         "published_at": "2026-10-13T19:18:12.000Z"
       }
     ],
-    "popularity": 7.17,
+    "popularity": 8.22,
     "original_language": "en"
   },
   {
@@ -3330,7 +3370,7 @@
         "published_at": "2026-08-05T10:00:04.000Z"
       }
     ],
-    "popularity": 67.54,
+    "popularity": 65.94,
     "original_language": "th"
   },
   {
@@ -3388,7 +3428,7 @@
         "published_at": "2025-07-01T16:00:29.000Z"
       }
     ],
-    "popularity": 82.91,
+    "popularity": 83.51,
     "original_language": "en"
   },
   {
@@ -3408,7 +3448,7 @@
         "published_at": "2026-09-30T13:00:00.000Z"
       }
     ],
-    "popularity": 7.12,
+    "popularity": 7.08,
     "original_language": "es"
   },
   {
@@ -3558,7 +3598,7 @@
         "published_at": "2026-06-02T13:00:02.000Z"
       }
     ],
-    "popularity": 28.52,
+    "popularity": 26.83,
     "original_language": "en"
   },
   {
@@ -3636,7 +3676,7 @@
         "published_at": "2025-04-02T15:56:07.000Z"
       }
     ],
-    "popularity": 27.44,
+    "popularity": 27.02,
     "original_language": "en"
   },
   {
@@ -3658,26 +3698,6 @@
     ],
     "popularity": 1.94,
     "original_language": "en"
-  },
-  {
-    "id": 1747585,
-    "title": "La Gran Sangre: ojo x ojo",
-    "release_date": "2026-11-12",
-    "poster": "https://image.tmdb.org/t/p/w500/23HthTIgBSXV2lYpXMHt6bvNwRt.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/lEEkKMw7jSHRtVtFnAz5yU2Qb6k.jpg",
-    "overview": "After two decades, Tony Blades, Mandril and El Drag\u00f3n are released from prison to confront a mafia controlling the R\u00edmac district. In a Lima plagued by extortion and contract killings, the iconic vigilante group returns without a shred of mercy, ready to fight crime by their own rules.",
-    "theatrical": false,
-    "trailer_published": "2026-08-27T05:12:31.000Z",
-    "videos": [
-      {
-        "key": "V05d2uRcW7A",
-        "name": "La Gran Sangre Ojo por Ojo / Tr\u00e1iler Oficial",
-        "type": "Trailer",
-        "published_at": "2026-08-27T05:12:31.000Z"
-      }
-    ],
-    "popularity": 7.49,
-    "original_language": "es"
   },
   {
     "id": 1496696,
@@ -3704,7 +3724,7 @@
     "title": "Club Kid",
     "release_date": "2026-11-06",
     "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4qs6r9Qg1OuwUcoapD1hsEx7MPz.jpg",
     "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
     "theatrical": true,
     "trailer_published": "2026-08-19T12:07:41.000Z",
@@ -3716,7 +3736,7 @@
         "published_at": "2026-08-19T12:07:41.000Z"
       }
     ],
-    "popularity": 54.64,
+    "popularity": 56.21,
     "original_language": "en"
   },
   {
@@ -3783,26 +3803,6 @@
       }
     ],
     "popularity": 6.2,
-    "original_language": "en"
-  },
-  {
-    "id": 1629109,
-    "title": "Unholy Night",
-    "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/1DROYMk5RCQBHGPDmbMRSDinlEW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/qkgrtXdYIdntZmrhz3JolhahXKF.jpg",
-    "overview": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
-    "theatrical": false,
-    "trailer_published": "2026-07-02T15:36:03.000Z",
-    "videos": [
-      {
-        "key": "NK6jh04qNyY",
-        "name": "Teaser",
-        "type": "Teaser",
-        "published_at": "2026-07-02T15:36:03.000Z"
-      }
-    ],
-    "popularity": 7.79,
     "original_language": "en"
   },
   {
@@ -3900,7 +3900,7 @@
         "published_at": "2026-05-22T14:00:16.000Z"
       }
     ],
-    "popularity": 7.69,
+    "popularity": 8.07,
     "original_language": "te"
   },
   {
@@ -3926,7 +3926,7 @@
         "published_at": "2025-05-15T17:00:52.000Z"
       }
     ],
-    "popularity": 4.05,
+    "popularity": 5.94,
     "original_language": "en"
   },
   {
