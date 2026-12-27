@@ -108,6 +108,26 @@
     "original_language": "en"
   },
   {
+    "id": 1322273,
+    "title": "Aakasamlo Oka Tara",
+    "release_date": "2026-11-20",
+    "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
+    "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+    "theatrical": false,
+    "trailer_published": "2026-12-25T08:30:00.000Z",
+    "videos": [
+      {
+        "key": "qeKB7vEpcM8",
+        "name": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
+        "type": "Trailer",
+        "published_at": "2026-12-25T08:30:00.000Z"
+      }
+    ],
+    "popularity": 33.64,
+    "original_language": "te"
+  },
+  {
     "id": 1718699,
     "title": "Not Alone",
     "release_date": "2027-04-16",
@@ -489,26 +509,6 @@
       }
     ],
     "popularity": 13.04,
-    "original_language": "en"
-  },
-  {
-    "id": 1773266,
-    "title": "Barking All the Way",
-    "release_date": "2026-12-19",
-    "poster": "https://image.tmdb.org/t/p/w500/kPXPyz0SR419i4z7ow22PcPrxPp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/4DSr16mAvrqkAcjFEv0CC9BiRwt.jpg",
-    "overview": "When a workaholic realtor returns home for Christmas, a mischievous dog brings her closer to her high school sweetheart, prompting her to reconsider her career ambitions.",
-    "theatrical": false,
-    "trailer_published": "2026-12-20T20:00:17.000Z",
-    "videos": [
-      {
-        "key": "xiTb_YvABYs",
-        "name": "Trailer",
-        "type": "Trailer",
-        "published_at": "2026-12-20T20:00:17.000Z"
-      }
-    ],
-    "popularity": 6.6,
     "original_language": "en"
   },
   {
@@ -1152,7 +1152,7 @@
     "title": "Mission: Cross 2",
     "release_date": "2026-12-25",
     "poster": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
     "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
     "theatrical": false,
     "trailer_published": "2026-12-10T00:00:00.000Z",
@@ -1333,6 +1333,38 @@
       }
     ],
     "popularity": 10.48,
+    "original_language": "en"
+  },
+  {
+    "id": 1124006,
+    "title": "Lords of War",
+    "release_date": "2027-01-22",
+    "poster": "https://image.tmdb.org/t/p/w500/4hcXS1P9oZtchKgRfAOjDA2MyP1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/bi09GxFu3SezbZI35IRi9XOuxaK.jpg",
+    "overview": "Yuri Orlov, the world's most famous arms dealer, discovers that he has a son, Anton who is trying to outdo his father by raising an army of mercenaries to fight in America's Middle Eastern conflicts, triggering a father-son rivalry.",
+    "theatrical": true,
+    "trailer_published": "2026-12-08T15:54:25.000Z",
+    "videos": [
+      {
+        "key": "Bk4i7i-HsVk",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-08T15:54:25.000Z"
+      },
+      {
+        "key": "3HPNGrjd4fk",
+        "name": "Official Teaser #2",
+        "type": "Teaser",
+        "published_at": "2026-11-11T15:55:19.000Z"
+      },
+      {
+        "key": "6ANmtY7Xtwg",
+        "name": "Official Teaser #1",
+        "type": "Teaser",
+        "published_at": "2026-11-04T15:55:13.000Z"
+      }
+    ],
+    "popularity": 5.64,
     "original_language": "en"
   },
   {
@@ -1530,6 +1562,32 @@
     "original_language": "hi"
   },
   {
+    "id": 1268053,
+    "title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
+    "release_date": "2027-03-05",
+    "poster": "https://image.tmdb.org/t/p/w500/lLoL2xtH0STFTIBvmN0PGaQILyg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/htMaNPQfNvtbOJf1VY0pliSHMqu.jpg",
+    "overview": "Fifteen years after Pooh, Tigger, and Rabbit are captured and turned into attractions for the sinister Woozles Circus, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother\u2019s disappearance to the circus, Momo and her best friend Billie take jobs inside the bizarre traveling show to uncover the truth.  Behind the bright lights and carnival magic, they discover a nightmare: the circus hides monstrous half-human creatures, violent secrets, and a trail of missing victims. As Pooh and the others struggle under cruel captivity, their bloodthirsty instincts begin to resurface, turning the carnival into a slaughterhouse.  Trapped inside a deadly world of twisted fairy tales and brutal horrors, Momo must unravel the connection between her mother and the circus before she and Billie become the next victims of the Woozles\u2019 terrifying show.",
+    "theatrical": true,
+    "trailer_published": "2026-12-04T03:00:36.000Z",
+    "videos": [
+      {
+        "key": "VpayIL-9kg4",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-04T03:00:36.000Z"
+      },
+      {
+        "key": "swcW56xOU3o",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-28T20:33:29.000Z"
+      }
+    ],
+    "popularity": 5.26,
+    "original_language": "en"
+  },
+  {
     "id": 1884240,
     "title": "Doomsday Avengers",
     "release_date": "2026-12-04",
@@ -1594,6 +1652,38 @@
     ],
     "popularity": 6.85,
     "original_language": "en"
+  },
+  {
+    "id": 1419019,
+    "title": "Dawn of Soengsang",
+    "release_date": "2026-12-31",
+    "poster": "https://image.tmdb.org/t/p/w500/sOOxDsgDG8quEHXXf7iyFiA66YJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/fSloCoc1aZBhEi8Q1ehSkX0WPsq.jpg",
+    "overview": "In the era when the communists ruled the city, the red zone of the struggle for power, hid the evil legend of the forest, roaring and fanging, occupying the haunted land for hundreds of years.",
+    "theatrical": true,
+    "trailer_published": "2026-12-03T07:00:01.000Z",
+    "videos": [
+      {
+        "key": "JIhs4ubu4LM",
+        "name": "\u0e2a\u0e21\u0e34\u0e07\u0e17\u0e35\u0e48\u0e40\u0e2a\u0e34\u0e07\u0e2a\u0e32\u0e07 (Dawn Of Soengsang) - Official Trailer [Eng Sub]",
+        "type": "Trailer",
+        "published_at": "2026-12-03T07:00:01.000Z"
+      },
+      {
+        "key": "6UNNOXrHvAo",
+        "name": "\u0e2a\u0e21\u0e34\u0e07\u0e17\u0e35\u0e48\u0e40\u0e2a\u0e34\u0e07\u0e2a\u0e32\u0e07 (Dawn Of Soengsang) - Official Teaser [Eng Sub]",
+        "type": "Teaser",
+        "published_at": "2026-11-03T12:00:05.000Z"
+      },
+      {
+        "key": "anjaY0A92ks",
+        "name": "\u0e2a\u0e21\u0e34\u0e07\u0e17\u0e35\u0e48\u0e40\u0e2a\u0e34\u0e07\u0e2a\u0e32\u0e07 (Dawn Of Soengsang) - FIRST LOOK TEASER [Eng Sub]",
+        "type": "Teaser",
+        "published_at": "2026-09-15T12:00:17.000Z"
+      }
+    ],
+    "popularity": 6.31,
+    "original_language": "th"
   },
   {
     "id": 1075981,
@@ -1877,7 +1967,7 @@
     "id": 1796104,
     "title": "Omega",
     "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/9dpeXqhwW0aEFTILBJBVTl9J438.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/cVXhhqmeZ9xIQTJ2PGsz8XB0BwT.jpg",
     "overview": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her freedom.",
     "theatrical": false,
@@ -2074,6 +2164,32 @@
     "original_language": "yo"
   },
   {
+    "id": 1473784,
+    "title": "Bunker",
+    "release_date": "2026-12-11",
+    "poster": "https://image.tmdb.org/t/p/w500/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/6wGVsj5R33KSSCiZpQy6akylJ0y.jpg",
+    "overview": "When an architect accepts a morally ambiguous project \u2014 building a survivalist bunker for a tech billionaire \u2014 his wife of 17 years begins to question their relationship.",
+    "theatrical": true,
+    "trailer_published": "2026-11-24T11:00:13.000Z",
+    "videos": [
+      {
+        "key": "6Z-78xNh2KI",
+        "name": "UK Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-24T11:00:13.000Z"
+      },
+      {
+        "key": "fdkwGvMB5zQ",
+        "name": "Official US Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-21T20:08:41.000Z"
+      }
+    ],
+    "popularity": 6.91,
+    "original_language": "en"
+  },
+  {
     "id": 1517333,
     "title": "K-POP: The Debut",
     "release_date": "2027-02-26",
@@ -2240,26 +2356,6 @@
     "original_language": "en"
   },
   {
-    "id": 458896,
-    "title": "The Nightingale",
-    "release_date": "2027-03-19",
-    "poster": "https://image.tmdb.org/t/p/w500/riRTpweWJjbeTjxHxnwFUBRQUp7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/q7MGYSDVZ0WB1Z1Cx5X8jtUbwza.jpg",
-    "overview": "Two sisters are forced to embark on separate courageous, dangerous paths in a fight for survival and freedom during World War II.",
-    "theatrical": true,
-    "trailer_published": "2026-11-19T14:17:16.000Z",
-    "videos": [
-      {
-        "key": "gNHr2-JjKRM",
-        "name": "Official Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-19T14:17:16.000Z"
-      }
-    ],
-    "popularity": 4.52,
-    "original_language": "en"
-  },
-  {
     "id": 1616675,
     "title": "Secrets",
     "release_date": "2026-12-03",
@@ -2422,6 +2518,26 @@
     "original_language": "th"
   },
   {
+    "id": 1440539,
+    "title": "Itllu Arjuna",
+    "release_date": "2026-11-12",
+    "poster": "https://image.tmdb.org/t/p/w500/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/w2wlWZwPeQFGpSlkOv7RPFjNFPg.jpg",
+    "overview": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past \u2014 until an unexpected encounter draws him into a massive criminal plot.",
+    "theatrical": true,
+    "trailer_published": "2026-11-13T08:29:34.000Z",
+    "videos": [
+      {
+        "key": "ODlW6PdzAYE",
+        "name": "Itllu Arjuna Official Trailer | Aniesh, Anaswara Rajan, Thaman S",
+        "type": "Trailer",
+        "published_at": "2026-11-13T08:29:34.000Z"
+      }
+    ],
+    "popularity": 6.74,
+    "original_language": "te"
+  },
+  {
     "id": 940009,
     "title": "Ray Gunn",
     "release_date": "2026-12-04",
@@ -2505,6 +2621,26 @@
       }
     ],
     "popularity": 8.45,
+    "original_language": "en"
+  },
+  {
+    "id": 1801852,
+    "title": "Fraggle Rock: A Holiday Gift",
+    "release_date": "2026-12-03",
+    "poster": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/72GEYmf40psyPIQIRkjQKkv3900.jpg",
+    "overview": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
+    "theatrical": false,
+    "trailer_published": "2026-11-10T16:44:50.000Z",
+    "videos": [
+      {
+        "key": "JhIwpmslObY",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-10T16:44:50.000Z"
+      }
+    ],
+    "popularity": 6.92,
     "original_language": "en"
   },
   {
@@ -2878,43 +3014,29 @@
     "original_language": "tl"
   },
   {
-    "id": 1715686,
-    "title": "Mickey's Home Alone",
-    "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/pP46ZQ9o8ibKMmopr4cIBlIX9x9.jpg",
-    "overview": "Looking forward to spending Christmas at home, Mickey's plans take a turn when Minnie surprises him and the gang with tickets to spend Christmas at a world-famous Ice Palace. In the morning rush to make it out the door, Mickey and Pluto are left behind and home alone. They find themselves protecting their home from two feisty villains, a raccoon and a weasel, who are after their Christmas dinner, while Minnie and the gang desperately try to make their way back home.",
+    "id": 1137888,
+    "title": "The Man with the Bag",
+    "release_date": "2026-12-02",
+    "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+    "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
     "theatrical": false,
-    "trailer_published": "2026-11-03T16:30:34.000Z",
+    "trailer_published": "2026-11-02T13:59:59.000Z",
     "videos": [
       {
-        "key": "EtAQ-tzZI4E",
-        "name": "Special Trailer - Mickey and Pluto are Home Alone!",
-        "type": "Trailer",
-        "published_at": "2026-11-03T16:30:34.000Z"
-      }
-    ],
-    "popularity": 6.57,
-    "original_language": "en"
-  },
-  {
-    "id": 1600653,
-    "title": "The 12 Dates of Christmas",
-    "release_date": "2026-11-06",
-    "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
-    "overview": "Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right.",
-    "theatrical": false,
-    "trailer_published": "2026-11-02T20:02:43.000Z",
-    "videos": [
-      {
-        "key": "AGFqDK6CT0U",
+        "key": "PEVkJHLq4rQ",
         "name": "Official Trailer",
         "type": "Trailer",
-        "published_at": "2026-11-02T20:02:43.000Z"
+        "published_at": "2026-11-02T13:59:59.000Z"
+      },
+      {
+        "key": "Lyztl-xEeFM",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-09-30T12:59:50.000Z"
       }
     ],
-    "popularity": 17.82,
+    "popularity": 57.58,
     "original_language": "en"
   },
   {
@@ -2936,26 +3058,6 @@
     ],
     "popularity": 13.0,
     "original_language": "fr"
-  },
-  {
-    "id": 1616687,
-    "title": "Never Surrender",
-    "release_date": "2026-11-12",
-    "poster": "https://image.tmdb.org/t/p/w500/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
-    "overview": "When a deadly gang descends on his remote home, a guilt-ridden veteran and the estranged grandchildren he barely knows must unite to survive.",
-    "theatrical": false,
-    "trailer_published": "2026-10-29T03:00:00.000Z",
-    "videos": [
-      {
-        "key": "o0d1IA85D9o",
-        "name": "Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-10-29T03:00:00.000Z"
-      }
-    ],
-    "popularity": 18.07,
-    "original_language": "id"
   },
   {
     "id": 1830303,
@@ -3030,6 +3132,26 @@
     "original_language": "en"
   },
   {
+    "id": 1591961,
+    "title": "My Crazy Feminist Girlfriend",
+    "release_date": "2026-12-03",
+    "poster": "https://image.tmdb.org/t/p/w500/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+    "overview": "A man's beloved ex becomes an unapologetic feminist, clashing head-on with him over love and rights.",
+    "theatrical": false,
+    "trailer_published": "2026-10-26T23:00:00.000Z",
+    "videos": [
+      {
+        "key": "kDRfF7H4B7Q",
+        "name": "My Crazy Feminist Girlfriend | Official Trailer | Netflix",
+        "type": "Trailer",
+        "published_at": "2026-10-26T23:00:00.000Z"
+      }
+    ],
+    "popularity": 6.89,
+    "original_language": "ja"
+  },
+  {
     "id": 1496785,
     "title": "Aadarsha Kutumbam House No 47",
     "release_date": "2026-11-27",
@@ -3048,6 +3170,26 @@
     ],
     "popularity": 6.92,
     "original_language": "te"
+  },
+  {
+    "id": 1316999,
+    "title": "Tangles",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/aPhUs8mUaqyVwgYUI5Pk4kLch9k.jpg",
+    "overview": "A young San Francisco artist is forced to return to the conservative small town where her dysfunctional family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter they need.",
+    "theatrical": true,
+    "trailer_published": "2026-10-21T16:15:24.000Z",
+    "videos": [
+      {
+        "key": "mdGrH_f4wJw",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-21T16:15:24.000Z"
+      }
+    ],
+    "popularity": 7.23,
+    "original_language": "en"
   },
   {
     "id": 1568060,
@@ -3182,26 +3324,6 @@
     "original_language": "en"
   },
   {
-    "id": 1804914,
-    "title": "Sending Spree",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/9ChBYzOgK7lkKZ8WJbOv0KFCqYy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/eRcnZm52TnCLTUdAxmr2giBGlEn.jpg",
-    "overview": "Michaela Kiersch goes on a global sending spree, becoming the first woman ever to climb both V15 boulders and 5.15 routes.",
-    "theatrical": true,
-    "trailer_published": "2026-10-13T19:18:12.000Z",
-    "videos": [
-      {
-        "key": "KJ345dGPHJk",
-        "name": "Reel Rock 20 Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-13T19:18:12.000Z"
-      }
-    ],
-    "popularity": 9.49,
-    "original_language": "en"
-  },
-  {
     "id": 1506401,
     "title": "The Child",
     "release_date": "2026-11-27",
@@ -3240,46 +3362,6 @@
     ],
     "popularity": 28.11,
     "original_language": "en"
-  },
-  {
-    "id": 1726370,
-    "title": "The Greatest Showdown",
-    "release_date": "2026-12-25",
-    "poster": "https://image.tmdb.org/t/p/w500/9ByUhb09ODLGDJzR8wTtkEoKlgG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/uQ5yuE1qJlRibKL4LVx7E0OqBYB.jpg",
-    "overview": "After an explosive first encounter, two business owners become rivals. Their all-out war may cost them everything they've worked for.",
-    "theatrical": false,
-    "trailer_published": "2026-10-12T09:37:47.000Z",
-    "videos": [
-      {
-        "key": "uosbfIfX704",
-        "name": "'The Greatest Showdown' Official Teaser | Vice Ganda & Vic Sotto",
-        "type": "Trailer",
-        "published_at": "2026-10-12T09:37:47.000Z"
-      }
-    ],
-    "popularity": 10.26,
-    "original_language": "tl"
-  },
-  {
-    "id": 1727549,
-    "title": "Haunted Carnival",
-    "release_date": "2026-12-25",
-    "poster": "https://image.tmdb.org/t/p/w500/aqDl3kIe4hKadA53kzND8HKCcSr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/yin1et96h87B3xcM49H4iWNNXgU.jpg",
-    "overview": "As the carnival turns into a death trap, the guests must survive challenges while carnival freaks hunt every single one of them.",
-    "theatrical": false,
-    "trailer_published": "2026-10-12T04:45:14.000Z",
-    "videos": [
-      {
-        "key": "Tp5lPQd02A8",
-        "name": "HAUNTED CARNIVAL Official Teaser | #MMFF2026 | THIS CHRISTMAS IN CINEMAS NATIONWIDE",
-        "type": "Teaser",
-        "published_at": "2026-10-12T04:45:14.000Z"
-      }
-    ],
-    "popularity": 13.77,
-    "original_language": "tl"
   },
   {
     "id": 1767284,
@@ -3326,26 +3408,6 @@
     ],
     "popularity": 72.28,
     "original_language": "th"
-  },
-  {
-    "id": 1543469,
-    "title": "Heartland",
-    "release_date": "2026-11-13",
-    "poster": "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
-    "overview": "Former country music legend Misty Jones returns to Nashville to unravel the truth behind her rising-star niece's disappearance.",
-    "theatrical": false,
-    "trailer_published": "2026-10-06T13:00:00.000Z",
-    "videos": [
-      {
-        "key": "ziIz59enN1c",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-06T13:00:00.000Z"
-      }
-    ],
-    "popularity": 9.04,
-    "original_language": "en"
   },
   {
     "id": 1117898,
@@ -3915,26 +3977,6 @@
       }
     ],
     "popularity": 4.69,
-    "original_language": "en"
-  },
-  {
-    "id": 1212489,
-    "title": "The Resurrection of the Christ: Part Two",
-    "release_date": "2028-05-25",
-    "poster": "https://image.tmdb.org/t/p/w500/qx3QVH1eVqtrdvL1dndXPhCktLq.jpg",
-    "backdrop": "",
-    "overview": "The second part of a two-part sequel to The Passion of the Christ. Plot TBA.",
-    "theatrical": true,
-    "trailer_published": "2025-08-05T21:02:26.000Z",
-    "videos": [
-      {
-        "key": "-cwD-lYN2Bo",
-        "name": "THE RESURRECTION OF THE CHRIST Parts One and Two - coming to theaters Spring 2027.",
-        "type": "Teaser",
-        "published_at": "2025-08-05T21:02:26.000Z"
-      }
-    ],
-    "popularity": 1.82,
     "original_language": "en"
   },
   {
