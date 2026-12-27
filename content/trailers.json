@@ -1930,7 +1930,7 @@
     "title": "Ghost Soldier",
     "release_date": "2026-11-11",
     "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/i1RygkRl9rOc820zlgrb7lrprcH.jpg",
     "overview": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors\u2019 land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
     "theatrical": true,
     "trailer_published": "2026-11-27T10:30:34.000Z",
@@ -2918,32 +2918,6 @@
     "original_language": "en"
   },
   {
-    "id": 1137888,
-    "title": "The Man with the Bag",
-    "release_date": "2026-12-02",
-    "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-    "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-    "theatrical": false,
-    "trailer_published": "2026-11-02T13:59:59.000Z",
-    "videos": [
-      {
-        "key": "PEVkJHLq4rQ",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-02T13:59:59.000Z"
-      },
-      {
-        "key": "Lyztl-xEeFM",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-09-30T12:59:50.000Z"
-      }
-    ],
-    "popularity": 57.58,
-    "original_language": "en"
-  },
-  {
     "id": 1480665,
     "title": "The Hunchback, Soul of Paris",
     "release_date": "2026-11-27",
@@ -3410,6 +3384,26 @@
     ],
     "popularity": 78.06,
     "original_language": "en"
+  },
+  {
+    "id": 1571955,
+    "title": "Collision Course",
+    "release_date": "2026-10-30",
+    "poster": "https://image.tmdb.org/t/p/w500/s2eAK0uiODjlNUSIiOBwdp3at2u.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/uI3kWI7kGW5E0F8WduewgQYPt34.jpg",
+    "overview": "Spain, 2013. After robbing a bank, a getaway crash reveals the hidden side of each thief, exposing betrayals and lies that began long before the heist.",
+    "theatrical": false,
+    "trailer_published": "2026-09-30T13:00:00.000Z",
+    "videos": [
+      {
+        "key": "8hVLhaK619k",
+        "name": "Official Trailer [Subtitled]",
+        "type": "Trailer",
+        "published_at": "2026-09-30T13:00:00.000Z"
+      }
+    ],
+    "popularity": 7.76,
+    "original_language": "es"
   },
   {
     "id": 1425472,

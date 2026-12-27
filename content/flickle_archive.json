@@ -1,4 +1,20 @@
 {
+ "2026-12-26": {
+  "title": "Inside Out",
+  "year": 2015,
+  "director": "Pete Docter",
+  "cast": [
+   "Amy Poehler",
+   "Phyllis Smith"
+  ],
+  "genres": [
+   "Animation",
+   "Family",
+   "Adventure"
+  ],
+  "runtime": 95,
+  "studio": "Pixar"
+ },
  "2026-12-25": {
   "title": "Home Alone",
   "year": 1990,
@@ -457,21 +473,5 @@
   ],
   "runtime": 121,
   "studio": "Warner Bros. Pictures"
- },
- "2026-11-26": {
-  "title": "Eternal Sunshine of the Spotless Mind",
-  "year": 2004,
-  "director": "Michel Gondry",
-  "cast": [
-   "Jim Carrey",
-   "Kate Winslet"
-  ],
-  "genres": [
-   "Science Fiction",
-   "Drama",
-   "Romance"
-  ],
-  "runtime": 108,
-  "studio": "Focus Features"
  }
 }
