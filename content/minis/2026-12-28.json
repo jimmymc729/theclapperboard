@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-28",
+  "grid": [
+    "#SAM#",
+    "ACRES",
+    "RAISE",
+    "CREST",
+    "#FLY#"
+  ],
+  "across": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 1,
+      "answer": "SAM",
+      "clue": "'Play it, ___' (Casablanca)"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 0,
+      "answer": "ACRES",
+      "clue": "Farm measures"
+    },
+    {
+      "n": 6,
+      "row": 2,
+      "col": 0,
+      "answer": "RAISE",
+      "clue": "'___ the Red Lantern' (1991 film)"
+    },
+    {
+      "n": 7,
+      "row": 3,
+      "col": 0,
+      "answer": "CREST",
+      "clue": "Top of a wave"
+    },
+    {
+      "n": 8,
+      "row": 4,
+      "col": 1,
+      "answer": "FLY",
+      "clue": "'The ___' (1986), Jeff Goldblum's horror remake"
+    }
+  ],
+  "down": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 1,
+      "answer": "SCARF",
+      "clue": "Winter neck wrap"
+    },
+    {
+      "n": 2,
+      "row": 0,
+      "col": 2,
+      "answer": "ARIEL",
+      "clue": "Disney's red-haired little mermaid"
+    },
+    {
+      "n": 3,
+      "row": 0,
+      "col": 3,
+      "answer": "MESSY",
+      "clue": "Not tidy"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 0,
+      "answer": "ARC",
+      "clue": "A character's journey across a film"
+    },
+    {
+      "n": 5,
+      "row": 1,
+      "col": 4,
+      "answer": "SET",
+      "clue": "Where a movie scene is filmed"
+    }
+  ]
+}
