@@ -1,4 +1,19 @@
 {
+ "2026-12-27": {
+  "title": "Spider-Man",
+  "year": 2002,
+  "director": "Sam Raimi",
+  "cast": [
+   "Tobey Maguire",
+   "Willem Dafoe"
+  ],
+  "genres": [
+   "Action",
+   "Science Fiction"
+  ],
+  "runtime": 121,
+  "studio": "Columbia Pictures"
+ },
  "2026-12-26": {
   "title": "Inside Out",
   "year": 2015,
@@ -457,21 +472,5 @@
   ],
   "runtime": 120,
   "studio": "Jerry Bruckheimer Films"
- },
- "2026-11-27": {
-  "title": "Mad Max: Fury Road",
-  "year": 2015,
-  "director": "George Miller",
-  "cast": [
-   "Tom Hardy",
-   "Charlize Theron"
-  ],
-  "genres": [
-   "Action",
-   "Adventure",
-   "Science Fiction"
-  ],
-  "runtime": 121,
-  "studio": "Warner Bros. Pictures"
  }
 }
