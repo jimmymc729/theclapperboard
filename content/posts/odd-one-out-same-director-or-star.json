@@ -1,0 +1,319 @@
+{
+  "slug": "odd-one-out-same-director-or-star",
+  "title": "Odd One Out: Eight Movie Rounds Where One Film Doesn't Belong",
+  "dek": "Three of each set share a director, a star or a studio. Spot the imposter.",
+  "category": "Games",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T12:10:49.739197+00:00",
+  "cover_image": "https://image.tmdb.org/t/p/w780/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+  "intro": "Eight rounds, four films each. Read the question, then tap the one that doesn't belong.",
+  "items": [
+    {
+      "number": 1,
+      "pick": "odd",
+      "question": "Three of these were directed by Steven Spielberg. Which one wasn't?",
+      "reveal_text": "Robert Zemeckis directed it. Spielberg's name is on the poster as an executive producer through his Amblin company, which is why it feels like one of his.",
+      "answer": "Back to the Future",
+      "options": [
+        {
+          "title": "Back to the Future",
+          "year": 1985,
+          "image": "https://image.tmdb.org/t/p/w780/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+          "tmdb_id": 105
+        },
+        {
+          "title": "Jaws",
+          "year": 1975,
+          "image": "https://image.tmdb.org/t/p/w780/i1yf91svRHX45l9BXL8rVFzLoPH.jpg",
+          "tmdb_id": 578
+        },
+        {
+          "title": "E.T. the Extra-Terrestrial",
+          "year": 1982,
+          "image": "https://image.tmdb.org/t/p/w780/mXLVA0YL6tcXi6SJSuAh9ONXFj5.jpg",
+          "tmdb_id": 601
+        },
+        {
+          "title": "Jurassic Park",
+          "year": 1993,
+          "image": "https://image.tmdb.org/t/p/w780/yDouuYvRwt1Z8oAyi2ZplngPDrZ.jpg",
+          "tmdb_id": 329
+        }
+      ],
+      "reveal_image": "https://image.tmdb.org/t/p/w780/pZCLGHynFPOv8dve6u9waxknLth.jpg",
+      "reveal_still": true
+    },
+    {
+      "number": 2,
+      "pick": "odd",
+      "question": "Three of these were directed by Christopher Nolan. Which one wasn't?",
+      "reveal_text": "Alfonso Cuar\u00f3n directed Gravity, a year before Nolan sent his own astronauts through a wormhole in Interstellar.",
+      "answer": "Gravity",
+      "options": [
+        {
+          "title": "Inception",
+          "year": 2010,
+          "image": "https://image.tmdb.org/t/p/w780/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+          "tmdb_id": 27205
+        },
+        {
+          "title": "Memento",
+          "year": 2000,
+          "image": "https://image.tmdb.org/t/p/w780/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg",
+          "tmdb_id": 77
+        },
+        {
+          "title": "Gravity",
+          "year": 2013,
+          "image": "https://image.tmdb.org/t/p/w780/npFPqZeHlEPOlLEpykP6kuSsi6v.jpg",
+          "tmdb_id": 49047
+        },
+        {
+          "title": "Interstellar",
+          "year": 2014,
+          "image": "https://image.tmdb.org/t/p/w780/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+          "tmdb_id": 157336
+        }
+      ],
+      "reveal_image": "https://image.tmdb.org/t/p/w780/131lKbxFcAvNALpWX9uodjqckLU.jpg",
+      "reveal_still": true
+    },
+    {
+      "number": 3,
+      "pick": "odd",
+      "question": "Three of these won Best Picture. Which one didn't?",
+      "reveal_text": "Shawshank was nominated for seven Oscars including Best Picture and won none. Forrest Gump took Best Picture that year.",
+      "answer": "The Shawshank Redemption",
+      "options": [
+        {
+          "title": "Forrest Gump",
+          "year": 1994,
+          "image": "https://image.tmdb.org/t/p/w780/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
+          "tmdb_id": 13
+        },
+        {
+          "title": "Titanic",
+          "year": 1997,
+          "image": "https://image.tmdb.org/t/p/w780/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+          "tmdb_id": 597
+        },
+        {
+          "title": "Gladiator",
+          "year": 2000,
+          "image": "https://image.tmdb.org/t/p/w780/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
+          "tmdb_id": 98
+        },
+        {
+          "title": "The Shawshank Redemption",
+          "year": 1994,
+          "image": "https://image.tmdb.org/t/p/w780/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
+          "tmdb_id": 278
+        }
+      ],
+      "reveal_image": "https://image.tmdb.org/t/p/w780/v8xVDqt8uCul3c3mgx4VpGCwxJC.jpg",
+      "reveal_still": true
+    },
+    {
+      "number": 4,
+      "pick": "odd",
+      "question": "Three of these star Tom Hanks. Which one doesn't?",
+      "reveal_text": "Jim Carrey played Truman Burbank in Peter Weir's film. Hanks was in Big, Splash and Cast Away.",
+      "answer": "The Truman Show",
+      "options": [
+        {
+          "title": "Splash",
+          "year": 1984,
+          "image": "https://image.tmdb.org/t/p/w780/wQGjjM7gbCAjh8ZvAoxBhwQ64zC.jpg",
+          "tmdb_id": 2619
+        },
+        {
+          "title": "The Truman Show",
+          "year": 1998,
+          "image": "https://image.tmdb.org/t/p/w780/aCHn2TXYJfzPXQKA6r9mKPbMlUB.jpg",
+          "tmdb_id": 37165
+        },
+        {
+          "title": "Cast Away",
+          "year": 2000,
+          "image": "https://image.tmdb.org/t/p/w780/oCFVYPXI4IfhtF3GapU2jkDicDI.jpg",
+          "tmdb_id": 8358
+        },
+        {
+          "title": "Big",
+          "year": 1988,
+          "image": "https://image.tmdb.org/t/p/w780/bi9ihIMB9DoXs7odkS5oKkHoK2o.jpg",
+          "tmdb_id": 2280
+        }
+      ],
+      "reveal_image": "https://image.tmdb.org/t/p/w780/kjWIp6COK4MKF0KSffzUD8l9Kuo.jpg",
+      "reveal_still": true
+    },
+    {
+      "number": 5,
+      "pick": "odd",
+      "question": "Three of these are Pixar films. Which one isn't?",
+      "reveal_text": "Despicable Me came from Illumination, the animation studio working with Universal. The other three are Pixar.",
+      "answer": "Despicable Me",
+      "options": [
+        {
+          "title": "Ratatouille",
+          "year": 2007,
+          "image": "https://image.tmdb.org/t/p/w780/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+          "tmdb_id": 2062
+        },
+        {
+          "title": "Up",
+          "year": 2009,
+          "image": "https://image.tmdb.org/t/p/w780/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
+          "tmdb_id": 14160
+        },
+        {
+          "title": "Despicable Me",
+          "year": 2010,
+          "image": "https://image.tmdb.org/t/p/w780/oCFBzoJTke5NoyzK0E2EoBC52l6.jpg",
+          "tmdb_id": 20352
+        },
+        {
+          "title": "Coco",
+          "year": 2017,
+          "image": "https://image.tmdb.org/t/p/w780/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+          "tmdb_id": 354912
+        }
+      ],
+      "reveal_image": "https://image.tmdb.org/t/p/w780/b0kOBpReVQxfOnza0XLVF1Bv2l6.jpg",
+      "reveal_still": true
+    },
+    {
+      "number": 6,
+      "pick": "odd",
+      "question": "Three of these were directed by Ridley Scott. Which one wasn't?",
+      "reveal_text": "James Cameron directed the sequel. Scott made the original Alien, plus Blade Runner and Gladiator.",
+      "answer": "Aliens",
+      "options": [
+        {
+          "title": "Aliens",
+          "year": 1986,
+          "image": "https://image.tmdb.org/t/p/w780/zFKPAMN9kWr1hJF4owR83DrwjK6.jpg",
+          "tmdb_id": 679
+        },
+        {
+          "title": "Alien",
+          "year": 1979,
+          "image": "https://image.tmdb.org/t/p/w780/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+          "tmdb_id": 348
+        },
+        {
+          "title": "Blade Runner",
+          "year": 1982,
+          "image": "https://image.tmdb.org/t/p/w780/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
+          "tmdb_id": 78
+        },
+        {
+          "title": "Gladiator",
+          "year": 2000,
+          "image": "https://image.tmdb.org/t/p/w780/jhk6D8pim3yaByu1801kMoxXFaX.jpg",
+          "tmdb_id": 98
+        }
+      ],
+      "reveal_image": "https://image.tmdb.org/t/p/w780/3NZ5y4oLwvm1KF99m0DPQoqpEAP.jpg",
+      "reveal_still": true
+    },
+    {
+      "number": 7,
+      "pick": "odd",
+      "question": "Three of these are Wes Anderson films. Which one isn't?",
+      "reveal_text": "Michel Gondry directed it from a Charlie Kaufman script. Anderson made the other three.",
+      "answer": "Eternal Sunshine of the Spotless Mind",
+      "options": [
+        {
+          "title": "The Grand Budapest Hotel",
+          "year": 2014,
+          "image": "https://image.tmdb.org/t/p/w780/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
+          "tmdb_id": 120467
+        },
+        {
+          "title": "Moonrise Kingdom",
+          "year": 2012,
+          "image": "https://image.tmdb.org/t/p/w780/nv0WuVVLR3D5FYiJCJUQue7qjd3.jpg",
+          "tmdb_id": 83666
+        },
+        {
+          "title": "The Royal Tenenbaums",
+          "year": 2001,
+          "image": "https://image.tmdb.org/t/p/w780/cbuX448RKetr5Y5cZkmJEfu3xji.jpg",
+          "tmdb_id": 9428
+        },
+        {
+          "title": "Eternal Sunshine of the Spotless Mind",
+          "year": 2004,
+          "image": "https://image.tmdb.org/t/p/w780/744ybMaYRry1IQKoDakMc4GEU4L.jpg",
+          "tmdb_id": 38
+        }
+      ],
+      "reveal_image": "https://image.tmdb.org/t/p/w780/W1ffLQGHoxfAOq0ZYdPtJlvAdb.jpg",
+      "reveal_still": true
+    },
+    {
+      "number": 8,
+      "pick": "odd",
+      "question": "Three of these were directed by Quentin Tarantino. Which one wasn't?",
+      "reveal_text": "Guy Ritchie wrote and directed Snatch. Tarantino made the other three.",
+      "answer": "Snatch",
+      "options": [
+        {
+          "title": "Inglourious Basterds",
+          "year": 2009,
+          "image": "https://image.tmdb.org/t/p/w780/bMJxwgLyD47CDQ6BFCT2AMMlID7.jpg",
+          "tmdb_id": 16869
+        },
+        {
+          "title": "Snatch",
+          "year": 2000,
+          "image": "https://image.tmdb.org/t/p/w780/gTghF8ardwJ48XLHkiapWk3ZmSo.jpg",
+          "tmdb_id": 107
+        },
+        {
+          "title": "Jackie Brown",
+          "year": 1997,
+          "image": "https://image.tmdb.org/t/p/w780/gvaeY5kz3wHrMU6xLdnybziwYXw.jpg",
+          "tmdb_id": 184
+        },
+        {
+          "title": "Pulp Fiction",
+          "year": 1994,
+          "image": "https://image.tmdb.org/t/p/w780/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+          "tmdb_id": 680
+        }
+      ],
+      "reveal_image": "https://image.tmdb.org/t/p/w780/9kUo0V2JFxIinzANPMdJ5aOtQXK.jpg",
+      "reveal_still": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "The 67th Academy Awards, Oscars.org",
+      "url": "https://www.oscars.org/oscars/ceremonies/1995"
+    },
+    {
+      "title": "Back to the Future, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Back_to_the_Future"
+    },
+    {
+      "title": "Gravity (film), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gravity_(2013_film)"
+    },
+    {
+      "title": "Despicable Me, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Despicable_Me"
+    },
+    {
+      "title": "Snatch (film), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Snatch_(film)"
+    },
+    {
+      "title": "Eternal Sunshine of the Spotless Mind, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eternal_Sunshine_of_the_Spotless_Mind"
+    }
+  ],
+  "related": []
+}

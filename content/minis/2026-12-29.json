@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-29",
+  "grid": [
+    "##HER",
+    "#GALA",
+    "LOUSY",
+    "ANNA#",
+    "WET##"
+  ],
+  "across": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "HER",
+      "clue": "2013 Spike Jonze film where a man falls for his OS"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "GALA",
+      "clue": "Fancy red carpet fundraiser, like the Met ___"
+    },
+    {
+      "n": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "LOUSY",
+      "clue": "Terrible, as in a scathing movie review"
+    },
+    {
+      "n": 6,
+      "row": 3,
+      "col": 0,
+      "answer": "ANNA",
+      "clue": "Princess voiced by Kristen Bell in Frozen"
+    },
+    {
+      "n": 7,
+      "row": 4,
+      "col": 0,
+      "answer": "WET",
+      "clue": "Like a towel after a swim"
+    }
+  ],
+  "down": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "HAUNT",
+      "clue": "What ghosts do to a house"
+    },
+    {
+      "n": 2,
+      "row": 0,
+      "col": 3,
+      "answer": "ELSA",
+      "clue": "Snow queen of Arendelle in Frozen"
+    },
+    {
+      "n": 3,
+      "row": 0,
+      "col": 4,
+      "answer": "RAY",
+      "clue": "2004 Jamie Foxx biopic about Charles"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "GONE",
+      "clue": "'___ with the Wind' (1939)"
+    },
+    {
+      "n": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "LAW",
+      "clue": "Jude ___, Watson in Sherlock Holmes (2009)"
+    }
+  ]
+}
