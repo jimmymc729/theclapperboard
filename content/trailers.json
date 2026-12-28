@@ -319,8 +319,14 @@
     "backdrop": "https://image.tmdb.org/t/p/w780/yjafshYi6PFbQ7DaEy733gNatjN.jpg",
     "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
     "theatrical": true,
-    "trailer_published": "2026-12-23T13:24:00.000Z",
+    "trailer_published": "2026-12-23T14:45:06.000Z",
     "videos": [
+      {
+        "key": "zNjDByVZ2LM",
+        "name": "Official UK Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-23T14:45:06.000Z"
+      },
       {
         "key": "4uzj1c_PFMM",
         "name": "Official Trailer",
@@ -431,7 +437,7 @@
     "id": 1297467,
     "title": "The Exorcist: Martyrs",
     "release_date": "2027-03-12",
-    "poster": "https://image.tmdb.org/t/p/w500/po4sBLwLy5gFmJaVWumsOf3KU5a.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/i3kvS445sWWIhuxgXywPuUcsoP0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/sxQeWzikY9ybw2VRhPXcPz2ng76.jpg",
     "overview": "Thirteen years ago, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him.",
     "theatrical": true,
@@ -1374,26 +1380,6 @@
     "original_language": "en"
   },
   {
-    "id": 1554353,
-    "title": "The Simpsons vs. the Future: The Movie",
-    "release_date": "2027-09-03",
-    "poster": "https://image.tmdb.org/t/p/w500/rgjhlRfSSPmAN8mtDROw3NZsn1K.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/moJRnabE13YGQRy5BPIdEOVMCb6.jpg",
-    "overview": "Twenty years after their big-screen debut, the Simpsons are back in theaters, and this time they\u2019re taking on their future selves.",
-    "theatrical": true,
-    "trailer_published": "2026-12-07T17:00:28.000Z",
-    "videos": [
-      {
-        "key": "mbkjiQ4JYnw",
-        "name": "The Simpsons will Return to Theaters",
-        "type": "Teaser",
-        "published_at": "2026-12-07T17:00:28.000Z"
-      }
-    ],
-    "popularity": 5.53,
-    "original_language": "en"
-  },
-  {
     "id": 1400336,
     "title": "Focker In-Law",
     "release_date": "2026-11-25",
@@ -1536,6 +1522,32 @@
     "original_language": "hi"
   },
   {
+    "id": 1268053,
+    "title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
+    "release_date": "2027-03-05",
+    "poster": "https://image.tmdb.org/t/p/w500/lLoL2xtH0STFTIBvmN0PGaQILyg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/htMaNPQfNvtbOJf1VY0pliSHMqu.jpg",
+    "overview": "Fifteen years after Pooh, Tigger, and Rabbit are captured and turned into attractions for the sinister Woozles Circus, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother\u2019s disappearance to the circus, Momo and her best friend Billie take jobs inside the bizarre traveling show to uncover the truth.  Behind the bright lights and carnival magic, they discover a nightmare: the circus hides monstrous half-human creatures, violent secrets, and a trail of missing victims. As Pooh and the others struggle under cruel captivity, their bloodthirsty instincts begin to resurface, turning the carnival into a slaughterhouse.  Trapped inside a deadly world of twisted fairy tales and brutal horrors, Momo must unravel the connection between her mother and the circus before she and Billie become the next victims of the Woozles\u2019 terrifying show.",
+    "theatrical": true,
+    "trailer_published": "2026-12-04T03:00:36.000Z",
+    "videos": [
+      {
+        "key": "VpayIL-9kg4",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-04T03:00:36.000Z"
+      },
+      {
+        "key": "swcW56xOU3o",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-28T20:33:29.000Z"
+      }
+    ],
+    "popularity": 6.15,
+    "original_language": "en"
+  },
+  {
     "id": 1884240,
     "title": "Doomsday Avengers",
     "release_date": "2026-12-04",
@@ -1612,26 +1624,6 @@
     ],
     "popularity": 6.79,
     "original_language": "th"
-  },
-  {
-    "id": 1075981,
-    "title": "Visitation",
-    "release_date": "2027-01-29",
-    "poster": "https://image.tmdb.org/t/p/w500/g8rTLIm36lKW47zc8WKijA4XcQG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/xxNbg2VvZqnJzzXsVbKMJpnY0MU.jpg",
-    "overview": "14-year-old Maria is sent to live with Catholic nuns as her mother is dying. Her arrival at the convent turns sinister when one of her caretakers becomes enamored with her for all the wrong reasons.",
-    "theatrical": true,
-    "trailer_published": "2026-12-02T17:00:05.000Z",
-    "videos": [
-      {
-        "key": "1X66GJm6ZmQ",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-12-02T17:00:05.000Z"
-      }
-    ],
-    "popularity": 1.58,
-    "original_language": "en"
   },
   {
     "id": 1381071,
@@ -1715,32 +1707,6 @@
       }
     ],
     "popularity": 13.54,
-    "original_language": "en"
-  },
-  {
-    "id": 1841136,
-    "title": "the eternal sunshine tour",
-    "release_date": "2026-12-12",
-    "poster": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
-    "overview": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
-    "theatrical": false,
-    "trailer_published": "2026-12-01T16:00:09.000Z",
-    "videos": [
-      {
-        "key": "IUJJ1FEQFE8",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-12-01T16:00:09.000Z"
-      },
-      {
-        "key": "nFUhwL7bpaw",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-11-23T16:07:45.000Z"
-      }
-    ],
-    "popularity": 7.14,
     "original_language": "en"
   },
   {
@@ -2304,6 +2270,32 @@
     "original_language": "en"
   },
   {
+    "id": 1015887,
+    "title": "Red Snow",
+    "release_date": "2026-09-20",
+    "poster": "https://image.tmdb.org/t/p/w500/xe43Kvbi10VSMeOgqblZfldTqA7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ore6QFjyTtm0BBMdkAQDi084X8W.jpg",
+    "overview": "In Finland, sixteen-year-old emo teen Johanna dreams of a glittering Twilight vampire prince. What she gets instead is Martti \u2014 a balding, beer-bellied 49-year-old bloodsucker who slips into a Santa suit to gain entry to homes and devour entire families. When Johanna crosses paths with Martti on Christmas Eve, she thinks her dark fairy tale has come true. But instead of eternal romance, she finds herself trapped in a bloody and horrific nightmare of aging masculine toxicity, family trauma, and festive slaughter. By morning, the snow will turn red.",
+    "theatrical": false,
+    "trailer_published": "2026-11-19T09:54:08.000Z",
+    "videos": [
+      {
+        "key": "jtjDrAt270c",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-18T17:28:46.000Z"
+      },
+      {
+        "key": "XZYHylWurc0",
+        "name": "Red Snow | Official Trailer | Horror Brains",
+        "type": "Trailer",
+        "published_at": "2026-11-19T09:54:08.000Z"
+      }
+    ],
+    "popularity": 14.15,
+    "original_language": "fi"
+  },
+  {
     "id": 1616675,
     "title": "Secrets",
     "release_date": "2026-12-03",
@@ -2414,6 +2406,32 @@
     "original_language": "en"
   },
   {
+    "id": 1519647,
+    "title": "Jason",
+    "release_date": "2027-08-13",
+    "poster": "https://image.tmdb.org/t/p/w500/plQbv99HMBykn98HzKxUlhrEiwz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/k5z4IbaMUAVwJkBSLAUPzy2cnDB.jpg",
+    "overview": "Plot TBA. The thirteenth installment in the \"Friday the 13th\" franchise.",
+    "theatrical": true,
+    "trailer_published": "2026-11-18T16:04:28.000Z",
+    "videos": [
+      {
+        "key": "FmCuZ5apAQA",
+        "name": "Jason hits the theater August 13, 2027.",
+        "type": "Teaser",
+        "published_at": "2026-11-18T16:04:28.000Z"
+      },
+      {
+        "key": "DYjC5H6WY8s",
+        "name": "Friday the 13th is YOUR lucky day.",
+        "type": "Teaser",
+        "published_at": "2026-11-13T12:37:22.000Z"
+      }
+    ],
+    "popularity": 5.81,
+    "original_language": "en"
+  },
+  {
     "id": 1559982,
     "title": "Give Me Some Sugah",
     "release_date": "2026-12-16",
@@ -2490,6 +2508,26 @@
     ],
     "popularity": 155.75,
     "original_language": "en"
+  },
+  {
+    "id": 1209723,
+    "title": "Yeh Prem Mol Liya",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/f2XKJttm518cZMeUmOlC3cCZf0E.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/kd4EaL8CuXNFDUcSVBEhWmOP6tr.jpg",
+    "overview": "A heartfelt romantic family drama about two best friends whose close bond slowly turns into love. But one lie creates misunderstandings and conflicts, putting their relationship and family bonds to the test. The story explores love, sacrifice, understanding and the importance of family.",
+    "theatrical": false,
+    "trailer_published": "2026-11-12T06:59:32.000Z",
+    "videos": [
+      {
+        "key": "yTSDTmdLb0k",
+        "name": "Bulaye Chhathi Maa| Yeh Prem Mol Liya | Ayushmann, Sharvari, Sooraj |Himesh | Manoj | Shreya |Keshav",
+        "type": "Trailer",
+        "published_at": "2026-11-12T06:59:32.000Z"
+      }
+    ],
+    "popularity": 7.8,
+    "original_language": "hi"
   },
   {
     "id": 1625106,
@@ -2848,7 +2886,7 @@
     "title": "Victorian Psycho",
     "release_date": "2026-11-13",
     "poster": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/nJdUhDy9by9Hg1zS2vz6fVWPjkl.jpg",
     "overview": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be\u2014but the truth may be far more dangerous than they imagine.",
     "theatrical": true,
     "trailer_published": "2026-11-04T17:54:58.000Z",
@@ -2920,6 +2958,26 @@
     ],
     "popularity": 10.0,
     "original_language": "tl"
+  },
+  {
+    "id": 1715686,
+    "title": "Mickey's Home Alone",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/pP46ZQ9o8ibKMmopr4cIBlIX9x9.jpg",
+    "overview": "Looking forward to spending Christmas at home, Mickey's plans take a turn when Minnie surprises him and the gang with tickets to spend Christmas at a world-famous Ice Palace. In the morning rush to make it out the door, Mickey and Pluto are left behind and home alone. They find themselves protecting their home from two feisty villains, a raccoon and a weasel, who are after their Christmas dinner, while Minnie and the gang desperately try to make their way back home.",
+    "theatrical": false,
+    "trailer_published": "2026-11-03T16:30:34.000Z",
+    "videos": [
+      {
+        "key": "EtAQ-tzZI4E",
+        "name": "Special Trailer - Mickey and Pluto are Home Alone!",
+        "type": "Trailer",
+        "published_at": "2026-11-03T16:30:34.000Z"
+      }
+    ],
+    "popularity": 7.75,
+    "original_language": "en"
   },
   {
     "id": 1600653,
@@ -3058,46 +3116,6 @@
     ],
     "popularity": 12.97,
     "original_language": "en"
-  },
-  {
-    "id": 1591961,
-    "title": "My Crazy Feminist Girlfriend",
-    "release_date": "2026-12-03",
-    "poster": "https://image.tmdb.org/t/p/w500/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/pdMyjet825NClkQFC5b6GSp3og5.jpg",
-    "overview": "A man's beloved ex becomes an unapologetic feminist, clashing head-on with him over love and rights.",
-    "theatrical": false,
-    "trailer_published": "2026-10-26T23:00:00.000Z",
-    "videos": [
-      {
-        "key": "kDRfF7H4B7Q",
-        "name": "My Crazy Feminist Girlfriend | Official Trailer | Netflix",
-        "type": "Trailer",
-        "published_at": "2026-10-26T23:00:00.000Z"
-      }
-    ],
-    "popularity": 7.22,
-    "original_language": "ja"
-  },
-  {
-    "id": 1496785,
-    "title": "Aadarsha Kutumbam House No 47",
-    "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
-    "overview": "A tight-knit family faces an unexpected crisis that threatens their bond, forcing them to re-evaluate their values and fight to stay united.",
-    "theatrical": false,
-    "trailer_published": "2026-10-26T10:35:04.000Z",
-    "videos": [
-      {
-        "key": "Eih78UP3dag",
-        "name": "Aadarsha Kutumbam - #AK47 - Official Trailer | Venkatesh, Srinidhi Shetty | Trivikram | Thaman S",
-        "type": "Trailer",
-        "published_at": "2026-10-26T10:35:04.000Z"
-      }
-    ],
-    "popularity": 6.39,
-    "original_language": "te"
   },
   {
     "id": 1316999,
@@ -3315,7 +3333,7 @@
     "id": 1726370,
     "title": "The Greatest Showdown",
     "release_date": "2026-12-25",
-    "poster": "https://image.tmdb.org/t/p/w500/9ByUhb09ODLGDJzR8wTtkEoKlgG.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/sPGkHD6mF3IFmNHfSw7EkjbGw2F.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/uQ5yuE1qJlRibKL4LVx7E0OqBYB.jpg",
     "overview": "After an explosive first encounter, two business owners become rivals. Their all-out war may cost them everything they've worked for.",
     "theatrical": false,
@@ -3565,7 +3583,7 @@
     "id": 1389765,
     "title": "Batman: Knightfall Part 2: Knightquest",
     "release_date": "2026-12-15",
-    "poster": "https://image.tmdb.org/t/p/w500/fCzWH8gImd5oAmT5d89fPw66IsA.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
     "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
     "theatrical": false,
