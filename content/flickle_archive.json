@@ -1,4 +1,19 @@
 {
+ "2026-12-28": {
+  "title": "Edge of Tomorrow",
+  "year": 2014,
+  "director": "Doug Liman",
+  "cast": [
+   "Tom Cruise",
+   "Emily Blunt"
+  ],
+  "genres": [
+   "Action",
+   "Science Fiction"
+  ],
+  "runtime": 114,
+  "studio": "Warner Bros. Pictures"
+ },
  "2026-12-27": {
   "title": "Spider-Man",
   "year": 2002,
@@ -456,21 +471,5 @@
   ],
   "runtime": 112,
   "studio": "Fox 2000 Pictures"
- },
- "2026-11-28": {
-  "title": "The Ministry of Ungentlemanly Warfare",
-  "year": 2024,
-  "director": "Guy Ritchie",
-  "cast": [
-   "Henry Cavill",
-   "Eiza González"
-  ],
-  "genres": [
-   "Action",
-   "Comedy",
-   "War"
-  ],
-  "runtime": 120,
-  "studio": "Jerry Bruckheimer Films"
  }
 }
