@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "days": 30,
   "tracking_since": "2026-12-17",
   "formats": {
     "emoji": {
       "games": 51,
-      "views": 132,
+      "views": 131,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -15,7 +15,7 @@
     },
     "quote": {
       "games": 37,
-      "views": 129,
+      "views": 125,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -55,7 +55,7 @@
     },
     "quiz": {
       "games": 36,
-      "views": 34,
+      "views": 29,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -89,18 +89,7 @@
     "guess-harry-potter-from-one-line": {
       "format": "quote",
       "title": "One Line From Each Harry Potter Film. Can You Place All Eight?",
-      "views": 15,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-harry-potter-movie-3-emoji": {
-      "format": "emoji",
-      "title": "Ten Wizarding World Movies In Three Emoji. Fantastic Beasts Count Too.",
-      "views": 10,
+      "views": 14,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -111,6 +100,17 @@
     "guess-christmas-movie-from-3-emoji": {
       "format": "emoji",
       "title": "Eight Christmas Movies, Three Emoji Each. Die Hard Counts Here.",
+      "views": 10,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "guess-harry-potter-movie-3-emoji": {
+      "format": "emoji",
+      "title": "Ten Wizarding World Movies In Three Emoji. Fantastic Beasts Count Too.",
       "views": 9,
       "starts": 0,
       "finishes": 0,
@@ -141,17 +141,6 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-studio-ghibli-movie-from-3-emoji": {
-      "format": "emoji",
-      "title": "Ten Studio Ghibli Films In Three Emoji Each. Totoro Can't Help You.",
-      "views": 8,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "guess-christmas-movie-one-line": {
       "format": "quote",
       "title": "Nine Christmas Movie Lines. Which Holiday Classic Said It?",
@@ -174,6 +163,28 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-the-studio-ghibli-movie-from-3-emoji": {
+      "format": "emoji",
+      "title": "Ten Studio Ghibli Films In Three Emoji Each. Totoro Can't Help You.",
+      "views": 7,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "guess-the-courtroom-drama-one-line": {
+      "format": "quote",
+      "title": "Order In The Court: Eight Courtroom Lines, Eight Movies To Name",
+      "views": 6,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "guess-the-pixar-movie-3-emoji": {
       "format": "emoji",
       "title": "Name The Pixar Movie From Three Emoji. Toy Story Is The Easy One.",
@@ -189,17 +200,6 @@
       "format": "odd",
       "title": "Odd One Out: Eight Directors, Four Movies Each. Find The Imposter",
       "views": 6,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-the-courtroom-drama-one-line": {
-      "format": "quote",
-      "title": "Order In The Court: Eight Courtroom Lines, Eight Movies To Name",
-      "views": 5,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -240,17 +240,6 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-rom-com-from-its-most-famous-line": {
-      "format": "quote",
-      "title": "Nine Rom-Com Lines You Can Recite. Can You Place Every One?",
-      "views": 5,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "guess-the-silent-era-classic-from-3-emoji": {
       "format": "emoji",
       "title": "Eight Silent Era Classics In Three Emoji. Fitting, Since Nobody Talks.",
@@ -265,28 +254,6 @@
     "guess-christopher-nolan-movie-3-emoji": {
       "format": "emoji",
       "title": "Eight Nolan Films In Three Emoji. Try Not To Overthink Tenet.",
-      "views": 4,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-disney-animated-movie-3-emoji": {
-      "format": "emoji",
-      "title": "Ten Disney Animated Classics In Emoji, From Snow White To Moana",
-      "views": 4,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-the-80s-movie-one-line": {
-      "format": "quote",
-      "title": "Nine 80s Movie Lines. Name The Film Before Doc Brown Hits 88.",
       "views": 4,
       "starts": 0,
       "finishes": 0,
@@ -328,9 +295,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-movie-meryl-streep-quote": {
+    "guess-the-rom-com-from-its-most-famous-line": {
       "format": "quote",
-      "title": "Ten Meryl Streep Lines. Name The Movie Or Face Miranda Priestly.",
+      "title": "Nine Rom-Com Lines You Can Recite. Can You Place Every One?",
       "views": 4,
       "starts": 0,
       "finishes": 0,
@@ -394,6 +361,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-disney-animated-movie-3-emoji": {
+      "format": "emoji",
+      "title": "Ten Disney Animated Classics In Emoji, From Snow White To Moana",
+      "views": 3,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "guess-james-cameron-movie-3-emoji": {
       "format": "emoji",
       "title": "Eight James Cameron Movies In Three Emoji. Mind The Iceberg.",
@@ -405,9 +383,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-2000s-movie-one-line": {
+    "guess-the-80s-movie-one-line": {
       "format": "quote",
-      "title": "Eight 2000s Movie Lines You've Definitely Quoted. Can You Place Them?",
+      "title": "Nine 80s Movie Lines. Name The Film Before Doc Brown Hits 88.",
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -526,6 +504,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-the-movie-meryl-streep-quote": {
+      "format": "quote",
+      "title": "Ten Meryl Streep Lines. Name The Movie Or Face Miranda Priestly.",
+      "views": 3,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "guess-the-movie-villain-quote": {
       "format": "quote",
       "title": "Eight Movie Villains, One Line Each. Name The Film They Ruined.",
@@ -540,17 +529,6 @@
     "guess-the-video-game-movie-3-emoji": {
       "format": "emoji",
       "title": "Eight Video Game Movies In Three Emoji. Press Start.",
-      "views": 3,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "which-al-pacino-character-are-you": {
-      "format": "quiz",
-      "title": "Which Al Pacino Character Are You? Michael, Tony or Someone Louder?",
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -658,6 +636,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-the-2000s-movie-one-line": {
+      "format": "quote",
+      "title": "Eight 2000s Movie Lines You've Definitely Quoted. Can You Place Them?",
+      "views": 2,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "guess-the-best-picture-winner-from-3-emoji": {
       "format": "emoji",
       "title": "Eight Best Picture Winners In Three Emoji. The Academy Is Watching.",
@@ -746,6 +735,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-the-rom-com-3-emoji": {
+      "format": "emoji",
+      "title": "Ten Rom-Coms, Three Emoji Each. Your Comfort Watches Are On Trial.",
+      "views": 2,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "guess-the-sci-fi-movie-one-line": {
       "format": "quote",
       "title": "Ten Sci-Fi Lines. Zero Movie Titles. Can You Still Name Every One?",
@@ -790,9 +790,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "which-christopher-nolan-protagonist-are-you": {
+    "which-al-pacino-character-are-you": {
       "format": "quiz",
-      "title": "Cobb, Cooper or Leonard? Which Nolan Protagonist Are You?",
+      "title": "Which Al Pacino Character Are You? Michael, Tony or Someone Louder?",
       "views": 2,
       "starts": 0,
       "finishes": 0,
@@ -801,9 +801,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "which-dicaprio-role-are-you": {
+    "which-christopher-nolan-protagonist-are-you": {
       "format": "quiz",
-      "title": "Jack Dawson or Jordan Belfort? Which DiCaprio Role Are You?",
+      "title": "Cobb, Cooper or Leonard? Which Nolan Protagonist Are You?",
       "views": 2,
       "starts": 0,
       "finishes": 0,
@@ -848,17 +848,6 @@
     "which-joker-are-you": {
       "format": "quiz",
       "title": "Which Screen Joker Are You? Pick Your Poison and Find Out",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "which-steve-carell-character-are-you": {
-      "format": "quiz",
-      "title": "Michael Scott, Gru or Brick? Which Steve Carell Are You Deep Down?",
       "views": 2,
       "starts": 0,
       "finishes": 0,
@@ -1043,17 +1032,6 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-rom-com-3-emoji": {
-      "format": "emoji",
-      "title": "Ten Rom-Coms, Three Emoji Each. Your Comfort Watches Are On Trial.",
-      "views": 1,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "guess-the-sam-neill-movie-one-line": {
       "format": "quote",
       "title": "Remembering Sam Neill: Eight Of His Lines. Can You Name The Movie?",
@@ -1175,6 +1153,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "which-dicaprio-role-are-you": {
+      "format": "quiz",
+      "title": "Jack Dawson or Jordan Belfort? Which DiCaprio Role Are You?",
+      "views": 1,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "which-iconic-movie-character-are-you": {
       "format": "quiz",
       "title": "Hermione, Ferris or The Dude? Which Classic Movie Character Are You?",
@@ -1252,9 +1241,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "which-samuel-l-jackson-character-are-you": {
+    "which-steve-carell-character-are-you": {
       "format": "quiz",
-      "title": "Jules, Nick Fury or Mace Windu? Which Samuel L. Jackson Are You?",
+      "title": "Michael Scott, Gru or Brick? Which Steve Carell Are You Deep Down?",
       "views": 1,
       "starts": 0,
       "finishes": 0,
@@ -1277,17 +1266,6 @@
     "which-tom-hanks-character-are-you": {
       "format": "quiz",
       "title": "Which Tom Hanks Character Would You Be When Disaster Hits?",
-      "views": 1,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "which-tom-holland-character-are-you": {
-      "format": "quiz",
-      "title": "Spider-Man, Nathan Drake or Something Darker? Find Your Tom Holland",
       "views": 1,
       "starts": 0,
       "finishes": 0,
@@ -1494,6 +1472,17 @@
       "start_rate": null,
       "finish_rate": null
     },
+    "which-samuel-l-jackson-character-are-you": {
+      "format": "quiz",
+      "title": "Jules, Nick Fury or Mace Windu? Which Samuel L. Jackson Are You?",
+      "views": 0,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": null,
+      "finish_rate": null
+    },
     "which-sandra-bullock-character-are-you": {
       "format": "quiz",
       "title": "Which Sandra Bullock Character Would You Be When It All Goes Wrong?",
@@ -1508,6 +1497,17 @@
     "which-sherlock-holmes-actor-are-you": {
       "format": "quiz",
       "title": "Which Screen Sherlock Holmes Are You? Deduce It Yourself",
+      "views": 0,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": null,
+      "finish_rate": null
+    },
+    "which-tom-holland-character-are-you": {
+      "format": "quiz",
+      "title": "Spider-Man, Nathan Drake or Something Darker? Find Your Tom Holland",
       "views": 0,
       "starts": 0,
       "finishes": 0,
