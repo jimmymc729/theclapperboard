@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-30",
+  "grid": [
+    "#WALL",
+    "CAMEO",
+    "AGENT",
+    "PONDS",
+    "ENDS#"
+  ],
+  "across": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 1,
+      "answer": "WALL",
+      "clue": "Pixar robot's name: ___-E"
+    },
+    {
+      "n": 5,
+      "row": 1,
+      "col": 0,
+      "answer": "CAMEO",
+      "clue": "Brief star turn, like Stan Lee in Marvel films"
+    },
+    {
+      "n": 6,
+      "row": 2,
+      "col": 0,
+      "answer": "AGENT",
+      "clue": "Will Smith's rank in 'Men in Black': ___ J"
+    },
+    {
+      "n": 7,
+      "row": 3,
+      "col": 0,
+      "answer": "PONDS",
+      "clue": "Small bodies of water where ducks paddle"
+    },
+    {
+      "n": 8,
+      "row": 4,
+      "col": 0,
+      "answer": "ENDS",
+      "clue": "Closes out, as a film's final scene does"
+    }
+  ],
+  "down": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 1,
+      "answer": "WAGON",
+      "clue": "Covered ___ in a classic Western"
+    },
+    {
+      "n": 2,
+      "row": 0,
+      "col": 2,
+      "answer": "AMEND",
+      "clue": "Tweak, as a bill or a script"
+    },
+    {
+      "n": 3,
+      "row": 0,
+      "col": 3,
+      "answer": "LENDS",
+      "clue": "Gives temporarily, like a neighbor with sugar"
+    },
+    {
+      "n": 4,
+      "row": 0,
+      "col": 4,
+      "answer": "LOTS",
+      "clue": "A ton, or studio backlots"
+    },
+    {
+      "n": 5,
+      "row": 1,
+      "col": 0,
+      "answer": "CAPE",
+      "clue": "Batman's flowing garment"
+    }
+  ]
+}
