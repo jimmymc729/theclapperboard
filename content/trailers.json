@@ -76,6 +76,44 @@
     "original_language": "en"
   },
   {
+    "id": 1421903,
+    "title": "Werwulf",
+    "release_date": "2026-12-25",
+    "poster": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/1FJ1T657TcQFqavlf4blZayajOr.jpg",
+    "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+    "theatrical": true,
+    "trailer_published": "2026-12-28T19:00:24.000Z",
+    "videos": [
+      {
+        "key": "CL1EFACsWag",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-09-26T15:00:07.000Z"
+      },
+      {
+        "key": "cmjpadVj-Vk",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-29T12:00:12.000Z"
+      },
+      {
+        "key": "gkV-6UHbTxU",
+        "name": "The reactions are in.",
+        "type": "Teaser",
+        "published_at": "2026-12-28T19:00:24.000Z"
+      },
+      {
+        "key": "csmQLalfX4Q",
+        "name": "In one week, witness the darkness of WERWULF.",
+        "type": "Teaser",
+        "published_at": "2026-12-18T16:47:02.000Z"
+      }
+    ],
+    "popularity": 121.26,
+    "original_language": "en"
+  },
+  {
     "id": 1300926,
     "title": "The Angry Birds Movie 3",
     "release_date": "2026-12-23",
@@ -152,11 +190,49 @@
     "original_language": "en"
   },
   {
+    "id": 1300968,
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "release_date": "2026-11-20",
+    "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+    "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
+    "theatrical": true,
+    "trailer_published": "2026-12-28T14:04:41.000Z",
+    "videos": [
+      {
+        "key": "Dr060OLTodE",
+        "name": "Official Fan Edit Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-09T13:01:31.000Z"
+      },
+      {
+        "key": "lYXtL5TreOE",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-09-16T13:00:01.000Z"
+      },
+      {
+        "key": "fS35YSjopjE",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-04-13T13:00:02.000Z"
+      },
+      {
+        "key": "AlkwOS8RF7I",
+        "name": "Watch now in theaters & at home.",
+        "type": "Teaser",
+        "published_at": "2026-12-28T14:04:41.000Z"
+      }
+    ],
+    "popularity": 226.82,
+    "original_language": "en"
+  },
+  {
     "id": 1003596,
     "title": "Avengers: Doomsday",
     "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "theatrical": true,
     "trailer_published": "2026-12-26T18:56:02.000Z",
@@ -456,7 +532,7 @@
     "title": "The Legend of Zelda",
     "release_date": "2027-04-30",
     "poster": "https://image.tmdb.org/t/p/w500/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/aquTdNuaS2wHOl7FPLMIRTOpIGg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/r7oFHcqNHbedefw5fPh9ETfTZK5.jpg",
     "overview": "A live-action adaptation of the video game franchise. \u2018The Legend of Zelda\u2019 follows Link, a young warrior destined to protect the magical kingdom of Hyrule from the forces of darkness. The land is under threat from Ganon, a ruthless warlord who seeks the Triforce\u2014an ancient relic said to grant limitless power. To stop him, Link must embark on a perilous journey, battling monstrous creatures, exploring treacherous dungeons, and solving intricate puzzles to uncover sacred artifacts that can aid him in his quest.",
     "theatrical": true,
     "trailer_published": "2026-12-22T14:15:19.000Z",
@@ -527,44 +603,6 @@
       }
     ],
     "popularity": 12.6,
-    "original_language": "en"
-  },
-  {
-    "id": 1421903,
-    "title": "Werwulf",
-    "release_date": "2026-12-25",
-    "poster": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/1FJ1T657TcQFqavlf4blZayajOr.jpg",
-    "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-    "theatrical": true,
-    "trailer_published": "2026-12-18T16:47:02.000Z",
-    "videos": [
-      {
-        "key": "CL1EFACsWag",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-09-26T15:00:07.000Z"
-      },
-      {
-        "key": "cmjpadVj-Vk",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-06-29T12:00:12.000Z"
-      },
-      {
-        "key": "csmQLalfX4Q",
-        "name": "In one week, witness the darkness of WERWULF.",
-        "type": "Teaser",
-        "published_at": "2026-12-18T16:47:02.000Z"
-      },
-      {
-        "key": "SEcponM1ppg",
-        "name": "Prepare for a journey through hell.",
-        "type": "Teaser",
-        "published_at": "2026-12-14T14:45:04.000Z"
-      }
-    ],
-    "popularity": 121.26,
     "original_language": "en"
   },
   {
@@ -800,6 +838,32 @@
     "original_language": "en"
   },
   {
+    "id": 1125822,
+    "title": "Eternal Return",
+    "release_date": "2026-12-04",
+    "poster": "https://image.tmdb.org/t/p/w500/yrsfJekfTqxUP9ibxh87BrmaTVg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/1v5YyPDfLpAhcyaU7pWsOcM2MGY.jpg",
+    "overview": "Cass is resigned to a life without love until she meets Virgil, a mapmaker who charts courses to imaginary places. Their fantastical adventure through London compels Cass to choose between the past she left behind and a future she never saw coming.",
+    "theatrical": true,
+    "trailer_published": "2026-12-16T14:58:21.000Z",
+    "videos": [
+      {
+        "key": "w9whSiEJCFs",
+        "name": "UK Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-16T14:58:21.000Z"
+      },
+      {
+        "key": "2iIBYPng3uI",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-29T19:37:24.000Z"
+      }
+    ],
+    "popularity": 8.68,
+    "original_language": "en"
+  },
+  {
     "id": 1534061,
     "title": "The Young People",
     "release_date": "2027-08-20",
@@ -997,44 +1061,6 @@
       }
     ],
     "popularity": 8.72,
-    "original_language": "en"
-  },
-  {
-    "id": 1300968,
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "release_date": "2026-11-20",
-    "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-    "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
-    "theatrical": true,
-    "trailer_published": "2026-12-10T20:00:04.000Z",
-    "videos": [
-      {
-        "key": "Dr060OLTodE",
-        "name": "Official Fan Edit Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-09T13:01:31.000Z"
-      },
-      {
-        "key": "lYXtL5TreOE",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-09-16T13:00:01.000Z"
-      },
-      {
-        "key": "fS35YSjopjE",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-04-13T13:00:02.000Z"
-      },
-      {
-        "key": "vJkrkC30_eQ",
-        "name": "\"The biggest and boldest Hunger Games yet.\"",
-        "type": "Teaser",
-        "published_at": "2026-12-10T20:00:04.000Z"
-      }
-    ],
-    "popularity": 226.82,
     "original_language": "en"
   },
   {
@@ -1390,7 +1416,7 @@
     "title": "Focker In-Law",
     "release_date": "2026-11-25",
     "poster": "https://image.tmdb.org/t/p/w500/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
     "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
     "theatrical": true,
     "trailer_published": "2026-12-07T16:00:12.000Z",
@@ -1719,7 +1745,7 @@
     "id": 701244,
     "title": "The Take",
     "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/qIFVyNGvIvzWePQcUBZI4386wxy.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/9kBIW4o8xE137IE6XbLdnxXlgTn.jpg",
     "overview": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
     "theatrical": true,
@@ -1922,32 +1948,6 @@
     "original_language": "en"
   },
   {
-    "id": 1820399,
-    "title": "Sindure Jatra",
-    "release_date": "2026-12-11",
-    "poster": "https://image.tmdb.org/t/p/w500/uUfC1zguhyCkMoktUsmzys3WnuS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/wTH32G8JyrlwbLgotmOibx3STjh.jpg",
-    "overview": "A gambler risks his marriage by staking his wife in a high-stakes game, only to lose her and face a painful struggle for redemption as he confronts his addiction, pride, and the consequences of his actions.",
-    "theatrical": true,
-    "trailer_published": "2026-11-26T07:10:06.000Z",
-    "videos": [
-      {
-        "key": "wyAn2hE5Fgw",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-26T07:10:06.000Z"
-      },
-      {
-        "key": "Ej3jZHbK5gU",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-11-18T10:15:11.000Z"
-      }
-    ],
-    "popularity": 6.27,
-    "original_language": "ne"
-  },
-  {
     "id": 1780021,
     "title": "Another Disaster Holiday",
     "release_date": "2026-12-16",
@@ -2085,7 +2085,7 @@
   },
   {
     "id": 1843733,
-    "title": "The Trust",
+    "title": "The King's Trust",
     "release_date": "2026-12-26",
     "poster": "https://image.tmdb.org/t/p/w500/bBRNwSaXHGV52oL0JmRvF7HIAQ8.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/eQpylC8lxR9SRUcW053DrS42T3X.jpg",
@@ -2136,41 +2136,23 @@
     "original_language": "en"
   },
   {
-    "id": 1466228,
-    "title": "The Comeback King",
-    "release_date": "2027-02-05",
-    "poster": "https://image.tmdb.org/t/p/w500/dHMQSBUsIh3epsx9MbFzG6RfsGK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/oAnoPXMcyfiDkWwbVyyhO5KLo1e.jpg",
-    "overview": "A country western star named Aubrey must return to college to earn his long-abandoned degree after a false rumor that he cheated on his girlfriend throws his career into free fall.",
+    "id": 1450980,
+    "title": "FING!",
+    "release_date": "2027-01-15",
+    "poster": "https://image.tmdb.org/t/p/w500/4YB91INfnD8Nu7OPDD7f9T0hd7u.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/k1cwtvXOfzqcARtFSNKIS5L7EUh.jpg",
+    "overview": "Myrtle Meek loves a challenge, and nothing captures her imagination like the mysterious Fing. Determined to prove the creature exists, she convinces her parents to help track one down. Their search leads to a rare jungle discovery that soon becomes the most unexpected member of the family. But when the Fing attracts the attention of a scheming wildlife park owner, Myrtle\u2019s curiosity turns into a rescue mission, and she discovers what she is really willing to fight for.",
     "theatrical": true,
-    "trailer_published": "2026-11-20T19:22:47.000Z",
+    "trailer_published": "2026-11-20T20:00:02.000Z",
     "videos": [
       {
-        "key": "dlpxXcC8nPk",
-        "name": "Official Trailer",
+        "key": "_WJ7rBaAC_Y",
+        "name": "Fing! | Official Trailer | In Theaters Jan 15 | Taika Waititi, Iona Bell | Angel",
         "type": "Trailer",
-        "published_at": "2026-11-18T16:00:05.000Z"
-      },
-      {
-        "key": "yvzXgcuia1Q",
-        "name": "Well, that was personal",
-        "type": "Teaser",
-        "published_at": "2026-11-20T19:22:47.000Z"
-      },
-      {
-        "key": "qcqH_eUMIx4",
-        "name": "You miss all the shots you don\u2019t take",
-        "type": "Teaser",
-        "published_at": "2026-11-20T19:20:37.000Z"
-      },
-      {
-        "key": "or0zq14GsQk",
-        "name": "Reba. Frickin. McEntire.",
-        "type": "Teaser",
-        "published_at": "2026-11-20T00:10:35.000Z"
+        "published_at": "2026-11-20T20:00:02.000Z"
       }
     ],
-    "popularity": 5.86,
+    "popularity": 6.05,
     "original_language": "en"
   },
   {
@@ -2250,32 +2232,6 @@
     "original_language": "en"
   },
   {
-    "id": 1015887,
-    "title": "Red Snow",
-    "release_date": "2026-09-20",
-    "poster": "https://image.tmdb.org/t/p/w500/xe43Kvbi10VSMeOgqblZfldTqA7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ore6QFjyTtm0BBMdkAQDi084X8W.jpg",
-    "overview": "In Finland, sixteen-year-old emo teen Johanna dreams of a glittering Twilight vampire prince. What she gets instead is Martti \u2014 a balding, beer-bellied 49-year-old bloodsucker who slips into a Santa suit to gain entry to homes and devour entire families. When Johanna crosses paths with Martti on Christmas Eve, she thinks her dark fairy tale has come true. But instead of eternal romance, she finds herself trapped in a bloody and horrific nightmare of aging masculine toxicity, family trauma, and festive slaughter. By morning, the snow will turn red.",
-    "theatrical": false,
-    "trailer_published": "2026-11-19T09:54:08.000Z",
-    "videos": [
-      {
-        "key": "jtjDrAt270c",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-18T17:28:46.000Z"
-      },
-      {
-        "key": "XZYHylWurc0",
-        "name": "Red Snow | Official Trailer | Horror Brains",
-        "type": "Trailer",
-        "published_at": "2026-11-19T09:54:08.000Z"
-      }
-    ],
-    "popularity": 6.25,
-    "original_language": "fi"
-  },
-  {
     "id": 1616675,
     "title": "Secrets",
     "release_date": "2026-12-03",
@@ -2327,7 +2283,7 @@
     "release_date": "2026-11-25",
     "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
-    "overview": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton\u2019s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America\u2019s children in need.",
+    "overview": "Based on the life of the founder of the Hershey chocolate empire, an ambitious candy maker rises from bankruptcy to extraordinary success with the support of his beloved wife, but her declining health inspires an even greater dream: using their fortune to give disadvantaged American children a brighter future.",
     "theatrical": true,
     "trailer_published": "2026-11-18T18:00:10.000Z",
     "videos": [
@@ -2412,6 +2368,26 @@
     "original_language": "en"
   },
   {
+    "id": 1817736,
+    "title": "Dasher",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
+    "overview": "Dasher is a 2026 Disney Jr. holiday special that tells the origin story of Santa's reindeer, focusing on a brave little doe named Dasher who escapes a traveling circus, helps Santa's sleigh, and eventually joins his team of reindeer.",
+    "theatrical": false,
+    "trailer_published": "2026-11-17T22:05:51.000Z",
+    "videos": [
+      {
+        "key": "duuHU_5hJkw",
+        "name": "Dasher - Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-17T22:05:51.000Z"
+      }
+    ],
+    "popularity": 6.69,
+    "original_language": "en"
+  },
+  {
     "id": 1559982,
     "title": "Give Me Some Sugah",
     "release_date": "2026-12-16",
@@ -2462,26 +2438,6 @@
     ],
     "popularity": 38.76,
     "original_language": "th"
-  },
-  {
-    "id": 1440539,
-    "title": "Itllu Arjuna",
-    "release_date": "2026-11-12",
-    "poster": "https://image.tmdb.org/t/p/w500/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/w2wlWZwPeQFGpSlkOv7RPFjNFPg.jpg",
-    "overview": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past \u2014 until an unexpected encounter draws him into a massive criminal plot.",
-    "theatrical": true,
-    "trailer_published": "2026-11-13T08:29:34.000Z",
-    "videos": [
-      {
-        "key": "ODlW6PdzAYE",
-        "name": "Itllu Arjuna Official Trailer | Aniesh, Anaswara Rajan, Thaman S",
-        "type": "Trailer",
-        "published_at": "2026-11-13T08:29:34.000Z"
-      }
-    ],
-    "popularity": 6.52,
-    "original_language": "te"
   },
   {
     "id": 940009,
@@ -2551,11 +2507,11 @@
   },
   {
     "id": 1824565,
-    "title": "As Good As Dead 2",
+    "title": "As Good as Dead 2",
     "release_date": "2026-12-11",
     "poster": "https://image.tmdb.org/t/p/w500/9g98dlL0Bt9MVSM2SohZcTajxQF.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/5M5QpyoKPooyw8FmcvzAXdCBlVY.jpg",
-    "overview": "After his Mexico assassins fail to eliminate DEA Agent Bryant Powell (Michael Jai White), Sonny Kilbane (Tom Berenger) is put on the hit list by his deep state former partners. Bryant must now break his former enemy out of prison and get him to safety, so he can testify, with assassins hot on their tails both north and south of the border.",
+    "overview": "After his Mexico assassins fail to eliminate DEA Agent Bryant Powell, Sonny Kilbane is put on the hit list by his deep state former partners. Bryant must now break his former enemy out of prison and get him to safety, so he can testify, with assassins hot on their tails both north and south of the border.",
     "theatrical": true,
     "trailer_published": "2026-11-10T17:00:08.000Z",
     "videos": [
@@ -2925,7 +2881,7 @@
     "release_date": "2026-12-04",
     "poster": "https://image.tmdb.org/t/p/w500/yvlY5yqMKDZRbLe5XrCRi9dOAr3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg",
-    "overview": "With the stress of the holidays fast approaching, the Heffley family\u2014to Greg's dismay\u2014makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+    "overview": "With the stress of the holidays fast approaching, the Heffley family \u2014 to Greg\u2019s dismay \u2014 makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it\u2019s cracked up to be. Can their trip be saved, or will their island getaway end in disaster?",
     "theatrical": false,
     "trailer_published": "2026-11-04T17:05:16.000Z",
     "videos": [
@@ -3236,6 +3192,26 @@
     ],
     "popularity": 29.69,
     "original_language": "en"
+  },
+  {
+    "id": 1202167,
+    "title": "Nakhrewaalii",
+    "release_date": "2026-10-30",
+    "poster": "https://image.tmdb.org/t/p/w500/oC8kSyOdioegcXl8OfcG6uctyK2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/q8ZjNnXhyDffGFrDYfxxtL1rdUB.jpg",
+    "overview": "Sumit Mishra cross-dresses as a woman to win over his love interest, Paridhi.",
+    "theatrical": false,
+    "trailer_published": "2026-10-15T11:05:40.000Z",
+    "videos": [
+      {
+        "key": "Gw5_UTgjVgY",
+        "name": "Nakhrewaalii Official Trailer|Ansh, Pragati|Rahul S|Jyoti D, Aanand L Rai, Himanshu S|30 Oct Release",
+        "type": "Trailer",
+        "published_at": "2026-10-15T11:05:40.000Z"
+      }
+    ],
+    "popularity": 7.69,
+    "original_language": "hi"
   },
   {
     "id": 1551025,
