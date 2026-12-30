@@ -500,7 +500,7 @@
     "title": "Remain",
     "release_date": "2027-02-05",
     "poster": "https://image.tmdb.org/t/p/w500/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/tWUizVQOYarekT6JRqPtQogIY3s.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/glgG9e7D8Dt2lgacRivTNXXXpQl.jpg",
     "overview": "When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
     "theatrical": true,
     "trailer_published": "2026-12-22T18:00:04.000Z",
@@ -743,26 +743,6 @@
       }
     ],
     "popularity": 13.35,
-    "original_language": "hi"
-  },
-  {
-    "id": 1214368,
-    "title": "Golmaal 5",
-    "release_date": "2027-01-08",
-    "poster": "https://image.tmdb.org/t/p/w500/1fNetrLm7U0gGqa7ywQhCAk6erv.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/k21oEgk3GzlqU8g8i1JYP46Zjf.jpg",
-    "overview": "After 20 years of laughter, chaos and unforgettable memories, the iconic Golmaal gang returns with a brand-new adventure.",
-    "theatrical": true,
-    "trailer_published": "2026-12-18T06:56:22.000Z",
-    "videos": [
-      {
-        "key": "lb8FebGKTIg",
-        "name": "Golmaal 5 | Official Trailer | Ajay, Arshad, Tusshar, Kunal, Shreyas, Sharman | Rohit Shetty | 8 Jan",
-        "type": "Trailer",
-        "published_at": "2026-12-18T06:56:22.000Z"
-      }
-    ],
-    "popularity": 7.05,
     "original_language": "hi"
   },
   {
@@ -1832,6 +1812,32 @@
     "original_language": "en"
   },
   {
+    "id": 1841136,
+    "title": "the eternal sunshine tour",
+    "release_date": "2026-12-12",
+    "poster": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
+    "overview": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
+    "theatrical": false,
+    "trailer_published": "2026-12-01T16:00:09.000Z",
+    "videos": [
+      {
+        "key": "IUJJ1FEQFE8",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-01T16:00:09.000Z"
+      },
+      {
+        "key": "nFUhwL7bpaw",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-11-23T16:07:45.000Z"
+      }
+    ],
+    "popularity": 5.99,
+    "original_language": "en"
+  },
+  {
     "id": 701244,
     "title": "The Take",
     "release_date": "2027-01-15",
@@ -2038,26 +2044,6 @@
     "original_language": "en"
   },
   {
-    "id": 1780021,
-    "title": "Another Disaster Holiday",
-    "release_date": "2026-12-16",
-    "poster": "https://image.tmdb.org/t/p/w500/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
-    "overview": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
-    "theatrical": false,
-    "trailer_published": "2026-11-25T09:00:00.000Z",
-    "videos": [
-      {
-        "key": "sKQzj82nrRA",
-        "name": "Another Disaster Holiday | Official Trailer | Netflix",
-        "type": "Trailer",
-        "published_at": "2026-11-25T09:00:00.000Z"
-      }
-    ],
-    "popularity": 7.12,
-    "original_language": "en"
-  },
-  {
     "id": 1381273,
     "title": "Paper Tiger",
     "release_date": "2026-11-13",
@@ -2191,6 +2177,32 @@
       }
     ],
     "popularity": 12.7,
+    "original_language": "en"
+  },
+  {
+    "id": 1519780,
+    "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+    "release_date": "2026-12-04",
+    "poster": "https://image.tmdb.org/t/p/w500/yvlY5yqMKDZRbLe5XrCRi9dOAr3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg",
+    "overview": "With the stress of the holidays fast approaching, the Heffley family \u2014 to Greg\u2019s dismay \u2014 makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it\u2019s cracked up to be. Can their trip be saved, or will their island getaway end in disaster?",
+    "theatrical": false,
+    "trailer_published": "2026-11-21T15:11:34.000Z",
+    "videos": [
+      {
+        "key": "O8JuMijNEAU",
+        "name": "Diary of a Wimpy Kid Christmas: The Getaway | Streaming December 4 on Disney+",
+        "type": "Trailer",
+        "published_at": "2026-11-04T17:05:16.000Z"
+      },
+      {
+        "key": "AI9lw0zeA6U",
+        "name": "Get ready for a holiday vacay the wimpy way \ud83c\udf34",
+        "type": "Trailer",
+        "published_at": "2026-11-21T15:11:34.000Z"
+      }
+    ],
+    "popularity": 11.61,
     "original_language": "en"
   },
   {
@@ -2714,6 +2726,26 @@
     "original_language": "en"
   },
   {
+    "id": 1723884,
+    "title": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/x0aKCcBg68QE7iPIarMT6916zel.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/hPonkzf1RpR2t3RQa3rXYdEtYLw.jpg",
+    "overview": "When Plankton takes over the North Pole, SpongeBob, Mr. Krabs, and a group of misfits team up to save Christmas.",
+    "theatrical": false,
+    "trailer_published": "2026-11-06T17:35:14.000Z",
+    "videos": [
+      {
+        "key": "Vq5tZUUwATI",
+        "name": "Merry Christmas, Mr. Plankton Promo - November 27, 2026 (Nickelodeon U.S.)",
+        "type": "Trailer",
+        "published_at": "2026-11-06T17:35:14.000Z"
+      }
+    ],
+    "popularity": 5.92,
+    "original_language": "en"
+  },
+  {
     "id": 1457866,
     "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
     "release_date": "2026-11-25",
@@ -2920,26 +2952,6 @@
     "original_language": "en"
   },
   {
-    "id": 1519780,
-    "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-    "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/yvlY5yqMKDZRbLe5XrCRi9dOAr3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg",
-    "overview": "With the stress of the holidays fast approaching, the Heffley family \u2014 to Greg\u2019s dismay \u2014 makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it\u2019s cracked up to be. Can their trip be saved, or will their island getaway end in disaster?",
-    "theatrical": false,
-    "trailer_published": "2026-11-04T17:05:16.000Z",
-    "videos": [
-      {
-        "key": "O8JuMijNEAU",
-        "name": "Diary of a Wimpy Kid Christmas: The Getaway | Streaming December 4 on Disney+",
-        "type": "Trailer",
-        "published_at": "2026-11-04T17:05:16.000Z"
-      }
-    ],
-    "popularity": 11.61,
-    "original_language": "en"
-  },
-  {
     "id": 1820666,
     "title": "Labas Pasok",
     "release_date": "2026-11-13",
@@ -3112,24 +3124,24 @@
     "original_language": "en"
   },
   {
-    "id": 1591961,
-    "title": "My Crazy Feminist Girlfriend",
-    "release_date": "2026-12-03",
-    "poster": "https://image.tmdb.org/t/p/w500/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/pdMyjet825NClkQFC5b6GSp3og5.jpg",
-    "overview": "A man's beloved ex becomes an unapologetic feminist, clashing head-on with him over love and rights.",
+    "id": 1847948,
+    "title": "SOFA",
+    "release_date": "2026-11-24",
+    "poster": "https://image.tmdb.org/t/p/w500/tK27KXcY6XQDX9mLhF9cSwUoxwt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/bUsgKq2PFxfDzMSwSvLI0H1F0nd.jpg",
+    "overview": "SOFA is a short animated film about the adventures of an older sister and her younger brother who are swept into the world of garbage.",
     "theatrical": false,
-    "trailer_published": "2026-10-26T23:00:00.000Z",
+    "trailer_published": "2026-10-23T14:28:53.000Z",
     "videos": [
       {
-        "key": "kDRfF7H4B7Q",
-        "name": "My Crazy Feminist Girlfriend | Official Trailer | Netflix",
+        "key": "hfkbH2YGomc",
+        "name": "SOFA TRAILER",
         "type": "Trailer",
-        "published_at": "2026-10-26T23:00:00.000Z"
+        "published_at": "2026-10-23T14:28:53.000Z"
       }
     ],
-    "popularity": 7.15,
-    "original_language": "ja"
+    "popularity": 6.93,
+    "original_language": "en"
   },
   {
     "id": 1568060,
@@ -3388,7 +3400,7 @@
     "title": "Inherit",
     "release_date": "2026-11-19",
     "poster": "https://image.tmdb.org/t/p/w500/mcHtO8g68IESEsoAwg4kJzztMlV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/uXQLt59CtUOBUI2Sqti74eiv14i.jpg",
     "overview": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
     "theatrical": false,
     "trailer_published": "2026-10-08T07:25:09.000Z",
@@ -3427,44 +3439,6 @@
       }
     ],
     "popularity": 10.91,
-    "original_language": "en"
-  },
-  {
-    "id": 1117898,
-    "title": "The Cat in the Hat",
-    "release_date": "2026-11-06",
-    "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-    "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-    "theatrical": true,
-    "trailer_published": "2026-10-01T16:00:22.000Z",
-    "videos": [
-      {
-        "key": "tkZpcypT8Z4",
-        "name": "The Cat In The Hat x Hilary Duff \u201cCATastrophe\u201d",
-        "type": "Trailer",
-        "published_at": "2026-10-01T16:00:22.000Z"
-      },
-      {
-        "key": "Vuv0kqGWjno",
-        "name": "Main Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-10T15:00:03.000Z"
-      },
-      {
-        "key": "HT5JAp5z0-o",
-        "name": "Official Trailer 3",
-        "type": "Trailer",
-        "published_at": "2026-06-09T13:30:12.000Z"
-      },
-      {
-        "key": "jz8pLlPhSeY",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2025-07-01T16:00:29.000Z"
-      }
-    ],
-    "popularity": 53.95,
     "original_language": "en"
   },
   {
@@ -3747,6 +3721,26 @@
       }
     ],
     "popularity": 57.75,
+    "original_language": "en"
+  },
+  {
+    "id": 1403836,
+    "title": "The Bluey Movie",
+    "release_date": "2027-08-06",
+    "poster": "https://image.tmdb.org/t/p/w500/6SumSGYgZClqPy8rjhJXRrScGlq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/jUpYhGiBcFEEa9gCALfACW9fkHk.jpg",
+    "overview": "On an action-packed day, a big surprise changes everything for Bluey and her family.",
+    "theatrical": true,
+    "trailer_published": "2026-08-15T03:26:36.000Z",
+    "videos": [
+      {
+        "key": "I0YWGgZBiYc",
+        "name": "Official Teaser Trailer",
+        "type": "Teaser",
+        "published_at": "2026-08-15T03:26:36.000Z"
+      }
+    ],
+    "popularity": 5.59,
     "original_language": "en"
   },
   {

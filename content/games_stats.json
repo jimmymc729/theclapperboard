@@ -15,7 +15,7 @@
     },
     "quote": {
       "games": 37,
-      "views": 127,
+      "views": 128,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -55,7 +55,7 @@
     },
     "quiz": {
       "games": 36,
-      "views": 26,
+      "views": 28,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -746,6 +746,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-the-movie-musical-lyric-line": {
+      "format": "quote",
+      "title": "Eight Movie Musical Moments In One Line Each. Name The Film.",
+      "views": 2,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "guess-the-movie-release-year": {
       "format": "year",
       "title": "Six Classics, One Slider. How Close Can You Get To The Release Year?",
@@ -878,9 +889,31 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "which-denzel-washington-character-are-you": {
+      "format": "quiz",
+      "title": "Alonzo or Coach Boone? Which Denzel Washington Character Are You?",
+      "views": 2,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "which-emma-stone-character-are-you": {
       "format": "quiz",
       "title": "Mia, Cruella or Bella Baxter: Which Emma Stone Character Are You?",
+      "views": 2,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "which-michael-caine-character-are-you": {
+      "format": "quiz",
+      "title": "Alfie, Alfred or Charlie Croker: Which Michael Caine Are You?",
       "views": 2,
       "starts": 0,
       "finishes": 0,
@@ -999,17 +1032,6 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-movie-musical-lyric-line": {
-      "format": "quote",
-      "title": "Eight Movie Musical Moments In One Line Each. Name The Film.",
-      "views": 1,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "guess-the-movie-young-stars": {
       "format": "emoji",
       "title": "Young Hollywood In Three Emoji. Eight Movies, How Many Can You Name?",
@@ -1109,17 +1131,6 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "which-denzel-washington-character-are-you": {
-      "format": "quiz",
-      "title": "Alonzo or Coach Boone? Which Denzel Washington Character Are You?",
-      "views": 1,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "which-dicaprio-role-are-you": {
       "format": "quiz",
       "title": "Jack Dawson or Jordan Belfort? Which DiCaprio Role Are You?",
@@ -1200,17 +1211,6 @@
     "which-meryl-streep-character-are-you": {
       "format": "quiz",
       "title": "Miranda Priestly or Donna Sheridan? Find Your Meryl Streep Role",
-      "views": 1,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "which-michael-caine-character-are-you": {
-      "format": "quiz",
-      "title": "Alfie, Alfred or Charlie Croker: Which Michael Caine Are You?",
       "views": 1,
       "starts": 0,
       "finishes": 0,
