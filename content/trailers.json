@@ -1,5 +1,43 @@
 [
   {
+    "id": 621304,
+    "title": "Children of Blood and Bone",
+    "release_date": "2027-01-15",
+    "poster": "https://image.tmdb.org/t/p/w500/2Sh2uCJNwlaMxYqBO0Yu8Yd5DeE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/IaYrR6ZYJ0sjrQO4plGYv4yk1B.jpg",
+    "overview": "In the world of Or\u00efsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
+    "theatrical": true,
+    "trailer_published": "2026-12-29T13:00:15.000Z",
+    "videos": [
+      {
+        "key": "a20LtkPALYM",
+        "name": "New Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-12T14:00:01.000Z"
+      },
+      {
+        "key": "HnWvg90lQt8",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-07-28T13:00:12.000Z"
+      },
+      {
+        "key": "2l2d37NiYaQ",
+        "name": "Rise As One",
+        "type": "Teaser",
+        "published_at": "2026-12-29T13:00:15.000Z"
+      },
+      {
+        "key": "xQ3FEgWJSW8",
+        "name": "Something Good",
+        "type": "Teaser",
+        "published_at": "2026-12-24T13:00:39.000Z"
+      }
+    ],
+    "popularity": 12.11,
+    "original_language": "en"
+  },
+  {
     "id": 1393964,
     "title": "After the Silence",
     "release_date": "2026-12-18",
@@ -34,7 +72,7 @@
         "published_at": "2026-12-07T22:47:30.000Z"
       }
     ],
-    "popularity": 10.41,
+    "popularity": 10.0,
     "original_language": "en"
   },
   {
@@ -72,7 +110,7 @@
         "published_at": "2026-12-28T22:13:58.000Z"
       }
     ],
-    "popularity": 9.79,
+    "popularity": 9.6,
     "original_language": "en"
   },
   {
@@ -110,7 +148,7 @@
         "published_at": "2026-12-18T16:47:02.000Z"
       }
     ],
-    "popularity": 121.26,
+    "popularity": 130.19,
     "original_language": "en"
   },
   {
@@ -148,7 +186,7 @@
         "published_at": "2026-12-28T13:00:35.000Z"
       }
     ],
-    "popularity": 51.19,
+    "popularity": 50.25,
     "original_language": "en"
   },
   {
@@ -186,7 +224,7 @@
         "published_at": "2026-12-22T11:11:45.000Z"
       }
     ],
-    "popularity": 22.28,
+    "popularity": 23.28,
     "original_language": "en"
   },
   {
@@ -224,7 +262,45 @@
         "published_at": "2026-12-28T14:04:41.000Z"
       }
     ],
-    "popularity": 226.82,
+    "popularity": 265.56,
+    "original_language": "en"
+  },
+  {
+    "id": 1391239,
+    "title": "The Debut",
+    "release_date": "2026-12-11",
+    "poster": "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
+    "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role\u2014even if it means waging war against the show\u2019s domineering director.",
+    "theatrical": true,
+    "trailer_published": "2026-12-27T19:00:54.000Z",
+    "videos": [
+      {
+        "key": "lF9n06SMDPU",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-11-10T14:00:15.000Z"
+      },
+      {
+        "key": "clyzHmBx43E",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-06-23T12:59:06.000Z"
+      },
+      {
+        "key": "WQmAWpDTuGQ",
+        "name": "you heard her.",
+        "type": "Teaser",
+        "published_at": "2026-12-27T19:00:54.000Z"
+      },
+      {
+        "key": "1ay5tBoBOV4",
+        "name": "\"we're all outcasts.\"",
+        "type": "Teaser",
+        "published_at": "2026-12-27T15:01:29.000Z"
+      }
+    ],
+    "popularity": 36.54,
     "original_language": "en"
   },
   {
@@ -262,7 +338,7 @@
         "published_at": "2026-12-26T18:56:02.000Z"
       }
     ],
-    "popularity": 942.73,
+    "popularity": 922.7,
     "original_language": "en"
   },
   {
@@ -294,7 +370,7 @@
         "published_at": "2026-06-11T16:01:48.000Z"
       }
     ],
-    "popularity": 10.72,
+    "popularity": 11.53,
     "original_language": "en"
   },
   {
@@ -332,7 +408,7 @@
         "published_at": "2026-12-25T09:00:32.000Z"
       }
     ],
-    "popularity": 205.53,
+    "popularity": 215.54,
     "original_language": "en"
   },
   {
@@ -352,40 +428,8 @@
         "published_at": "2026-12-25T08:30:00.000Z"
       }
     ],
-    "popularity": 94.95,
+    "popularity": 105.44,
     "original_language": "te"
-  },
-  {
-    "id": 621304,
-    "title": "Children of Blood and Bone",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/2Sh2uCJNwlaMxYqBO0Yu8Yd5DeE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/IaYrR6ZYJ0sjrQO4plGYv4yk1B.jpg",
-    "overview": "In the world of Or\u00efsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
-    "theatrical": true,
-    "trailer_published": "2026-12-24T13:00:39.000Z",
-    "videos": [
-      {
-        "key": "a20LtkPALYM",
-        "name": "New Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-12T14:00:01.000Z"
-      },
-      {
-        "key": "HnWvg90lQt8",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-07-28T13:00:12.000Z"
-      },
-      {
-        "key": "xQ3FEgWJSW8",
-        "name": "Something Good",
-        "type": "Teaser",
-        "published_at": "2026-12-24T13:00:39.000Z"
-      }
-    ],
-    "popularity": 12.05,
-    "original_language": "en"
   },
   {
     "id": 1532610,
@@ -422,7 +466,7 @@
         "published_at": "2026-12-23T16:16:57.000Z"
       }
     ],
-    "popularity": 18.63,
+    "popularity": 22.97,
     "original_language": "en"
   },
   {
@@ -448,7 +492,7 @@
         "published_at": "2026-12-23T13:24:00.000Z"
       }
     ],
-    "popularity": 15.42,
+    "popularity": 14.36,
     "original_language": "en"
   },
   {
@@ -486,7 +530,7 @@
         "published_at": "2026-12-11T17:00:18.000Z"
       }
     ],
-    "popularity": 10.25,
+    "popularity": 11.02,
     "original_language": "en"
   },
   {
@@ -524,7 +568,7 @@
         "published_at": "2026-12-22T15:00:29.000Z"
       }
     ],
-    "popularity": 305.39,
+    "popularity": 299.48,
     "original_language": "en"
   },
   {
@@ -544,7 +588,7 @@
         "published_at": "2026-12-22T14:15:19.000Z"
       }
     ],
-    "popularity": 27.0,
+    "popularity": 20.54,
     "original_language": "en"
   },
   {
@@ -570,7 +614,7 @@
         "published_at": "2026-10-09T22:31:45.000Z"
       }
     ],
-    "popularity": 12.89,
+    "popularity": 11.84,
     "original_language": "en"
   },
   {
@@ -602,7 +646,7 @@
         "published_at": "2026-11-12T17:00:01.000Z"
       }
     ],
-    "popularity": 12.6,
+    "popularity": 10.77,
     "original_language": "en"
   },
   {
@@ -640,7 +684,7 @@
         "published_at": "2026-12-18T16:20:34.000Z"
       }
     ],
-    "popularity": 7.52,
+    "popularity": 6.94,
     "original_language": "en"
   },
   {
@@ -678,7 +722,7 @@
         "published_at": "2026-12-13T12:00:39.000Z"
       }
     ],
-    "popularity": 24.75,
+    "popularity": 24.04,
     "original_language": "en"
   },
   {
@@ -698,7 +742,7 @@
         "published_at": "2026-12-18T09:00:00.000Z"
       }
     ],
-    "popularity": 14.07,
+    "popularity": 13.35,
     "original_language": "hi"
   },
   {
@@ -718,8 +762,34 @@
         "published_at": "2026-12-18T06:56:22.000Z"
       }
     ],
-    "popularity": 8.12,
+    "popularity": 7.05,
     "original_language": "hi"
+  },
+  {
+    "id": 1316999,
+    "title": "Tangles",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/aPhUs8mUaqyVwgYUI5Pk4kLch9k.jpg",
+    "overview": "A young San Francisco artist is forced to return to the conservative small town where her dysfunctional family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter they need.",
+    "theatrical": true,
+    "trailer_published": "2026-12-17T20:01:01.000Z",
+    "videos": [
+      {
+        "key": "YhMv3LMznTA",
+        "name": "Official Trailer 2",
+        "type": "Trailer",
+        "published_at": "2026-12-17T20:01:01.000Z"
+      },
+      {
+        "key": "mdGrH_f4wJw",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-21T16:15:24.000Z"
+      }
+    ],
+    "popularity": 9.07,
+    "original_language": "en"
   },
   {
     "id": 1888422,
@@ -738,7 +808,7 @@
         "published_at": "2026-12-17T06:04:46.000Z"
       }
     ],
-    "popularity": 9.63,
+    "popularity": 9.03,
     "original_language": "id"
   },
   {
@@ -776,7 +846,7 @@
         "published_at": "2026-12-04T21:06:50.000Z"
       }
     ],
-    "popularity": 17.55,
+    "popularity": 17.21,
     "original_language": "en"
   },
   {
@@ -796,8 +866,34 @@
         "published_at": "2026-12-16T17:00:33.000Z"
       }
     ],
-    "popularity": 199.97,
+    "popularity": 200.08,
     "original_language": "hi"
+  },
+  {
+    "id": 1287365,
+    "title": "The Liberation",
+    "release_date": "2026-11-06",
+    "poster": "https://image.tmdb.org/t/p/w500/dZC9oWiakzwuh2Sce3Fdh9jz0mf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9hrTg5I0cH4kCtlEfdtsb9krxtS.jpg",
+    "overview": "Rita is entranced by the mesmeric Leader and renounces her family to embrace the world of the enigmatic Harmonia commune. Her daughters Ella and Jo put everything on the line to infiltrate the cult and bring their mother home. Yet, once immersed in the commune, they find themselves inexorably drawn into the Leader\u2019s labyrinthine web of psycho-spiritual manipulation.",
+    "theatrical": true,
+    "trailer_published": "2026-12-16T17:00:20.000Z",
+    "videos": [
+      {
+        "key": "eXcX529XiJE",
+        "name": "THE LIBERATION Trailer | TIFF",
+        "type": "Trailer",
+        "published_at": "2026-12-16T17:00:20.000Z"
+      },
+      {
+        "key": "L3FUDA_I-BQ",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-02T21:31:25.000Z"
+      }
+    ],
+    "popularity": 6.09,
+    "original_language": "en"
   },
   {
     "id": 1372443,
@@ -834,7 +930,7 @@
         "published_at": "2026-12-08T17:31:16.000Z"
       }
     ],
-    "popularity": 31.27,
+    "popularity": 31.5,
     "original_language": "en"
   },
   {
@@ -860,7 +956,7 @@
         "published_at": "2026-10-29T19:37:24.000Z"
       }
     ],
-    "popularity": 8.68,
+    "popularity": 8.17,
     "original_language": "en"
   },
   {
@@ -880,7 +976,7 @@
         "published_at": "2026-12-15T17:00:06.000Z"
       }
     ],
-    "popularity": 4.32,
+    "popularity": 4.23,
     "original_language": "en"
   },
   {
@@ -918,7 +1014,7 @@
         "published_at": "2026-11-17T17:00:38.000Z"
       }
     ],
-    "popularity": 4.97,
+    "popularity": 5.26,
     "original_language": "en"
   },
   {
@@ -944,7 +1040,7 @@
         "published_at": "2026-10-13T18:00:00.000Z"
       }
     ],
-    "popularity": 14.86,
+    "popularity": 14.24,
     "original_language": "en"
   },
   {
@@ -964,7 +1060,33 @@
         "published_at": "2026-12-14T17:00:32.000Z"
       }
     ],
-    "popularity": 9.91,
+    "popularity": 10.52,
+    "original_language": "en"
+  },
+  {
+    "id": 1824565,
+    "title": "As Good as Dead 2",
+    "release_date": "2026-12-11",
+    "poster": "https://image.tmdb.org/t/p/w500/9g98dlL0Bt9MVSM2SohZcTajxQF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/5M5QpyoKPooyw8FmcvzAXdCBlVY.jpg",
+    "overview": "After his Mexico assassins fail to eliminate DEA Agent Bryant Powell, Sonny Kilbane is put on the hit list by his deep state former partners. Bryant must now break his former enemy out of prison and get him to safety, so he can testify, with assassins hot on their tails both north and south of the border.",
+    "theatrical": true,
+    "trailer_published": "2026-12-12T20:00:09.000Z",
+    "videos": [
+      {
+        "key": "Ivw_abJcLQI",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-11-10T17:00:08.000Z"
+      },
+      {
+        "key": "1Pm2Di15nj0",
+        "name": "An inside job with the highest stakes.",
+        "type": "Teaser",
+        "published_at": "2026-12-12T20:00:09.000Z"
+      }
+    ],
+    "popularity": 6.8,
     "original_language": "en"
   },
   {
@@ -1002,45 +1124,7 @@
         "published_at": "2026-12-08T20:02:25.000Z"
       }
     ],
-    "popularity": 14.62,
-    "original_language": "en"
-  },
-  {
-    "id": 891621,
-    "title": "Wild Horse Nine",
-    "release_date": "2026-11-06",
-    "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
-    "overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone\u2019s trip to this remote paradise sideways.",
-    "theatrical": true,
-    "trailer_published": "2026-12-11T22:00:44.000Z",
-    "videos": [
-      {
-        "key": "kqxuamKxRTo",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-23T13:00:09.000Z"
-      },
-      {
-        "key": "Haw_sznA5aQ",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-03-19T13:00:19.000Z"
-      },
-      {
-        "key": "QWFp2sxwS9o",
-        "name": "\"Manageable\" - For Your Consideration",
-        "type": "Teaser",
-        "published_at": "2026-12-11T22:00:44.000Z"
-      },
-      {
-        "key": "cKIPdQe2d6c",
-        "name": "\"Greater Good\" - For Your Consideration",
-        "type": "Teaser",
-        "published_at": "2026-12-08T22:01:49.000Z"
-      }
-    ],
-    "popularity": 22.15,
+    "popularity": 15.33,
     "original_language": "en"
   },
   {
@@ -1060,7 +1144,7 @@
         "published_at": "2026-12-11T22:00:30.000Z"
       }
     ],
-    "popularity": 8.72,
+    "popularity": 7.63,
     "original_language": "en"
   },
   {
@@ -1098,7 +1182,7 @@
         "published_at": "2026-03-19T13:00:23.000Z"
       }
     ],
-    "popularity": 20.41,
+    "popularity": 20.27,
     "original_language": "en"
   },
   {
@@ -1118,7 +1202,7 @@
         "published_at": "2026-12-10T16:02:15.000Z"
       }
     ],
-    "popularity": 6.94,
+    "popularity": 6.75,
     "original_language": "en"
   },
   {
@@ -1156,7 +1240,7 @@
         "published_at": "2026-11-28T01:00:08.000Z"
       }
     ],
-    "popularity": 19.39,
+    "popularity": 19.07,
     "original_language": "ja"
   },
   {
@@ -1188,7 +1272,7 @@
         "published_at": "2026-09-28T15:00:01.000Z"
       }
     ],
-    "popularity": 10.31,
+    "popularity": 9.87,
     "original_language": "en"
   },
   {
@@ -1214,7 +1298,7 @@
         "published_at": "2026-11-26T00:00:00.000Z"
       }
     ],
-    "popularity": 60.15,
+    "popularity": 58.12,
     "original_language": "ko"
   },
   {
@@ -1234,7 +1318,7 @@
         "published_at": "2026-12-09T17:53:42.000Z"
       }
     ],
-    "popularity": 1.57,
+    "popularity": 1.44,
     "original_language": "en"
   },
   {
@@ -1272,7 +1356,7 @@
         "published_at": "2025-12-17T14:07:18.000Z"
       }
     ],
-    "popularity": 13.56,
+    "popularity": 11.8,
     "original_language": "en"
   },
   {
@@ -1292,7 +1376,7 @@
         "published_at": "2026-12-09T13:59:46.000Z"
       }
     ],
-    "popularity": 9.54,
+    "popularity": 9.8,
     "original_language": "ja"
   },
   {
@@ -1324,7 +1408,7 @@
         "published_at": "2026-09-21T13:00:25.000Z"
       }
     ],
-    "popularity": 8.48,
+    "popularity": 7.66,
     "original_language": "en"
   },
   {
@@ -1344,7 +1428,7 @@
         "published_at": "2026-12-08T17:00:09.000Z"
       }
     ],
-    "popularity": 3.72,
+    "popularity": 3.8,
     "original_language": "en"
   },
   {
@@ -1376,7 +1460,7 @@
         "published_at": "2025-05-09T16:00:12.000Z"
       }
     ],
-    "popularity": 10.91,
+    "popularity": 10.92,
     "original_language": "en"
   },
   {
@@ -1408,7 +1492,7 @@
         "published_at": "2026-11-04T15:55:13.000Z"
       }
     ],
-    "popularity": 6.72,
+    "popularity": 6.59,
     "original_language": "en"
   },
   {
@@ -1446,33 +1530,7 @@
         "published_at": "2026-12-06T16:00:10.000Z"
       }
     ],
-    "popularity": 42.81,
-    "original_language": "en"
-  },
-  {
-    "id": 1241052,
-    "title": "Mouse",
-    "release_date": "2026-11-06",
-    "poster": "https://image.tmdb.org/t/p/w500/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg",
-    "overview": "When an introverted high-schooler's life is suddenly upended at the start of the summer, she forms unexpected bonds while navigating the fraught, fragile, and often funny stages of grief.",
-    "theatrical": true,
-    "trailer_published": "2026-12-07T11:36:30.000Z",
-    "videos": [
-      {
-        "key": "pk6UusrLwaM",
-        "name": "MOUSE | OFFICIAL TRAILER | IN CINEMAS JANUARY 29 | Altitude Films",
-        "type": "Trailer",
-        "published_at": "2026-12-07T11:36:30.000Z"
-      },
-      {
-        "key": "sfvh4VZsFuY",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-09-01T16:01:00.000Z"
-      }
-    ],
-    "popularity": 13.36,
+    "popularity": 80.52,
     "original_language": "en"
   },
   {
@@ -1510,7 +1568,7 @@
         "published_at": "2026-12-05T14:00:02.000Z"
       }
     ],
-    "popularity": 166.97,
+    "popularity": 165.06,
     "original_language": "en"
   },
   {
@@ -1530,7 +1588,7 @@
         "published_at": "2026-12-05T11:30:04.000Z"
       }
     ],
-    "popularity": 11.7,
+    "popularity": 16.51,
     "original_language": "te"
   },
   {
@@ -1550,7 +1608,7 @@
         "published_at": "2026-12-04T06:27:00.000Z"
       }
     ],
-    "popularity": 26.41,
+    "popularity": 22.92,
     "original_language": "hi"
   },
   {
@@ -1576,7 +1634,39 @@
         "published_at": "2026-10-28T20:33:29.000Z"
       }
     ],
-    "popularity": 6.65,
+    "popularity": 6.38,
+    "original_language": "en"
+  },
+  {
+    "id": 1642568,
+    "title": "The Last Temptation of Becky",
+    "release_date": "2026-11-04",
+    "poster": "https://image.tmdb.org/t/p/w500/nzSx9jiInWGWumMV1n1qyRqrpbq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4IyYpwIUAkWE3CiUEg2YItc4mIv.jpg",
+    "overview": "Now working as a field agent for the CIA, Becky is sent undercover to Poland to infiltrate a family of innkeepers running a tourist venture at The Wolf's Lair, Hitler's WWII bunker. After learning that the father, Wilhelm Reuss, is on a mission to bring about the Fourth Reich, Becky takes matters into her own hands.",
+    "theatrical": true,
+    "trailer_published": "2026-12-03T18:06:46.000Z",
+    "videos": [
+      {
+        "key": "Fkqf-6S5V1Q",
+        "name": "UK Trailer",
+        "type": "Trailer",
+        "published_at": "2026-12-03T18:06:46.000Z"
+      },
+      {
+        "key": "aQrxHLuqJCk",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-07T03:34:02.000Z"
+      },
+      {
+        "key": "66_WEbhSuyo",
+        "name": "\u201cIntroducing Wilhelm\u201d First Look",
+        "type": "Teaser",
+        "published_at": "2026-09-29T19:36:14.000Z"
+      }
+    ],
+    "popularity": 6.12,
     "original_language": "en"
   },
   {
@@ -1596,7 +1686,7 @@
         "published_at": "2026-12-03T17:23:57.000Z"
       }
     ],
-    "popularity": 10.03,
+    "popularity": 10.26,
     "original_language": "en"
   },
   {
@@ -1622,7 +1712,7 @@
         "published_at": "2026-10-12T15:00:02.000Z"
       }
     ],
-    "popularity": 9.71,
+    "popularity": 10.27,
     "original_language": "en"
   },
   {
@@ -1654,7 +1744,7 @@
         "published_at": "2026-09-15T12:00:17.000Z"
       }
     ],
-    "popularity": 8.57,
+    "popularity": 9.66,
     "original_language": "th"
   },
   {
@@ -1692,7 +1782,7 @@
         "published_at": "2026-09-08T14:00:05.000Z"
       }
     ],
-    "popularity": 39.83,
+    "popularity": 39.79,
     "original_language": "ja"
   },
   {
@@ -1712,7 +1802,7 @@
         "published_at": "2026-12-02T10:30:00.000Z"
       }
     ],
-    "popularity": 26.85,
+    "popularity": 26.53,
     "original_language": "ta"
   },
   {
@@ -1738,7 +1828,7 @@
         "published_at": "2026-12-01T17:41:52.000Z"
       }
     ],
-    "popularity": 11.35,
+    "popularity": 10.44,
     "original_language": "en"
   },
   {
@@ -1758,7 +1848,7 @@
         "published_at": "2026-12-01T14:00:00.000Z"
       }
     ],
-    "popularity": 8.05,
+    "popularity": 8.19,
     "original_language": "en"
   },
   {
@@ -1778,7 +1868,7 @@
         "published_at": "2026-12-01T10:00:00.000Z"
       }
     ],
-    "popularity": 120.76,
+    "popularity": 144.25,
     "original_language": "es"
   },
   {
@@ -1816,7 +1906,7 @@
         "published_at": "2026-11-30T19:02:32.000Z"
       }
     ],
-    "popularity": 10.19,
+    "popularity": 10.36,
     "original_language": "en"
   },
   {
@@ -1825,7 +1915,7 @@
     "release_date": "2026-12-25",
     "poster": "https://image.tmdb.org/t/p/w500/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-    "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+    "overview": "The story of Ilya Sutskever, who confounded OpenAi alongside Sam Altman in 2015. The film traces Sutskever's career, from his initial meeting with Ai pioneer Geoffrey Hinton to his leading role in the 5 day ouster of Altman as CEO.",
     "theatrical": true,
     "trailer_published": "2026-11-30T17:00:39.000Z",
     "videos": [
@@ -1848,7 +1938,7 @@
         "published_at": "2026-09-08T15:00:25.000Z"
       }
     ],
-    "popularity": 22.86,
+    "popularity": 23.36,
     "original_language": "en"
   },
   {
@@ -1886,7 +1976,7 @@
         "published_at": "2026-11-21T16:15:12.000Z"
       }
     ],
-    "popularity": 85.06,
+    "popularity": 87.76,
     "original_language": "hi"
   },
   {
@@ -1912,7 +2002,7 @@
         "published_at": "2026-11-09T21:24:50.000Z"
       }
     ],
-    "popularity": 14.57,
+    "popularity": 13.0,
     "original_language": "en"
   },
   {
@@ -1944,7 +2034,7 @@
         "published_at": "2026-11-27T10:30:34.000Z"
       }
     ],
-    "popularity": 192.75,
+    "popularity": 195.93,
     "original_language": "en"
   },
   {
@@ -1964,7 +2054,7 @@
         "published_at": "2026-11-25T09:00:00.000Z"
       }
     ],
-    "popularity": 7.81,
+    "popularity": 7.12,
     "original_language": "en"
   },
   {
@@ -1996,7 +2086,7 @@
         "published_at": "2026-08-10T16:00:22.000Z"
       }
     ],
-    "popularity": 36.34,
+    "popularity": 32.56,
     "original_language": "en"
   },
   {
@@ -2034,7 +2124,7 @@
         "published_at": "2026-10-11T17:00:06.000Z"
       }
     ],
-    "popularity": 29.55,
+    "popularity": 26.13,
     "original_language": "yo"
   },
   {
@@ -2060,7 +2150,7 @@
         "published_at": "2026-10-21T20:08:41.000Z"
       }
     ],
-    "popularity": 8.79,
+    "popularity": 9.1,
     "original_language": "en"
   },
   {
@@ -2080,7 +2170,7 @@
         "published_at": "2026-11-23T14:00:15.000Z"
       }
     ],
-    "popularity": 5.19,
+    "popularity": 5.04,
     "original_language": "en"
   },
   {
@@ -2100,7 +2190,7 @@
         "published_at": "2026-11-23T08:00:00.000Z"
       }
     ],
-    "popularity": 11.55,
+    "popularity": 12.7,
     "original_language": "en"
   },
   {
@@ -2132,27 +2222,7 @@
         "published_at": "2026-08-11T15:00:01.000Z"
       }
     ],
-    "popularity": 9.7,
-    "original_language": "en"
-  },
-  {
-    "id": 1450980,
-    "title": "FING!",
-    "release_date": "2027-01-15",
-    "poster": "https://image.tmdb.org/t/p/w500/4YB91INfnD8Nu7OPDD7f9T0hd7u.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/k1cwtvXOfzqcARtFSNKIS5L7EUh.jpg",
-    "overview": "Myrtle Meek loves a challenge, and nothing captures her imagination like the mysterious Fing. Determined to prove the creature exists, she convinces her parents to help track one down. Their search leads to a rare jungle discovery that soon becomes the most unexpected member of the family. But when the Fing attracts the attention of a scheming wildlife park owner, Myrtle\u2019s curiosity turns into a rescue mission, and she discovers what she is really willing to fight for.",
-    "theatrical": true,
-    "trailer_published": "2026-11-20T20:00:02.000Z",
-    "videos": [
-      {
-        "key": "_WJ7rBaAC_Y",
-        "name": "Fing! | Official Trailer | In Theaters Jan 15 | Taika Waititi, Iona Bell | Angel",
-        "type": "Trailer",
-        "published_at": "2026-11-20T20:00:02.000Z"
-      }
-    ],
-    "popularity": 6.05,
+    "popularity": 9.02,
     "original_language": "en"
   },
   {
@@ -2190,7 +2260,7 @@
         "published_at": "2024-11-08T19:39:09.000Z"
       }
     ],
-    "popularity": 15.59,
+    "popularity": 15.68,
     "original_language": "en"
   },
   {
@@ -2228,7 +2298,7 @@
         "published_at": "2026-11-19T17:00:23.000Z"
       }
     ],
-    "popularity": 66.59,
+    "popularity": 65.6,
     "original_language": "en"
   },
   {
@@ -2254,7 +2324,7 @@
         "published_at": "2026-10-23T10:00:00.000Z"
       }
     ],
-    "popularity": 7.77,
+    "popularity": 7.53,
     "original_language": "id"
   },
   {
@@ -2274,7 +2344,7 @@
         "published_at": "2026-11-18T20:15:13.000Z"
       }
     ],
-    "popularity": 8.81,
+    "popularity": 8.22,
     "original_language": "fr"
   },
   {
@@ -2312,7 +2382,7 @@
         "published_at": "2026-11-11T23:00:34.000Z"
       }
     ],
-    "popularity": 10.82,
+    "popularity": 10.17,
     "original_language": "en"
   },
   {
@@ -2338,7 +2408,7 @@
         "published_at": "2026-11-17T19:00:30.000Z"
       }
     ],
-    "popularity": 0.52,
+    "popularity": 0.44,
     "original_language": "en"
   },
   {
@@ -2364,7 +2434,7 @@
         "published_at": "2026-11-13T12:37:22.000Z"
       }
     ],
-    "popularity": 7.08,
+    "popularity": 7.59,
     "original_language": "en"
   },
   {
@@ -2384,7 +2454,7 @@
         "published_at": "2026-11-17T22:05:51.000Z"
       }
     ],
-    "popularity": 6.69,
+    "popularity": 6.26,
     "original_language": "en"
   },
   {
@@ -2404,7 +2474,7 @@
         "published_at": "2026-11-16T16:00:01.000Z"
       }
     ],
-    "popularity": 48.43,
+    "popularity": 49.21,
     "original_language": "en"
   },
   {
@@ -2436,8 +2506,28 @@
         "published_at": "2026-10-01T10:00:05.000Z"
       }
     ],
-    "popularity": 38.76,
+    "popularity": 36.55,
     "original_language": "th"
+  },
+  {
+    "id": 1440539,
+    "title": "Itllu Arjuna",
+    "release_date": "2026-11-12",
+    "poster": "https://image.tmdb.org/t/p/w500/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/w2wlWZwPeQFGpSlkOv7RPFjNFPg.jpg",
+    "overview": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past \u2014 until an unexpected encounter draws him into a massive criminal plot.",
+    "theatrical": true,
+    "trailer_published": "2026-11-13T08:29:34.000Z",
+    "videos": [
+      {
+        "key": "ODlW6PdzAYE",
+        "name": "Itllu Arjuna Official Trailer | Aniesh, Anaswara Rajan, Thaman S",
+        "type": "Trailer",
+        "published_at": "2026-11-13T08:29:34.000Z"
+      }
+    ],
+    "popularity": 6.44,
+    "original_language": "te"
   },
   {
     "id": 940009,
@@ -2462,7 +2552,7 @@
         "published_at": "2026-09-23T13:00:02.000Z"
       }
     ],
-    "popularity": 154.29,
+    "popularity": 129.19,
     "original_language": "en"
   },
   {
@@ -2482,7 +2572,7 @@
         "published_at": "2026-11-12T06:59:32.000Z"
       }
     ],
-    "popularity": 7.46,
+    "popularity": 7.31,
     "original_language": "hi"
   },
   {
@@ -2502,28 +2592,8 @@
         "published_at": "2026-11-11T08:00:00.000Z"
       }
     ],
-    "popularity": 13.17,
+    "popularity": 11.11,
     "original_language": "sv"
-  },
-  {
-    "id": 1824565,
-    "title": "As Good as Dead 2",
-    "release_date": "2026-12-11",
-    "poster": "https://image.tmdb.org/t/p/w500/9g98dlL0Bt9MVSM2SohZcTajxQF.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5M5QpyoKPooyw8FmcvzAXdCBlVY.jpg",
-    "overview": "After his Mexico assassins fail to eliminate DEA Agent Bryant Powell, Sonny Kilbane is put on the hit list by his deep state former partners. Bryant must now break his former enemy out of prison and get him to safety, so he can testify, with assassins hot on their tails both north and south of the border.",
-    "theatrical": true,
-    "trailer_published": "2026-11-10T17:00:08.000Z",
-    "videos": [
-      {
-        "key": "Ivw_abJcLQI",
-        "name": "As Good as Dead 2 | Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-10T17:00:08.000Z"
-      }
-    ],
-    "popularity": 7.62,
-    "original_language": "en"
   },
   {
     "id": 1801852,
@@ -2542,7 +2612,7 @@
         "published_at": "2026-11-10T16:44:50.000Z"
       }
     ],
-    "popularity": 6.63,
+    "popularity": 5.73,
     "original_language": "en"
   },
   {
@@ -2550,7 +2620,7 @@
     "title": "Clashing Through the Snow",
     "release_date": "2026-11-23",
     "poster": "https://image.tmdb.org/t/p/w500/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ouvyKKbxVOQZLKDufQH5nF8ajh1.jpg",
     "overview": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
     "theatrical": false,
     "trailer_published": "2026-11-10T15:59:56.000Z",
@@ -2562,33 +2632,7 @@
         "published_at": "2026-11-10T15:59:56.000Z"
       }
     ],
-    "popularity": 20.96,
-    "original_language": "en"
-  },
-  {
-    "id": 1391239,
-    "title": "The Debut",
-    "release_date": "2026-12-11",
-    "poster": "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
-    "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role\u2014even if it means waging war against the show\u2019s domineering director.",
-    "theatrical": true,
-    "trailer_published": "2026-11-10T14:00:15.000Z",
-    "videos": [
-      {
-        "key": "lF9n06SMDPU",
-        "name": "Official Trailer 2",
-        "type": "Trailer",
-        "published_at": "2026-11-10T14:00:15.000Z"
-      },
-      {
-        "key": "clyzHmBx43E",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-06-23T12:59:06.000Z"
-      }
-    ],
-    "popularity": 35.05,
+    "popularity": 19.58,
     "original_language": "en"
   },
   {
@@ -2614,7 +2658,7 @@
         "published_at": "2026-11-09T16:00:33.000Z"
       }
     ],
-    "popularity": 5.29,
+    "popularity": 5.14,
     "original_language": "en"
   },
   {
@@ -2640,7 +2684,7 @@
         "published_at": "2026-11-04T09:00:07.000Z"
       }
     ],
-    "popularity": 10.78,
+    "popularity": 10.44,
     "original_language": "id"
   },
   {
@@ -2666,7 +2710,7 @@
         "published_at": "2026-11-08T00:25:08.000Z"
       }
     ],
-    "popularity": 13.31,
+    "popularity": 13.26,
     "original_language": "en"
   },
   {
@@ -2698,7 +2742,7 @@
         "published_at": "2026-08-26T20:55:34.000Z"
       }
     ],
-    "popularity": 236.89,
+    "popularity": 232.06,
     "original_language": "en"
   },
   {
@@ -2736,7 +2780,7 @@
         "published_at": "2026-10-30T18:00:05.000Z"
       }
     ],
-    "popularity": 22.07,
+    "popularity": 20.12,
     "original_language": "en"
   },
   {
@@ -2756,7 +2800,7 @@
         "published_at": "2026-11-05T16:00:15.000Z"
       }
     ],
-    "popularity": 16.44,
+    "popularity": 15.19,
     "original_language": "en"
   },
   {
@@ -2776,7 +2820,7 @@
         "published_at": "2026-11-05T15:01:39.000Z"
       }
     ],
-    "popularity": 9.33,
+    "popularity": 8.99,
     "original_language": "en"
   },
   {
@@ -2796,7 +2840,7 @@
         "published_at": "2026-11-05T15:00:00.000Z"
       }
     ],
-    "popularity": 43.67,
+    "popularity": 37.82,
     "original_language": "en"
   },
   {
@@ -2834,7 +2878,7 @@
         "published_at": "2026-06-16T16:01:06.000Z"
       }
     ],
-    "popularity": 45.64,
+    "popularity": 44.51,
     "original_language": "en"
   },
   {
@@ -2872,7 +2916,7 @@
         "published_at": "2026-05-21T12:01:22.000Z"
       }
     ],
-    "popularity": 18.61,
+    "popularity": 16.86,
     "original_language": "en"
   },
   {
@@ -2887,12 +2931,12 @@
     "videos": [
       {
         "key": "O8JuMijNEAU",
-        "name": "Streaming December 4 on Disney+",
+        "name": "Diary of a Wimpy Kid Christmas: The Getaway | Streaming December 4 on Disney+",
         "type": "Trailer",
         "published_at": "2026-11-04T17:05:16.000Z"
       }
     ],
-    "popularity": 13.74,
+    "popularity": 11.61,
     "original_language": "en"
   },
   {
@@ -2912,7 +2956,7 @@
         "published_at": "2026-11-04T11:23:26.000Z"
       }
     ],
-    "popularity": 9.87,
+    "popularity": 9.51,
     "original_language": "tl"
   },
   {
@@ -2932,7 +2976,7 @@
         "published_at": "2026-11-03T16:30:34.000Z"
       }
     ],
-    "popularity": 8.02,
+    "popularity": 7.85,
     "original_language": "en"
   },
   {
@@ -2952,7 +2996,7 @@
         "published_at": "2026-11-02T20:02:43.000Z"
       }
     ],
-    "popularity": 15.68,
+    "popularity": 14.71,
     "original_language": "en"
   },
   {
@@ -2978,7 +3022,7 @@
         "published_at": "2026-09-30T12:59:50.000Z"
       }
     ],
-    "popularity": 52.9,
+    "popularity": 47.38,
     "original_language": "en"
   },
   {
@@ -2998,8 +3042,34 @@
         "published_at": "2026-10-30T16:00:04.000Z"
       }
     ],
-    "popularity": 11.78,
+    "popularity": 11.41,
     "original_language": "fr"
+  },
+  {
+    "id": 1380163,
+    "title": "Pendulum",
+    "release_date": "2027-01-01",
+    "poster": "https://image.tmdb.org/t/p/w500/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/zD8AaOuVE0YCXixuTztxsWnIGfM.jpg",
+    "overview": "After a shared tragedy, married couple Patrick and Abigail travel to a secluded new-age retreat in New Mexico for healing. As Abigail leans deeper into the teachings of enigmatic group leader Ella-Rose, Patrick's paranoia mounts over whether they're dealing with a cult\u2014or his own unraveling grip on reality.",
+    "theatrical": true,
+    "trailer_published": "2026-10-29T19:11:55.000Z",
+    "videos": [
+      {
+        "key": "0z9o6EP6wvw",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-29T19:11:55.000Z"
+      },
+      {
+        "key": "y0DMifPj7e4",
+        "name": "Official Teaser",
+        "type": "Teaser",
+        "published_at": "2026-08-27T15:55:14.000Z"
+      }
+    ],
+    "popularity": 6.33,
+    "original_language": "en"
   },
   {
     "id": 1616687,
@@ -3018,7 +3088,7 @@
         "published_at": "2026-10-29T03:00:00.000Z"
       }
     ],
-    "popularity": 22.29,
+    "popularity": 20.59,
     "original_language": "id"
   },
   {
@@ -3038,7 +3108,7 @@
         "published_at": "2026-10-27T12:59:55.000Z"
       }
     ],
-    "popularity": 13.08,
+    "popularity": 12.31,
     "original_language": "en"
   },
   {
@@ -3058,28 +3128,8 @@
         "published_at": "2026-10-26T23:00:00.000Z"
       }
     ],
-    "popularity": 7.97,
+    "popularity": 7.15,
     "original_language": "ja"
-  },
-  {
-    "id": 1316999,
-    "title": "Tangles",
-    "release_date": "2026-11-27",
-    "poster": "https://image.tmdb.org/t/p/w500/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/aPhUs8mUaqyVwgYUI5Pk4kLch9k.jpg",
-    "overview": "A young San Francisco artist is forced to return to the conservative small town where her dysfunctional family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter they need.",
-    "theatrical": true,
-    "trailer_published": "2026-10-21T16:15:24.000Z",
-    "videos": [
-      {
-        "key": "mdGrH_f4wJw",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-21T16:15:24.000Z"
-      }
-    ],
-    "popularity": 9.61,
-    "original_language": "en"
   },
   {
     "id": 1568060,
@@ -3098,7 +3148,7 @@
         "published_at": "2026-10-20T14:00:12.000Z"
       }
     ],
-    "popularity": 9.32,
+    "popularity": 8.4,
     "original_language": "es"
   },
   {
@@ -3118,7 +3168,7 @@
         "published_at": "2026-10-16T14:00:00.000Z"
       }
     ],
-    "popularity": 7.51,
+    "popularity": 7.24,
     "original_language": "en"
   },
   {
@@ -3144,14 +3194,14 @@
         "published_at": "2026-10-15T14:00:02.000Z"
       }
     ],
-    "popularity": 2.22,
+    "popularity": 2.32,
     "original_language": "en"
   },
   {
     "id": 1588626,
     "title": "In a Holidaze",
     "release_date": "2026-12-02",
-    "poster": "https://image.tmdb.org/t/p/w500/txWXkDytyuwrfdqtODuTqziTOrC.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
     "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
     "theatrical": false,
@@ -3164,7 +3214,7 @@
         "published_at": "2026-10-15T14:00:00.000Z"
       }
     ],
-    "popularity": 15.61,
+    "popularity": 16.58,
     "original_language": "en"
   },
   {
@@ -3190,28 +3240,8 @@
         "published_at": "2026-09-17T13:00:02.000Z"
       }
     ],
-    "popularity": 29.69,
+    "popularity": 28.84,
     "original_language": "en"
-  },
-  {
-    "id": 1202167,
-    "title": "Nakhrewaalii",
-    "release_date": "2026-10-30",
-    "poster": "https://image.tmdb.org/t/p/w500/oC8kSyOdioegcXl8OfcG6uctyK2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/q8ZjNnXhyDffGFrDYfxxtL1rdUB.jpg",
-    "overview": "Sumit Mishra cross-dresses as a woman to win over his love interest, Paridhi.",
-    "theatrical": false,
-    "trailer_published": "2026-10-15T11:05:40.000Z",
-    "videos": [
-      {
-        "key": "Gw5_UTgjVgY",
-        "name": "Nakhrewaalii Official Trailer|Ansh, Pragati|Rahul S|Jyoti D, Aanand L Rai, Himanshu S|30 Oct Release",
-        "type": "Trailer",
-        "published_at": "2026-10-15T11:05:40.000Z"
-      }
-    ],
-    "popularity": 7.69,
-    "original_language": "hi"
   },
   {
     "id": 1551025,
@@ -3230,7 +3260,7 @@
         "published_at": "2026-10-14T14:00:00.000Z"
       }
     ],
-    "popularity": 33.08,
+    "popularity": 30.92,
     "original_language": "en"
   },
   {
@@ -3250,7 +3280,7 @@
         "published_at": "2026-10-13T19:18:12.000Z"
       }
     ],
-    "popularity": 11.78,
+    "popularity": 12.38,
     "original_language": "en"
   },
   {
@@ -3270,7 +3300,7 @@
         "published_at": "2026-10-13T10:00:00.000Z"
       }
     ],
-    "popularity": 8.62,
+    "popularity": 7.97,
     "original_language": "es"
   },
   {
@@ -3290,7 +3320,7 @@
         "published_at": "2026-10-12T14:00:00.000Z"
       }
     ],
-    "popularity": 27.06,
+    "popularity": 24.17,
     "original_language": "en"
   },
   {
@@ -3310,7 +3340,7 @@
         "published_at": "2026-10-12T09:37:47.000Z"
       }
     ],
-    "popularity": 11.35,
+    "popularity": 11.74,
     "original_language": "tl"
   },
   {
@@ -3330,7 +3360,7 @@
         "published_at": "2026-10-12T04:45:14.000Z"
       }
     ],
-    "popularity": 18.37,
+    "popularity": 17.43,
     "original_language": "tl"
   },
   {
@@ -3350,7 +3380,7 @@
         "published_at": "2026-10-11T03:25:16.000Z"
       }
     ],
-    "popularity": 16.62,
+    "popularity": 15.12,
     "original_language": "en"
   },
   {
@@ -3376,7 +3406,7 @@
         "published_at": "2026-08-05T10:00:04.000Z"
       }
     ],
-    "popularity": 64.23,
+    "popularity": 70.74,
     "original_language": "th"
   },
   {
@@ -3396,7 +3426,7 @@
         "published_at": "2026-10-06T13:00:00.000Z"
       }
     ],
-    "popularity": 10.05,
+    "popularity": 10.91,
     "original_language": "en"
   },
   {
@@ -3434,28 +3464,8 @@
         "published_at": "2025-07-01T16:00:29.000Z"
       }
     ],
-    "popularity": 62.65,
+    "popularity": 53.95,
     "original_language": "en"
-  },
-  {
-    "id": 1571955,
-    "title": "Collision Course",
-    "release_date": "2026-10-30",
-    "poster": "https://image.tmdb.org/t/p/w500/s2eAK0uiODjlNUSIiOBwdp3at2u.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/uI3kWI7kGW5E0F8WduewgQYPt34.jpg",
-    "overview": "Spain, 2013. After robbing a bank, a getaway crash reveals the hidden side of each thief, exposing betrayals and lies that began long before the heist.",
-    "theatrical": false,
-    "trailer_published": "2026-09-30T13:00:00.000Z",
-    "videos": [
-      {
-        "key": "8hVLhaK619k",
-        "name": "Official Trailer [Subtitled]",
-        "type": "Trailer",
-        "published_at": "2026-09-30T13:00:00.000Z"
-      }
-    ],
-    "popularity": 9.37,
-    "original_language": "es"
   },
   {
     "id": 1425472,
@@ -3474,7 +3484,7 @@
         "published_at": "2026-09-25T13:00:03.000Z"
       }
     ],
-    "popularity": 4.03,
+    "popularity": 4.14,
     "original_language": "en"
   },
   {
@@ -3494,7 +3504,7 @@
         "published_at": "2026-09-24T15:05:06.000Z"
       }
     ],
-    "popularity": 4.08,
+    "popularity": 4.31,
     "original_language": "en"
   },
   {
@@ -3520,7 +3530,7 @@
         "published_at": "2025-12-26T02:41:22.000Z"
       }
     ],
-    "popularity": 7.97,
+    "popularity": 8.29,
     "original_language": "en"
   },
   {
@@ -3540,7 +3550,7 @@
         "published_at": "2026-09-24T00:14:03.000Z"
       }
     ],
-    "popularity": 2.7,
+    "popularity": 2.72,
     "original_language": "en"
   },
   {
@@ -3566,7 +3576,7 @@
         "published_at": "2026-06-23T19:30:27.000Z"
       }
     ],
-    "popularity": 35.03,
+    "popularity": 33.26,
     "original_language": "en"
   },
   {
@@ -3604,7 +3614,7 @@
         "published_at": "2026-06-02T13:00:02.000Z"
       }
     ],
-    "popularity": 23.33,
+    "popularity": 22.35,
     "original_language": "en"
   },
   {
@@ -3624,7 +3634,7 @@
         "published_at": "2026-09-14T23:39:54.000Z"
       }
     ],
-    "popularity": 1.91,
+    "popularity": 1.97,
     "original_language": "en"
   },
   {
@@ -3656,7 +3666,27 @@
         "published_at": "2025-04-02T15:56:07.000Z"
       }
     ],
-    "popularity": 22.29,
+    "popularity": 20.63,
+    "original_language": "en"
+  },
+  {
+    "id": 1241052,
+    "title": "Mouse",
+    "release_date": "2026-11-06",
+    "poster": "https://image.tmdb.org/t/p/w500/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg",
+    "overview": "When an introverted high-schooler's life is suddenly upended at the start of the summer, she forms unexpected bonds while navigating the fraught, fragile, and often funny stages of grief.",
+    "theatrical": true,
+    "trailer_published": "2026-09-01T16:01:00.000Z",
+    "videos": [
+      {
+        "key": "sfvh4VZsFuY",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-09-01T16:01:00.000Z"
+      }
+    ],
+    "popularity": 12.22,
     "original_language": "en"
   },
   {
@@ -3676,7 +3706,7 @@
         "published_at": "2026-08-29T17:18:15.000Z"
       }
     ],
-    "popularity": 2.37,
+    "popularity": 2.38,
     "original_language": "en"
   },
   {
@@ -3696,7 +3726,7 @@
         "published_at": "2026-08-27T05:12:31.000Z"
       }
     ],
-    "popularity": 7.6,
+    "popularity": 6.77,
     "original_language": "es"
   },
   {
@@ -3716,7 +3746,7 @@
         "published_at": "2026-08-19T12:07:41.000Z"
       }
     ],
-    "popularity": 60.86,
+    "popularity": 57.75,
     "original_language": "en"
   },
   {
@@ -3736,7 +3766,7 @@
         "published_at": "2026-08-15T03:04:26.000Z"
       }
     ],
-    "popularity": 2.33,
+    "popularity": 1.83,
     "original_language": "en"
   },
   {
@@ -3756,7 +3786,7 @@
         "published_at": "2026-07-02T15:36:03.000Z"
       }
     ],
-    "popularity": 7.21,
+    "popularity": 5.94,
     "original_language": "en"
   },
   {
@@ -3776,7 +3806,7 @@
         "published_at": "2026-06-30T15:25:23.000Z"
       }
     ],
-    "popularity": 10.39,
+    "popularity": 9.33,
     "original_language": "en"
   },
   {
@@ -3808,7 +3838,7 @@
         "published_at": "2024-07-12T17:30:01.000Z"
       }
     ],
-    "popularity": 14.45,
+    "popularity": 14.97,
     "original_language": "en"
   },
   {
@@ -3834,7 +3864,7 @@
         "published_at": "2026-02-21T17:00:28.000Z"
       }
     ],
-    "popularity": 2.18,
+    "popularity": 2.52,
     "original_language": "en"
   },
   {
@@ -3854,7 +3884,7 @@
         "published_at": "2026-05-22T14:00:16.000Z"
       }
     ],
-    "popularity": 6.87,
+    "popularity": 6.33,
     "original_language": "te"
   },
   {
@@ -3874,7 +3904,7 @@
         "published_at": "2026-02-27T18:39:58.000Z"
       }
     ],
-    "popularity": 7.44,
+    "popularity": 7.63,
     "original_language": "en"
   },
   {
@@ -3894,7 +3924,7 @@
         "published_at": "2026-02-17T21:29:43.000Z"
       }
     ],
-    "popularity": 7.42,
+    "popularity": 6.35,
     "original_language": "es"
   },
   {
@@ -3920,7 +3950,7 @@
         "published_at": "2025-05-15T17:00:52.000Z"
       }
     ],
-    "popularity": 5.28,
+    "popularity": 5.05,
     "original_language": "en"
   },
   {
@@ -3940,7 +3970,7 @@
         "published_at": "2025-08-05T21:02:26.000Z"
       }
     ],
-    "popularity": 2.08,
+    "popularity": 1.69,
     "original_language": "en"
   },
   {
@@ -3960,7 +3990,7 @@
         "published_at": "2025-06-29T05:37:01.000Z"
       }
     ],
-    "popularity": 8.2,
+    "popularity": 7.75,
     "original_language": "te"
   },
   {
@@ -3980,7 +4010,7 @@
         "published_at": "2020-10-28T11:46:27.000Z"
       }
     ],
-    "popularity": 0.55,
+    "popularity": 0.62,
     "original_language": "en"
   }
 ]
