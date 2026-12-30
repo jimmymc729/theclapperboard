@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-31",
+  "grid": [
+    "##SET",
+    "#TAXI",
+    "NOLAN",
+    "ATOM#",
+    "PEN##"
+  ],
+  "across": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "SET",
+      "clue": "Where a film crew shoots a scene"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "TAXI",
+      "clue": "'___ Driver' (1976), De Niro's Scorsese classic"
+    },
+    {
+      "n": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "NOLAN",
+      "clue": "Christopher ___, director of Inception"
+    },
+    {
+      "n": 6,
+      "row": 3,
+      "col": 0,
+      "answer": "ATOM",
+      "clue": "Oppenheimer's film is about splitting this"
+    },
+    {
+      "n": 7,
+      "row": 4,
+      "col": 0,
+      "answer": "PEN",
+      "clue": "Writer's tool for ink"
+    }
+  ],
+  "down": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "SALON",
+      "clue": "Beauty ___, setting of Steel Magnolias"
+    },
+    {
+      "n": 2,
+      "row": 0,
+      "col": 3,
+      "answer": "EXAM",
+      "clue": "Test you study for"
+    },
+    {
+      "n": 3,
+      "row": 0,
+      "col": 4,
+      "answer": "TIN",
+      "clue": "'The ___ Man' wants a heart in Oz"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "TOTE",
+      "clue": "Carry along, as a bag"
+    },
+    {
+      "n": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "NAP",
+      "clue": "Short daytime sleep"
+    }
+  ]
+}
