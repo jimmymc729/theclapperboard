@@ -1,5 +1,43 @@
 [
   {
+    "id": 1170608,
+    "title": "Dune: Part Three",
+    "release_date": "2026-12-18",
+    "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+    "theatrical": true,
+    "trailer_published": "2026-12-29T18:00:34.000Z",
+    "videos": [
+      {
+        "key": "uJqaGLmZpGo",
+        "name": "Final Trailer",
+        "type": "Trailer",
+        "published_at": "2026-10-27T16:00:34.000Z"
+      },
+      {
+        "key": "NdvqHc56lE0",
+        "name": "Official Trailer",
+        "type": "Trailer",
+        "published_at": "2026-07-08T17:59:03.000Z"
+      },
+      {
+        "key": "3_9vCamtuPY",
+        "name": "Official Teaser Trailer",
+        "type": "Trailer",
+        "published_at": "2026-03-17T16:19:02.000Z"
+      },
+      {
+        "key": "Ptdc4HMh_FI",
+        "name": "It\u2019s all been building to this.",
+        "type": "Teaser",
+        "published_at": "2026-12-29T18:00:34.000Z"
+      }
+    ],
+    "popularity": 314.29,
+    "original_language": "en"
+  },
+  {
     "id": 621304,
     "title": "Children of Blood and Bone",
     "release_date": "2027-01-15",
@@ -531,44 +569,6 @@
       }
     ],
     "popularity": 11.11,
-    "original_language": "en"
-  },
-  {
-    "id": 1170608,
-    "title": "Dune: Part Three",
-    "release_date": "2026-12-18",
-    "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-    "theatrical": true,
-    "trailer_published": "2026-12-22T15:00:29.000Z",
-    "videos": [
-      {
-        "key": "uJqaGLmZpGo",
-        "name": "Final Trailer",
-        "type": "Trailer",
-        "published_at": "2026-10-27T16:00:34.000Z"
-      },
-      {
-        "key": "NdvqHc56lE0",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-07-08T17:59:03.000Z"
-      },
-      {
-        "key": "3_9vCamtuPY",
-        "name": "Official Teaser Trailer",
-        "type": "Trailer",
-        "published_at": "2026-03-17T16:19:02.000Z"
-      },
-      {
-        "key": "taN2eGogGWI",
-        "name": "Their path has always led to this.",
-        "type": "Teaser",
-        "published_at": "2026-12-22T15:00:29.000Z"
-      }
-    ],
-    "popularity": 314.29,
     "original_language": "en"
   },
   {
@@ -3742,7 +3742,7 @@
     "title": "Club Kid",
     "release_date": "2026-11-06",
     "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/1Dpk5rfOwzegr9UvpHYpBEMdXSm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
     "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
     "theatrical": true,
     "trailer_published": "2026-08-19T12:07:41.000Z",
@@ -3755,6 +3755,26 @@
       }
     ],
     "popularity": 54.78,
+    "original_language": "en"
+  },
+  {
+    "id": 1403836,
+    "title": "The Bluey Movie",
+    "release_date": "2027-08-06",
+    "poster": "https://image.tmdb.org/t/p/w500/6SumSGYgZClqPy8rjhJXRrScGlq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/jUpYhGiBcFEEa9gCALfACW9fkHk.jpg",
+    "overview": "On an action-packed day, a big surprise changes everything for Bluey and her family.",
+    "theatrical": true,
+    "trailer_published": "2026-08-15T03:26:36.000Z",
+    "videos": [
+      {
+        "key": "I0YWGgZBiYc",
+        "name": "Official Teaser Trailer",
+        "type": "Teaser",
+        "published_at": "2026-08-15T03:26:36.000Z"
+      }
+    ],
+    "popularity": 5.62,
     "original_language": "en"
   },
   {
@@ -3827,32 +3847,6 @@
       }
     ],
     "popularity": 15.7,
-    "original_language": "en"
-  },
-  {
-    "id": 1280608,
-    "title": "Evil Dead Wrath",
-    "release_date": "2028-04-07",
-    "poster": "https://image.tmdb.org/t/p/w500/r10fSbmxDipJG6VOyt9nkX3zEbx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/xkDrNYTcQgq6TFnx5mfQapMXmPA.jpg",
-    "overview": "Plot TBA. A prequel to the first film, set in 1972.",
-    "theatrical": true,
-    "trailer_published": "2026-06-03T06:32:00.000Z",
-    "videos": [
-      {
-        "key": "kuo-9_g2KN0",
-        "name": "Evil Dead Wrath wraps filming",
-        "type": "Teaser",
-        "published_at": "2026-06-03T06:32:00.000Z"
-      },
-      {
-        "key": "LqeBxZZFx-M",
-        "name": "Evil Dead Wrath has begun its bloody production.",
-        "type": "Teaser",
-        "published_at": "2026-02-21T17:00:28.000Z"
-      }
-    ],
-    "popularity": 2.21,
     "original_language": "en"
   },
   {

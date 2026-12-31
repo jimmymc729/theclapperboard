@@ -5,7 +5,7 @@
   "formats": {
     "emoji": {
       "games": 51,
-      "views": 143,
+      "views": 144,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -64,7 +64,7 @@
       "finish_rate": null
     },
     "versus": {
-      "games": 1,
+      "games": 2,
       "views": 9,
       "starts": 0,
       "finishes": 0,
@@ -284,6 +284,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-the-dreamworks-movie-3-emoji": {
+      "format": "emoji",
+      "title": "Nine DreamWorks Movies In Three Emoji. Shrek Is The Easy One.",
+      "views": 4,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "guess-the-hitchcock-movie-from-3-emoji": {
       "format": "emoji",
       "title": "Eight Hitchcock Films In Three Emoji. The Birds Are The Giveaway.",
@@ -485,17 +496,6 @@
     "guess-the-best-picture-winner-from-3-emoji": {
       "format": "emoji",
       "title": "Eight Best Picture Winners In Three Emoji. The Academy Is Watching.",
-      "views": 3,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-the-dreamworks-movie-3-emoji": {
-      "format": "emoji",
-      "title": "Nine DreamWorks Movies In Three Emoji. Shrek Is The Easy One.",
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -1409,6 +1409,17 @@
     "which-ben-stiller-character-are-you": {
       "format": "quiz",
       "title": "Zoolander or Walter Mitty? Which Ben Stiller Character Are You?",
+      "views": 0,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": null,
+      "finish_rate": null
+    },
+    "which-came-out-first-ten-movie-pairs": {
+      "format": "versus",
+      "title": "Which Came Out First? Ten Movie Pairs That Will Mess With Your Timeline",
       "views": 0,
       "starts": 0,
       "finishes": 0,

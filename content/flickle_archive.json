@@ -1,4 +1,20 @@
 {
+ "2026-12-30": {
+  "title": "X-Men: Days of Future Past",
+  "year": 2014,
+  "director": "Bryan Singer",
+  "cast": [
+   "Hugh Jackman",
+   "James McAvoy"
+  ],
+  "genres": [
+   "Action",
+   "Adventure",
+   "Science Fiction"
+  ],
+  "runtime": 132,
+  "studio": "20th Century Fox"
+ },
  "2026-12-29": {
   "title": "The Tomorrow War",
   "year": 2021,
@@ -455,21 +471,5 @@
   ],
   "runtime": 124,
   "studio": "Marvel Studios"
- },
- "2026-11-30": {
-  "title": "Apocalypto",
-  "year": 2006,
-  "director": "Mel Gibson",
-  "cast": [
-   "Rudy Youngblood",
-   "Raoul Max Trujillo"
-  ],
-  "genres": [
-   "Action",
-   "Drama",
-   "History"
-  ],
-  "runtime": 138,
-  "studio": "Icon Entertainment International"
  }
 }
