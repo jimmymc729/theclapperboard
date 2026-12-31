@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "days": 30,
   "tracking_since": "2026-12-17",
   "formats": {
     "emoji": {
       "games": 51,
-      "views": 137,
+      "views": 143,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -15,7 +15,7 @@
     },
     "quote": {
       "games": 37,
-      "views": 128,
+      "views": 127,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -55,7 +55,7 @@
     },
     "quiz": {
       "games": 36,
-      "views": 28,
+      "views": 29,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -78,7 +78,7 @@
     "guess-the-war-movie-one-line": {
       "format": "quote",
       "title": "Nine War Movie Lines. Which Film Did Each One Come From?",
-      "views": 20,
+      "views": 18,
       "starts": 0,
       "finishes": 0,
       "shares": 0,
@@ -251,6 +251,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-tom-hardy-movie-one-line": {
+      "format": "quote",
+      "title": "Eight Tom Hardy Lines. Can You Place Them All, Mumbles Included?",
+      "views": 5,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "guess-christopher-nolan-movie-3-emoji": {
       "format": "emoji",
       "title": "Eight Nolan Films In Three Emoji. Try Not To Overthink Tenet.",
@@ -265,6 +276,17 @@
     "guess-the-dc-movie-3-emoji": {
       "format": "emoji",
       "title": "Eight DC Movies In Three Emoji. From Gotham To Atlantis.",
+      "views": 4,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "guess-the-hitchcock-movie-from-3-emoji": {
+      "format": "emoji",
+      "title": "Eight Hitchcock Films In Three Emoji. The Birds Are The Giveaway.",
       "views": 4,
       "starts": 0,
       "finishes": 0,
@@ -339,9 +361,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-tom-hardy-movie-one-line": {
-      "format": "quote",
-      "title": "Eight Tom Hardy Lines. Can You Place Them All, Mumbles Included?",
+    "guess-the-video-game-movie-3-emoji": {
+      "format": "emoji",
+      "title": "Eight Video Game Movies In Three Emoji. Press Start.",
       "views": 4,
       "starts": 0,
       "finishes": 0,
@@ -427,6 +449,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-the-2000s-movie-one-line": {
+      "format": "quote",
+      "title": "Eight 2000s Movie Lines You've Definitely Quoted. Can You Place Them?",
+      "views": 3,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "guess-the-80s-movie-one-line": {
       "format": "quote",
       "title": "Nine 80s Movie Lines. Name The Film Before Doc Brown Hits 88.",
@@ -449,9 +482,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-dreamworks-movie-3-emoji": {
+    "guess-the-best-picture-winner-from-3-emoji": {
       "format": "emoji",
-      "title": "Nine DreamWorks Movies In Three Emoji. Shrek Is The Easy One.",
+      "title": "Eight Best Picture Winners In Three Emoji. The Academy Is Watching.",
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -460,9 +493,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-hitchcock-movie-from-3-emoji": {
+    "guess-the-dreamworks-movie-3-emoji": {
       "format": "emoji",
-      "title": "Eight Hitchcock Films In Three Emoji. The Birds Are The Giveaway.",
+      "title": "Nine DreamWorks Movies In Three Emoji. Shrek Is The Easy One.",
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -526,9 +559,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-movie-meryl-streep-quote": {
-      "format": "quote",
-      "title": "Ten Meryl Streep Lines. Name The Movie Or Face Miranda Priestly.",
+    "guess-the-movie-from-one-emoji": {
+      "format": "emoji",
+      "title": "Name The Movie From Three Emoji. Jaws Is The Easy One.",
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -551,17 +584,6 @@
     "guess-the-sports-movie-famous-quote": {
       "format": "quote",
       "title": "Eight Sports Movie Speeches. Name The Film Before The Final Whistle.",
-      "views": 3,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-the-video-game-movie-3-emoji": {
-      "format": "emoji",
-      "title": "Eight Video Game Movies In Three Emoji. Press Start.",
       "views": 3,
       "starts": 0,
       "finishes": 0,
@@ -669,28 +691,6 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-2000s-movie-one-line": {
-      "format": "quote",
-      "title": "Eight 2000s Movie Lines You've Definitely Quoted. Can You Place Them?",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-the-best-picture-winner-from-3-emoji": {
-      "format": "emoji",
-      "title": "Eight Best Picture Winners In Three Emoji. The Academy Is Watching.",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "guess-the-director-from-their-signature-style": {
       "format": "quote",
       "title": "Six Directors, Described Only By Their Habits. Who's Who?",
@@ -735,17 +735,6 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-movie-from-one-emoji": {
-      "format": "emoji",
-      "title": "Name The Movie From Three Emoji. Jaws Is The Easy One.",
-      "views": 2,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
     "guess-the-movie-musical-lyric-line": {
       "format": "quote",
       "title": "Eight Movie Musical Moments In One Line Each. Name The Film.",
@@ -782,6 +771,17 @@
     "guess-the-movie-tom-holland-zendaya": {
       "format": "emoji",
       "title": "Eight Tom Holland And Zendaya Movies In Three Emoji Each",
+      "views": 2,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "guess-the-movie-young-stars": {
+      "format": "emoji",
+      "title": "Young Hollywood In Three Emoji. Eight Movies, How Many Can You Name?",
       "views": 2,
       "starts": 0,
       "finishes": 0,
@@ -845,6 +845,17 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
+    "guess-the-superhero-movie-one-line": {
+      "format": "quote",
+      "title": "Ten Superhero Lines. Zero Character Names. Good Luck.",
+      "views": 2,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
     "guess-the-western-one-line": {
       "format": "quote",
       "title": "Eight Western Lines. Draw Your Answer Before The Other Guy Does.",
@@ -859,6 +870,17 @@
     "lotr-hobbit-emoji-game": {
       "format": "emoji",
       "title": "All Six Middle-earth Movies In Three Emoji. A Real Tolkien Fan Clears The Lot.",
+      "views": 2,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "rocky-franchise-emoji-game": {
+      "format": "emoji",
+      "title": "Six Rocky Movies, Three Emoji Each. Go The Distance.",
       "views": 2,
       "starts": 0,
       "finishes": 0,
@@ -1032,20 +1054,9 @@
       "start_rate": 0.0,
       "finish_rate": null
     },
-    "guess-the-movie-young-stars": {
-      "format": "emoji",
-      "title": "Young Hollywood In Three Emoji. Eight Movies, How Many Can You Name?",
-      "views": 1,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "guess-the-superhero-movie-one-line": {
+    "guess-the-movie-meryl-streep-quote": {
       "format": "quote",
-      "title": "Ten Superhero Lines. Zero Character Names. Good Luck.",
+      "title": "Ten Meryl Streep Lines. Name The Movie Or Face Miranda Priestly.",
       "views": 1,
       "starts": 0,
       "finishes": 0,
@@ -1090,17 +1101,6 @@
     "john-williams-scores-emoji-guessing-game": {
       "format": "emoji",
       "title": "Eight John Williams Scores In Three Emoji. Hum If It Helps.",
-      "views": 1,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": 0.0,
-      "finish_rate": null
-    },
-    "rocky-franchise-emoji-game": {
-      "format": "emoji",
-      "title": "Six Rocky Movies, Three Emoji Each. Go The Distance.",
       "views": 1,
       "starts": 0,
       "finishes": 0,
@@ -1233,6 +1233,17 @@
     "which-robert-de-niro-character-are-you": {
       "format": "quiz",
       "title": "Travis Bickle or Jack Byrnes? Which Robert De Niro Are You?",
+      "views": 1,
+      "starts": 0,
+      "finishes": 0,
+      "shares": 0,
+      "next_clicks": 0,
+      "start_rate": 0.0,
+      "finish_rate": null
+    },
+    "which-robin-williams-character-are-you": {
+      "format": "quiz",
+      "title": "Which Robin Williams Character Are You? One Result Is Unsettling",
       "views": 1,
       "starts": 0,
       "finishes": 0,
@@ -1442,17 +1453,6 @@
     "which-jim-carrey-role-are-you": {
       "format": "quiz",
       "title": "Ace Ventura or Joel Barish? Which Jim Carrey Role Are You?",
-      "views": 0,
-      "starts": 0,
-      "finishes": 0,
-      "shares": 0,
-      "next_clicks": 0,
-      "start_rate": null,
-      "finish_rate": null
-    },
-    "which-robin-williams-character-are-you": {
-      "format": "quiz",
-      "title": "Which Robin Williams Character Are You? One Result Is Unsettling",
       "views": 0,
       "starts": 0,
       "finishes": 0,
