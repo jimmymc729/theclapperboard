@@ -1,0 +1,84 @@
+{
+  "date": "2027-01-01",
+  "grid": [
+    "SAM##",
+    "EPIC#",
+    "TENOR",
+    "#SEMI",
+    "##SAP"
+  ],
+  "across": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 0,
+      "answer": "SAM",
+      "clue": "Casablanca pianist asked to play it again"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 0,
+      "answer": "EPIC",
+      "clue": "Grand film genre, like Ben-Hur"
+    },
+    {
+      "n": 6,
+      "row": 2,
+      "col": 0,
+      "answer": "TENOR",
+      "clue": "Singer with a high voice, like Pavarotti"
+    },
+    {
+      "n": 8,
+      "row": 3,
+      "col": 1,
+      "answer": "SEMI",
+      "clue": "Big rig on the highway, for short"
+    },
+    {
+      "n": 9,
+      "row": 4,
+      "col": 2,
+      "answer": "SAP",
+      "clue": "Sticky stuff from a maple tree"
+    }
+  ],
+  "down": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 0,
+      "answer": "SET",
+      "clue": "Where a movie scene is filmed"
+    },
+    {
+      "n": 2,
+      "row": 0,
+      "col": 1,
+      "answer": "APES",
+      "clue": "Planet of the ___ (1968)"
+    },
+    {
+      "n": 3,
+      "row": 0,
+      "col": 2,
+      "answer": "MINES",
+      "clue": "Moria is a vast network of these in Lord of the Rings"
+    },
+    {
+      "n": 5,
+      "row": 1,
+      "col": 3,
+      "answer": "COMA",
+      "clue": "Where the Bride spent four years in Kill Bill"
+    },
+    {
+      "n": 7,
+      "row": 2,
+      "col": 4,
+      "answer": "RIP",
+      "clue": "Tear apart"
+    }
+  ]
+}
