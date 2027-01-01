@@ -1,4 +1,20 @@
 {
+ "2026-12-31": {
+  "title": "Inception",
+  "year": 2010,
+  "director": "Christopher Nolan",
+  "cast": [
+   "Leonardo DiCaprio",
+   "Joseph Gordon-Levitt"
+  ],
+  "genres": [
+   "Action",
+   "Science Fiction",
+   "Adventure"
+  ],
+  "runtime": 148,
+  "studio": "Warner Bros. Pictures"
+ },
  "2026-12-30": {
   "title": "X-Men: Days of Future Past",
   "year": 2014,
@@ -455,21 +471,5 @@
   ],
   "runtime": 144,
   "studio": "Columbia Pictures"
- },
- "2026-12-01": {
-  "title": "Captain America: The First Avenger",
-  "year": 2011,
-  "director": "Joe Johnston",
-  "cast": [
-   "Chris Evans",
-   "Hayley Atwell"
-  ],
-  "genres": [
-   "Action",
-   "Adventure",
-   "Science Fiction"
-  ],
-  "runtime": 124,
-  "studio": "Marvel Studios"
  }
 }
