@@ -1,0 +1,84 @@
+{
+  "date": "2027-01-02",
+  "grid": [
+    "#BIG#",
+    "TENET",
+    "OLDER",
+    "NOISY",
+    "#WEE#"
+  ],
+  "across": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 1,
+      "answer": "BIG",
+      "clue": "1988 Tom Hanks comedy about a boy in a man's body"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 0,
+      "answer": "TENET",
+      "clue": "2020 Christopher Nolan film with time running backward"
+    },
+    {
+      "n": 6,
+      "row": 2,
+      "col": 0,
+      "answer": "OLDER",
+      "clue": "Not younger"
+    },
+    {
+      "n": 7,
+      "row": 3,
+      "col": 0,
+      "answer": "NOISY",
+      "clue": "Loud and rowdy"
+    },
+    {
+      "n": 8,
+      "row": 4,
+      "col": 1,
+      "answer": "WEE",
+      "clue": "Very small, in Scottish talk"
+    }
+  ],
+  "down": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 1,
+      "answer": "BELOW",
+      "clue": "Under, the opposite of above"
+    },
+    {
+      "n": 2,
+      "row": 0,
+      "col": 2,
+      "answer": "INDIE",
+      "clue": "Low-budget film made outside the big studios"
+    },
+    {
+      "n": 3,
+      "row": 0,
+      "col": 3,
+      "answer": "GEESE",
+      "clue": "Birds a girl raises in 'Fly Away Home' (1996)"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 0,
+      "answer": "TON",
+      "clue": "Two thousand pounds, give or take"
+    },
+    {
+      "n": 5,
+      "row": 1,
+      "col": 4,
+      "answer": "TRY",
+      "clue": "Give it a ___"
+    }
+  ]
+}
