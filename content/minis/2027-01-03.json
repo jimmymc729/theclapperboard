@@ -1,0 +1,84 @@
+{
+  "date": "2027-01-03",
+  "grid": [
+    "##LAW",
+    "#GALA",
+    "CLUBS",
+    "AURA#",
+    "TEA##"
+  ],
+  "across": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "LAW",
+      "clue": "Jude ___, star of 'The Talented Mr. Ripley'"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "GALA",
+      "clue": "Fancy fundraiser, like the Met ___"
+    },
+    {
+      "n": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "CLUBS",
+      "clue": "Spades' fellow black suit in a deck"
+    },
+    {
+      "n": 6,
+      "row": 3,
+      "col": 0,
+      "answer": "AURA",
+      "clue": "Glow a true movie star seems to have"
+    },
+    {
+      "n": 7,
+      "row": 4,
+      "col": 0,
+      "answer": "TEA",
+      "clue": "Drink at the Mad Hatter's party"
+    }
+  ],
+  "down": [
+    {
+      "n": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "LAURA",
+      "clue": "1944 film noir with Gene Tierney"
+    },
+    {
+      "n": 2,
+      "row": 0,
+      "col": 3,
+      "answer": "ALBA",
+      "clue": "Jessica ___ of 'Sin City'"
+    },
+    {
+      "n": 3,
+      "row": 0,
+      "col": 4,
+      "answer": "WAS",
+      "clue": "Past tense of 'is'"
+    },
+    {
+      "n": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "GLUE",
+      "clue": "Prop department adhesive"
+    },
+    {
+      "n": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "CAT",
+      "clue": "Tom, in 'Tom and Jerry'"
+    }
+  ]
+}
