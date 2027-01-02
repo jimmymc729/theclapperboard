@@ -1,43 +1,5 @@
 [
   {
-    "id": 1425859,
-    "title": "Remain",
-    "release_date": "2027-02-05",
-    "poster": "https://image.tmdb.org/t/p/w500/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/glgG9e7D8Dt2lgacRivTNXXXpQl.jpg",
-    "overview": "When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
-    "theatrical": true,
-    "trailer_published": "2027-01-01T17:00:19.000Z",
-    "videos": [
-      {
-        "key": "Fso81Ypg9T4",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-16T20:00:07.000Z"
-      },
-      {
-        "key": "5Y24g7Xl9LY",
-        "name": "What will remain? See for yourself.",
-        "type": "Teaser",
-        "published_at": "2027-01-01T17:00:19.000Z"
-      },
-      {
-        "key": "5QnO32kzJfc",
-        "name": "A love story that leaves you guessing.",
-        "type": "Teaser",
-        "published_at": "2026-12-22T18:00:04.000Z"
-      },
-      {
-        "key": "yHh_UCF1HrY",
-        "name": "Are you worried? You should be.",
-        "type": "Teaser",
-        "published_at": "2026-12-17T20:00:07.000Z"
-      }
-    ],
-    "popularity": 12.25,
-    "original_language": "en"
-  },
-  {
     "id": 1400336,
     "title": "Focker In-Law",
     "release_date": "2026-11-25",
@@ -1929,7 +1891,7 @@
     "id": 1417668,
     "title": "Star Wars: Starfighter",
     "release_date": "2027-05-28",
-    "poster": "https://image.tmdb.org/t/p/w500/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/2LJy4MIFK658ix4mWHYwBAS6aKv.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/oVjiUAsIQ4WZ9W6p7ElnXneoho3.jpg",
     "overview": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
     "theatrical": true,
@@ -2231,8 +2193,8 @@
     "id": 1596658,
     "title": "Hello Kadhal",
     "release_date": "2026-12-04",
-    "poster": "https://image.tmdb.org/t/p/w500/jxUi4nDuWq8qz49B3D1rxU9AvRm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3opTYdoOqjJeofV2JIqPtpH2Dr0.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/88EcWV4VI6BZVEwzdulq7NUbZdA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/d8MsjGoq4DqVUPeuV82856AaNSB.jpg",
     "overview": "Three strangers Jayanthan, Veena, and Shruthi cross paths in unexpected ways, setting  off a heartwarming journey filled with laughter, emotions, and surprising connections. As their  lives intertwine, they discover the beauty of human relationships and the power of  understanding, leading to a fresh perspective on life, love, and the bonds that bring people  together.",
     "theatrical": false,
     "trailer_published": "2026-11-23T12:30:20.000Z",
@@ -2323,44 +2285,6 @@
       }
     ],
     "popularity": 9.4,
-    "original_language": "en"
-  },
-  {
-    "id": 1384758,
-    "title": "Ice Age: Boiling Point",
-    "release_date": "2027-02-05",
-    "poster": "https://image.tmdb.org/t/p/w500/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
-    "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat \u2013 this time joined by Baby Scrat and the enormous Jurassic Scrat \u2013 and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
-    "theatrical": true,
-    "trailer_published": "2026-11-19T17:15:28.000Z",
-    "videos": [
-      {
-        "key": "uYtay82EPfk",
-        "name": "Official International Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-19T17:15:28.000Z"
-      },
-      {
-        "key": "e67Qtn_3hkc",
-        "name": "Official Trailer",
-        "type": "Trailer",
-        "published_at": "2026-11-19T17:00:11.000Z"
-      },
-      {
-        "key": "3fjmjX0QOIg",
-        "name": "Official Teaser",
-        "type": "Teaser",
-        "published_at": "2026-06-04T16:00:18.000Z"
-      },
-      {
-        "key": "f93TgnGk66k",
-        "name": "In Theaters in 2026",
-        "type": "Teaser",
-        "published_at": "2024-11-08T19:39:09.000Z"
-      }
-    ],
-    "popularity": 17.49,
     "original_language": "en"
   },
   {
@@ -2726,6 +2650,26 @@
     ],
     "popularity": 11.68,
     "original_language": "id"
+  },
+  {
+    "id": 1723884,
+    "title": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
+    "release_date": "2026-11-27",
+    "poster": "https://image.tmdb.org/t/p/w500/x0aKCcBg68QE7iPIarMT6916zel.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/hPonkzf1RpR2t3RQa3rXYdEtYLw.jpg",
+    "overview": "When Plankton takes over the North Pole, SpongeBob, Mr. Krabs, and a group of misfits team up to save Christmas.",
+    "theatrical": false,
+    "trailer_published": "2026-11-06T17:35:14.000Z",
+    "videos": [
+      {
+        "key": "Vq5tZUUwATI",
+        "name": "Merry Christmas, Mr. Plankton Promo - November 27, 2026 (Nickelodeon U.S.)",
+        "type": "Trailer",
+        "published_at": "2026-11-06T17:35:14.000Z"
+      }
+    ],
+    "popularity": 6.07,
+    "original_language": "en"
   },
   {
     "id": 1457866,
@@ -3766,6 +3710,26 @@
     "original_language": "en"
   },
   {
+    "id": 1403836,
+    "title": "The Bluey Movie",
+    "release_date": "2027-08-06",
+    "poster": "https://image.tmdb.org/t/p/w500/6SumSGYgZClqPy8rjhJXRrScGlq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/jUpYhGiBcFEEa9gCALfACW9fkHk.jpg",
+    "overview": "On an action-packed day, a big surprise changes everything for Bluey and her family.",
+    "theatrical": true,
+    "trailer_published": "2026-08-15T03:26:36.000Z",
+    "videos": [
+      {
+        "key": "I0YWGgZBiYc",
+        "name": "Official Teaser Trailer",
+        "type": "Teaser",
+        "published_at": "2026-08-15T03:26:36.000Z"
+      }
+    ],
+    "popularity": 5.92,
+    "original_language": "en"
+  },
+  {
     "id": 1647603,
     "title": "Ghost Market",
     "release_date": "2028-03-10",
@@ -3867,8 +3831,8 @@
     "id": 645708,
     "title": "Dragon",
     "release_date": "2027-06-10",
-    "poster": "https://image.tmdb.org/t/p/w500/wB5QhzWmnzlpbcEQYxeWer2mfVy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/nebRriuWrstnvcGj0MfKj7qWkyi.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/wwYByOeSAsv9VZRxIzKMOqrzYya.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/n3GrPv8b4aWO5tANQv4KMVWYoMH.jpg",
     "overview": "An epic action saga set in the 1960s chronicling global opium cartel wars between the Afghan Trading Company and the Golden Trading Company for dominance over the world's most lucrative drug trade.",
     "theatrical": true,
     "trailer_published": "2026-05-22T14:00:16.000Z",

@@ -1,4 +1,20 @@
 {
+ "2027-01-01": {
+  "title": "Click",
+  "year": 2006,
+  "director": "Frank Coraci",
+  "cast": [
+   "Adam Sandler",
+   "Kate Beckinsale"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Fantasy"
+  ],
+  "runtime": 107,
+  "studio": "Columbia Pictures"
+ },
  "2026-12-31": {
   "title": "Inception",
   "year": 2010,
@@ -455,21 +471,5 @@
   ],
   "runtime": 140,
   "studio": "T-Street"
- },
- "2026-12-02": {
-  "title": "Casino Royale",
-  "year": 2006,
-  "director": "Martin Campbell",
-  "cast": [
-   "Daniel Craig",
-   "Eva Green"
-  ],
-  "genres": [
-   "Adventure",
-   "Action",
-   "Thriller"
-  ],
-  "runtime": 144,
-  "studio": "Columbia Pictures"
  }
 }
